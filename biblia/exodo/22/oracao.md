@@ -12,19 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Êxodo 22  Ó Fogo da Tua Lei, Derrama-Te em Graça!  Senhor, Deus de Abraão, de Isaque, de Jacó, nós nos prostramos diante do monte fumegante da Tua santidade. Lemos estes e..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Êxodo 22
+<br>
+
+# Exodo 22
+<br>
+
+<br>
+
 ## ***Ó Fogo da Tua Lei, Derrama-Te em Graça!***
+<br>
 
-Senhor, Deus de Abraão, de Isaque, de Jacó, nós nos prostramos diante do monte fumegante da Tua santidade. Lemos estes estatutos, estes “se” e “então” que delineiam a cerca ao redor da comunidade da aliança, e nossos corações se enchem de um temor solene. Vemos a precisão implacável da justiça: o boi restituído, o campo indenizado, a virgem protegida, o estrangeiro não oprimido. É a arquitetura de um mundo reto, a topografia de um reino onde o próximo importa, onde a propriedade é sagrada, onde a palavra empenhada é um laço inquebrável. Ó Lei, tu és santa, e o mandamento, santo, justo e bom. Mas, ah, Senhor, ao contemplar-te, vemos não a paisagem da tua cidade, mas o deserto árido dos nossos próprios corações.
+Ó Deus Eterno, Jeová, cujo nome é tremendo e santo, nós nos achegamos ao monte que fumegava e tremia, onde Tua voz trovejou os preceitos de uma justiça perfeita. Teus estatutos, delineando o bem e o mal com linhas de fogo, revelam a pureza absoluta do Teu trono. Nós contemplamos a exatidão da restituição, o cuidado pelo estrangeiro, a santidade da palavra empenhada, e vemos, não uma mera regra para homens, mas o próprio caráter do Rei dos séculos impresso na vida de um povo. Tu és perfeitamente reto, e Tua lei é o esplendor da Tua santidade, um fogo consumidor para toda iniquidade.
 
-E é aqui que as lágrimas começam a brotar, não de um sentimentalismo vago, mas do abismo que se abre. Porque nós, ó Justo Juiz, somos o ladrão que, sorrateiro, subtrai a confiança. Somos aquele que viu o animal perdido do irmão e fingiu não conhecer. Nossas mãos, que deveriam ser abertas ao necessitado, muitas vezes se fecham em punhos de avareza. Nossas bocas, que deveriam jurar pela tua verdade, profanam-se com leviandade e engano. A tua Lei, como um espelho límpido e polido, nos mostra a verdadeira feição da nossa alma: desfigurada, inclinada para o proveito próprio, rápida em quebrantar a cerca e devorar a vinha alheia. Não temos como nos esconder. Os teus preceitos nos cercam, e a sentença é clara. A restituição quadruplicada do que roubamos? Como pagaremos, se até o nosso arrependimento é muitas vezes um bem furtado?
+Mas ai de nós! Ao erguer este espelho límpido diante de nossas almas, vemos nossa verdadeira imagem: ladrões de honra, sonegadores de amor, perjuros em nossos votos mais sagrados. A lei que ordena a devolução do boi roubado nos acusa de haver pilhado a Ti mesmo, ó Deus, da glória que é somente Tua. O preceito que protege o indefeso nos condena por termos oprimido o pobre e necessitado que é o nosso próprio espírito. Não temos recursos para a restituição exigida; nossa dívida cresce a cada sopro, e o veredito daquele monte fumegante é a nossa perdição certa. Estamos encurralados pela santidade, e nossa boca se cala diante do Juiz.
 
-É por isso que clamamos, não por uma anistia barata, mas por um milagre. Clamamos por avivamento. Não um fogo de excitação emocional, mas o mesmo fogo que ardia na sarça sem consumi-la – o fogo da tua santidade que vem não para nos reduzir a cinzas, mas para nos purificar, nos fundir e nos refazer. Aviva-nos, ó Espírito do Deus vivo! Sopra sobre estes ossos secos da religião formal e faze-nos erguer um exército de homens e mulheres que amam a justiça porque te amam a Ti. Converte-nos da idolatria sutil do nosso eu, da nossa reputação, do nosso conforto. Que o teu “não oprimirás o estrangeiro” se torne em nós compaixão visceral pelo que é diferente. Que o teu “não maldirás a autoridade” se transforme em oração intercessória pelos que governam. Que a tua preocupação com a virgem seja em nós um zelo santo pela pureza e pela dignidade de cada vida.
+Eis, então, o clamor que arde em nosso peito: não que apagues o fogo da Tua lei, ó Santo, mas que o derrames sobre nós em graça! Que o mesmo fogo que consumiria o arbusto pecaminoso venha, como na sarça, habitar em nós sem nos destruir. Aviva-nos! Transforma a letra que mata no Espírito que vivifica. Faz com que estes mandamentos, que nos condenam, se tornem em nós o retrato vivo de Cristo, que os cumpriu perfeitamente. Que nosso zelo pela justiça brote, não do temor servil, mas do amor transbordante por Aquele que pagou nossa dívida quadruplicada na cruz.
 
-Faz de nós, Senhor, uma comunidade de restituição. Não apenas daquilo que a lei humana pode mensurar, mas da honra que manchamos, do tempo que desperdiçamos, do amor que sonegamos. Que a nossa vida seja um perpétuo “pagamento em dobro” da graça que gratuitamente recebemos no Cordeiro que foi ferido por nossas transgressões. Pois sabemos, ó Pai, que no Calvário a justiça exata da tua Lei foi cumprida. Em Cristo, o ladrão arrependido encontrou o paraíso. Em Cristo, a dívida impagável foi quitada. Em Cristo, o estrangeiro e o desamparado foram trazidos para perto. Derrama sobre nós, agora, o espírito dessa Nova Aliança. Escreve estas leis, não mais em tábuas de pedra, mas de modo indelével nas tábuas de carne do nosso coração.
+Portanto, escreve Tua lei, não em tábuas de pedra, mas nas tábuas de carne de nossos corações. Concede que, libertos da condenação pelo sangue do Cordeiro, ansiemos pela santidade que reflete Teu rosto. Que cuidemos do estrangeiro, porque fomos acolhidos por Ti. Que sejamos fiéis em nossa palavra, porque Tua promessa é o nosso alicerce. Que a restituição seja nossa alegria, um testemunho pálido da graça que nos restituiu a Ti. Aviva Tua obra, ó Senhor, e começa neste coração que clama, para que a lei, em nós, seja finalmente amor. Por Jesus Cristo, o fim da lei para justiça de todo aquele que crê. Amém.
 
-Arrebata-nos, Senhor, desta letra que mata para o Espírito que vivifica. Que o nosso temor não seja servo, mas filial. Que a nossa obediência não seja cálculo, mas amor. Faz-nos chorar pelo pecado, sim, mas chorar aos pés da cruz, onde a tua justiça e a tua misericórdia se beijaram. Então, e só então, estes estatitos de Êxodo deixarão de ser um código que nos acusa e se tornarão o retrato da beleza de Cristo, que em nós habita. Aviva a Tua obra, ó Deus. Começa em mim. Cria em mim um coração puro, e renova em mim um espírito inabalável. Por Jesus Cristo, nosso único Advogado e Perfeito Cumpridor da Lei.
-
-## Amém.
+## Amém

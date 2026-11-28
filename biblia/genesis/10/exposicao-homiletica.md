@@ -10,7 +10,7 @@ autor: "Capelão Nascente"
 readTime: "45 min de leitura"
 imageUrl: ""
 tema_principal: "Soberania divina sobre as nações, a unidade da raça humana e a antítese entre a Cidade do Homem e a Cidade de Deus."
-tags: []
+tags: ["futuro", "mudanca", "esperanca", "solidao", "duvida"]
 ---
 
 # PREGAÇÃO EXPOSITIVA
@@ -18,14 +18,18 @@ tags: []
 <br>
 
 
+
 # Gênesis 10 
 
 <br>
+
 <br>
+
 
 ## ***A Etnografia da Redenção: Soberania, Dispersão e a Missio Dei***
 
 <br>
+
 
 
 

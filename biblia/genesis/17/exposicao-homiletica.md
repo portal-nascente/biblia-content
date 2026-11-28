@@ -17,14 +17,18 @@ tags: ["mudanca", "esperanca", "futuro", "duvida"]
 
 <br>
 
+
 # Gênesis 17
 
 <br>
+
 <br>
+
 
 ## ***A Aliança do Deus Todo-Poderoso: Quando Nomes Mudam e o Impossível Nasce***
 
 <br>
+
 
 ## Texto-base: Gênesis 17:1-27
 ## Eixo Teológico: A auto-revelação do Deus Todo-Poderoso (El Shaddai) que estabelece uma aliança transformadora, mudando identidades, exigindo obediência visível e prometendo o impossível, convocando Seu povo a caminhar por fé na realidade invisível de Sua palavra.

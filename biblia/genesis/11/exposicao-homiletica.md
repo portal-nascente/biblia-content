@@ -17,14 +17,18 @@ tags: ["mudanca", "frustracao", "medo", "esperanca", "duvida"]
 
 <br>
 
+
 # Gênesis 11
 
 <br>
+
 <br>
+
 
 ## ***Babel e Pentecostes: A Linguagem da Rebelião e a Linguagem da Redenção***
 
 <br>
+
 
 ## Texto-base: Gênesis 11:1-9
 ## Eixo Teológico: A correlação entre juízo e graça na economia divina, a relação entre linguagem e identidade, e a restauração escatológica da comunicação sagrada.

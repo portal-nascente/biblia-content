@@ -10,17 +10,25 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  1 Crônicas 15  Ó Arca da Tua Presença, Vem!  Senhor, Deus de Israel, nós Te buscamos com o coração partido e os joelhos no pó. Como Davi, que chorou diante da arca esqueci..."
-tags: ["amor"]
+tags: ["amor", "depressao"]
 ---
-
 # ORAÇÃO
-# 1 Crônicas 15
+<br>
+
+# 1cronicas 15
+<br>
+
+<br>
+
 ## ***Ó Arca da Tua Presença, Vem!***
+<br>
 
-Senhor, Deus de Israel, nós Te buscamos com o coração partido e os joelhos no pó. Como Davi, que chorou diante da arca esquecida em Quiriate-Jearim, nós também choramos pela distância sentida, pela rotina fria que substituiu o tremor santo, pela forma que esvaziou o Teu poder. Nós construímos carroças de eficiência, Senhor, mas esquecemos os varais sobre os ombros consagrados dos levitas. Cantamos hinos, mas perdemos o ritmo do Teu coração; organizamos cultos, mas anestesiamos o assombro. E hoje, prostrados, clamamos: aviva-nos! Faze-nos tremer novamente diante da Arca da Tua Aliança, da Tua Presença gloriosa e inquietante que não se deixa domesticar.
+Ó Deus Altíssimo, Senhor dos Exércitos, diante de Quem os querubins velam o rosto, nós nos achegamos com temor e tremor. Nós contemplamos, nas crônicas sagradas, o zelo do Teu servo Davi, que anelava colocar a Arca da Tua Aliança no centro do povo, e vemos refletida ali a nossa própria e profunda necessidade. Nós Te adoramos, ó Jeová, que habitas entre os louvores de Israel, e confessamos que anelamos por uma manifestação da Tua glória que faça tremer os alicerces de nossa frieza e comodidade. A Tua presença é a nossa única pátria, e fora dela só há exílio e sombra.
 
-Ah, Senhor! Lembramos os levitas—Uriel, Asaías, Joel, Semaías, Eliel e Aminadabe. Homens separados, santificados, carregando sobre si o peso da Tua glória. Nós, porém, temos tentado carregar o Teu nome com mãos não lavadas, com motivos impuros, com corações divididos. Perdoa-nos! Purifica-nos como os purificaste! Concede-nos a santidade sem a qual ninguém Te verá. Que nossas vidas sejam lavadas, não por ritual, mas por um encontro devastador com o fogo do Teu Espírito. Queremos ser aqueles que podem suportar o peso do Teu mover, não por força, mas por consagração. Arranca de nós toda presunção, todo “bom jeito” que dispensa a Tua ordem. Ensina-nos a nos mover somente ao som das Tuas trombetas, dos Teus címbalos, das Tuas harpas e saltérios afinados no céu.
+Eis que clamamos a Ti das profundezas de um deserto que nós mesmos criamos. Organizamos os nossos métodos, polimos as nossas liturgias e erguemos carroças de eficiência humana, enquanto a verdadeira Arca da Tua presença permanecia esquecida, longe do centro de nossa adoração. Purifica-nos, ó Fogo consumidor! Santifica-nos como santificaste os levitas, para que possamos, com mãos limpas e corações contritos, carregar o peso glorioso do Teu nome. Arranca de nós toda a leviandade, todo o respeito humano que nos impede de dançar com todo o nosso vigor diante de Ti. Que o nosso clamor não seja por entretenimento, mas por Ti; não por sensações, mas por santidade; não por bênçãos, mas pelo Abençoador.
 
-E ouvimos, Senhor, o estrondo daquela celebração. Davi, vestido de linho, dançando com todas as suas forças, desprezando a dignidade do trono pela glória do Teu encontro. A cidade estremeceu com o som dos instrumentos e dos louvores, mas estremeceu, sobretudo, porque a Presença voltava para o centro. É isto que suplicamos, ó Deus: um avivamento que seja o retorno da Tua Arca ao centro de tudo. Que nossas famílias, nossas igrejas, nossas vidas individuais sejam reordenadas em torno de Ti. Que a dança de Davi seja a nossa—não coreografada, mas espontânea; não para ser vista, mas porque a alegria indomável do Teu perdão e da Tua proximidade arrebata nossos pés. Que Mical, com seu cinismo à janela, seja repreendida pelo júbilo incontido dos que foram tocados pelo milagre do retorno.
+Ah, Senhor! Concede-nos ver que a verdadeira dança de Davi nasce de um coração quebrado pelo próprio fracasso e restaurado pela Tua graça. Ele não dançava por triunfalismo, mas porque a Arca que fora negligenciada estava voltando para casa. Este é o avivamento que suplicamos: o retorno da Tua presença soberana ao centro de tudo. Que a nossa alegria seja o transbordamento inevitável do Teu perdão recebido, uma alegria tão avassaladora que despreze o cinismo dos que observam de suas janelas de crítica. Que a nossa casa, a nossa igreja, se torne como a de Obede-Edom, inundada de bênção porque hospeda o símbolo vivo do Teu pacto e da Tua glória.
 
-Faz-nos chorar, Pai. Choro de arrependimento como o de Obede-Edom, que viu a bênção na casa que hospedou a Tua glória. Choro de gratidão extasiada, como o de Davi ao oferecer os sacrifícios e abençoar o povo em Teu Nome. Derrama sobre nós um espírito de choro e de súplicas, até que as represas do formalismo se rompam e um rio de adoração genuína inunde nossos átrios. Almejamos o milagre, Senhor. O milagre da conversão de corações endurecidos, da restauração de vidas despedaçadas, da unção que cura, liberta e transforma. Que este capítulo não seja apenas um registro histórico, mas o roteiro do nosso desespero e da Tua resposta. Traz de volta a Arca, Senhor. Vem, e enche este lugar com a Tua glória. Nós nos rendemos. Nós Te esperamos. O nosso clamor é um só: aviva-nos, ó Senhor, e seremos avivados.
+Faz-nos compreender, ó Espírito Eterno, que o maior milagre não é o estrondo da música ou a euforia da multidão, mas o silêncio solene de um coração que, finalmente, vê a Arca no seu lugar. É o milagre da ordem divina restabelecida, da adoração que flui da obediência, da glória que se manifesta quando o povo se santifica. Nós Te pedimos isto, e nada menos: vem, Arca da Tua Presença, e estabelece o Teu trono no meio de nós. Aviva-nos, não para nossa fama, mas para a Tua glória exclusiva. E quando Tu vieres, que a única resposta possível seja a rendição total, o louvor extravagante e uma vida reordenada para sempre em torno de Ti. Amém.
+
+## Amém

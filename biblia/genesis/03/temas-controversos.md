@@ -17,14 +17,18 @@ tags: []
 
 <br>
 
+
 # Gênesis 3 
 
 <br>
+
 <br>
+
 
 ## ***O Epicentro da Ruptura: Controvérsias e Complexidades***
 
 <br>
+
 
 ---
 

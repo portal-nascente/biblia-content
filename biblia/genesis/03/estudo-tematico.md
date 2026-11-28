@@ -18,10 +18,13 @@ tags: ["culpa","vergonha","medo","separacao","perdao","esperanca","mudanca","bat
 
 <br>
 
+
 # Gênesis 3 
 
 <br>
+
 <br>
+
 
 ## ***O Dia em que o Silêncio gritou: Uma Anatomia da Ruptura que Ecoa em Cada Coração***
 

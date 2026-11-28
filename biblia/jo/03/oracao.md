@@ -12,18 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  João 3  O Vento e a Lágrima: Uma Súplica pelo Novo Nascimento  Senhor, nós nos prostramos diante de Ti nesta hora, não como mestres que compreendem os mistérios do vento,..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# João 3
+<br>
+
+# Jo 3
+<br>
+
+<br>
+
 ## ***O Vento e a Lágrima: Uma Súplica pelo Novo Nascimento***
+<br>
 
-Senhor, nós nos prostramos diante de Ti nesta hora, não como mestres que compreendem os mistérios do vento, mas como Nicodemos, vindo à noite, trazendo em nossas mãos a lanterna vazia de nossa própria compreensão. Nosso coração é este fariseu moderno, Senhor, adornado com diplomas de religião e vestes de tradição, mas que, no silêncio escuro da alma, anseia por uma verdade que não seja apenas doutrina, mas vida. Ah, Pai! Nós Te ouvimos dizer, através de Teu Filho amado, que é necessário nascer de novo, e nosso espírito se contorce em perplexidade. Como pode um homem, velho em seus hábitos, gasto em seus pecados, endurecido em seus caminhos, voltar ao ventre? Nossa lógica se esvai, nossa teologia se cala, e só nos resta o espanto diante do milagre que não podemos fabricar, mas sem o qual perecemos.
+Ó Senhor Deus Todo-Poderoso, nós nos achegamos a Ti com o coração de um estudioso noturno, trazendo perguntas pesadas e uma alma faminta. Nós nos curvamos diante do Teu mistério, reconhecendo que os ventos do Teu Espírito sopram onde querem, e nós ouvimos o seu som, mas não podemos dizer de onde vêm nem para onde vão. Assim é todo aquele que é nascido do Espírito. Nós confessamos nossa cegueira diante das coisas celestiais, nossa terra natal, e suplicamos que nos conduzas de volta ao lar pelo milagre que não podemos compreender, mas sem o qual jamais veremos o Teu reino.
 
-Ó Espírito Santo, vento imprevisível e soberano, sopra sobre este deserto de ossos secos que somos! Tu que ouviste a confissão trêmula do mestre em Israel, ouve agora o gemido inarticulado de uma geração que sabe discursar sobre o Reino, mas não conhece a sua entrada. Arranca de nós, nós Te suplicamos, esta ilusão fatal de que podemos herdar a vida eterna por mérito, por sangue, por tradição ou por esforço. Rasga o véu de nossa autossuficiência como rasgaste o véu do templo, e mostra-nos, de uma vez por todas, a serpente levantada no madeiro. Que nossos olhos, embaçados pelo orgulho, se fixem no Cordeiro erguido, no Filho Unigênito dado, no amor crucificado que é a única fonte deste nascimento do alto. Faz de nossa fé não um assentimento intelectual, mas um olhar desesperado e curador, como aquele do Israelita mordido que, sem outro remédio, fitava o bronze e vivia.
+Ah, Pai Eterno! Nossa natureza está enferma e nossa vontade está cativa. Como pode um homem nascer de novo, sendo velho? Este é o grito de cada coração que sente o peso da própria corrupção e vê a impossibilidade de escapar dela. Nós clamamos por Ti, ó sopro vivificador! Passa por sobre este vale de ossos secos e ordena que estes tendões e carne se liguem. Faz em nós o que a lógica não pode explicar e a religião não pode produzir. Que nossa fé seja simples e direta como o olhar para a serpente levantada no deserto; que ela se fixe, desesperada e esperançosa, no teu Filho Unigênito, levantado na cruz para nossa salvação eterna.
 
-Senhor Jesus, Luz verdadeira que vens ao mundo, nós confessamos que amamos mais as trevas do que a luz. Nossas obras são más, e a exposição delas nos envergonha. Preferimos a penumbra confortável do hábito à claridade abrasadora da Tua santidade. Mas hoje, nesta oração, trazemos à luz os recantos mais secretos. Expomos a ferida. Mostramos a cicatriz. Clamamos pelo fogo do Teu batismo, não pelo morno banho de nossa religiosidade. Que a Tua cruz, tão elevada como o estandarte no deserto, seja o divisor de águas de nossa existência. Que todos os que nela creem, desde o teólogo à noite até a mulher samaritana ao meio-dia, não pereçam, mas tenham a vida eterna começando agora, neste instante de rendição e milagre.
+Tu és a Luz verdadeira que veio ao mundo, e nós confessamos que nossas obras foram más e que amamos mais as trevas. Mas a graça que trouxeste é maior que nosso amor pelo pecado. Aquele que pratica a verdade vem para a luz, para que se manifeste que as suas obras são feitas em Deus. Assim, com tremor e ousadia, nos expomos ao Teu olhar purificador. Arranca de nós todo orgulho, toda confiança na linhagem ou no rito vazio. Batiza-nos com fogo e com Espírito, para que sejamos, de fato, novas criaturas.
 
-Faz-nos testemunhas desta Luz, não com a arrogância de quem achou, mas com a humildade de quem foi achado, comprado e transformado. Que nossa boca fale do que sabemos e nosso testemunho confirme o que temos visto. E que, até que Tu venhas ou nos leves, vivamos sob o vento constante do Teu Espírito, nascidos não da vontade da carne, nem da vontade do homem, mas de Deus.
+E quando este milagre do novo nascimento for operado em nós pelo Teu poder soberano, que nossas vidas proclamem a glória da Tua graça gratuita. Que não nos gloriemos em nada, senão na cruz de nosso Senhor Jesus Cristo, por quem o mundo está crucificado para nós e nós para o mundo. Que vivamos como filhos do dia, nascidos não de sangue, nem da vontade da carne, nem da vontade do homem, mas de Deus.
 
-Em nome de Jesus, o Unigênito, o Amado, o Dado.
-## Amém.
+## Amém

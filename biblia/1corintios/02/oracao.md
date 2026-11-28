@@ -12,23 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Coríntios 2  Das Profundezas da Sabedoria, o Sopro do Avivamento  Ó Senhor, Deus de toda sabedoria e mistério, nós nos prostramos diante de Ti, não com a eloquência dos s..."
 tags: ["medo"]
 ---
-
 # ORAÇÃO
-# 1Coríntios 2
+<br>
+
+# 1corintios 2
+<br>
+
+<br>
+
 ## ***Das Profundezas da Sabedoria, o Sopro do Avivamento***
+<br>
 
-Ó Senhor, Deus de toda sabedoria e mistério, nós nos prostramos diante de Ti, não com a eloquência dos sábios deste século, mas com o balbucio da alma sedenta. Como a terra ressequida clama pelas águas do céu, assim nosso espírito, árido e cansado do barulho vão do mundo, anseia pelo orvalho silencioso da Tua sabedoria. Nós nos perdemos, Pai, na feira das vaidades, tentando decifrar a vida com as lentes embaçadas da razão humana, e nos encontramos, no fim de todos os nossos discursos, mais vazios do que antes. Derrama sobre nós, nesta hora, o milagre humilde de que falou o apóstolo: que conheçamos nada, exceto a Jesus Cristo, e este, crucificado.
+Ó Deus eterno, cujo trono está estabelecido sobre as profundezas insondáveis, e cujos caminhos são mais altos que os nossos caminhos, nós nos curvamos perante Ti. Reconhecemos que a verdadeira sabedoria não começa na mente do homem, mas no temor do Senhor. Tu escondeste estas coisas dos sábios e entendidos, e as revelaste aos pequeninos, para que nenhuma carne se glorie na Tua presença. Nós Te louvamos, pois o mistério da Tua vontade, oculto desde os séculos, foi manifestado não em filosofias transitórias, mas na fraqueza palpável de uma cruz. A Tua sabedoria, ó Pai, é uma loucura mais sábia do que toda a sabedoria dos homens.
 
-Senhor, o capítulo que meditamos é um espelho e um diagnóstico. Nele, vemos nossa condição: fracos, temerosos e trêmulos, tentando construir o Teu reino com a força do nosso braço e a astúcia da nossa mente. Confessamos que, como a igreja em Corinto, nos encantamos com a excelência de palavras e com a sabedoria humana, buscando um evangelho apresentável, aceitável, que não ofenda os critérios deste tempo. Perdoa-nos, ó Deus. Perdoa-nos por tentarmos embalar o fogo do Espírito em fórmulas mortas, por tentarmos reduzir o mistério insondável da cruz a um sistema de pensamento. Quebramos, hoje, o ídolo da nossa própria inteligência. Rasgamos, diante de Ti, o pergaminho do nosso orgulho. Nós nos rendemos. Não temos mais nada a oferecer, senão a nossa incapacidade.
+Confessamos, com vergonha, que temos buscado compreender os Teus caminhos com as ferramentas deste mundo. Temos medido a força da Tua igreja pela eloquência dos seus oradores, pela solidez dos seus argumentos ou pelo número dos seus convertidos. Esquecemo-nos de que o Teu reino não vem com aparência exterior, nem se sustenta pela excelência de palavras. Nossa fé, muitas vezes, tem repousado na sabedoria dos homens e não no Teu poder. Estamos fracos, temerosos e trêmulos, tentando acender um fogo com palha seca, quando só o Teu Espírito pode trazer o fogo vivo do céu. Quebrados, clamamos: não conhecemos nada, senão a Jesus Cristo, e este crucificado. Esta é a nossa única sabedoria, o nosso único fundamento.
 
-E é precisamente aqui, no chão da nossa rendição, que o milagre começa. Pois Tu não escolhestes os fortes, mas os fracos. Não revelaste Teus segredos aos sábios, mas aos pequeninos. O apóstolo grita para nós, através dos séculos, que a Tua sabedoria é um dom, não uma conquista. É um sopro, não um argumento. É uma revelação do Espírito ao espírito. Por isso, clamamos, com lágrimas nos olhos e fogo no peito: **Sopra, ó Espírito Eterno!** Sopro de avivamento! Não um avivamento de espetáculo, mas de convicção. Não de euforia passageira, mas de profunda e quieta certeza. Aviva-nos com a sabedoria que vem do alto, que é primeiramente pura, depois pacífica, moderada, tratável, cheia de misericórdia e de bons frutos.
+E eis o milagre sublime: é precisamente nesta fraqueza confessada que o Teu poder se aperfeiçoa. Tu escolheste as coisas loucas do mundo para envergonhar os sábios. O homem natural não discerne as coisas do Espírito, pois lhe parecem loucura. Mas Tu, ó Deus, pelo Teu Espírito, revelas aos que amam as profundezas da Tua graça. O sopro do avivamento que imploramos não é um vento de agitação emocional, mas o vento constante que sopra das profundezas da Tua sabedoria. É o Espírito que tudo perscruta, até as profundezas de Deus, ensinando-nos a comparar coisas espirituais com espirituais. Concede-nos, pois, a mente de Cristo. Tira de nós a mente natural que julga segundo a aparência, e dá-nos os olhos do coração iluminados.
 
-Concede-nos, Pai, os olhos do coração iluminados. O apóstolo diz que o homem natural não aceita as coisas do Espírito, porque lhe parecem loucura. Quantas vezes, Senhor, as Tuas verdades mais profundas nos pareceram estranhas, difíceis, e nós as afastamos, preferindo um consolo mais raso e uma verdade mais palatável? Arranca de nós esta mente natural, este julgar segundo a aparência. Dá-nos a mente de Cristo. Concede-nos o milagre da compreensão espiritual, para que possamos julgar todas as coisas, enquanto nós mesmos somos julgados por ninguém. Que a cruz deixe de ser um símbolo decorativo e se torne, em nós, o poder dinâmico e transformador que renova a mente e converte o caráter.
+Para que, libertos do jugo da opinião humana e do medo do homem, nossa fé repouse unicamente no Teu poder. Para que sejamos vasos que demonstram, não a persuasão da linguagem, mas o Espírito e o poder. Então, conheceremos as coisas que olho não viu, nem ouvido ouviu, que não subiram ao coração do homem, as coisas que Tu, na Tua infinita bondade, preparaste para os que Te amam. Que este seja o avivamento: um retorno humilde e jubiloso à simplicidade e ao poder do Cristo crucificado, conhecido somente pelo Espírito Santo. Amém.
 
-Clamamos por conversão, Senhor. Conversão da nossa alma adormecida. Conversão da nossa igreja acomodada. Conversão do nosso olhar, que se desvia tão facilmente da simplicidade do Evangelho. Que haja, neste dia, um mover tão profundo do Teu Espírito, que corações endurecidos pela descrença sintam o peso glorioso da Tua verdade e se quebrantem. Que vidas perdidas na labirinto da autossuficiência encontrem, na loucura da pregação da cruz, a única sabedoria que salva. Faz-nos instrumentos deste avivamento, não com palavras persuasivas de sabedoria humana, mas com a demonstração do Espírito e de poder.
-
-Para que a nossa fé não repouse na sabedoria dos homens, mas no poder de Deus. Para que, conhecendo as profundezas de Ti, ó Deus, através do Teu Espírito que tudo perscruta, vivamos finalmente livres do jugo da opinião alheia e do medo do homem. Enche-nos, transborda-nos, inunda-nos com as coisas que olho não viu, ouvido não ouviu, e que não subiram ao coração do homem, mas que Tu, na Tua graça eterna, preparaste para os que Te amam.
-
-Nós Te amamos, ó Deus. Amamos a Ti, revelado em Cristo, pelo Espírito. É por Ele, com Ele e n’Ele que oramos, na unidade do mesmo Espírito que ensina, comparando coisas espirituais com espirituais.
-
-## Amém.
+## Amém

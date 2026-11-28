@@ -12,19 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Samuel 4  Ó Deus dos Golias e dos Davis, Tem Misericórdia!  Senhor, Deus dos exércitos, Deus da aliança, nós nos prostramos diante de Ti, não com a astúcia de Recabe e Ba..."
 tags: ["esperanca", "fe"]
 ---
-
 # ORAÇÃO
-# 2Samuel 4
+<br>
+
+# 2samuel 4
+<br>
+
+<br>
+
 ## ***Ó Deus dos Golias e dos Davis, Tem Misericórdia!***
+<br>
 
-Senhor, Deus dos exércitos, Deus da aliança, nós nos prostramos diante de Ti, não com a astúcia de Recabe e Baaná, mas com o coração desnudo de Isbosete, frágil e exposto. Vemos neste capítulo sangrento a lógica perversa do mundo: a ambição que se veste de oportunidade, a traição que se disfarça de zelo, a violência que se justifica como pragmatismo. E clamamos, com lágrimas nos olhos da alma: até quando, ó Senhor? Até quando a espada substituirá o cetro da Tua justiça? Até quando os homens pensarão que podem construir o Teu reino com as mãos sujas de sangue alheio?
+Ó Deus Altíssimo, Deus dos exércitos celestiais, nós nos curvamos diante do Teu trono de glória e juízo. Tu és o soberano Senhor da história, aquele que despedaça as lanças e despedaça os arcos de guerra. Tu vês o fim desde o princípio, e os conselhos dos homens, por mais astutos que sejam, são como pó diante do vento da Tua vontade. Nós Te adoramos, porque Tu és o Deus que escuta o clamor do fraco, o Deus que não se deixa impressionar pela força do braço carnal, mas que olha para o coração. Diante de Ti, toda a sabedoria humana se revela loucura, e toda a ambição se mostra como vaidade que corrói a alma.
 
-Nós confessamos, Pai, que também em nossos corações habita um Recabe e um Baaná. A pressa por ver a promessa cumprida, a tentação de abreviar o Teu tempo com nossos atalhos impuros, a crença secreta de que os fins justificam os meios quando o alvo parece nobre. Perdoa-nos. Perdoa nossa impaciência santarrônica, nosso ativismo que não nasce da oração, nosso planejamento estratégico que consulta mais as tendências do mercado do que a Tua vontade revelada. Nós cortamos cabeças simbólicas, Senhor. Assassinamos reputações, sacrificamos relacionamentos no altar de nossas causas, e trazemos os troféus de nossa crueldade, esperando elogios, como se tivéssemos feito um serviço a Ti.
+E assim, com corações tremendo, nós clamamos. Tem misericórdia de nós, Senhor, pois vemos a nossa própria imagem refletida nas sombras deste relato. Confessamos que em nossos íntimos habita a semente do atalho traiçoeiro, o desejo perverso de alcançar a promessa por caminhos tortuosos. Perdoa-nos por quando, em nosso zelo cego, pensamos que poderíamos trazer-Te a cabeça de um inimigo como oferta, esperando Tua bênção sobre nossa desobediência. Perdoa nossa impaciência santificada, nossa pressa em construir o que só Tu podes edificar. Nossas mãos estão manchadas, não com sangue, mas com a sujeira de estratégias que honram mais o mundo do que a Ti. Nós nos prostramos, quebrantados, suplicando que o Teu fogo consuma em nós toda a palha da ambição impura.
 
-Mas Tu, ó Deus, não Te agradas de sangue derramado em desobediência. A cabeça de Isbosete, trazida com expectativa de recompensa, encontrou apenas repúdio em Davi, o homem segundo o Teu coração. Ensina-nos isso, Espírito Santo! Ensina-nos que o reino não se avança com golpes baixos, mas com integridade que espera. Com fé que se recusa a macular a própria consciência, mesmo que a vitória pareça tardar. **John Piper**, em *Providência* (2020), lembra-nos que “Deus não precisa de nossos pecados para cumprir Seus propósitos santos. Sua soberania é o solo da nossa obediência, não a desculpa para nossa desobediência.” Arranca de nós, portanto, essa teologia torpe que usa Tua soberania como capa para nossa covardia ou nossa crueldade.
+Ó Espírito Eterno, ensina-nos o caminho da espera fiel. Mostra-nos que o Teu reino não é um troféu a ser roubado, mas uma herança a ser recebida com mãos limpas e coração puro. A verdadeira coragem não está em golpear o indefeso, mas em permanecer de pé na integridade, ainda que o deserto da espera pareça interminável. Arranca de nós a falsa noção de que a Tua causa pode ser servida pelos métodos do inimigo. Concede-nos a graça de repudiar, com santa indignação, qualquer vitória que não nasça da submissão e da obediência.
 
-Aviva-nos, Senhor! Não um avivamento de espetáculo, mas um avivamento de caráter. Um terremoto no interior da alma que faça desmoronar as fortalezas da ambição pessoal, do pragmatismo sem escrúpulos, da lealdade que termina quando cessa o benefício. Derrama sobre Tua Igreja um espírito de *hesed*, daquela misericórdia aliançada e firme que Davi demonstrou mesmo a um Saul que o perseguia. Que sejamos conhecidos por nossa fidelidade inquebrantável, não por nossa habilidade em eliminar concorrentes. Converte-nos da idolatria do sucesso para a adoração da santidade.
+Portanto, faze-nos um povo diferente, um povo marcado não pela astúcia, mas pela fidelidade. Que nossa única ambição seja a Tua aprovação, ainda que isso signifique o desprezo do mundo e a aparente demora. Refina-nos no fogo da Tua presença, até que sejamos conformados à imagem do Teu Filho, o Rei que conquistou tudo ao se dar completamente. Que possamos descansar na certeza de que Tu, ó Deus dos Golias e dos Daviés, farás justiça. Tu levantarás o humilde e abaterás o soberbo. E o Teu reino, estabelecido na rocha da Tua justiça, virá. Amém.
 
-Faz milagres, ó Deus. O maior deles: transformar traidores em leais, assassinos em pacificadores, corações áridos em fontes de água viva. O milagre de um povo que, em meio a uma geração perversa, brilhe com a luz simples e pura da obediência alegre. Nós nos rendemos. Não queremos mais as coroas sujas de sangue. Queremos a Tua aprovação, ainda que venha com a demora do deserto, ainda que seja acompanhada do desprezo dos “espertos” deste mundo. Segura nossas mãos impacientes. Ama-nos até que sejamos curados desta doença de querer ajudar-Te a ser Deus.
-
-Em nome de Jesus, o Rei que conquistou o trono não ao cortar cabeças, mas ao oferecer a Sua própria. Amém.
+## Amém

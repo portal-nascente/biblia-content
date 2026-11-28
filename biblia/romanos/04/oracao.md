@@ -12,18 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Romanos 4  O Milagre da Fé que Rasga o Céu  Senhor, nós nos prostramos diante de Ti, não com os méritos de nossas mãos, mas com as mãos vazias de Abraão, com o coração nu..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Romanos 4
+<br>
+
+<br>
+
 ## ***O Milagre da Fé que Rasga o Céu***
+<br>
 
-Senhor, nós nos prostramos diante de Ti, não com os méritos de nossas mãos, mas com as mãos vazias de Abraão, com o coração nu de Davi. Nossa alma está seca, ó Deus, como a terra de Ur, esperando a promessa que só Tu podes cumprir. Vivemos como se a justiça fosse um salário a ser recebido, um troféu a ser exibido, e não o milagre gratuito que rasga o véu do céu e declara o ímpio como justo. Arranca de nós, Pai, esta lógica de feira, este evangelho de barganha. Derrama sobre nós as lágrimas de um arrependimento que compreenda o escândalo da graça: que o homem da fé, e só ele, é declarado justo.
+Ó Deus eterno e imutável, nós nos achegamos ao Teu trono de graça não com ousadia de merecimento, mas com a reverência de mendigos. Nossas almas se inclinam diante da Tua santidade, reconhecendo que em nós não habita bem algum. Como Abraão, olhamos para as estrelas da Tua promessa em meio à escuridão de nossa própria incapacidade, e como Davi, clamamos pelo feliz estado daquele a quem são perdoadas as transgressões. Nós Te adoramos, ó Senhor, porque a Tua justiça não é um salário para o laborioso, mas um dom para o que crê; não um troféu para o forte, mas um manto para o nu. A Tua glória resplandece no escândalo da graça, e nós nos maravilhamos.
 
-Nós clamamos pelo milagre, Senhor. O mesmo milagre que fez de um corpo amortecido e uma madre seca, fontes de vida. Onde nossa esperança está morta, ressuscita-a. Onde nossa capacidade está esgotada, cria do nada. Nós nos apegamos, não à força de nossa crença, mas à fidelidade inabalável do Teu caráter, da Tua promessa. Como **John Owen** refletiu em *The Doctrine of Justification by Faith* (1677), a fé não é uma virtude que merece, mas a mão vazia que recebe o tesouro imerecido. Faz-nos crer assim, ó Deus. Que nossa fé seja apenas o canal pelo qual nos apropriamos da justiça de Outrem, da justiça do Cordeiro imaculado, cujo sangue foi derramado por nossas transgressões e cuja ressurreição foi para nossa justificação.
+E por isso, com urgência que nasce do desespero, nós Te suplicamos: realiza em nós o milagre da fé que nada vê e tudo espera. Nossos corpos são amortecidos pelo pecado, nossas faculdades espirituais estão secas e estéreis. Não podemos gerar em nós mesmos a menor centelha de vida aceitável diante de Ti. Então, ó Deus que chamas à existência as coisas que não são, cria fé do nada em nossa alma. Apega nosso coração, não à firmeza de nossa convicção, mas à rocha da Tua fidelidade. Que nossa confiança repouse inteiramente na promessa que fizeste, selada no sangue do Teu Filho. Rasga o céu de nossa incredulidade e declara-nos justos, não por nosso crer, mas por Aquele em quem cremos.
 
-Senhor, aviva-nos! Que este capítulo não seja doutrina fria em nossa mente, mas fogo consumidor em nosso peito. Converte-nos da justiça própria, desta tentação sutil de acrescentar algo ao Teu feito consumado. Quebranta nosso orgulho religioso, nossa tendência a marcar pontos, a contabilizar méritos. Nós nos rendemos à lógica do dom. Queremos ser contados entre aqueles que, contra toda esperança, em esperança creram. Em meio às nossas crises, às nossas mortes internas, aos nossos desertos, faze-nos como Abraão, que, plenamente convencido de que Tu eras poderoso para cumprir o que prometeras, deu glória a Ti. Esta é a fé que buscamos: uma fé que glorifica a Ti, e só a Ti.
+Ah, Senhor! Eis o mistério que nos humilha e nos enche de assombro: a fé que Te glorifica é justamente aquela que desiste de toda glória. Ela é a mão vazia que recebe, o olhar que se desvia de si mesmo para contemplar o Cordeiro. Faze-nos compreender, até as profundezas do nosso ser, que a justificação é um ato soberano Tua, onde Tu, ó Justo Juiz, imputas a justiça perfeita de Cristo ao pecador que crê. Este é o milagre que silencia toda presunção e enche a boca do ímpio de cânticos. Que nossa vida seja, daqui em diante, um longo dar glória a Ti, uma caminhada de convicção plena de que És poderoso para fazer o que prometeste.
 
-Faz de nossa igreja, Senhor, não uma assembleia de autojustificados, mas uma comunidade de justificados pela fé. Que nosso testemunho ao mundo não seja o de que somos bons, mas o de que Tu és gracioso. Que nossa adoração jorre da fonte da gratidão por um débito cancelado que jamais poderíamos pagar. Clamamos por milagres de conversão que ecoem o milagre de Romanos 4: homens e mulheres mortos em seus delitos e pecados, declarados vivos e justos pela fé no Teu Filho. Arrebata-nos, Espírito Santo. Ensina-nos a orar, a viver, a morrer, agarrados apenas à justiça de Cristo, nossa única esperança de glória.
+E que esta verdade, mais do que doutrina em nossa mente, seja o ar que respiramos e a fonte de toda nossa esperança. Converte-nos da justiça própria, desse veneno sutil que busca acrescentar um único centavo à dívida já paga. Que nossa igreja seja um monumento à Tua graça, uma comunidade de pecadores perdoados que não ousa gloriar-se em nada, senão na cruz de nosso Senhor Jesus Cristo. E que, agarrados a esta justiça alheia, possamos enfrentar a vida, a morte e o juízo, não com terror, mas com ousadia santa, plenamente convencidos de que Aquele que justificou também glorificará. Em nome de Jesus, o Autor e Consumador da nossa fé, oramos. Amém.
 
-Nós Te pedimos, em nome dAquele que foi entregue por nossas transgressões e ressuscitado para nossa justificação, Jesus Cristo, nosso Senhor.
-## Amém.
+## Amém

@@ -12,17 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Deuteronômio 16  Das Festas à Fogueira: Um Clamor por Avivamento  Senhor, nós, teu povo, erguemos a voz neste deserto de corações ressequidos. Lemos, em Deuteronômio, as t..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Deuteronômio 16
+<br>
+
+# Deuteronomio 16
+<br>
+
+<br>
+
 ## ***Das Festas à Fogueira: Um Clamor por Avivamento***
+<br>
 
-Senhor, nós, teu povo, erguemos a voz neste deserto de corações ressequidos. Lemos, em Deuteronômio, as tuas ordenanças solenes: a Páscoa, a Festa das Semanas, a Festa das Cabanas. Eram celebrações marcadas no calendário, peregrinações obrigatórias, sacrifícios prescritos. Mas, ó Deus, nossos olhos enxergam para além do ritual. Vemos o coração pulsante por trás da lei: um chamado à memória, à gratidão, à comunhão contigo. E diante desse espelho, confessamos: temos celebrado festas vazias. Temos nos reunido sem nos lembrar. Temos oferecido dízimos sem oferecer a alma. Transformamos a liturgia em rotina e a adoração em formalidade. As lágrimas secaram, o assombro desapareceu, e o fogo do primeiro amor tornou-se brasa quase apagada sob as cinzas da indiferença.
+Ó Senhor, Deus de Abraão, Isaque e Jacó, nós nos prostramos diante de Ti, cujas ordenanças são santas e cujos caminhos são perfeitos. Contemplamos, com reverente temor, os estatutos que deste ao teu povo no deserto, as festas solenes que marcavam o tempo com a memória de tua redenção. Tu, que ordenaste a Páscoa para lembrar o livramento, as Semanas para celebrar a provisão, e as Cabanas para ensinar a peregrinação, és o mesmo Deus que reina sobre nós. Nós te adoramos, não pelo que temos feito, mas pelo que Tu és: o centro de toda festa verdadeira, o autor de toda alegria pura, o fogo consumidor que não se contenta com cerimônias frias.
 
-Por isso, Senhor, clamamos. Não por um reavivamento de formas, mas por um terremoto de fundações. Não pedimos mais programação; pedimos fogo. O fogo que consumiu o holocausto no teu altar. O fogo que guiou teu povo na noite fria do deserto. O fogo do Pentecostes, que transformou covardes em mártires e pescadores em pregadores. Derrama-o sobre nós, ó Deus! Que este capítulo não seja um estudo arqueológico, mas um estopim. Que a Páscoa nos lembre, com dor aguda, do Cordeiro imolado por nós – e essa lembrança nos quebre, nos despedace, nos leve ao pranto santo do arrependimento. Que a Festa das Semanas nos fale da colheita, e nossos olhos se encham de lágrimas ao ver os campos brancos, as vidas perdidas, enquanto nós, ceifeiros distraídos, discutimos doutrina em celeiros vazios.
+Mas ai de nós, ó Deus! Pois temos sido um povo de memória curta e coração pesado. Conhecemos as festas, mas esquecemos o Festivo; guardamos as datas, mas perdemos o deslumbramento. Nossos cultos têm sido visitas obrigatórias, e nossas ofertas, tributos calculados. A frieza tomou conta de nossos peitos, e a rotina apagou o brilho de teu altar. Por isso, não ousamos pedir um simples reajuste, um mero avivamento de aparências. Clamamos, com as vísceras em agonia, pelo fogo! Pelo fogo que queima a palha da hipocrisia, pelo fogo que derrete a gordura da autossuficiência, pelo fogo santo do teu Espírito que outrora desceu e encheu a casa. Derrama-o, Senhor, até que nossas almas gritem, até que nossos joelhos se dobrem, até que a formalidade seja consumida no calor de tua presença avassaladora.
 
-**John Piper**, em *A Supremacia de Deus na Pregação* (1990), brada que “avivamento é um retorno soberano do Espírito Santo à congregação, manifestando a glória de Jesus Cristo”. É isso que suplicamos, Pai. Uma volta soberana. Um milagre de rendição. Quebra nossa dureza. Inunda nossa lógica. Arrebata nossa vontade. Faz de nós, outra vez, um povo de festa – mas de uma festa que nasce do Calvário, que se alimenta da Tua Palavra, e que tem como único propósito a Tua glória. Que nossas celebrações não sejam mais marcadas pelo relógio, mas pelo tremor. Que nossas ofertas não sejam calculadas, mas extravasem de corações transbordantes de graça recebida.
+Eis a obra que somente Tu podes fazer: transformar a obediência em deleite e o dever em devoção. Que a memória da Páscoa não seja um rito, mas um golpe que nos parta o coração ao contemplarmos o Cordeiro ferido por nossa transgressão. Que a festa da colheita nos encha de urgência santa, para que olhemos para os campos e nosso regozijo se misture com angústia pelas almas perdidas. Faze com que a justiça e a misericórdia, ordenadas em tua lei, brotem de nós não como um fardo, mas como o transbordar natural de corações que Tu mesmo incendiastes.
 
-Converte-nos, Senhor. Converte a Tua Igreja. Dá-nos outra vez o dom das lágrimas – lágrimas pelo nosso pecado, lágrimas pela Tua beleza, lágrimas pelos perdidos. Faz um milagre aqui, no secreto da alma, para que um milagre seja visto nas praças. Que a obediência de Deuteronômio 16 – a justiça ao estrangeiro, ao órfão e à viúva – não seja um peso, mas o fruto natural de corações incendiados pelo Teu amor. Aviva-nos, ó Espírito Santo. Começa em mim. Começa agora. Não nos deixes morrer na terra da mesmice. Leva-nos, em romaria santa, de volta à cruz, de volta ao temor, de volta ao fogo. Em nome de Jesus, o Cordeiro da nossa Páscoa, oramos e esperamos.
+Assim, ó Deus, leva-nos das festas à fogueira. Da lembrança histórica à realidade abrasadora. Que sejamos, não um povo que celebra por obrigação, mas uma igreja que arde por compulsão divina, cuja única liturgia seja o fogo do primeiro amor reaceso, e cujo único propósito seja a glória daquele que é a nossa Páscoa, Jesus Cristo. Em seu nome, oramos, esperando não um evento, mas um terremoto. Amém.
 
-## Amém.
+## Amém

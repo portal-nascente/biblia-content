@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Deuteronômio 22  Das Pedras do Caminho ao Altar do Coração  Senhor, Deus de nossos pais, Deus da Aliança, nós nos prostramos diante de Ti neste instante, não com a leveza..."
 tags: ["medo"]
 ---
-
 # ORAÇÃO
-# Deuteronômio 22
+<br>
+
+# Deuteronomio 22
+<br>
+
+<br>
+
 ## ***Das Pedras do Caminho ao Altar do Coração***
+<br>
 
-Senhor, Deus de nossos pais, Deus da Aliança, nós nos prostramos diante de Ti neste instante, não com a leveza de quem traz conquistas, mas com o peso solene de quem lê Tuas leis e vê, refletida nelas, a vastidão de nossa ruína. Ao ler as ordenanças deste capítulo, estas pedras de mosaico que compõem o chão da vida em comunidade, nosso espírito se quebra. Falam de bois e ovelhas perdidos, de telhados sem parapeitos, de vestes misturadas, de pureza violada. Parecem, à primeira vista, regulamentos de uma era distante, até que Teu Espírito sopra e revela: cada linha é um espelho; cada estatuto, um diagnóstico da alma.
+Ó Deus Eterno, Justo Juiz e Pai Misericordioso, nós nos achegamos a Ti com temor e tremor, pois Tu nos deste a Tua Lei, santa, justa e boa, e nela contemplamos a perfeição do Teu caráter. Estas ordenanças, que regulam desde os telhados das casas até os campos arados, são como raios de Tua santidade a iluminar cada canto da vida comum. Elas nos revelam que para Ti não há distinção entre o sagrado e o secular, pois toda a vida é um altar onde devemos oferecer obediência. Tu és o Deus que vê o boi perdido, que nota o parapeito ausente, que examina as fibras do tecido da alma. Diante da pureza destes estatutos, nossa consciência se acusa, e reconhecemos que temos vivido com fronteiras frágeis e lealdades divididas.
 
-Nós clamamos por avivamento, ó Deus, mas temos medo do fogo que consome a palha. Queremos o milagre, mas relutamos em entregar o nosso jugo misturado, as nossas fronteiras sem parapeito, a nossa negligência com o irmão caído. Este capítulo é um grito por integridade, Senhor! Integridade no campo alheio, no cuidado com a vida do próximo, na distinção sagrada entre o santo e o profano, no resguardo da dignidade humana. E nós? Nós vivemos em uma cultura de indiferença. Passamos ao largo do irmão ferido, não porque sejamos cruéis, mas porque estamos apressados demais em nosso próprio caminho. Construímos casas com telhados altos, mas sem o parapeito da responsabilidade. Misturamos as fibras de nossa lealdade, servindo a Ti e a Mamom, buscando uma união impossível que só nos enfraquece.
+Senhor, nós confessamos o nosso medo. Tememos a Tua santidade, pois ela expõe nossas misturas. Vivemos em um mundo de indiferença prática, onde o próximo é um obstáculo e não uma responsabilidade dada por Ti. Passamos ao largo do caído, não por malícia declarada, mas por uma pressa egoísta que é igualmente mortal. Construímos nossas vidas, nossos empreendimentos e até nosso serviço religioso, mas negligenciamos o parapeito do amor vigilante. Permitimos que as fibras do mundo se entrelacem com as fibras da nossa devoção, até que nosso caráter se torna um tecido fraco que se rompe ao primeiro estresse. Ah, Pai! Quebranta-nos. Derrama sobre nós um espírito de quebrantamento que não seja apenas emoção, mas uma revolução da vontade. Faze-nos voltar ao campo para buscar a ovelha perdida. Dá-nos coragem para construir, com custo e esforço, o parapeito da responsabilidade por nosso irmão.
 
-Ah, Senhor! Derrama sobre nós as lágrimas de um arrependimento verdadeiro. Não um remorso passageiro, mas um quebrantamento que refaça nosso tecido moral. Que este avivamento comece não no estrondo dos púlpitos, mas no silêncio dos nossos quartos, onde confrontamos nossas misturas secretas. Que ele se manifeste não primeiro em êxtase, mas em atitude: no ato de devolver o animal perdido, no trabalho de construir o parapeito, na coragem de guardar a pureza como um tesouro em um mundo que a pisoteia. Nós nos rendemos, Pai. Rendemos nossa praticidade que ignora o caído, nossa modernidade que ridiculariza o santo, nossa autonomia que dispensa o cuidado do próximo.
+Eis, porém, o mistério sublime que transforma nosso temor em adoração: estas leis, que nos condenam, apontam com dedo de luz para o nosso Senhor Jesus Cristo. Ele é o cumprimento vivo de cada estatuto. Ele é o Bom Pastor que deixou as noventa e nove para buscar a nós, a ovelha perdida e rebelde, e nos carregou de volta aos ombros, pagando o preço infinito. Ele é o Construtor que ergueu, não um muro de pedra, mas um muro de salvação ao nosso redor, selado com Seu próprio sangue. Ele é o Cordeiro imaculado, sem mistura alguma, cuja justiça perfeita nos é dada como veste. Em Sua cruz, a justiça exigida pela Lei e a misericórdia suspirando pelo pecador se beijaram.
 
-Faze-nos ver, como viu **John Calvin** em seus *Comentários sobre o Pentateuco* (1563), que estas leis civis de Israel eram “a sombra pedagógica de uma justiça mais profunda, a justiça do coração que Cristo viria selar”. Elas apontam para Cristo, o Bom Samaritano que não passa ao largo da nossa ruína total. Ele é o Irmão mais velho que busca a ovelha perdida, pagando o preço infinito para restituí-la ao rebanho. Ele é o Construtor que ergue, não um parapeito frágil, mas um muro de salvação ao nosso redor. Ele é o Cordeiro puro, sem mistura, cujo sangue lava toda impureza e nos veste com a veste branca da Sua justiça.
+Portanto, ó Espírito do Deus vivo, aviva a Tua igreja! Não com um fogo de sensações passageiras, mas com as chamas consumidoras de um amor prático e obediente. Converte nossa indiferença em cuidado ativo, nossa negligência em vigilância solícita, nossa duplicidade em integridade consagrada. Que nossas casas e nossas comunidades se tornam santuários onde a Lei do amor, cumprida em Cristo, seja escrita não em tábuas de pedra, mas nas tábuas de carne do coração. Faze-nos andar, desta hora em diante, não mais como transgressores temerosos, mas como filhos remidos, que, por gratidão, buscam refletir a justiça, a misericórdia e a fidelidade do seu Pai celestial. Em nome de Jesus, o nosso Altar e nossa Propiciação, oramos.
 
-Portanto, aviva-nos, ó Espírito Santo! Sopra sobre os ossos secos da nossa obediência ritualística e dá-nos carne nova, um coração novo. Que o milagre que buscamos seja o milagre da conversão diária: de indiferentes a compassivos; de negligentes a responsáveis; de misturados a consagrados; de violadores a guardiões da dignidade. Que nossa vida em comunidade, nossa família, nossa igreja, se torne um reflexo pálido, mas real, daquela cidade santa onde não há choro, nem perda, nem violação, porque o Cordeiro é a sua luz.
-
-Faz isso, Senhor. Por Tua graça. Para Tua glória. Em nome de Jesus Cristo, o cumprimento de toda a Lei, oramos.
-
-## Amém.
+## Amém

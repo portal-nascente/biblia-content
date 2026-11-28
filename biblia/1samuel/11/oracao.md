@@ -12,20 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Samuel 11   Ó Deus dos Exércitos, Quebra Nossa Dureza  Senhor, Deus dos exércitos de Israel, nós nos prostramos diante de Ti, não como o exército vitorioso que retorna de..."
 tags: ["batalha"]
 ---
-
 # ORAÇÃO
-# 1Samuel 11
+<br>
+
+# 1samuel 11
+<br>
+
+<br>
 
 ## ***Ó Deus dos Exércitos, Quebra Nossa Dureza***
+<br>
 
-Senhor, Deus dos exércitos de Israel, nós nos prostramos diante de Ti, não como o exército vitorioso que retorna de Jabes-Gileade, mas como a cidade sitiada, cercada por nossa própria tibieza, ameaçada pela morte espiritual que respira em nossas portas. Nós somos Naás, o amonita, em nosso próprio coração, exigindo que Teu povo renda o olho direito da fé, aceitando um pacto de cegueira e submissão ao mundo. E, em nossa letargia, nós somos os homens de Jabes, chorando em segredo, negociando com a derrota, buscando uma trégua com o opressor, em vez de clamar, com lágrimas rasgadas, pelo nome do Rei que Tu ungiste.
+Ó Deus dos Exércitos, nós nos prostramos diante do Teu trono de glória, não com o brado dos vencedores, mas com o silêncio dos sitiados. Tu és o Senhor que parte os jugos e convoca os dispersos para serem um só exército. Nossas almas estão cercadas, não por amonitas de fora, mas por uma dureza de coração que habita dentro de nossos próprios muros. Nós Te reconhecemos como o único Libertador, Aquele que ouve o choro escondido mesmo quando nossos lábios só sabem negociar com a derrota. A Ti pertencem a estratégia e a vitória.
 
-Ah, Senhor! Nós Te vimos agir. Vimos o Espírito descer sobre Saul, como um fogo consumidor, e sua indignação justa incendiar-se. Vimos o jugo de boi, símbolo de servidão pacífica, ser partido em doze pedaços e enviado como um chamado à guerra santa. Vimos o temor do Senhor cair sobre o povo, e eles saírem como um só homem. Vimos o amanhecer da vigília trazer não a condenação, mas a salvação milagrosa. Nós lemos, nós sabemos, nós cantamos a vitória. Mas, ó Deus, nosso coração permanece de gelo. Onde está nosso pranto? Onde está nossa indignação santa? Onde está a unção que nos faria rasgar nossas vestes de complacência e pegar nas ferramentas de nossa pacífica existência para parti-las, declarando guerra ao pecado que nos cerca e nos corrompe?
+Eis que clamamos a Ti, pois vimos a Tua mão poderosa nas páginas da história sagrada, mas nossos corações permanecem insensíveis. Nós lemos do Espírito que incendeia, da indignação santa que rasga a complacência, do chamado que une os fragmentados em um só propósito. Contudo, nosso espírito está entorpecido. Onde está nosso pranto? Onde está a fúria divina contra o pecado que nos acorrenta? Quebra, ó Deus, esta letargia mortal. Envia Teu Espírito não como uma brisa suave, mas como um fogo consumidor que incendeie toda a nossa paz pecaminosa. Que a Tua Palavra, afiada e viva, nos alcance como os pedaços do jugo partido, cortando nossa frieza e nos convocando para uma guerra santa da qual fugimos.
 
-Nós Te suplicamos, ó Deus de milagres: quebra nossa dureza. Faze como fizeste em Gibeá. Envia Teu Espírito, não para nos confortar em nosso sono, mas para nos incendiar com uma santa ira contra o mal. Que a mensagem de nossa própria escravidão, partida e enviada por Tua Palavra, nos alcance e nos una. Que nós, fragmentados e temerosos, nos levantemos como um só homem, com um só coração, para a batalha que realmente importa. Não pela espada, mas pela oração. Não pela força, mas pelo quebrantamento. Não por nossa honra, mas pela Tua glória.
+Faze-nos ver que nossa verdadeira batalha não é contra carne e sangue, mas pela libertação das Jabes-Gileades de nossa própria alma, sitiadas pela incredulidade e pelo mundanismo. Concede-nos aquela vigília decisiva, a hora escura em que devemos escolher crer no milagre do Teu amanhecer. E quando a luz da Tua graça raiar, que nos levantemos como um só homem, não na força do braço, mas no poder do quebrantamento, não para a vingança, mas para a proclamação do Teu grande livramento.
 
-Senhor, rende-nos. Converte nosso choro negociador em um grito de dependência total. Dá-nos nossa vigília de decisão, aquele momento em que, na escuridão da alma, escolhemos crer no milagre do amanhecer. E então, quando a luz raiar, faze-nos marchar. Não para dizimar inimigos de carne, mas para libertar as Jabes-Gileades de nossas almas e de nosso mundo, sitiadas pela desesperança, pelo secularismo e pelo pecado. Que a vitória, quando vier, não seja celebrada com vingança, mas com graça. “E disse o povo a Samuel: Quais são os que diziam: Reinará Saul sobre nós? Dá-nos esses homens, para que os matemos.” Guarda-nos, Pai, desse espírito de retaliação. Que nosso “grande jubilo” seja, como o de Samuel em Gilgal, um renovar do reino, um reafirmar da aliança, um reconhecer que o grande livramento foi Tua obra, e Tua só.
+Que todo o jubilo pelo triunfo se converta, afinal, em humilde adoração ao único Rei. Guarda-nos do espírito de retaliação que busca glorificar a si mesmo. Que cada vitória nos leve a renovar nossa aliança contigo, reconhecendo que a obra foi Tua, e Tua somente. Assim, avivados por Tua graça, seremos outra vez um povo: um povo que chora, que luta na oração, que vê o milagre e se rende, prostrado, aos pés do Cordeiro que foi partido para nossa eterna libertação.
 
-Aviva-nos, ó Jeová-Nissi, nossa bandeira. Faze de nós um povo outra vez. Um povo que chora, que se indigna, que se une, que luta, que vê o milagre e que se rende em adoração ao verdadeiro Rei. Em nome Daquele que partiu-Se por completo, como um jugo partido, para nossa eterna libertação, Jesus Cristo, oramos.
-
-## Amém.
+## Amém

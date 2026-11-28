@@ -12,19 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  João 21  Às Margens do Milagre  Senhor, nós viemos a Ti nesta manhã, não como teólogos, mas como pescadores exaustos. Viemos com as redes vazias, com o cheiro do mar da no..."
 tags: ["amor", "futuro", "sonho"]
 ---
-
 # ORAÇÃO
-# João 21
+<br>
+
+# Joao 21
+<br>
+
+<br>
+
 ## ***Às Margens do Milagre***
+<br>
 
-Senhor, nós viemos a Ti nesta manhã, não como teólogos, mas como pescadores exaustos. Viemos com as redes vazias, com o cheiro do mar da noite malograda impregnado em nossas roupas e em nossas almas. Estamos aqui, como Pedro e seus companheiros, à beira do nosso próprio mar da Galileia — este mar de esforços infrutíferos, de projetos que naufragaram, de sonhos que se esvaíram na névoa cinzenta do amanhecer. Nossas mãos estão calejadas pelo trabalho inútil; nossos corações, pesados pelo fracasso que sussurra que tudo foi em vão. E, no cansaço desta noite longa, nós Te ouvimos, Senhor. A Tua voz chega até nós, vinda da praia que ainda não reconhecemos, e ordena: “Lancem a rede à direita do barco”.
+Ó grande Deus e Pai de nosso Senhor Jesus Cristo, nós nos prostramos diante de Ti nesta manhã, não com a eloquência dos sábios, mas com o silêncio dos cansados. Nós Te adoramos, ó Ressurreto, que estás à beira de todo mar, na margem de toda nossa labuta, esperando com fogo aceso e alimento preparado. Tu és o Senhor do amanhecer após a noite mais escura, o Deus que chama pelo nome aquele que, em seu fracasso, pensava-se perdido para sempre. Nós viemos a Ti, exatamente como estamos, com o cheiro do mar vazio em nossas mãos.
 
-Ah, Senhor Jesus! É este o milagre que suplicamos. O milagre da Tua Palavra que intercepta a nossa fadiga. O milagre da obediência que despreza a lógica da experiência amarga. Nós clamamos por um avivamento que comece não com estrondo, mas com um sussurro celestial à direita do nosso barco. Um avivamento que seja, antes de tudo, um retorno à simplicidade devastadora de fazer o que Tu dizes. **Andreas J. Köstenberger**, em *A Theology of John’s Gospel and Letters* (2009), observa que este capítulo é um “epílogo que reinstala”, um ato de graça que refaz os chamados que haviam naufragado na culpa. Nós Te pedimos, Cristo Ressurreto: reinstala-nos. Faze-nos lançar as redes uma vez mais, não pela força do nosso braço, mas pelo tremor da fé que obedece à Tua voz. Que a nossa igreja, a nossa vida, seja inundada por uma colheita tão abundante que as redes se rompam, e o milagre seja incontestável.
+Senhor, nós confessamos que temos remado em nosso próprio vigor e lançado as redes de nosso próprio entendimento. Nossas noites têm sido longas e infrutíferas, e nossas forças se esvaem. E eis que a Tua voz vem, clara sobre as águas, ordenando o lance para um lado que não consideramos. Nós Te suplicamos: dá-nos ouvidos para escutar a Tua instrução simples no meio de nossa fadiga complexa. Concede-nos a graça humilde da obediência imediata, que despreza o cálculo do desânimo e se lança apenas porque foste Tu quem ordenou. Aviva-nos com a surpresa transbordante da Tua provisão, onde nossas redes, antes vazias, se rompem sob o peso da Tua bênção.
 
-E depois do milagre, Senhor, vem o fogo. “Vinde, comei”, dizes Tu, junto às brasas que acendeste na praia fria. Tu preparaste o pão e o peixe sobre as chamas que aquecem o corpo e consomem a distância. Nós nos aproximamos, tímidos, maravilhados, ainda cheirosos a peixe e a milagre. E então, vem a pergunta que corta mais fundo que a lâmina: “Simão, filho de João, tu Me amas?”. Esta é a pergunta do avivamento, Jesus. Não primeiro sobre nosso labor, nosso sucesso ministerial, nossa ortodoxia impecável. É uma pergunta sobre amor. Um amor que se humilha a ser interrogado três vezes, à luz do fogo que lembra as três negações. Um amor que só pode responder: “Senhor, Tu sabes todas as coisas; Tu sabes que eu Te amo”.
+Ah, mas depois da pesca, vem o fogo. Tu nos chamas para perto das brasas, onde o aroma do pão se mistura ao perfume do perdão. E ali, naquele lugar íntimo e temível, Tu não perguntas sobre nosso sucesso, mas sobre nosso amor. Tu sondas o coração que negou, não para condenar, mas para curar. Senhor, aviva-nos neste fogo! Que ele consuma toda nossa justiça própria e deixe apenas a brasa viva de um amor quebrado e dependente, que só pode sussurrar: "Tu sabes todas as coisas; Tu sabes que te amo". Que este seja o fundamento de tudo: amor restaurado, amor interrogado e amor confessado.
 
-Aviva-nos com este fogo, ó Deus! O fogo que não queima para destruir, mas para restaurar. O fogo que aquece o alimento da comunhão e, ao mesmo tempo, funde o orgulho até que apenas o amor puro e contrito permaneça. Que este avivamento não seja medido pela multidão nas redes, mas pela profundidade do “sim” dado junto às brasas. Que ele nos leve, como a Pedro, do “Tu sabes que eu Te amo” ao “Apascenta as minhas ovelhas”. Converte nosso amor declarado em cuidado tangível, em serviço humilde, em pastoreio que carrega o cheiro do rebanho.
+E então, Senhor, fala a palavra final que transforma todo o milagre em missão. Diz "Segue-me". Diz-nos que o caminho do avivamento é o caminho da cruz, que o amor provado é conduzido a um pastoreio sacrificial. Nós Te seguimos, ó Cristo. Não para a glória que imaginamos, mas para a que Tu designaste. Toma esta nossa manhã, nosso cansaço, nosso milagre e nosso amor, e conduze-nos para onde Tu estás. Amém.
 
-E finalmente, Senhor, fala-nos daquela palavra solene que paira sobre o fim deste encontro: “Segue-Me”. Tu revelas a Pedro um futuro de doação, de braços abertos em uma cruz que não será sua, mas será para a Tua glória. O avivamento que pedimos não é um caminho de glória humana, mas de seguimento cruciforme. Ele termina onde começou: no olhar fixo em Ti, e no andar para onde não queremos ir, mas para onde Tu vais. Nós nos rendemos, Cristo. Rendemos nossas redes vazias e cheias, nossos fracassos e nossos sucessos, nosso amor frágil e nossa culpa persistente. Toma-nos. Aviva-nos. Converte-nos outra vez, nesta manhã, à beira do mar. E faze de nós, pescadores de homens, alimentados pelo Teu fogo e guiados pelo Teu “Segue-Me”.
-
-Amém.
+## Amém

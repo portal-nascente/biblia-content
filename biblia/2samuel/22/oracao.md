@@ -12,26 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Samuel 22   Das Profundezas do Abismo ao Rochedo da Salvação  Senhor, Deus de Abraão, de Isaque e de Jacó, Deus e Pai de nosso Senhor Jesus Cristo, nós nos prostramos dia..."
 tags: ["amor", "ansiedade", "medo"]
 ---
-
 # ORAÇÃO
-# 2Samuel 22
+<br>
+
+# 2samuel 22
+<br>
+
+<br>
 
 ## ***Das Profundezas do Abismo ao Rochedo da Salvação***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Jacó, Deus e Pai de nosso Senhor Jesus Cristo, nós nos prostramos diante de Ti, não de um lugar de vitória conquistada, mas das cavernas de Adulão de nossas próprias almas. Como Davi, clamamos a Ti das profundezas deste abismo moderno, onde as águas da desesperança nos cobrem, e os laços da morte nos cercam. Em nossa angústia, invocamos o Teu nome. Não temos a eloquência de um rei salvo de todos os seus inimigos, mas temos o mesmo grito do pecador perdido, do coração que se vê enlaçado por cordas de morte, por torrentes de perdição. Ah, Senhor! Escuta do Teu santo templo o nosso clamor, pois os nossos gritos chegam aos Teus ouvidos.
+Ó Deus eterno, Rocha das eras, cujos braços sustentam os céus e cujo ouvido se inclina aos abismos mais profundos, nós nos achegamos a Ti. Não de lugares altos, mas dos vales sombrios de nossa própria existência, onde as sombras se alongam e o chão parece ceder. Tu és o mesmo que ouviu o clamor de Davi na caverna, que viu suas lágrimas no deserto, e que registrou seu canto de libertação para consolo de todas as gerações angustiadas. Nós Te adoramos, pois és o Deus que habita na eternidade, mas cujo coração se comove com o gemido do contrito. A Ti pertencem a majestade e o poder, e também a ternura que recolhe o quebrado.
 
-Nós Te louvamos, ó Rocha eterna, porque és a nossa fortaleza e o nosso refúgio. Tu és o nosso escudo, o poder que nos salva, a nossa torre alta. Invocamos o digno de louvor, e somos salvos dos nossos inimigos interiores – a dúvida que nos assalta, o medo que nos paralisa, o pecado que nos seduz e nos envergonha. As ondas da morte nos rodeiam, Senhor. As torrentes de Belial nos apavoram. Os laços do Sheol nos envolvem. As armadilhas da morte nos surpreendem. E em nossa insensatez, muitas vezes corremos para refúgios de mentira, para cisternas rotas que não podem reter água. Nós cavamos, com as próprias mãos, poços de ansiedade. Construímos, com nosso esforço vão, torres de vaidade. E tudo desaba. Tudo rui. Até que restamos, na poeira, lembrando que o nosso brado só tem um destino certo: os Teus ouvidos, que estão atentos ao choro dos contritos.
+Senhor, nossas almas conhecem estas águas turbulentas. Os laços da morte, não de ossos, mas de espírito, nos apertam. As torrentes de desespero, mais terríveis que qualquer exército, ameaçam afogar nossa fé. Confessamos que, em nossa fraqueza, muitas vezes buscamos refúgio em tudo, menos em Ti. Cavamos cisternas de ocupação, erguemos muros de auto-suficiência e corremos para abrigos de distração, apenas para encontrá-los todos rachados e vazios. Agora, com as mãos vazias e o coração exposto, clamamos. Invocamos o Teu nome santo, não com a linguagem triunfante de quem já venceu, mas com o grito rouco de quem está sendo vencido pela própria miséria. Arrebata-nos, ó Deus! Estende desde o alto a Tua mão e tira-nos destas águas profundas. Seja o nosso inimigo a angústia, o medo, ou o pecado que tão de perto nos rodeia, nós confessamos que ele é forte demais para nós. Só Tu és a nossa torre alta.
 
-Por isso, hoje, clamamos por um milagre. Não um milagre espetacular para os olhos do mundo, mas o milagre silencioso e avassalador da conversão. O milagre de um coração de pedra que se faz carne. O milagre de olhos cegos que, de repente, veem a majestade do Cordeiro. Arrebata-nos, Pai, das garras do nosso eu. Rasga os céus e desce, para que os montes de nossa soberania se derretam na Tua presença. Como fizeste com Davi, estende a Tua mão desde o alto, toma-nos, tira-nos das muitas águas. Livra-nos do inimigo forte, da nossa própria natureza caída, que é demasiado poderosa para nós. Eles nos confrontam no dia da nossa calamidade, mas Tu, Senhor, és o nosso amparo. Tu nos livras porque Te agradas de nós.
+E eis o mistério que nos humilha e nos enche de assombro: Tu Te agradas de nos salvar. Não por mérito em nossas mãos, que estão vazias, mas pela riqueza da Tua graça. Tu nos cercas com a Tua verdade como um escudo. Tu nos revestes com a justiça de Cristo, nossa couraça. O Teu caminho é perfeito, e a Tua Palavra é fiel para com aquele que, em desespero, nela crê. Tu nos fazes ver que o abismo, por mais profundo que seja, é apenas o vale que conduz aos pés do Rochedo eterno. A nossa fraqueza torna-se o palco para a Tua força. O nosso desamparo, a condição para o Teu socorro glorioso.
 
-Nós nos rendemos. Neste momento, diante do relato do Teu poder em 2Samuel 22, nós nos rendemos. Não há mais argumento. Não há mais fuga. A Tua verdade nos cerca como um escudo. A Tua justiça, imputada a nós em Cristo, nos veste como uma couraça. Os Teus caminhos são perfeitos, e a Tua palavra é fiel. Tu és escudo para todos os que em Ti se refugiam. Porque quem é Deus, senão Tu, Senhor? E quem é Rocha, senão o nosso Deus? A Tua via é perfeita, a Tua palavra, refinada. Tu és o escudo de todos os que confiam.
+Portanto, rendemo-nos. Não como heróis, mas como resgatados. Toma estes corações quebrantados e faz deles lâmpadas para iluminar as trevas. Que as águas que quase nos afogaram se transformem em fontes de compaixão para os sedentos. Que o canto de libertação, aprendido na caverna, seja agora nosso hino entre os povos. Tu nos dás o escudo da Tua salvação, e a Tua mão direita nos sustenta. Com o Teu auxílio, correremos através de tropas de dúvida e saltaremos muralhas de desespero. Pois quem é Deus senão Tu, Senhor? E quem é Rocha senão o nosso Deus? A Ti seja a glória, pelo poder que se aperfeiçoa em nossa total dependência.
 
-Então, aqui estamos. Não como vencedores, mas como necessitados. Não como fortes, mas como fracos que descobrem que o Teu poder se aperfeiçoa na fraqueza. Clamamos por avivamento. Não um fogo de palha que crepita e se apaga, mas o fogo consumidor do Teu Espírito que queima a escória e refina o ouro. Um avivamento que começa no silêncio de um quarto, com um coração quebrantado. Um avivamento que é lágrima de arrependimento antes de ser grito de júbilo. Converte-nos, ó Deus da nossa salvação, e as nossas transgressões serão apagadas. Sobre os teus montes, ó Sião, estabelece os pés dos teus mensageiros, que anunciam paz, que trazem boas novas, que publicam salvação!
-
-Tu nos dás o escudo da Tua salvação. A Tua mão direita nos sustenta. A Tua benignidade nos engrandece. Guarda os passos dos teus santos, Senhor. Estende a Tua mão e salva a tua igreja, a tua noiva, das garras dos filhos de Belial. Sê a nossa lâmpada, ó Senhor. Ilumina as nossas trevas. Com o Teu auxílio, podemos correr contra tropas; com o nosso Deus, podemos saltar muralhas. Este Deus – o seu caminho é perfeito.
-
-Nós, portanto, nos comprometemos. Não com a força de um juramento precipitado, mas com a rendição de quem foi apanhado das águas profundas. Comprometemo-nos a proclamar, entre as nações, o Teu nome. A cantar louvores ao Teu nome. A anunciar a grande salvação que operaste, não apenas para Davi, mas para a tua descendência espiritual, para a casa de Israel, o Teu povo, a quem redimiste para sempre. Faze-nos instrumentos do Teu milagre. Que as lágrimas deste arrependimento se transformem em rios de água viva para um mundo sedento. Que a nossa rendição seja o altar de onde Tu manifestas a Tua glória.
-
-Ó Rocha da nossa salvação, sê louvado. Por Cristo, o Filho de Davi, em cujo nome oramos e nos rendemos totalmente.
-
-## Amém.
+## Amém

@@ -20,17 +20,21 @@ tags: [""]
 <br>
 
 
+
 # Gênesis 17
 
 
 <br>
+
 <br>
+
 
 
 ## ***O Corte na Carne e o Riso da Dúvida: As Complexidades de Gênesis 17***
 
 
 <br>
+
 
 
 Gênesis 17 rompe um silêncio narrativo de treze anos. Desde o nascimento de Ismael (Gn 16), Abrão viveu numa normalidade aparente, acomodado à solução humana que gerou seu filho com Hagar. Mas o silêncio é quebrado por uma aparição estrondosa de Deus como *El Shaddai* ("Deus Todo-Poderoso"), trazendo demandas que abalam as estruturas físicas e psicológicas do patriarca. Este capítulo não é apenas uma repetição da aliança; é uma radicalização dela. Aqui, a fé deixa de ser apenas uma confiança abstrata para se tornar uma marca indelével e sangrenta na carne. Os temas controversos emergem com força: a exigência de uma mutilação genital (circuncisão) como sinal sagrado, a mudança forçada de identidade através da renomeação, o riso cínico ou atônito de Abraão diante da promessa, e a dolorosa distinção entre o filho amado (Ismael) e o filho da promessa (Isaque). Gênesis 17 nos força a confrontar um Deus que não pede apenas consentimento intelectual, mas a inscrição de Sua propriedade no corpo e no destino de seus seguidores.

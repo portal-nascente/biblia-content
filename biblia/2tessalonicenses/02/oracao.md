@@ -12,17 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Tessalonicenses 2  Ó Fogo do Céu, Consome Nossa Frieza  Senhor, Deus dos Exércitos, nós nos prostramos diante de Ti, não com a segurança dos que já possuem todas as respo..."
 tags: ["amor", "medo"]
 ---
-
 # ORAÇÃO
-# 2Tessalonicenses 2
+<br>
+
+# 2tessalonicenses 2
+<br>
+
+<br>
+
 ## ***Ó Fogo do Céu, Consome Nossa Frieza***
+<br>
 
-Senhor, Deus dos Exércitos, nós nos prostramos diante de Ti, não com a segurança dos que já possuem todas as respostas, mas com o tremor dos que, lendo as palavras do apóstolo, sentem o abismo do nosso tempo. Falamos do “homem da iniquidade”, do “mistério da injustiça”, e nossos corações se enchem de um temor solene. Mas, ó Pai, maior que nosso temor é a nossa frieza. Maior que nosso conhecimento escatológico é a nossa apatia prática. Por isso, clamamos: envia sobre nós, tua Igreja adormecida, um vento impetuoso do teu Espírito. Arranca-nos desta letargia doutrinária, onde discutimos os sinais dos tempos com a alma seca e os olhos secos. Queremos lágrimas, Senhor. Lágrimas de arrependimento por nossa complacência com o mal que já opera. Lágrimas de compaixão pelos que estão perecendo, enredados na mentira do engano, porque lhes faltamos com o testemunho do teu amor.
+Ó Pai Eterno, Deus de toda verdade e fogo consumidor, diante de Ti nos curvamos, não com a leveza dos que desconhecem os tempos, mas com o peso solene de quem ouviu falar da apostasia e do homem do pecado. Teu apóstolo nos advertiu, e nós vemos as sombras do engano se alongando sobre a terra. Contudo, nossa maior calamidade não é o mistério da injustiça que opera, mas a frieza que opera em nós. Nós conhecemos a doutrina, mas nosso coração permanece glacial; discutimos os sinais, enquanto nossa paixão por Ti se esvai. Em tua presença santa, confessamos que somos uma geração de conhecimento infrutífero e zelo adormecido.
 
-Tu disseste, através de Paulo, que algo nos detém. O que nos detém, Senhor? Será a tua graça comum, serão as estruturas da tua providência? Ou será, também, a presença do teu Espírito naqueles que ainda são sal e luz? Se for assim, então nos acorda! Não permitas que sejamos nós, tua Noiva, o freio removido por nossa própria tibieza. Incendeia-nos com um zelo santo, não pelo debate, mas pela salvação de almas. Faz de nossas vidas um milagre contínuo de transformação, tão visível e tangível que desminta toda a obra do erro. Que nossa comunhão seja tão ardente, nossa caridade tão sacrificial, nossa esperança na tua vinda tão vívida, que ela seja, em si, a mais poderosa pregação contra o espírito do anticristo.
+Portanto, ó Espírito Santo, chama-te Fogo do Céu, lança sobre nossa alma ressequida as labaredas do teu amor! Consome esta letargia que nos faz espectadores inertes do grande conflito. Derrete a crosta de gelo que recobre nosso coração, para que possamos chorar — chorar por nossa própria indiferença, chorar pelas multidões que se perdem no emaranhado da mentira, porque nós, que possuímos a verdade, a guardamos em silêncio e frieza. Não nos deixes ser aquele freio removido por nossa própria tibieza. Incendeia-nos com um zelo que não queima em controvérsia, mas em compaixão; que não se satisfaz em prever o anticristo, mas em proclamar o Cristo crucificado com lágrimas e urgência.
 
-Nós nos rendemos, Senhor. Rendemos nossa frieza calculada, nosso amor por controvérsias estéreis, nosso medo de parecerem fanáticos. Toma-nos. Enche-nos. Faze-nos amar a tua aparição gloriosa mais do que amamos nossa própria comodidade. Que estejamos de pé, firmes na tradição que recebemos, não como estátuas doutrinárias, mas como guerreiros de joelhos molhados de oração e corações incendiados por missão. Converte-nos outra vez, cada dia. Realiza o milagre de fazer de pedras secas, rios de água viva. Para que, quando o filho da perdição se manifestar em seu esplêndido horror, ele encontre uma Igreja não apenas informada, mas transformada; não apenas esperando, mas amando; não apenas resistindo, mas atraindo, com o perfume de Cristo, até os mais perdidos para o abraço seguro da tua verdade.
+Eis-nos aqui, Senhor. Rendemos nossa frieza calculada, nosso orgulho doutrinário, nosso medo covarde. Toma-nos e transforma-nos. Faze de nossas vidas um testemunho tão ardente e transformado, que seja em si uma refutação viva ao espírito do erro. Que nossa comunhão brilhe com calor divino, nossa caridade seja um fogo que aquece os desesperançados, e nossa esperança na tua vinda seja uma chama viva que ilumina a escuridão. Converte-nos de pedras frias em rios de água viva, para que, quando a falsa luz do engano brilhar, ela encontre uma Igreja não apenas informada, mas abrasada; não apenas esperando, mas amando com o fogo do teu próprio coração.
 
-Faz isso, ó Deus. Por amor do teu Nome. Por amor daqueles que ainda hão de crer na verdade e ser salvos. Arrebata-nos do comum. Mergulha-nos no extraordinário do teu poder. Nós clamamos. Nós esperamos. Nós nos rendemos.
+Realiza este milagre, ó Deus. Faz-nos amar a tua vinda mais do que amamos nosso conforto. Faz-nos ansiar pela tua glória mais do que tememos o ridículo dos homens. Arrebata-nos do comum e mergulha-nos no extraordinário do teu poder, para que sejamos, até o fim, colunas de verdade e faróis de amor em um mundo que se desfaz na mentira. Nós clamamos. Nós esperamos. Nós nos rendemos ao teu fogo santo.
 
-## Amém.
+## Amém

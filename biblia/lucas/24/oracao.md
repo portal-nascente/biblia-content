@@ -12,16 +12,21 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Lucas 24   Das Cinzas do Sepulcro ao Fogo do Caminho  Senhor, nós, que tantas vezes caminhamos com os olhos vendados pela desilusão, como aqueles dois a caminho de Emaús,..."
 tags: ["duvida"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Lucas 24
+<br>
+
+<br>
 
 ## ***Das Cinzas do Sepulcro ao Fogo do Caminho***
+<br>
 
-Senhor, nós, que tantas vezes caminhamos com os olhos vendados pela desilusão, como aqueles dois a caminho de Emaús, vimos hoje diante de Ti. Nossos corações, por vezes, são como aquele túmulo selado: frios, escuros, habitados apenas pelo cheiro da derrota e pela pedra imóvel da esperança adiada. Falamos de Ti como de um profeta poderoso, cuja memória nos aquece, mas cuja presença viva duvidamos encontrar em meio aos escombros dos nossos planos fracassados. Ah, Senhor! Rasga o véu da nossa narrativa triste! Interrompe nosso monólogo de desespero e caminha conosco. Explica-nos, outra vez, a partir de Moisés e de todos os Profetas, as coisas que a Ti mesmo dizem respeito. Abre as nossas Escrituras e, sobretudo, abrasa os nossos corações enquanto falas.
+Ó Senhor, Deus da ressurreição e da glória, diante de Ti nos prostramos, não como aqueles que buscam entre os mortos ao que vive, mas como aqueles que sabem que o sepulcro está vazio e o teu trono está ocupado. Nós Te louvamos, pois és o Deus que surpreende a tristeza, que alcança os desiludidos na estrada, e que transforma o lamento em hino. A Ti pertence o poder de rasgar o véu de toda a escuridão e de acender, nas almas mais frias, a chama da mais viva esperança. Tu és o Caminho que Se faz companheiro, a Verdade que Se explica, e a Vida que Se oferece no partir do pão.
 
-Nós Te confessamos, ó Cristo Ressurreto, que muitas vezes somos como os onze e os demais, assustados, tomando-Te por um fantasma. A paz que ofereces nos parece demasiado boa, um milagre grande demais para crer. Mostra-nos as Tuas mãos e os Teus pés. Deixa-nos tocar, não por incredulidade, mas por um santo assombro que se rende. Alimenta-nos com o peixe assado da Tua realidade tangível, da Tua humanidade glorificada. Pois sabemos, pelo testemunho dos séculos, que não és um espírito, mas o Verbo que se fez carne, e que essa carne, traspassada e agora vivente, é a âncora da nossa fé e a primícia da nossa redenção.
+Eis-nos aqui, Senhor, confessando a lentidão do nosso coração em crer. Quantas vezes, em nossa jornada, nossos olhos estão retidos, e nós Te vemos apenas como um estranho, enquanto nosso peito arde com a tua voz não reconhecida. Interrompe, nós Te suplicamos, a nossa marcha de desespero. Força-te a conosco, permanece em nossa companhia. Explica-nos novamente, a partir de todas as Escrituras, que era necessário que o Cristo padecesse para entrar na Sua glória. Abre o nosso entendimento, para que compreendamos, e abrasa as fibras mais íntimas do nosso ser, para que sintamos o fogo da tua presença viva. Não nos contentamos com uma religião de memória; clamamos por um encontro com a tua realidade gloriosa e tangível.
 
-E agora, ó Espírito do Deus vivo, clamo por aquilo que este capítulo sela: o derramamento prometido. Assim como abriste a mente daqueles discípulos para entenderem as Escrituras, assim como os conduzistes até Betânia para receberem a bênção da ascensão e o mandato da espera, assim suplicamos: reveste-nos com poder do alto! Não nos deixes correr ao mundo com uma teoria, mas envia-nos com um testemunho incendiário. Que as nossas palavras não sejam relatos de segunda mão, mas o eco transformador de um encontro. Que a nossa pregação não seja sobre um conceito, mas a proclamação do Cristo vivo, em quem há arrependimento para remissão de pecados, a todas as nações.
+Ah, bendito Espírito do Deus vivo, derrama sobre nós o poder do alto prometido. Não nos envies ao mundo com meras palavras e relatos secos, mas reveste-nos com a unção daquele que viu e tocou. Faze de nossas vidas um testemunho contínuo, não de um conceito, mas do Cristo vivo, em quem há perdão e vida eterna. Que nossa alegria seja completa, transbordante, a alegria daqueles que, tendo visto o Senhor subir aos céus, voltam para a cidade com grande gozo, louvando a Deus sem cessar. Concede-nos isso, ó Pai: que das cinzas de nossas dúvidas surja o fogo inextinguível do caminho de Emaús, e que sejamos, por fim, verdadeiras testemunhas destas coisas, até aos confins da terra.
 
-Faze de nós, Senhor, uma comunidade de adoração contínua, como aqueles que, após vê-Lo subir, voltaram para Jerusalém com grande alegria e permaneciam no templo, louvando a Deus. Que a nossa vida coletiva seja um longo culto de gratidão, um êxtase disciplinado diante do milagre consumado. Enche este lugar, estas casas, estes corações solitários, com o fogo do caminho de Emaús, com a certeza do aposento fechado, com a alegria da ascensão e a unção pentecostal da Tua presença permanente. Aviva-nos, Senhor. Começa em mim. Arrebata-nos da mesmice e coloca-nos de joelhos, depois de pé, e depois pelos caminhos do mundo, como testemunhas destas coisas. Em nome de Jesus, o Ressuscitado, que vive e reina contigo e com o Espírito, um só Deus, agora e para sempre.
+## Amém

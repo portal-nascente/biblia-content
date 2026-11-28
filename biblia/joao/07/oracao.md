@@ -12,17 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  João 7  Das Águas Mortas ao Rio da Vida  Senhor, nós, que somos como a multidão em Jerusalém, divididos em murmúrios e opiniões, em dúvidas que nos paralisam e medos que n..."
 tags: ["amor", "medo"]
 ---
-
 # ORAÇÃO
-# João 7
+<br>
+
+# Joao 7
+<br>
+
+<br>
+
 ## ***Das Águas Mortas ao Rio da Vida***
+<br>
 
-Senhor, nós, que somos como a multidão em Jerusalém, divididos em murmúrios e opiniões, em dúvidas que nos paralisam e medos que nos silenciam, vimos a Ti hoje. Nossas festas tornaram-se ritos vazios, nossas celebrações, um barulho que esconde o vazio do coração. Estamos sedentos, ó Deus, numa aridez que nenhum poço deste mundo pode saciar. Caminhamos por desertos de certezas humanas, bebendo da água salobra da sabedoria terrena, e nossa garganta ainda arde, e nossa alma ainda definha. Clamamos por um milagre, Senhor. Não um espetáculo para os olhos, mas o milagre silencioso e avassalador da água viva a jorrar no deserto de nosso ser.
+Ó grande e glorioso Deus, cuja presença enche os céus e a terra, diante de quem todas as festas humanas são como sombras vazias e todo barulho se cala em reverente silêncio. Nós nos aproximamos do teu trono, não com a certeza dos sábios, mas com a sede dos perdidos; não com a força dos convictos, mas com a paralisia dos que vagueiam entre murmúrios e opiniões contraditórias. Reconhecemos que nossas celebrações mais solenes podem esconder desertos de alma, e que nossas melhores águas, cavadas por mãos humanas, não passam de poças que logo secam. Em tua soberania infinita, só Tu possuis a fonte da vida, e só em Ti o espírito humano encontra seu verdadeiro repouso.
 
-Tu disseste, no último e grande dia da festa, com uma voz que atravessa os séculos e o ruído de nossas almas: “Se alguém tem sede, venha a mim e beba”. Esta palavra, Senhor, é um terremoto para nosso espírito adormecido. Nós temos sede! Confessamos: temos sede de significado, de perdão, de uma paz que não seja a trégua frágil da distração. Temos sede de Ti. E hoje, não mais escondidos atrás de debates sobre a tua origem ou de cálculos sobre a tua hora, nós nos arrojamos à fonte. Quebra, ó Espírito, a dureza de nosso ceticismo, a muralha de nosso orgulho intelectual. Faz de nós não espectadores da festa, mas mendigos ao pé do templo, ouvintes atentos do teu convite gracioso. Arranca de nós a pretensão de saciar-nos a nós mesmos.
+Eis-nos aqui, então, Senhor, uma multidão de sedentos. Confessamos que nossa garganta arde pela água salobra da sabedoria deste mundo, e nossa alma definha na aridez de certezas que não sustentam. Nossos medos nos silenciam e nossas dúvidas nos imobilizam. Mas eis que, sobre o ruído de nossa confusão, soa o teu convite eterno, proclamado por teu Filho amado no último e grande dia: “Se alguém tem sede, venha a mim e beba”. Esta palavra é um golpe direto em nosso orgulho, um chamado que despedaça nossa autossuficiência. Nós temos sede! Temos sede de perdão, de significado, da paz que excede todo entendimento. Temos sede de Ti. Por isso, clamamos: quebra o ceticismo que nos cerca, derruba as muralhas de nosso raciocínio presunçoso e faz-nos mendigos humildes aos pés da única fonte.
 
-Senhor Jesus, Cristo da hora certa, do tempo perfeito do Pai, vemos em Ti o rio de águas vivas prometido. **F. F. Bruce**, em *The Gospel of John* (1983), lembra-nos que este fluir de rios de água viva é a promessa escatológica do Espírito, agora realizada em Ti e derramada sobre os que crêem. Este é o milagre que suplicamos: que este rio, que jorra do teu lado trespassado, inunde os leitos secos de nossa alma. Que ele transborde, não como uma emoção passageira, mas como uma presença contínua, transformadora, que lava a culpa, aplaina a amargura e irriga os campos áridos de nosso amor. Aviva-nos! Converte-nos de espectadores em testemunhas. Que nossa vida, a partir deste encontro, não seja mais um murmúrio, mas um claro e corajoso rio de confissão: “Este é verdadeiramente o Salvador do mundo”.
+Oh, bendita promessa que flui do lado ferido do Cordeiro! Não é uma emoção passageira, mas um rio perene do teu Espírito, a promessa escatológica cumprida em Cristo para todo aquele que crê. Este é o milagre que suplicamos: que este rio de água viva inunde os leitos secos de nossa existência. Que ele lave a culpa que nos corrói, aplane a amargura que nos endurece e irrigue os campos áridos de nosso amor até que frutifiquem para a tua glória. Transforma nossa sede em saciedade e nossa saciedade em transbordamento.
 
-Nós nos rendemos, Senhor. Rendemos nosso controle, nosso calendário, nossa compreensão limitada. Tomamos posse, pela fé que Tu mesmo concedes, da tua promessa. Bebemos. Aqui e agora, com as mãos vazias e o coração aberto, bebemos de Ti. E cremos que deste interior, como disseste, fluirão rios de água viva. Que eles alcancem nossa família, nosso trabalho, nossos lugares secretos de dor. Faz de nós, sedentos saciados, fontes para um mundo sequioso. Em nome de Jesus, o Cristo da Festa e da Fonte, oramos.
+Concede-nos, ó Deus, que desta interioridade renovada fluam rios de água viva. Que não sejamos mais espectadores da festa, mas testemunhas vivas; que nossa vida não seja mais um murmúrio indeciso, mas uma corrente clara e corajosa que proclama o Salvador do mundo. Rendemos nosso controle e nosso calendário. Com mãos vazias e corações abertos, bebemos de Cristo pela fé. Faz de nós, sedentos saciados, fontes de refrigério em um mundo sequioso e desesperado, para que o teu nome seja magnificado. Em nome de Jesus, a Fonte inesgotável, oramos.
 
-## Amém.
+## Amém

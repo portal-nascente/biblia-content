@@ -12,19 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Números 12  Das Cinzas da Presunção ao Fogo da Humildade  Senhor, Deus de Israel, nós nos prostramos diante de Ti, não como Miriã e Arão, que se ergueram em julgamento, ma..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Números 12
+<br>
+
+# Numeros 12
+<br>
+
+<br>
+
 ## ***Das Cinzas da Presunção ao Fogo da Humildade***
+<br>
 
-Senhor, Deus de Israel, nós nos prostramos diante de Ti, não como Miriã e Arão, que se ergueram em julgamento, mas como Moisés, que se calou e esperou em Ti. Nossas almas estão secas, ó Deus, como a pele leprosa de Miriã, branca e isolada fora do arraial. Clamamos por um milagre de humildade, por uma chuva de arrependimento que lave a soberba de nossos corações. Vimos a coluna de nuvem descer à porta da tenda, vimos o Teu juízo severo e justo, e trememos. Não foi contra um estrangeiro, Senhor, mas contra a irmã do líder, contra o porta-voz do profeta. Tu não toleras, nem por um instante, o veneno da inveja disfarçado de zelo, a murmuração íntima que contamina a Tua casa.
+Ó Deus Altíssimo, Senhor dos exércitos e Juiz de toda a terra, nós nos aproximamos de Ti com temor e tremor. Contemplamos, nas páginas solenes da Tua Lei, o espetáculo terrível da Tua santidade, que não poupou nem os mais próximos quando a sombra da presunção se levantou. Vemos a coluna de nuvem a descer, a voz a trovejar, e a lepra branca como a neve a marcar o juízo. Nossos espíritos se curvam, reconhecendo que Tu és Santo, e que aos humildes concedes graça, mas aos soberbos resistes. Em reverência, nós Te adoramos, pois o Teu trono se funda sobre a justiça e o juízo, e os Teus caminhos são inescrutáveis.
 
-Nós confessamos, Pai. Quantas vezes, no segredo de nossas tendas, sussurramos: “Por que ele? Por que ela? Por que não eu?”. Julgamos Teus ungidos com a medida de nossa pequenez, questionamos Teus métodos com a arrogância de quem acha que poderia fazer melhor. Esquecemos que o Teu servo mais humilde é infinitamente maior que o nosso eu mais exaltado. Esquecemos que aquele a quem Tu escolheste para uma intimidade singular, a quem falas face a face, claramente e não por enigmas, é um espelho da Tua graça soberana, não um troféu de mérito humano. Quebramos-nos aqui, Senhor. Nossas lágrimas são de vergonha, pois vemos em Miriã o reflexo de nossa própria rebelião cordial.
+Ah, Senhor! Eis que a nossa condição é descoberta. Nós nos vemos no espelho deste relato, e nossa própria imagem nos acusa. Confessamos que o veneno da comparação secreta tem envenenado os poços da nossa comunhão. Murmuramos nas tendas do nosso coração, questionando a Tua escolha, invejando a intimidade do nosso irmão, vestindo nossa cobiça com as vestes do zelo. Como Miriã, nós nos cremos puros, e eis que nossa alma está leprosa. Como Arão, seguimos facilmente a voz da contenda. Nossa língua, que deveria bendizer, tem intentado julgar os Teus ungidos. Quebrados, clamamos por cura. Não temos defesa, nem justiça própria. Apenas erguemos um grito: Tem misericórdia de nós, ó Deus, segundo a Tua benignidade.
 
-Mas, ó Deus da aliança, vemos também em Moisés o retrato do Teu Filho. Calado diante dos acusadores, intercedendo pelos que o feriam. “Ó Deus, eu te rogo, cura-a!”, ele clamou. E nós clamamos contigo, Moisés. Não por nossa justiça, mas pela Tua misericórdia que não se esgota. Cura-nos desta lepra da alma, desta doença que nos separa de Ti e dos irmãos. Arranca de nós o orgulho pelas raízes. Não nos deixes fora do arraial, banidos da Tua presença, esperando que a nossa vergonha passe. Queremos ser trazidos de volta, não após sete dias, mas agora, neste instante de rendição total.
+E aqui, no fundo do nosso quebrantamento, contemplamos o retrato sublime da Tua graça. Vemos Moisés, o homem mais manso da terra, calar-se e interceder. Nele, vislumbramos o rosto do nosso bendito Intercessor, que, sendo injuriado, não injuriava, e orava por aqueles que O traspassavam. A Tua disciplina, ó Pai, não é o fim, mas o caminho doloroso de volta. Tu excluis para restaurar, feres para sarar. O milagre que operaste não foi apenas em fechar a lepra, mas em forjar a humildade que espera sete dias fora do arraial, e em unir o povo que não parte sem o seu irmão. Ensina-nos esta santa paciência. Ensina-nos que a verdadeira cura da alma começa quando paramos de olhar para o servo e fixamos os olhos no Senhor, quando trocamos o sussurro da crítica pelo silêncio da submissão e pelo clamor da intercessão.
 
-Faze-nos como aquele povo que não partiu enquanto a ferida não foi sarada. Ensina-nos a lealdade da comunidade que espera pelo mais fraco, que não avança deixando para trás o disciplinado. Aviva-nos, Espírito Santo! Sopra sobre estas ossos secos de formalismo e crítica, e faze surgir um exército de intercessores humildes, de adoradores que tremem diante da Tua Palavra, de servos que anseiam apenas por ver a forma do SENHOR. Converte nosso criticismo em clamor, nossa comparação em compaixão, nossa presunção em prostração.
+Portanto, ó Espírito Santo, sopra sobre as cinzas mortas da nossa presunção. Acende em nós o fogo sagrado de uma humildade que nada reclama, que nada compara, que tudo espera de Ti. Que sejamos um povo que treme ante a Tua Palavra, que se alegra com a elevação do nosso irmão, e que encontra sua única honra em ser considerado digno de sofrer pela Tua causa. Concede-nos aquele espírito manso e quieto, que é de grande preço diante de Ti. E que, purificados, possamos ver, não enigmas, mas a formosura do Senhor, face a face, na luz da Tua glória. Por Jesus Cristo, o nosso Moisés maior, em cujo nome suplicamos. Amém.
 
-Fala conosco, Senhor. Fala face a face, não por enigmas. Rasga os céus e desce. Incendeia nossos altares com o fogo do Teu zelo santo. Que o milagre que buscamos não seja primeiro de poder, mas de pureza; não de reconhecimento, mas de quebrantamento. Rendemo-nos. Aqui, nas cinzas de nossa presunção, acende o fogo da Tua humildade. Em nome daquele que, sendo em forma de Deus, se esvaziou a si mesmo, Jesus Cristo, nosso Senhor e único Intercessor.
-
-## Amém.
+## Amém

@@ -12,18 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1 Crônicas 13  O Caminho da Arca: Uma Súplica por Presença e Temor  Senhor, Deus de Israel, nós nos prostramos diante de Ti, não com a leveza de quem carrega um troféu, ma..."
 tags: ["luto"]
 ---
-
 # ORAÇÃO
-# 1 Crônicas 13
+<br>
+
+# 1cronicas 13
+<br>
+
+<br>
+
 ## ***O Caminho da Arca: Uma Súplica por Presença e Temor***
+<br>
 
-Senhor, Deus de Israel, nós nos prostramos diante de Ti, não com a leveza de quem carrega um troféu, mas com o tremor de quem se aproxima do fogo consumidor. Nossas almas contemplam, neste dia, a cena solene: a multidão jubilosa, os cânticos que rasgam os céus, o boi novo puxando o carro, e a Arca da Tua Aliança — o trono visível da Tua glória invisível — sendo conduzida com festa, mas não com o temor santo que Tu ordenaste. Nós vemos Uzá, sua mão estendida com zelo humano, tocar o que era intocável, e em um instante, a celebração se transforma em luto, a alegria em pavor. Ah, Senhor! Quantas vezes temos feito o mesmo? Quantas vezes temos tratado a Tua santidade com a familiaridade barata de quem esqueceu que Tu és fogo?
+Ó grande e tremendo Deus, Senhor dos Exércitos, diante de quem os querubins cobrem seus rostos e os serafins clamam ‘Santo’, nós nos achegamos com o coração contrito. Contemplamos a narrativa solene da Tua Arca, esse símbolo da Tua aliança e do Teu trono entre os homens, e somos constrangidos pela majestade da Tua santidade. Tu és um fogo consumidor, um Deus zeloso, e o Teu caminho é perfeito. Nós Te adoramos não apenas pelo que Tu concedes, mas pelo que Tu és — infinitamente santo, justo e puro, e digno de uma reverência que paralisa a alma.
 
-Nós Te clamamos, ó Deus, por um avivamento que comece não no barulho de nossa festa, mas no silêncio quebrado de nosso quebrantamento. Dá-nos, nós Te suplicamos, as lágrimas de Davi, que primeiro se chamou de Obede-Edom, “o que serve ao edomita”, e depois viu a bênção transbordante sobre a casa que acolheu a Tua Arca com tremor. Nós queremos a Tua presença, Jeová! Mas não a queremos em nossos termos, não a queremos em carros de novilhos de nossa própria invenção, não a queremos domesticada pelos aplausos de nossa piedade performática. Queremos-Te no caminho prescrito, carregado nos ombros dos levitas, no suor da obediência, no ritmo lento e santo da submissão. Arranca de nós, Pai, toda presunção. Fere-nos com o temor que é princípio da sabedoria. Que a memória de Uzá nos mantenha de joelhos, para que só então nos levantemos para servir.
+Eis-nos aqui, Senhor, confessando que somos, por natureza, filhos de Uzá. Nossas mãos estão prontas para estabilizar, com zelo carnal, as coisas sagradas que só podem ser manuseadas pela ordem divina. Buscamos a Tua presença, mas frequentemente no carro de nossa própria invenção, ao som de nossa própria música, para a glória de nosso próprio nome. Nós Te suplicamos, com lágrimas no coração: fere-nos com o temor saudável que viu a Tua mão de juízo. Quebra nossa presunção piedosa. Ensina-nos a diferença fatal entre o sagrado e o profano, para que jamais ousemos tocar a Tua glória com luvas de irreverência.
 
-Neste momento, Senhor, clamo por milagres. Mas não os milagres espetaculares que alimentam nossa fama; clamo pelo milagre silencioso e arrasador da conversão. O milagre de um coração que, ao ver a Tua santidade, despedaça-se e se rende. O milagre de uma igreja que para de planejar festas para a Arca e começa a buscar o Rosto d’Aquele que nela habita. Vem, Espírito de graça e de súplicas, e derrama sobre nós o pranto por ter-Te tratado com comum. Faz de nossas casas, de nossos corpos, templos que tremem diante da Tua glória, para que, então, a bênção não seja um episódio, mas um clima permanente — como foi para Obede-Edom, diante de quem toda Jerusalém se maravilhou.
+Ah, bendito Espírito, opera em nós o milagre mais profundo: converte nosso desejo por bênçãos em um anseio agonizante pelo Próprio Abençoador. Ensina-nos a perguntar, com Davi quebrado, ‘Como farei vir a mim a arca de Deus?’. Que nossa resposta não seja encontrada em estratégias, mas em submissão; não em celebrações ruidosas, mas no silêncio obediente de quem aprendeu a carregar os santos fardos nos ombros da dependência. Faz de nossas vidas uma casa de Obede-Edom, onde a Tua presença, mesmo temível, é recebida com tremor e permanece como uma bênção transbordante.
 
-Nós nos rendemos. Não à tristeza de Davi, que parou a procissão, mas à sua sabedoria tardia, que aprendeu a perguntar: “Como farei vir a mim a arca de Deus?”. Ensina-nos o “como”, Senhor. Ensina-nos o caminho. Seja a Tua presença, em toda a sua beleza terrível e graciosa, o único objetivo de nossas vidas. Arrebata-nos do comodismo, do ritual vazio, da teologia sem tremor. Que este capítulo seja escrito em nossas almas não como uma tragédia a ser evitada, mas como um portal de rendição através do qual, finalmente, aprenderemos a conduzir e a habitar com a Tua glória.
+Portanto, ó Deus, recebe esta oração nascida do temor. Que a história de Uzá não nos afaste de Ti com medo servil, mas nos atraia com um santo terror, purificando nossos motivos e reformando nossos caminhos. Conduz-nos, Senhor, pelo caminho antigo da cruz, onde a santidade foi satisfeita e a graça foi comprada, para que em Jesus, o verdadeiro Templo, possamos habitar contigo em reverente alegria para todo o sempre.
 
-Em nome d’Aquele que é o verdadeiro e perfeito Templo, em quem a Tua glória habita corporalmente, e por cujo sangue ousamos nos aproximar, Jesus Cristo.
-## Amém.
+## Amém

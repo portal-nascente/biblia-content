@@ -12,22 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Tessalonicenses 1  O Fogo Que Não Se Pode Calar  Senhor, Deus dos deuses, Pai de nosso Senhor Jesus Cristo, nós nos prostramos diante de Ti não com palavras inventadas, m..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# 1Tessalonicenses 1
+<br>
+
+# 1tessalonicenses 1
+<br>
+
+<br>
+
 ## ***O Fogo Que Não Se Pode Calar***
+<br>
 
-Senhor, Deus dos deuses, Pai de nosso Senhor Jesus Cristo, nós nos prostramos diante de Ti não com palavras inventadas, mas com o coração arrombado pela lembrança de um milagre. Lembramos de Tessalônica. Lembramos de um povo que era treva e se fez luz, que era estranho e se fez família, que era morto e, pelo Teu poder, ressuscitou. E ao lembrar, nossas almas se enchem de um clamor que é ao mesmo tempo gratidão e desespero: faze-o de novo, ó Deus. Derrama sobre nós esse mesmo fogo santo, esse vento impetuoso do Teu Espírito, que arranca o homem do seu torpor e o lança, convertido e ardente, nos braços do Teu Filho.
+Ó grande Deus e Pai de nosso Senhor Jesus Cristo, nós nos curvamos diante do Teu trono de graça com corações que anseiam pelo fogo celestial. Nós contemplamos, nas páginas sagradas, o milagre operado em Tessalônica, onde almas mortas em ofensas e pecados foram vivificadas pelo Teu Espírito todo-poderoso. Eles se tornaram um epístola viva, conhecida e lida por todos os homens, e a sua fé soou para fora em todo lugar. Diante deste quadro, nossas almas se consomem em santo ciúme e clamam pela manifestação do Teu braço em nossos dias. Mostra-nos, outra vez, a Tua força salvadora.
 
-Nós Te vimos, Senhor, na *obra da fé* daqueles irmãos. Não uma fé de estante, de concordância intelectual, mas uma fé que trabalhava, que suava, que se gastava. Era uma fé operosa, que transformava o mercado, a casa, a praça. E nós, aqui, confessamos a nossa fé ociosa. A fé que assente no banco, que canta o hino, que discute doutrina, mas que não se levanta para servir, para amar, para gastar-se até as últimas consequências. Incendeia-nos, Pai! Dá-nos novamente uma fé que seja ação, que seja risco, que seja entrega total. Que nossa ortodoxia nunca seja um refúgio para a nossa inércia, mas o combustível para um labor incansável no Teu Reino.
+Nós confessamos, com vergonha e dor, a frieza que tomou conta de nossas vidas. Temos uma forma de piedade, mas negamos o seu poder. Nossa fé, muitas vezes, não é a obra ativa e laboriosa que transforma o caráter e sacode o mundo ao redor; é um mero assentimento, inerte e estéril. Nosso amor é calculado, limitado ao círculo que não nos custa nada, e não aquele amor sacrificial que se esgota pelos irmãos e pelos perdidos. Nossa esperança perdeu o seu brilho celestial e se apega às coisas terrenas e passageiras. Ah, Senhor! Derrama sobre nós o espírito de graça e de súplicas. Incendeia-nos com o mesmo fogo que não se pode calar.
 
-Nós Te vimos, Senhor, no *trabalho do amor* daquela igreja nascente. Um amor que escolheu o difícil, que suportou a perseguição, que se lembrou dos santos da Macedônia e da Acaia em sua pobreza. Um amor que não era sentimento, mas decisão sacrifical. E os nossos amores, ó Deus, são tão pequenos, tão condicionais, tão circunscritos ao nosso círculo de afeto. Derrete o gelo do nosso egoísmo! Faze-nos amar com as entranhas de Cristo Jesus. Que nosso amor seja a evidência indubitável de que fomos atingidos pela graça, um amor que doe, que se esvazie, que se dê até não ter mais o que dar, confiando apenas no Teu suprimento infinito.
+Faze-nos, ó Deus, um povo convertido dos nossos ídolos modernos. Converte-nos do amor ao prazer, da busca pela estima dos homens, da confiança em nossos próprios recursos. Arranca de nós toda raiz de auto-suficiência e nos conduz a uma dependência total e diária de Ti. Que a nossa vida seja um testemunho tão claro e irresistível, que aqueles que nos observarem sejam constrangidos a indagar sobre a fonte de nossa esperança. Que sejamos, como aqueles primeiros crentes, verdadeiramente transformados, para que o Teu nome seja glorificado.
 
-Nós Te vimos, Senhor, na *firmeza da esperança* que eles guardavam no nosso Senhor Jesus Cristo. Uma esperança que era âncora no meio da tormenta, que os fazia aguardar, dos céus, aquele que os livraria da ira futura. E a nossa esperança, muitas vezes, está depositada em coisas tão frágeis: na saúde, na prosperidade, na estabilidade humana. Arranca-nos deste chão, ó Espírito Santo! Fixa os nossos olhos, outra vez, na bendita esperança da vinda gloriosa do Teu Filho. Que esta certeza seja o timão de nossas vidas, a fonte de nossa paciência, o segredo de nossa alegria inquebrantável, mesmo quando a terra tremer e os céus se enrolarem como um pergaminho.
+E então, ó Senhor, quando o Teu fogo consumidor tiver purificado e aquecido nossos corações, o mundo verá e saberá que Tu estás no meio de nós. Eles ouvirão não apenas nossas palavras, mas verão a obra da fé, o labor do amor e a paciência da esperança. E toda a glória, toda a honra e todo o louvor pertencerão exclusivamente ao Teu nome, agora e para sempre. Em nome de Jesus Cristo, o autor e consumador da nossa fé, oramos. Amém.
 
-Senhor, eles se converteram dos ídolos para Te servir. E nós, que já Te conhecemos, temos servido a tantos ídolos silenciosos: o ídolo do conforto, o ídolo da reputação, o ídolo do controle. Rasga os nossos corações! Converte-nos novamente. Que haja um abandono radical, um rompimento visceral com tudo o que ocupa o Teu lugar. Que sejamos, como eles, *exemplo* para todos os que creem. Não por nossa perfeição, mas por nossa rendição. Não por nossa força, mas por nossa evidente dependência do Teu poder.
-
-Por isso, clamamos. Clamamos por avivamento. Não por um evento eclesiástico, mas por um tremor de alma. Não por emoção passageira, mas por uma conversão profunda e coletiva. Sopra, ó Vento do Espírito, sobre a secura dos nossos ossos. Faze-nos viver. Faze-nos arder. Faze com que a nossa vida, como a deles, seja uma carta aberta, lida por todos, que proclame sem palavras que o Deus vivo está no meio de nós. Que o mundo olhe para a Tua igreja e, maravilhado, seja constrangido a perguntar: “O que aconteceu aqui?”. E a resposta seja sempre, e apenas: “Aconteceu Jesus Cristo”.
-
-Nós Te pedimos, ó Pai, com as lágrimas dos que anseiam por ver Tua glória. Em nome daquele que é a nossa fé, o nosso amor e a nossa esperança, Jesus Cristo, o Senhor.
-## Amém.
+## Amém

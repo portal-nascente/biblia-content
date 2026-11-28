@@ -12,17 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Crônicas 14  Derrama, Ó Deus, Um Céu de Lágrimas e Fogo  Senhor, Deus de Abias e de Asa, Deus dos nossos pais e Deus da nossa desesperada geração, nós nos prostramos dian..."
 tags: ["ansiedade", "batalha"]
 ---
-
 # ORAÇÃO
-# 2Crônicas 14
+<br>
+
+# 2cronicas 14
+<br>
+
+<br>
+
 ## ***Derrama, Ó Deus, Um Céu de Lágrimas e Fogo***
+<br>
 
-Senhor, Deus de Abias e de Asa, Deus dos nossos pais e Deus da nossa desesperada geração, nós nos prostramos diante de Ti não com a segurança dos vitoriosos, mas com o tremor dos que sabem quão frágil é a nossa paz. Contemplamos, nas páginas empoeiradas da Tua história, um rei que encontrou descanso porque Te buscou, e nosso coração se parte em mil cacos de inveja santa. Nós temos tanta paz, tanto silêncio, tantos muros altos e portões trancados, e ainda assim nossa alma é um campo de batalha. Dá-nos, ó Deus, a coragem de Asa. Dá-nos a lucidez de rasgar os altares estranhos, de demolir os postes-ídolos, de mandar buscar, não a aliança com o Egito, mas a Tua lei esquecida. Nós clamamos por um avivamento que comece não no púlpito, mas no lixo, no monturo de nossos ídolos domésticos quebrados.
+Ó Deus Eterno, Jeová dos Exércitos, que és o mesmo refúgio para os reis de outrora e para as almas atribuladas deste dia presente, nós nos inclinamos perante o trono da Tua majestade infinita. Reconhecemos que toda paz verdadeira é um dom que flui do Teu coração, e todo descanso duradouro é encontrado apenas à sombra das Tuas asas. Tu és o autor da história, o quebra-cadeias das nações e o único que podes conceder à alma humana aquela calma profunda que o mundo não pode nem dar, nem roubar. Nós Te adoramos, não pelo que temos conquistado, mas pelo que Tu és: nossa fortaleza inabalável e nossa herança perpétua.
 
-Ah, Senhor! Vemos a fórmula tão clara: buscar-Te traz descanso, buscar-Te traz paz. Mas nossos lábios murmuram que a busca é cansativa, que a rendição é custosa, que a obediência é um fardo arcaico. Perdoa-nos. Nós trocamos o milagre da Tua presença pela mesmice da nossa autonomia. E agora, quando o Zera etíope da nossa ansiedade avança com um milhão de homens e trezentos carros, nós corremos para os comprimidos, para os entretenimentos, para os conselhos vazios do mundo. Esquecemos o grito que rasgou os céus de Maresa: “*Senhor, não há ninguém além de ti para ajudar-nos na luta entre o poderoso e o fraco. Ajuda-nos, ó Senhor, nosso Deus, pois em ti confiamos e em teu nome viemos contra esta multidão*”. Faz-nos lembrar, Espírito Santo. Faz-nos crer que o poder não está no tamanho do nosso exército, mas no tremor da nossa oração. Que a vitória não é fruto da nossa estratégia, mas do Teu nome glorioso invocado por lábios quebrados.
+E contudo, Senhor, nossas almas estão em tumulto. Confessamos que erguemos altares silenciosos aos ídolos da autossuficiência e cercamos nossos corações com muros de ilusória segurança. Buscamos descanso em tudo, menos em Ti. E quando o inimigo da ansiedade avança com suas legiões de medo, nós corremos para fortalezas de areia e armamos defesas que se desfazem ao primeiro sopro da adversidade. Tem piedade de nós! Rasga os céus e desce. Dá-nos a graça de demolir, com mãos decididas, todo poste-ídolo do nosso orgulho. Concede-nos o espírito de humilde dependência que fez um rei clamar: “Não há ninguém além de ti para ajudar-nos”. Esse é o nosso clamor. Ajuda-nos, ó Deus, pois em ti confiamos e, mesmo vacilantes, viemos em teu nome.
 
-Senhor, nós Te pedimos um milagre. Mas não um milagre espetacular para ostentação. Pedimos o milagre silencioso e arrasador da conversão. Derrama sobre Tua Igreja um dilúvio de lágrimas de arrependimento. Que nossas reuniões sejam inundadas não por aplausos, mas por gemidos. Que nossos cultos sejam marcados não pela excelência da performance, mas pela evidência da Tua presença santificadora. Arranca de nós este espírito de recreação e entretenimento e incendeia-nos com o espírito de adoração e tremor. Queremos, como Asa, construir cidades. Mas primeiro, precisamos que Tu destruas em nós tudo que se ergue contra o Teu conhecimento. Bate, Senhor. Bate com a Tua marreta de fogo. E depois, sobre as cinzas do nosso orgulho, constrói algo que glorifique apenas ao Teu nome.
+Derrama, então, sobre nós esse céu duplo que suplicamos: um céu de lágrimas e um céu de fogo. Inunda primeiro os átrios de nossas almas com lágrimas de arrependimento genuíno—lágrimas que lavem a poeira da rotina espiritual e dissolvam o gelo da indiferença. Que nosso pranto seja o arado que abre sulcos no terreno duro do nosso coração. E depois, Senhor, após a inundação das lágrimas, envia o fogo. O fogo santo do Teu Espírito que consome a palha da nossa religiosidade vazia e acende em nós uma chama de paixão pura e santa obediência. Não nos deixes contentes com uma paz que é apenas a ausência de conflito; concede-nos a paz que é a presença do Rei, custe o que custar.
 
-Nós viemos em Teu nome, ó Senhor. Contra a multidão da nossa indiferença, contra o exército da nossa frieza, contra a carreira da nossa mediocridade. Não há ninguém além de Ti para ajudar-nos nesta luta. Ajuda-nos. Por Cristo, o nosso Rei Asa definitivo, que rasgou o véu e nos deu acesso ao verdadeiro descanso. Em nome dEle, oramos e esperamos o Teu fogo.
+Pois eis a gloriosa verdade: Tu não nos chamas primeiro para a construção, mas para a demolição. Não para o conforto, mas para a conquista. A verdadeira edificação começa nos escombros do nosso eu. O descanso prometido é encontrado no calor da batalha travada em total dependência de Ti. Assim, sobre as cinzas do nosso orgulho queimadas pelo Teu fogo, erguer-se-á uma vida, uma igreja, um testemunho que proclama, incontestável, que a vitória pertence ao Senhor. E que toda a glória seja dada ao Cordeiro, o verdadeiro Rei e Pacificador, em cujo nome oramos.
 
-## Amém.
+## Amém

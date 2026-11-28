@@ -12,20 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Números 24   Das Estepes de Moabe ao Coração da Igreja  Senhor, Deus de Israel, Deus de Balaão e de toda profecia, Deus que ainda hoje fala, nós Te invocamos das estepes á..."
 tags: ["esperanca", "fe"]
 ---
-
 # ORAÇÃO
-# Números 24
+<br>
+
+# Numeros 24
+<br>
+
+<br>
 
 ## ***Das Estepes de Moabe ao Coração da Igreja***
+<br>
 
-Senhor, Deus de Israel, Deus de Balaão e de toda profecia, Deus que ainda hoje fala, nós Te invocamos das estepes áridas de nossos próprios corações. Vimos, nestas palavras antigas, um homem com os olhos abertos, vendo a visão do Todo-Poderoso, caindo em êxtase, mas com os olhos abertos. E nós, Senhor, temos os olhos fechados. Nossa visão está turva pelo pó da rotina, pela névoa da incredulidade, pela escuridão confortável de uma fé que não espera mais por milagres. Nós Te contemplamos de longe, de Péor, de um monte que olha para a solidão, e confessamos: perdemos a capacidade de ver o que Tu estás para fazer no meio do Teu povo.
+Ó Senhor, Deus eterno, cuja voz transformou a boca de um profeta mercenário em trombeta de bênção, cujo Espírito tomou posse de um homem relutante e o fez ver maravilhas que sua vontade jamais desejaria contemplar. Nós Te louvamos, pois Tu não estás confinado aos púlpitos dos santos, mas Te revelas até mesmo nas estepes áridas, nos corações mais improváveis, para proclamar a Tua verdade imutável. Tu és o Deus que abre os olhos do cego, que faz o mudo cantar, que ordena as bênçãos e ninguém pode revogá-las. Diante de Ti, nós nos prostramos, assombrados por Tua soberania que usa até os instrumentos mais fracos e manchados para cumprir Teus desígnios perfeitos.
 
-Ah, Senhor! Rasga os céus e desce! Como Balaão viu Israel acampado, ordenado como jardim junto ao rio, como aloés plantados pelo Senhor, como cedros junto às águas, assim nós clamamos para que abras nossos olhos. Que vejamos a Tua Igreja não como uma instituição cansada, mas como o exército invencível que Tu mesmo plantaste. Que a nossa visão seja transformada de um olhar de censura e desânimo para um olhar de assombro diante do Teu propósito eterno. Nós confessamos que temos balançado o incensário da crítica quando deveríamos dobrar os joelhos em intercessão. Temos murmurado sobre as tendas de Judá quando deveríamos profetizar bênção sobre elas.
+E, no entanto, nosso clamor se ergue da mais profunda necessidade. Pois nossos olhos estão fechados, ó Deus. Vemos Tua igreja com a visão terrena de Balaque, avaliando sua força por números e sua pureza por aparências, sempre prontos a murmurar, a duvidar, a considerar as tendas de Israel como um acampamento vulnerável e não como o jardim regado por Tuas próprias mãos. Confessamos que perdemos a visão do êxtase, aquele tremor sagrado diante do que Tu estás construindo. Abre-nos os olhos, nós Te suplicamos! Faze-nos cair de rosto em terra, não por força mística, mas pela irresistível revelação de Tua glória no meio do Teu povo. Que vejamos, não com os olhos da carne, mas com os olhos do Espírito, a formosura da Noiva que Tu preparas, ordenada, inabalável, destinada a triunfar.
 
-O espírito que estava em Balaão vem sobre nós, não para amaldiçoar, mas para abençoar com uma unção irresistível. Faze-nos ver a Estrela que já surgiu de Jacó, o Cetro que já se levantou de Israel. Nós Te louvamos, ó Cristo, porque em Ti todas as promessas são ‘sim’ e ‘amém’. Tu és o Rei mais excelente do que Agague, o verdadeiro Vencedor que esmaga as frontes dos Teus inimigos, que despedaça os ossos da morte e tritura as setas do inferno. Nesta hora, clamamos pelo milagre do avivamento que é, antes de tudo, o milagre da visão correta. Que a Tua Igreja deixe de se ver pequena e sitiada, e passe a se enxergar através dos Teus olhos: bela, ordenada, destinada a transbordar com as águas da vida.
+Eis o mistério que nos humilha e nos enche de esperança: a mesma boca que poderia ter pronunciado maldição foi compelida a profetizar a vinda da Estrela, do Cetro vitorioso. Assim, Senhor, toma nossa língua propensa à queixa, nosso coração inclinado ao desânimo, e transforma-os em instrumentos de bênção. Declaramos, pela fé que Tu mesmo concedes, que a Tua igreja não é um acampamento sitiado, mas um exército cujas fileiras são regadas pela graça infinita. Cada alma remida é um aloés plantado por Ti, cada comunidade fiel é um cedro junto às águas vivas. Nossa força não está em nossa estratégia, mas em nosso Rei, que já esmagou a cabeça do inimigo.
 
-Senhor, assim como Balaão não pôde ir além da palavra do Senhor, nós nos rendemos à Tua soberana vontade. Não podemos abençoar a quem Tu amaldiçoas, nem amaldiçoar a quem Tu abençoas. Rendemos nossos projetos, nossas estratégias humanas, nossa ânsia por resultados visíveis. Desejamos apenas ser vasos através dos quais a Tua palavra pura, não adúltera, não negociável, flua para abençoar o Teu povo. Que de nossos lábios não saiam encantamentos, mas orações. Que de nossos corações não brotem inveja, mas uma santa inveja pela obra do Teu Espírito.
+Portanto, nós nos rendemos. Como Balaão não pôde ir além da Tua palavra, nós nos submetemos à Tua vontade soberana e boa. Não desejamos profetizar conforme nossos interesses, mas apenas ecoar o Teu eterno "sim" consumado em Cristo. Faze chover sobre o deserto de nossa era; faze brotar justiça onde há cinza; faze-nos ver, nesta geração, o milagre do Teu avivamento, que começa quando os olhos do coração se abrem para contemplar Aquele que é a própria Visão, Jesus Cristo, a resplandecente Estrela da Manhã. Amém.
 
-Faz chover justiça sobre nós. Faz brotar salvação. Faz com que, onde hoje há esterilidade e deserto, floresçam os aloés do Teu plantio. Que sejamos como cedros junto às águas, com raízes profundas na Tua graça, dando sombra e refrigério a um mundo sedento. Clamamos por conversões que sejam como estrondos de muitas águas, por vidas transformadas que despedacem os ídolos de nossa geração. Faz-nos ver, ó Deus, o milagre. O milagre de um coração quebrantado. O milagre de uma família restaurada. O milagre de uma igreja que ora e espera, e vê a Tua glória.
-
-Nós nos colocamos como Balaão, de face caída, olhos abertos, ouvidos atentos às palavras de Deus. Fala, Senhor. Abençoa. Converte-nos outra vez. Aviva-nos. Por Tua misericórdia e pelo poder do Nome acima de todo nome, Jesus Cristo, a Estrela resplandecente da manhã. Amém.
+## Amém

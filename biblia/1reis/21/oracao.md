@@ -12,22 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Reis 21  Ó Deus dos Cachos Roubados e das Vinhas Restauradas  Senhor, Deus de Elias, Deus que vês o cacho de uvas cobiçado no campo do pobre e a taça de vinho envenenada..."
 tags: ["amor", "batalha"]
 ---
-
 # ORAÇÃO
-# 1Reis 21
+<br>
+
+# 1reis 21
+<br>
+
+<br>
+
 ## ***Ó Deus dos Cachos Roubados e das Vinhas Restauradas***
+<br>
 
-Senhor, Deus de Elias, Deus que vês o cacho de uvas cobiçado no campo do pobre e a taça de vinho envenenada na mesa do rei, nós viemos a Ti nesta hora com o coração desnudo. Vimos, neste capítulo sangrento de nossa história, a vinha de Nabote transformada em campo de batalha, a herança sagrada pisada pelos cascos da ambição, e o grito do justo sufocado pelo selo real da mentira. E diante deste espetáculo de cobiça institucionalizada e profanação do direito, nossas almas se envergonham e clamam. Clamam por um avivamento que não seja apenas um sentimento passageiro, mas um terremoto de santidade que derrube os altares de Baal erguidos em nossos próprios corações.
+Ó Deus Eterno, cujo olhar penetra os muros dos palácios e as cercas das vinhas, que vês o coração sob a púrpura do rei e a inocência sob o manto do camponês, a Ti nos prostramos. Tu és o Juiz de toda a terra, Aquele que não se deixa subornar por selos reais nem impressionar por falsos testemunhos. A Ti pertencem os campos e seus frutos, a herança e seus limites, e todo direito é uma sombra do Teu caráter imutável. Nós nos achegamos, tremendo, diante da Tua santidade que registra cada cacho cobiçado e cada lágrima derramada sobre a terra roubada.
 
-Ah, Senhor! Quantas vinhas temos roubado em nome do progresso que planejamos? Quantos Nabotes silenciamos com o barulho de nossos argumentos plausíveis e nossa piedade conveniente? Nós, que lemos com horror a história de Acabe e Jezabel, descobrimos, sob a luz crua do Teu Espírito, que carregamos dentro de nós a mesma semente de cobiça. Desejamos os cachos que não nos pertencem, os campos que não suamos para cultivar, a herança que não nos foi dada por herança. E, para justificar nosso apetite, buscamos nossos escribas e anciãos, nossas racionalizações e teologias de conveniência, para forjar cartas com o nosso selo e declarar, com ar solene, que a nossa ganância é, na verdade, um direito divino. Perdoa-nos, ó Deus. Perdoa esta nossa Jezabel interior que assina, com mão firme, a sentença da integridade alheia.
+Senhor, temos visto a nossa própria imagem no espelho sombrio desta história. Confessamos que a vinha de Nabote está em nosso próprio peito, usurpada por um Acabe interior que deseja o que não lhe custou suor. Encontramos nossas Jezabeis, astutas e mortais, assentadas em regiões secretas da alma, prontas a forjar decretos para justificar a nossa cobiça e calar a voz da consciência que clama por integridade. Perdoa-nos por tantas heranças sagradas que temos profanado: a reputação do próximo, a paz do irmão, a verdade simples e reta, tudo trocado pelo efêmero prazer de possuir o que não nos pertencia. Estamos nus diante de Ti, ó Deus, e nosso pecado nos encontra.
 
-Mas hoje, Jeová, não clamamos apenas pelo perdão. Clamamos pelo milagre. O milagre da conversão que atingiu Acabe no caminho, quando as palavras cortantes de Elias, como uma espada de fogo, trespassaram sua armadura de arrogância e encontraram o coração de homem, frágil e arrependido. Faze-nos ouvir, de novo, a voz do profeta! Envia-nos o teu Elias, seja ele um pregador, um amigo, um versículo que não conseguimos esquecer, uma convicção que nos derrube no pó. Arranca de nós estas vestes reais manchadas de sangue inocente e veste-nos com o cilício da verdadeira contrição. Queremos o milagre do pranto que lava, da humilhação que precede a exaltação, do “achaste-me, ó meu inimigo?” transformado em “achaste-me, ó meu Salvador?”.
+Mas, ó Jeová, Deus de surpresas graciosas, que encontraste Acabe no caminho de sua própria condenação e lhe falaste ao coração, faz o mesmo conosco! Envia sobre nós o profeta incômodo da Tua Palavra, seja ele uma dor, uma perda, uma verdade bíblica que nos acerte como um golpe. Rasga nossas vestes reais de autossuficiência e cobre-nos com o cilício do arrependimento genuíno. Queremos não apenas temer o juízo, mas odiar o pecado; não apenas lamentar a descoberta, mas amar a justiça. Converte nossa cobiça em contentamento, nossa ambição em zelo pela Tua herança, nosso desejo de possuir em desejo de abençoar.
 
-Aviva-nos, Senhor dos Exércitos! Aviva-nos com o fogo que consumiu o sacrifício no Carmelo e queime, em nós, a palha da religiosidade formal. Dá-nos uma sede pela justiça que seja mais forte que a sede pelo vinho de Jezreel. Dá-nos um amor pela herança do próximo – sua dignidade, seu nome, seus direitos – que supere nosso amor por nossos próprios jardins ampliados. Restaura-nos as vinhas que devastamos. Restaura em nosso meio o respeito solene pela palavra dada, pelo juramento, pela herança que vem de Ti. Que a integridade de Nabote, que preferiu a morte à desobediência, floresça outra vez entre teu povo.
+Aviva-nos, ó Senhor, com o fogo que desce do Carmelo! Queime em nós a palha da religião respeitável que acoberta a injustiça. Planta em nossa alma arrependida a integridade de Nabote, que valorizou a herança de seus pais mais do que o favor do rei. Restaura as vinhas que devastamos com nossa ganância; faze de nós guardiões fiéis do que é nosso e defensores intrépidos do que é do próximo. Que nossa vida, resgatada pela graça, seja como uma vinha cercada e bem cuidada, cujos frutos não sirvam à nossa embriaguez, mas sejam oferta pura para o Teu celeiro e sustento para o faminto. Assim seja, pelo nome Daquele que foi o Verdadeiro Vineiro, injustamente morto fora da porta, para nos dar uma herança que jamais poderá ser roubada.
 
-Nós nos rendemos, ó Deus. Rendemos nossos projetos de poder, nossos esquemas de aquisição, nossa fome do que é do outro. Toma nossa vinha, Senhor. Cerca-a, ara-a, planta nela o que Te apraz. E que o fruto que dela nascer não seja para nossa embriaguez egoísta, mas para o teu celeiro, para o sustento do estrangeiro, para o refrigério do cansado. Faze de nós, outra vez, um povo da Aliança, um povo que teme roubar – seja um campo, seja uma reputação, seja a paz do irmão.
-
-Vem, Espírito de graça e de súplicas. Derrama sobre nós as lágrimas de um arrependimento divino. E que, após o cilício, venha a tua misericórdia que adia o juízo. Após o clamor, venha a tua paz que sara a terra. Após a confissão de nosso Acabe interior, venha a promessa de que, na humilhação, encontraste um ponto de começo para a restauração. Nós Te pedimos, não por nosso mérito, mas pelo sangue do Verdadeiro Nabote, inocente e morto fora da porta da cidade, cuja vinha – a Igreja – Tu mesmo resgataste e plantas com as uvas vermelhas da Tua própria aliança.
-
-Ouve-nos, Senhor. Tem misericórdia. Aviva-nos outra vez.
-## Amém.
+## Amém

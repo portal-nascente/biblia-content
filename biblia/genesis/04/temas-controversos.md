@@ -17,6 +17,7 @@ tags: []
 
 <br>
 
+
 # Gênesis 4 
  
  <br>
@@ -25,6 +26,7 @@ tags: []
 ## ***O Sangue, a Marca e a Esposa: As Grandes Controvérsias***
 
 <br>
+
 
 
 ## Introdução

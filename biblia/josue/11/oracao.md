@@ -12,19 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Josué 11  O Fogo da Conquista e o Gelo da Nossa Alma  Senhor, Deus dos Exércitos, Deus da guerra santa e do descanso prometido, nós nos prostramos diante de Ti, não como J..."
 tags: ["ansiedade", "batalha"]
 ---
-
 # ORAÇÃO
-# Josué 11
+<br>
+
+# Josue 11
+<br>
+
+<br>
+
 ## ***O Fogo da Conquista e o Gelo da Nossa Alma***
+<br>
 
-Senhor, Deus dos Exércitos, Deus da guerra santa e do descanso prometido, nós nos prostramos diante de Ti, não como Josué, cheio de fé e obediência incandescente, mas como um povo de coração dividido, que lê a crônica daquela vitória total e sente um calafrio de distância. Lemos sobre os carros de ferro, sobre a coalizão de reis como a areia da praia, e sobre o Teu mandato implacável: *endurecer seus corações, para que fossem destruídos sem misericórdia*. E nossas almas, acostumadas a negociações e meias-medidas, estremecem. Vemos o fogo da Tua santidade consumindo Ai e Hazor, e sentimos o gelo da nossa complacência.
+Ó Senhor, Deus dos Exércitos, cujo trono é fundado sobre a justiça e o juízo, nós nos curvamos diante da majestade revelada na Tua palavra santa. Contemplamos, com reverência e temor, o espetáculo da Tua santidade em ação, varrendo a corrupção da terra prometida. Vemos a Tua mão, forte e terrível, endurecendo corações para executar o Teu decreto irrevogável, e confessamos que os Teus caminhos são inescrutáveis, e os Teus pensamentos mais altos do que os nossos. Tu és o fogo consumidor, e diante do relato de tal conquista total, nossos espíritos se acovardam, sentindo o frio paradoxo de uma alma que anseia pelo Teu descanso, mas treme diante do Teu fogo.
 
-Ah, Pai! O milagre de Josué 11 não foi apenas a aniquilação dos inimigos, mas a unidade do Teu povo. “Todos saíram juntos”. Eles marcharam, um só coração, um só propósito, para a batalha que Tu já havias ganho. E nós? Nossas guerras são solitárias, egocêntricas, desconectadas do Teu exército. Lutamos contra a ansiedade, o vício, a amargura, como se fossem inimigos privados, e não fortalezas do inimigo de nossas almas que precisam ser demolidas em conjunto, com a espada da Tua Palavra e o escudo da fé coletiva. Clamamos por milagres pessoais, mas fugimos da disciplina do acampamento santo. Queremos o despojo, mas tememos a batalha que exige rendição total.
+Eis-nos aqui, ó Deus, não um exército unido, mas uma coleção de corações dispersos. Confessamos que lemos sobre a marcha conjunta do Teu povo e sentimos a agonia de nossa solidão egoísta. Lutamos nossas batalhas secretas em cantos escuros, como se a ansiedade, o pecado acariciado e o medo fossem inimigos menores, e não fortalezas erguidas contra o Teu conhecimento. Clamamos por conforto, mas fugimos da disciplina do acampamento. Desejamos os despojos da vitória, mas recuamos do campo onde a batalha é travada. Ah, Senhor! Derrama sobre nós o espírito de Josué! Conquista esta Hazor de nosso orgulho, incendeia estes carros de ferro de nossa confiança carnal. Faze-nos um só povo, com um só coração, voltado para uma só guerra: a guerra contra todo pensamento que se levanta contra Ti.
 
-**John Calvin**, em seus *Comentários sobre o Livro de Josué* (1563), lembra-nos que essas conquistas eram um *“espetáculo do juízo de Deus”*, um prelúdio do grande dia em que todo mal será finalmente e completamente erradicado. Senhor, derrama sobre nós o entendimento desse Teu caráter! Não nos deixes domesticar-Te num deus apenas consolador, que ignora a Tua justiça. Aviva-nos com o fogo do Teu zelo! Que a narrativa de Hazor, a maior de todas as cidades, sendo queimada, nos acorde. Mostra-nos que não há fortaleza em nossa vida, por mais antiga e aparentemente inexpugnável que seja, que possa resistir ao Teu decreto de destruição, se a enfrentarmos na Tua força e sob o Teu estandarte.
+Permite que esta narrativa de destruição total seja para nós um espelho do Teu caráter santo e um prenúncio do Teu juízo final. Não nos deixes criar um deus à nossa imagem, um ídolo consolador que ignora a Tira ira. O mesmo fogo que consumiu Hazor é necessário para consumir o mal em nós. E assim, vemos que o propósito terrível da guerra santa é aquele doce sussurro no fim do capítulo: a terra repousou. A conquista pelo fogo prepara o caminho para o descanso na paz. Oh, mistério glorioso! A rendição incondicional é a porta para a paz profunda. A obediência radical é o precursor do Shalom.
 
-E, no entanto, no fim do capítulo, há esse suspiro divino: *“E a terra repousou da guerra”*. É para este repouso que a guerra santa avança. Não é uma violência sem propósito, mas uma cirurgia radical para criar espaço para o Teu Shalom. Nós Te pedimos, ó Espírito Santo: opera em nós o milagre da rendição incondicional. Conquista a Hazor do nosso orgulho. Incendia os carros de ferro da nossa autossuficiência. Endurece nosso coração contra as seduções do mundo, mas amolece-o totalmente para a Tua voz. Que possamos, como Josué, não deixar nada vivo daquilo que respira a rebelião contra Ti em nossos hábitos mais profundos.
+Portanto, opera em nós, ó Espírito, este milagre duplo: endurece nossos corações contra toda sedução do pecado, e amolece-os completamente em submissão à Tua vontade. Que possamos nos levantar, não na força de nosso braço, mas na autoridade do Teu "Não temas!", sabendo que a vitória final já foi conquistada no Calvário. Que o fogo da Tua conquista derreta o gelo de nossa alma, até que nada fique de pé, exceto o que é para Tua glória eterna. Em nome de Jesus, o Capitão perfeito, oramos.
 
-Faz de nós, hoje, um exército de joelhos. Um povo que, antes de sair para qualquer batalha, ouve atentamente as Tuas ordens: *“Não temas!”*. Porque a vitória, Senhor, já foi assegurada na cruz de Cristo. Nele, o maior Josué, vemos a guerra definitiva travada e vencida. E é no Seu nome, e somente no Seu nome, que nos arriscamos a orar por avivamento. Que ele não seja apenas um calor emocional, mas um fogo consumidor que nos leve à obediência radical, à unidade ferrenha e à paz profunda que só vem depois da rendição completa. Nós estamos aqui, Senhor. Começa a conquista. Em nome de Jesus, o Capitão da nossa salvação.
-
-## Amém.
+## Amém

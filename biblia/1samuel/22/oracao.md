@@ -12,20 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Samuel 22  Das Cavernas de Adulão aos Altares do Teu Coração  Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti neste instante, não como espect..."
 tags: ["futuro"]
 ---
-
 # ORAÇÃO
-# 1Samuel 22
+<br>
+
+# 1samuel 22
+<br>
+
+<br>
+
 ## ***Das Cavernas de Adulão aos Altares do Teu Coração***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti neste instante, não como espectadores de uma história antiga, mas como participantes do mesmo drama da alma que ecoa desde as cavernas sombrias de Adulão. Nós vemos Davi, fugitivo, desesperado, reunindo à sua volta “todo homem que se achava em aperto, e todo homem endividado, e todo homem amargurado de espírito”. E nosso coração se parte, porque reconhecemos nessa imagem um retrato da humanidade decaída, da nossa própria condição antes que a Tua graça nos encontrasse. Somos esses endividados, esses amargurados, esses desesperançados, congregados não em torno de um rei fugitivo, mas atraídos pela cruz do Rei dos reis, o único que pode fazer de nós “capitães” do Teu exército celestial.
+Ó Senhor, Deus eterno, cujo trono está firmado sobre os céus e cuja mão conduz os rios através das rochas mais duras, nós nos curvamos diante de Ti. Nós Te adoramos, não porque nossos olhos vejam palácios, mas porque nossa fé discerne o Teu governo soberano até nas mais escuras cavernas. Tu és o Rei que reina quando todos os outros tronos tremem, o Pastor que busca quando o rebanho se dispersa, o Refúgio declarado para todo homem endividado e amargurado de espírito. A Ti pertencem a sabedoria e o poder, e o Teu propósito permanece inabalável desde Adulão até a eternidade.
 
-Oh, Deus de misericórdia! O relato deste capítulo é um espelho que nos mostra a frieza de um Saul, ensimesmado em seu trono vazio de autoridade divina, ordenando um massacre que mancha a terra. E nós choramos, Senhor, porque vemos o mesmo espírito de inveja, de preservação do próprio poder e de desprezo pela Tua santidade, aninhado em recantos do nosso próprio ser. Do outro lado, contemplamos a fidelidade solitária de Aimeleque, o sacerdote, que por oferecer pão sagrado e uma espada ao futuro ungido, pagou com a vida de toda a sua casa. Sua história é um grito lancinante que nos lembra o custo da lealdade ao Teu propósito, mesmo quando ele se veste de aparente ilegalidade e risco.
+Eis-nos aqui, ó Deus, nesta mesma condição de aperto. Confessamos que somos esses homens, reunidos não por nossa própria virtude, mas pela atração desesperada da Tua graça. Nossa alma está endividada pelo pecado, nossa consciência amargurada pelas falhas, e nosso espírito apertado pelas cadeias que nós mesmos forjamos. Como Davi, clamamos a Ti das profundezas; como os sacerdotes de Nobe, sentimos o fio da injustiça contra nossa pele. Derrama sobre nós o Teu Espírito de quebrantamento, pois sabemos que o orgulho é a fortaleza de Saul, e a autossuficiência é o antro que nos esconde do Teu verdadeiro chamado. Arranca-nos de lá, Senhor! Conduze-nos pela força do Teu braço à humilhação salvífica da caverna, onde não resta glória alguma, senão a Tua.
 
-Mas é para a caverna, Senhor, que nossos olhos se voltam em busca de esperança. Daquele lugar de desolação, de cheiro de terra úmida e desespero, Tu levantaste o núcleo do Teu futuro reino. É ali, no fundo do poço, que a Tua graça mais resplandece. Por isso, clamamos por um avivamento que comece nas cavernas da nossa alma. Arranca-nos das fortalezas do orgulho e da autossuficiência, e conduze-nos, rendidos e quebrantados, para a humildade de Adulão. Só ali, reconhecendo nossa pobreza absoluta, podemos ser verdadeiramente recrutados para o Teu serviço.
+Oh, maravilha das maravilhas! É ali, no lugar do completo esvaziamento, que o Teu poder se aperfeiçoa. Da escuridão de Adulão, Tu levantaste os capitães de Israel; da solidão do Getsêmani, Tu proveste a salvação do mundo; do sepulcro fechado, Tu irrompeste com a vida eterna. Ensina-nos, portanto, a não temer a caverna, pois ela é o altar onde o nosso eu é imolado e o Teu reino é fundado. Aquele que foi rejeitado pelos homens é coroado por Ti; aquele que se fez pobre enriquece a muitos; aquele que desceu às profundezas é exaltado ao mais alto céu.
 
-Faze-nos chorar, Pai, como Davi chorou ao saber do massacre de Nobe. Dá-nos lágrimas pela Tua igreja perseguida, pelos inocentes que sofrem, pela profanação do Teu nome em nossa geração. Derrete a frieza calculista do nosso coração com o fogo do Teu Espírito. Queremos um milagre, Senhor! Um milagre de conversão que transforme amargurados em adoradores, endividados em embaixadores, homens em aperto em soldados da esperança. Que a nossa vida, como a daqueles homens, não seja mais definida por sua miséria passada, mas por seu Capitão presente: Cristo Jesus, nosso Davi maior, que desceu à caverna mais profunda da morte para nos resgatar e nos fazer coluna do Seu reino.
+Que esta verdade nos transforme, ó Pai. Que nossa história não seja mais narrada pela miséria que nos congregou, mas pela misericórdia que nos recrutou para o Teu serviço. Faze de nós, este bando de desesperados, um exército de adoradores. Que nossa vida proclame que o Teu trono é estabelecido sobre o quebrantamento, a Tua força se manifesta na fraqueza, e a Tua luz brilha mais intensamente a partir das trevas. Nós nos rendemos ao Teu processo. Começa em nós hoje, nesta caverna de oração, e forja-nos para a Tua glória.
 
-Nós nos rendemos. Aqui e agora. Não temos mais o que oferecer senão nossa dívida impagável, nossa amargura e nosso aperto. Toma-nos. Faze de nós, esta multidão dispersa e ferida, um exército coeso de luz. Que a história de Saul nos adverta sobre o fim de quem abandona a Tua unção. Que a história de Aimeleque nos inspire a uma fidelidade custosa. E que a história de Davi em Adulão nos assegure: o Teu trono é estabelecido a partir do lugar do maior quebrantamento. Aviva-nos, ó Deus. Começa em mim. Começa hoje. Na caverna, no quebranto, na rendição total.
-
-Em nome de Jesus, o Ungido que nunca será rejeitado,
-Amém.
+## Amém

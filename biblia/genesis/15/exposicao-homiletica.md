@@ -17,14 +17,18 @@ tags: ["esperanca", "futuro", "duvida"]
 
 <br>
 
+
 # Gênesis 15
 
 <br>
+
 <br>
+
 
 ## ***Fé Contra o Céu Estrelado: A Aliança Incondicional e a Justificação em Gênesis 15***
 
 <br>
+
 
 ## Texto-base: Gênesis 15:1-21
 ## Eixo Teológico: A travessia da alma humana entre a sombra da dúvida e a luz da promessa, onde a fé, em sua forma mais nua e receptiva, é contada por justiça por um Deus que responde não apenas com palavras, mas com um juramento solene de sangue, selando uma aliança unilateral que atravessa a história e a morte.

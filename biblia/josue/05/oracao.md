@@ -12,23 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Josué 5  O Fogo do Avivamento e a Lâmina da Circuncisão  Senhor, Deus dos Exércitos, Deus da Aliança, nós nos prostramos diante de Ti, não às margens do Jordão, mas no lim..."
 tags: ["sonho"]
 ---
-
 # ORAÇÃO
-# Josué 5
+<br>
+
+# Josue 5
+<br>
+
+<br>
+
 ## ***O Fogo do Avivamento e a Lâmina da Circuncisão***
+<br>
 
-Senhor, Deus dos Exércitos, Deus da Aliança, nós nos prostramos diante de Ti, não às margens do Jordão, mas no limiar de nossas próprias Canaãs interiores. Vemos, como Josué viu, o Comandante com a espada desembainhada, e nosso coração se enche de temor e tremor. Nós cruzamos águas, vimos milagres, carregamos a arca da Tua promessa, mas aqui, em Gilgal, Tu nos confrontas não com gigantes, mas com uma lâmina de pedra. Tu nos ordenas a circuncisão.
+Ó Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos achegamos a Ti no lugar que chamaste de Gilgal. Nós nos prostramos não diante de um altar que nossas mãos edificaram, mas no solo úmido da tua escolha, onde as águas do Jordão ainda parecem rugir em nossos ouvidos. Tu nos trouxeste para cá, através do milagre e do juízo, e agora o Teu silêncio é mais eloquente que qualquer trombeta. Tu estás aqui, não como o Deus que apenas abre caminhos, mas como o Soberano que exige uma rendição total. O Teu Comandante está no campo, e sua espada está fora da bainha, e nossos corações tremem. Pois sabemos que antes de qualquer avanço, há uma parada solene; antes de qualquer conquista, há um corte profundo.
 
-Ah, Senhor! Quantas vezes peregrinamos com promessas não seladas? Quantas vezes carregamos a identidade de libertos, mas o coração ainda marcado pelo deserto do Egito? A vergonha do Egito foi removida, dizes o texto, mas somente quando a aliança foi renovada, quando a carne do prepúcio foi cortada. Nós clamamos por avivamento, por Jericós que caiam, por terras que fluam leite e mel, mas recuamos diante da cirurgia divina em nossa própria carne. Tu nos chamas a Gilgal, ao lugar do rolar, para que a reprovação da nossa antiga escravidão seja removida. Rola, ó Deus, rola para longe de nós o prepúcio de nossos corações endurecidos, cínicos, acostumados aos milagres, mas resistentes à intimidade!
+Eis-nos aqui, Senhor, com nossa jornada concluída e nossa guerra por começar. Clamamos por fogo do céu, por muros que desabem, por uma terra que se entregue a nossos pés. Mas Tu, em tua sabedoria insondável, primeiro nos apresentas uma lâmina de pedra afiada. Tu ordenas a circuncisão. Tu chamas a cortar a carne do prepúcio, a remover o sinal da aliança quebrada, a rolar para longe a vergonha do Egito que ainda nos agarra. Ah, Senhor! Nós queremos o maná sem o deserto, a promessa sem a obediência, a vitória sem a consagração. Nós imploramos por avivamento, mas recuamos da cirurgia. Fala à nossa alma, ó Deus, e convence-nos de que o verdadeiro fogo só acende em um altar limpo. Aplica a Tua lâmina ao nosso orgulho, à nossa autossuficiência, à nossa religião não comprometida. Rola, ó Rocha Eterna, rola para longe de nós o peso morto de um coração incircunciso.
 
-Nós nos lembramos do maná. Oh, a doçura quotidiana do Teu sustento no deserto! Mas em Gilgal, o maná cessou. E nós choramos por ele. Choramos pela provisão familiar, mesmo que fosse no ermo. Tu nos dás, neste capítulo, o cereal da terra, o fruto da promessa, e nós, insensatos, olhamos para trás, com saudade do pão do sofrimento. Aviva-nos, Senhor, com a fome do novo, do permanente, da Terra Prometida! Que nosso paladar seja renovado, que nosso sustento seja a Tua presença em Canaã, não mais a memória do Egito, mesmo que vestida de maná.
+E então, no meio deste ato solene de dor e pacto, Tu nos retiras o maná. O pão do céu cessa, e nós choramos pela provisão familiar do deserto. Tu nos ofereces o fruto da terra prometida, e nós, em nossa loucura, olhamos para trás com saudade da escravidão adoçada. Ensina-nos a fome do novo, Senhor! Que nosso paladar seja santificado para desejar não mais as cebolas do Egito, mas o cereal de Canaã, que é a Tua plena provisão na Terra da Tua presença. Só então, com a carne cortada e o apetite transformado, nos é permitido ver Aquele que é a fonte de tudo. O Comandante do exército do Senhor se revela, e sua palavra nos despedaça: ele não vem para tomar partido em nossa batalha; ele vem para reivindicar sua soberania sobre ela.
 
-E então, ó mistério tremendo, aparece o Comandante. Não um anjo auxiliar, mas o Próprio Senhor. Josué pergunta: “És por nós ou pelos nossos adversários?”. E a resposta nos corta mais profundamente que a faca de pedra: “Não; mas venho agora como príncipe do exército do Senhor”. Ele não está em nosso time, Senhor. Nós é que devemos estar no time dEle. O avivamento não começa com Deus apoiando nossas causas, mas com nós nos rendendo à Sua causa, à Sua soberana e santa guerra. “Tira as sandálias dos pés, porque o lugar em que estás é santo”. O verdadeiro avivamento nasce no solo sagrado da rendição incondicional, onde nossos planos são descalçados e nossa estratégia se dissolve em adoração.
+Eis o cerne do avivamento, ó Deus! Não é Deus vindo para o nosso lado, mas nós, quebrantados e circuncidados, caindo de rosto em terra no lado dEle. “Tira as sandálias dos pés, porque o lugar é santo.” O solo da verdadeira conquista é o solo da rendição incondicional. O rugido de Jericó será ouvido somente após o silêncio prostrado de Josué. Portanto, aviva-nos, Senhor, começando por este lugar de corte e de temor. Que desta dor abençoada em Gilgal surja um povo renovado na aliança, celebrando a Páscoa não como memória, mas como realidade presente, e marchando para a guerra não com a força do braço, mas com a marca da cruz no coração e a adoração nos lábios.
 
-Por isso, Senhor, clamamos. Clamamos pelas lâminas de Gilgal. Não poupes nossa carne, não poupes nosso orgulho, não poupes nossa religião não comprometida. Circuncida-nos. Corta o que nos impede de sermos totalmente Teus. Que o fogo do avivamento não seja primeiro um rugido contra os muros de Jericó, mas um cautério silencioso e doloroso em nossos corações coletivos. Que possamos celebrar a Páscoa, não como ritual, mas como povo verdadeiramente aliançado, redimido, e preparado para a guerra santa.
-
-Vemos Josué, prostrado, em silêncio. É esse o som do verdadeiro avivamento que suplicamos: não primeiro o grito de guerra, mas o silêncio quebrantado da adoração; não a euforia da vitória, mas a solene e santa reverência diante do Comandante. Só então, o “levanta-te” divino terá poder. Só então, a ordem para conquistar será ouvida por ouvidos santos e corações limpos.
-
-Senhor, rendemo-nos. Não aos nossos sonhos de conquista, mas à Tua lâmina de circuncisão. Não à nossa força, mas à Tua santidade. Aviva-nos, começando por aqui. Começando pela dor abençoada de Gilgal. Para que a vergonha do nosso Egito seja, de uma vez por todas, removida. E que, daqui, nos levantemos não como uma multidão de escapistas, mas como o exército circuncidado do Senhor, pronto para tomar posse, pela fé, de tudo o que, em Cristo, já nos foi prometido.
-
-Em nome dAquele que é o nosso verdadeiro Josué, o Comandante do Exército do Senhor, que nos conduz à verdadeira Terra de Repouso. Amém.
+## Amém

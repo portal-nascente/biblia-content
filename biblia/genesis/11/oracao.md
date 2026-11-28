@@ -12,34 +12,23 @@ imageUrl: ""
 tema_principal: "Submissão à soberania divina que derruba nossos projetos de orgulho para nos dar a verdadeira unidade."
 tags: ["medo", "frustracao", "mudanca", "esperanca", "duvida"]
 ---
-
 # ORAÇÃO
-
 <br>
 
-# Gênesis 11
-
+# Genesis 11
 <br>
+
 <br>
 
 ## ***Oração da Torre Caída e da Linguagem Restaurada***
-
 <br>
 
----
+Ó Deus Eterno, cujo trono está fixado nos céus e cujo olhar penetra as profundezas de toda planície humana, eu me prostro diante de Ti. Tu viste aquela cidadezinha de barro erguendo-se contra o firmamento, Tu ouviste o murmúrio uníssono de corações que buscavam um refúgio em seu próprio nome, e não no Teu. E em Tua sabedoria insondável, que confunde a sabedoria dos sábios, descesse para confundir. Tu és o Arquiteto do universo, e nenhuma torre erguida pelo medo ou pela vaidade pode permanecer diante do sopro de Tua vontade. A Ti, que derrubas os poderosos de seus tronos e exaltas os humildes, seja toda honra.
 
-Ó Deus Altíssimo, que habitas nas alturas inacessíveis, mas que também desces para ver as pequenas torres que edificamos no vale da nossa autossuficiência. Tu és o Senhor da linguagem, Aquele que deu a palavra ao homem e que, em um ato de juízo e graça, confundiu os lábios que se uniam em rebelião. Diante de Ti, que conheces a intenção de cada coração e vês o fim desde o princípio, eu me aproximo em humildade e temor.
+Senhor, eu confesso que aquele terreno de Sinear não está longe; ele é o chão do meu próprio coração. Em mim habita o mesmo espírito, o mesmo temor do esquecimento, a mesma ânsia febril por erguer um monumento que diga: “Aqui estive, fui alguém, deixei minha marca”. Com os tijolos queimados da minha ambição e a argamassa dos meus esforços, busco construir uma segurança que me isole de Ti e do Teu chamado para me espalhar. Perdoa esta rebelião íntima, esta busca por uma unidade falsa, fundada no orgulho e no medo do que Tu poderias ordenar. Eu temo a dispersão, o anonimato, o cair no esquecimento. Por isso, me agarro a meus planos, mesmo quando vejo as rachaduras em suas paredes.
 
-Senhor, quando leio a história de Babel, não consigo ver apenas um povo antigo em uma planície distante. Vejo o reflexo da minha própria alma. Reconheço em mim o mesmo impulso que moveu aqueles construtores: o desejo profundo de “fazer um nome para mim mesmo”. Quantas vezes, Pai, tenho usado os tijolos queimados das minhas conquistas, a argamassa dos meus esforços e a arquitetura dos meus planos para erguer uma torre de orgulho, cujo cume busca tocar os céus da minha própria glória, e não a Tua? Perdoa-me. Perdoa-me por tentar construir a minha segurança, a minha identidade e o meu legado com as minhas próprias mãos, murmurando no coração: “Façamos para nós... façamo-nos um nome”.
+Ah, Pai de misericórdia, que eu possa reconhecer Tua mão amorosa não apenas na construção, mas no desmoronamento. Que cada projeto meu que se esfarela, cada entendimento que se quebra, cada confusão que me assola, seja visto como Tua intervenção graciosa. Estás Tu, em Tua bondade feroz, confundindo a minha linguagem egoísta para que eu cesse de edificar a cidade da minha própria ruína? Ajuda-me a receber a frustração como libertação, e a derrota como o solo fértil onde apenas Tua vontade pode crescer. Derriba, ó Deus, com Tua mão implacavelmente terna, toda torre em mim que busca tocar o céu sem passar pela Cruz.
 
-Confesso, ó Deus, que tenho medo do espalhamento. Medo da obscuridade, do anonimato, de não ser visto, lembrado ou celebrado. Por isso, me agarro a grupos, títulos, realizações e paredes que me prometem proteção, mesmo quando Tu me chamas para sair, para ir, para me espalhar em obediência ao Teu mandato missionário. Perdoa a minha desobediência disfarçada de prudência, o meu medo vestido de planejamento estratégico.
+E assim, ó Espírito Consolador, realiza em mim o Teu Pentecostes reversor. Desfaz a maldição do meu coração dividido e dá-me uma língua nova. Que a minha boca não fale mais para exaltar meu nome, mas para proclamar as maravilhas dAquele que tem o Nome acima de todo nome. Que a única torre que se levante da ruína da minha vida seja a Cruz do Calvário, onde meu “eu” foi crucificado e minha verdadeira unidade encontrada – unidade contigo e com Teu povo espalhado por toda a terra. Leva-me para onde quiseres, mesmo que seja para longe de todos os meus Babeis. Sê Tu, somente Tu, o meu alicerce, a minha linguagem e o meu lar eterno.
 
-E diante das confusões que enfrento, das minhas torres que desabam, dos meus projetos que não dão certo e das comunicações que se quebram, ajude-me a discernir a Tua mão. Será que esta frustração, esta dispersão, esta incompreensão não é, na verdade, a Tua intervenção graciosa? Estás Tu, Senhor, confundindo a minha linguagem egoísta para que eu cesse de edificar a cidade da minha própria ambição? Ajuda-me a receber as minhas derrotas não como fracassos, mas como libertações. Derriba, Pai, com Tua bondade implacável, tudo em mim que se assemelha a Babel.
-
-Ó Deus de Pentecostes, que no devido tempo enviaste o Teu Espírito para desfazer a maldição de Babel, faze em mim essa obra reversora. Que o meu falar não seja mais para exaltar o meu nome, mas para proclamar as grandezas do Teu Filho, Jesus Cristo. Restaura a linguagem do meu coração: que a minha oração seja sincera, o meu louvor, puro, e o meu testemunho, compreensível para o quebrantado e o perdido. Faze-me um instrumento da Tua paz e da Tua unidade, não da uniformidade forçada, mas da comunhão que só o Espírito Santo pode dar.
-
-Senhor, entrego a Ti o meu desejo de grandeza e o meu pavor do insignificante. Entrego os meus planos mais queridos. Espalha-me, se for da Tua vontade. Confunde os meus caminhos, se for para me redirecionar a Ti. Só não me deixes edificar, um só dia sequer, contra a Tua face. Que a única torre que se levante da minha vida seja a Cruz, onde o meu “nome” egoísta foi crucificado com Cristo, e onde agora vivo para a glória do Teu Nome, que é sobre todo nome.
-
-No silêncio deste momento, aceito o Teu juízo como graça, a Tua confusão como correção e a Tua dispersão como chamado. Sê Tu o meu único alicerce, a minha linguagem de amor e o meu lar eterno, para onde quer que os Teus ventos me levem.
-
-Amém.
+## Amém

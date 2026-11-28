@@ -20,17 +20,21 @@ tags: ["esperanca", "duvida", "futuro", "medo"]
 <br>
 
 
+
 # Gênesis 18
 
 
 <br>
+
 <br>
+
 
 
 ## ***O Riso na Cozinha e o Fogo no Horizonte: Quando a Graça e o Juízo se Encontram na Tenda***
 
 
 <br>
+
 
 
 ## Texto-base: Gênesis 18:1-33

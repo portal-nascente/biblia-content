@@ -10,21 +10,25 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "A verdadeira prosperidade que nasce da generosidade e da confiança na provisão divina."
-tags: ["esperanca", "mudanca", "frustracao", "solidao"]
+tags: ["esperanca", "mudanca", "frustracao", "solidao", "dividas"]
 ---
 
 # DEVOCIONAL
 
 <br>
 
+
 # Gênesis 13
 
 <br>
+
 <br>
+
 
 ## ***A Bênção de Deixar Escolher***
 
 <br>
+
 
 ### Introdução
 

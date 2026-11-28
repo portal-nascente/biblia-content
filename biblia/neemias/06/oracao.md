@@ -12,23 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Neemias 6  O Muro da Graça e o Assédio da Mentira  Senhor, Deus de Neemias e nosso Deus, nós nos prostramos diante de Ti, não com a força de quem ergueu muros, mas com a f..."
 tags: ["medo"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Neemias 6
+<br>
+
+<br>
+
 ## ***O Muro da Graça e o Assédio da Mentira***
+<br>
 
-Senhor, Deus de Neemias e nosso Deus, nós nos prostramos diante de Ti, não com a força de quem ergueu muros, mas com a fragilidade de quem vê, dia após dia, as brechas de sua própria alma. O assédio é constante. Como Sambalate e Tobias, os sussurros nos cercam: “Desce, desce da tua obra, vem ao campo de Ono”. E quantas vezes, ó Pai, nossos corações titubeiam diante do convite para a distração, para a negociação da nossa vocação, para a saída do lugar onde Tu nos colocaste para construir. O campo de Ono é tão mais confortável, tão menos visado. Mas é fora dos muros. É longe da Tua obra.
+Ó Pai eterno, Deus de toda fortaleza e refúgio nosso, nós nos achegamos a Ti com a alma prostrada, reconhecendo que Tu és o único que podes erguer muros de salvação em meio aos escombros do nosso desânimo. Diante de Ti, aquele que sonda os corações, não podemos esconder nossa fragilidade, pois vemos as brechas abertas pelo medo e as portas que deixamos sem vigilância. Tu, porém, permaneces inabalável, a nossa Rocha e a nossa cidadela, e é em Tua sombra que buscamos abrigo agora.
 
-Nós Te confessamos, Senhor, que temos medo. Temos medo das cartas abertas que difamam, das acusações falsas de rebelião, dos profetas alugados que, com palavras doces, nos querem levar ao temor e ao pecado. Nossas mãos tremem, como as de Neemias, mas não sempre com a sua firmeza. Às vezes, cedemos. Às vezes, entramos no templo fechado, no lugar secreto onde não deveríamos estar, apenas para escapar da pressão, apenas para um momento de falsa segurança. Perdoa-nos. Perdoa nossa fé pequena, que vê mais a força do inimigo do que o poder do Teu chamado.
+Senhor, confessamos que o assédio da mentira nos encontra vulneráveis. Os sussurros nos convidam a descer, a abandonar a obra que Tu confiaste às nossas mãos, em troca de um campo de Ono, um lugar de aparente paz e conveniência mundana. Nossos ouvidos, por vezes, se inclinam para as acusações falsas, e nossos pés vacilam, prontos a fugir para um templo fechado de falsa segurança. Perdoa-nos, ó Deus, pois nossa fé é pequena e nosso olhar se fixa mais nas ameaças que nos cercam do que na Tua face gloriosa e no poder do Teu chamado irrevogável.
 
-Mas hoje, ó Deus, nós clamamos pelo milagre da perseverança. O milagre não é a ausência do assédio; é a graça de, sob assédio, dizer cinquenta e duas vezes: “Estou fazendo uma grande obra e não posso descer”. Faz essa palavra ecoar em nosso espírito, Senhor! Que ela seja mais alta do que o ruído do medo, mais clara do que a sedução da conveniência. A grande obra é a nossa santificação. A grande obra é a Tua igreja. A grande obra é o testemunho do Teu nome em nossa geração. E nós não podemos descer. Não podemos negociar isso. Não podemos parar.
+Mas, eis o milagre que suplicamos: a perseverança santa. Não pedimos que removas o assédio, mas que nos firmes nele, para que, como Teu servo Neemias, nossa resposta seja sempre a mesma: "Estou fazendo uma grande obra e não posso descer". Que esta verdade ecoe em nosso espírito mais alto que qualquer clamor do inimigo. A grande obra é a nossa santificação, é a Tua igreja sendo edificada, pedra sobre pedra, é o testemunho do Teu nome em nossa geração. Concede-nos as mãos calejadas pela fidelidade e o coração sábio para discernir a mentiga sob a palavra suave.
 
-**John Piper**, em *Não Desperdice Sua Vida* (2003), brada que “a defesa da alegria de Deus é uma grande obra”. Sim, Senhor! Esta é a muralha que devemos construir: a defesa inabalável de que Tu és nosso sumo bem, nossa porção, nossa alegria inabalável. Cada mentira do inimigo é um ataque a esta verdade. Cada proposta para “descer” é um convite para trocar a alegria da Tua presença pela mesquinhez de um alívio momentâneo. Arranca isso de nós, Pai! Dá-nos o discernimento de Neemias, que viu a mentiga por trás da profecia suave. Dá-nos suas mãos calejadas, firmes na tarefa.
+Assim, ó Espírito Fortificador, coloca-nos como pedras vivas no muro, no lugar exposto que Tu designaste. Que nossas mãos, ainda trêmulas, segurem a ferramenta do serviço e a espada da Tua Palavra. Converte nosso temor dos homens em temor reverente diante de Ti, e nosso cansaço em dependência da Tua força que se aperfeiçoa na fraqueza. Realiza o milagre de nos manter de pé, até que vejamos a obra concluída, não por nossa astúcia, mas pela Tua boa mão sobre nós, para que o mundo saiba que foste Tu quem a edificou. E que toda nossa vigília e luta sejam uma oferta sobre o muro terminado, um monumento à Tua graça sustentadora.
 
-Aviva-nos! Como pedras vivas, coloca-nos no muro, no lugar exato, ainda que expostos. Que nossa única resposta ao assédio seja o trabalho fiel, com uma das mãos na ferramenta e a outra na espada da Tua Palavra. Converte nosso coração de pedra em um coração de carne, que treme diante de Ti, mas que não treme diante dos homens. Realiza o milagre de nos manter de pé. O milagre de terminar. O milagre de, ao fim do dia, vermos os muros levantados, não pela nossa astúcia, mas pela Tua boa mão sobre nós.
-
-Nós nos rendemos. Não à intimidação, mas ao Teu Espírito. Não ao cansaço, mas à Tua força que se aperfeiçoa na fraqueza. Toma nossa vigília, nossa lágrima secreta, nosso temor transformado em fé, e faz disso oferta sobre o muro terminado. Para que o mundo veja, Senhor, e saiba que esta obra foi feita por Ti. E que nossa vida, cercada de graça, seja um monumento ao Teu poder que sustenta.
-
-Em nome Daquele que, sob o assédio máximo, construiu na cruz o muro eterno da nossa reconciliação, Jesus Cristo.
-
-## Amém.
+## Amém

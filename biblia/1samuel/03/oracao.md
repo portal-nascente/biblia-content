@@ -12,17 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Samuel 3  O Chamado na Noite e o Fogo da Manhã  Senhor, Deus de Israel, que falas na escuridão e acendes lâmpadas no santuário empoeirado da alma, nós viemos a Ti nesta h..."
 tags: ["esperanca", "fe"]
 ---
-
 # ORAÇÃO
-# 1Samuel 3
+<br>
+
+# 1samuel 3
+<br>
+
+<br>
+
 ## ***O Chamado na Noite e o Fogo da Manhã***
+<br>
 
-Senhor, Deus de Israel, que falas na escuridão e acendes lâmpadas no santuário empoeirado da alma, nós viemos a Ti nesta hora como Samuel veio, deitado no templo, ouvindo o silêncio que precede o trovão. Nossa geração dorme, ó Deus, um sono pesado de Eli, onde os olhos se escurecem e já não se distingue mais a Tua voz dos ruídos do mundo. O teu oráculo é raro, e as visões não são frequentes. E nós, como o jovem Samuel, confundimos o divino com o humano, o eterno com o imediato, o teu sussurro sagrado com a voz familiar do sacerdócio caduco que nos cerca. Fala, Senhor, porque o teu servo ouve. Rasga este céu de bronze da nossa indiferença. Vem como vieste naquela noite de Siló, e chama-nos pelo nome, não uma, mas três vezes, até que todo o nosso ser se desperte e reconheça que é o Senhor.
+Ó Senhor, Deus eterno, cuja voz rompe a mais densa escuridão e cuja palavra é uma lâmpada para os pés que tropeçam, nós nos curvamos diante de Ti. Tu que habitas em luz inacessível, ainda assim te dignas a sussurrar nos ouvidos adormecidos da humanidade. Nós Te adoramos, pois és o Deus que chama, que interrompe o sono espiritual de uma era, que inicia um novo amanhecer com uma simples palavra no silêncio da noite. A Ti, que destes a Samuel ouvidos para ouvir e a Eli um coração que treme, seja toda honra, pois só Tu podes acender o fogo no altar frio de um coração.
 
-Ah, Pai, quantas vezes temos estado no lugar de Eli! Conhecedores da tradição, guardiães do ritual, mas surdos à Tua voz viva. Nossos altares estão em ordem, mas nossos ouvidos, entupidos. Nossas lâmpadas ainda fumegam, mas o azeite da unção secou. Tu trouxeste uma palavra de juízo à casa de Eli, uma sentença irrevogável sobre um sacerdócio que honrava mais os filhos do que a Ti. E nós trememos, porque vemos em nós mesmos a mesma condescendência com o pecado, a mesma tibieza que abafa o teu fogo. Por isso, clamamos: não passes de nós, Senhor! Fala, ainda que seja uma palavra que nos corte, que nos desnude, que nos julgue. Pois melhor é o teu juízo do que o nosso conforto; melhor a Tua voz cortante do que o nosso sono letárgico.
+Eis-nos aqui, Senhor, nesta mesma condição de necessidade. Confessamos que temos dormido o sono letárgico de Eli, acomodados em uma religião de formas, enquanto nossa visão espiritual se enfraquece. Nossos ouvidos estão entupidos pelos ruídos do próprio templo, pelos clamores de nossos interesses, e já não discernimos o Teu sussurro solene. Temos confundido a voz do homem com a Tua voz, o conforto da tradição com o fogo da revelação. Ah, Senhor! Rasga este véu de surdez! Chama-nos, não uma vez, mas repetidamente, até que toda a nossa alma se agite e clame em reconhecimento: “Fala, Senhor, porque o Teu servo ouve”. Fala, ainda que Tua palavra seja um martelo que esmiúça a rocha da nossa autossuficiência.
 
-Faz de nós, te imploramos, Samuéis desta geração. Jovens ou velhos em anos, mas novatos em expectativa. Coloca-nos de novo aos pés do teu verdadeiro Sumo Sacerdote, Jesus Cristo, para que aprendamos a dizer: “Fala, Senhor, que o teu servo ouve”. Que a Tua Palavra, uma vez recebida, não caia por terra. Que ela cresça em nós, seja confirmada por Ti, e não deixe nenhuma das suas sílabas cair. Dá-nos a coragem de proclamá-la toda, mesmo quando ela for um peso insuportável, um oráculo de juízo sobre os nossos próprios “Eli”, sobre as estruturas religiosas que apodreceram e perderam o teu temor. Aviva-nos! Começa um novo ciclo de revelação em nosso meio. Que de Norte a Sul do Brasil, e até aos confins da terra, se saiba que Deus está levantando uma geração que conhece o Senhor, e a quem a palavra do Senhor é revelada.
+E, ó glorioso Deus, concede-nos a graça de não apenas ouvir, mas reter. Que Tua palavra, uma vez recebida em nossos corações, não caia por terra, mas cresça e se fortaleça, sendo por Ti mesmo confirmada. Faz de nós instrumentos fiéis, ainda que a mensagem que devamos proclamar seja um juízo pesado sobre os altares que nós mesmos construímos. Levanta uma geração de Samuéis, não pela idade, mas pela prontidão da alma, que conheça o Senhor e a quem a palavra do Senhor seja verdadeiramente revelada. Que nosso crescimento não seja em prestígio ou número, mas em estatura diante de Ti, marcado pela inegável realidade de que o Senhor é conosco.
 
-Senhor, o texto diz que Samuel crescia, e o Senhor era com ele. Não permitas que a Tua voz seja um episódio isolado em nossa história. Que ela seja o princípio de um caminhar. Que cada um de nós cresça, amadurecido e moldado por cada sílaba que sai da Tua boca. E que, acima de tudo, o Senhor seja conosco. Esta é a nossa súplica final, o milagre que almejamos: a Tua presença manifesta. Não a glória de um ministério, não o sucesso de um projeto, mas a simples, tremenda e graciosa realidade de que o Senhor é conosco. Porque se o Senhor é conosco, quem será contra nós? Se o Senhor fala conosco, que ruído do inferno poderá nos silenciar?
+Pois esta é a consumação de todo Teu chamado, a resposta a toda noite escura: Tua presença conosco. Não as visões, não os oráculos, mas a Ti mesmo. Se o Senhor é conosco, a noite mais profunda carrega a semente do fogo da manhã. Se o Senhor fala, o silêncio mais absoluto torna-se o santuário da mais poderosa comunhão. Nós Te agradecemos, pois em Cristo, o Verbo final, o Teu chamado já ressoou de uma vez por todas. Nele, a noite passou, e a verdadeira luz já brilha. Amém.
 
-Fala, Senhor. A noite é avançada, mas o dia está próximo. Dá-nos ouvidos para ouvir, coração para tremer, e lábios para declarar. Em nome daquele que é a Palavra final, o Verbo feito carne, Jesus Cristo, o nosso Senhor. Amém.
+## Amém

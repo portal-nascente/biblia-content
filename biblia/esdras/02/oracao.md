@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Esdras 2  Ó Deus dos Nomes e dos Números  Senhor, Deus de nossos pais, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti, não como uma multidão anônima,..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Esdras 2
+<br>
+
+<br>
+
 ## ***Ó Deus dos Nomes e dos Números***
+<br>
 
-Senhor, Deus de nossos pais, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti, não como uma multidão anônima, mas como um povo cujo nome Tu escrevestes no Livro da Vida. Ao ler a crônica seca de Esdras, esta lista interminável de nomes e números, de famílias e de cidades, nossos olhos se enchem de lágrimas. Porque vemos, ó Deus, não um mero registro censitário, mas o milagre da Tua memória fiel. Tu contaste os que voltaram. Tu sabias quantos eram, de onde vinham, a que linhagem pertenciam. Nada se perdeu no cativeiro. Nenhum dos Teus foi esquecido no emaranhado da história. Cada nome, de Zorobabel a Senaá, era uma promessa cumprida, uma brasa retirada do incêndio, um sussurro de que a aliança, ainda que ferida, não estava morta.
+Ó Deus eterno, Soberano dos céus e da terra, nós nos curvamos diante de Ti, cujo olhar penetra as eras e cuja mão guia o curso da história. Tu és o Deus que chama as estrelas pelos nomes e conta os cabelos de nossas cabeças. Diante de Ti, nenhuma criatura é anônima, nenhum momento é insignificante. Tu registras cada passo do Teu povo, cada lágrima no exílio, cada suspiro de esperança no retorno. Nós Te adoramos, pois Tu não és um Deus distante de listas frias, mas o Pai atento que preserva cada nome no pergaminho do Teu amor, garantindo que nem um dos Teus se perca nas sombras do esquecimento.
 
-Ah, Senhor! Este capítulo é um espelho para nossas almas. Nós, que tantas vezes nos sentimos perdidos na multidão, insignificantes nas estatísticas do mundo, olhamos para esta lista e vemos um ato de amor. Tu nos chamas pelo nome. A nossa identidade não está no que perdemos na Babilônia, mas no fato de termos um lugar na Tua contagem, de sermos parte do remanescente que Tu mesmo chamas de volta. Este retorno, este êxodo inverso, foi um milagre silencioso e administrativo. Foi a Tua mão, ó Soberano, movendo o coração de um rei pagão, para que portas se abrissem, recursos fossem concedidos e um povo quebrado pudesse refazer o caminho para casa.
+Ah, Senhor! Nossa alma se agita ao contemplar Tua fidelidade meticulosa. Nós, que tantas vezes nos afundamos no anonimato do pecado, sentindo-nos apenas um número nas vastidões da criação, clamamos por Tua memória graciosa. Conhece-nos, ó Deus, como conhecias aqueles que voltaram da Babilônia. Sonda nossos corações cativos e chama-nos pelo nome para fora de nosso cativeiro. Assim como moveste o coração de reis para restaurar um povo, move as fortalezas que nos prendem. Concede-nos o êxodo da alma, a jornada de volta para a verdadeira Jerusalém, onde nosso espírito encontra repouso em Ti. Que cada passo de arrependimento seja contado por Ti como um ato santo, cada volta do coração, um nome inscrito no rol dos que retornam.
 
-E é por isso que clamamos a Ti, nesta hora, por um avivamento que seja tão concreto quanto estes números. Não queremos um fogo de palha, uma emoção passageira. Queremos um retorno mensurável, um êxodo visível das almas cativas. Converte, ó Espírito Santo, converte os corações endurecidos pela Babilônia moderna. Traze de volta os Teus filhos perdidos na labiríntica cidade do pecado. Faze um milagre de recontagem! Que famílias inteiras, que indivíduos solitários, levantem-se e digam: “É hora de voltar para Jerusalém, é hora de reconstruir o altar”. Que haja, Senhor, uma comoção tão real que possa ser listada, nomeada, contabilizada como prova do Teu poder avivalista.
+E vemos, com temor e tremor, que o retorno exigia prova de linhagem. Isto nos confronta, ó Espírito Santo. Purifica-nos da amnésia espiritual que apaga a lembrança de que somos raça eleita, sacerdócio real. Que nunca nos encontremos excluídos do Teu serviço por termos perdido a certeza de nossa filiação. Restaura em nós a identidade que vem somente de Cristo, o verdadeiro Israel, em quem nossa herança é garantida. Que sejamos encontrados com os registros intactos, nossa fé firmada na rocha eterna da Tua aliança.
 
-Mas também vemos, com tremor, aqueles que não puderam provar sua linhagem. Aqueles sacerdotes cujo registro se perdeu. E isto nos corta o coração, porque fala de uma identidade corroída, de uma memória espiritual apagada. Purifica-nos desta amnésia, Pai! Que não nos esqueçamos de quem somos: um povo sacerdotal, separado, chamado para o Teu serviço. Restaura em nós a clareza da nossa vocação. Que nenhum de nós seja excluído do ministério por ter perdido o registro da nossa filiação contigo.
+Portanto, toma-nos, ó Deus, como oferta voluntária. Assim como eles trouxeram ouro e prata para a Casa, nós trazemos nossas vidas, partidas e remendadas pela Tua graça. Que este avivamento pelo qual suplicamos não seja um mero sentimento, mas uma reconstrução visível e tangível. Que sejamos uma geração contada, nomeada e reunida, não em torno de um edifício de pedra, mas em torno do Teu Filho, a Pedra Angular. Que cada coração restaurado seja um tijolo vivo no Teu templo, cada vida resgatada, um cântico de louvor que ecoa na eternidade. Faze desta oração o início de um novo capítulo em Tua crônica sagrada, onde cada nome proclama a glória do Teu poder em redimir e restaurar.
 
-Por fim, Senhor, vemos as ofertas voluntárias. O ouro, a prata, as vestes. E entendemos que o avivamento não é apenas um sentimento, é um investimento. É o coração rendido, traduzindo-se em recursos para a Tua casa. Toma tudo o que temos, tudo o que somos. Este nosso ouro e nossa prata, nosso tempo e nosso talento, colocamo-los diante de Ti, como aqueles primeiros remanescentes o fizeram, para que o Teu templo, a Tua Igreja, seja reconstruída.
-
-Faze-nos voltar, Jeová. Número por número, nome por nome, coração por coração. Seja este o nosso avivamento: um retorno contado, um povo reunido, um altar reerguido. Em nome daquele que é o verdadeiro Zorobabel, a pedra angular rejeitada que se tornou a cabeça da esquina, Jesus Cristo, o nosso Senhor.
-
-Amém.
+## Amém

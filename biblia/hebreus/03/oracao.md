@@ -12,22 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Hebreus 3  Ó Fogo do Céu, Consome Nossa Dureza  Senhor, Deus de Abraão, Isaque e Jacó, Deus e Pai de nosso Senhor Jesus Cristo, nós nos prostramos diante de Ti, não como u..."
 tags: ["amor", "medo"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Hebreus 3
+<br>
+
+<br>
+
 ## ***Ó Fogo do Céu, Consome Nossa Dureza***
+<br>
 
-Senhor, Deus de Abraão, Isaque e Jacó, Deus e Pai de nosso Senhor Jesus Cristo, nós nos prostramos diante de Ti, não como um povo que já possui respostas, mas como filhos errantes que, ao ler estas palavras solenes, sentem o coração arder e o rosto queimar de vergonha. Nós lemos sobre a casa, sobre o Filho sobre a casa, e um gemido profundo surge de nossas entranhas: esta casa que somos, esta igreja que formamos, está edificada sobre a rocha da fé obediente, ou é um amontoado precário de areia movediça e corações divididos?
+Ó Senhor, Deus Altíssimo, cuja voz é fogo e cuja palavra é martelo que esmiúça a rocha, nós nos curvamos diante do esplendor de Tua santidade. Contemplamos, com olhos ofuscados, a majestade de Teu Filho, constituído sobre a Tua própria casa, e nosso espírito se prostra em reverente temor. Tu nos chamas a esta comunhão sublime, a sermos pedras vivas na morada do Deus vivo, e o próprio pensamento nos humilha no pó. Nós Te adoramos, não por mérito algum que possuamos, mas porque a Tua graça insondável assim o determinou, erguendo-nos do lodo para sermos habitação do Espírito.
 
-Oh, Pai, o capítulo abre com uma glória que nos cega: Jesus, o Apóstolo e Sumo Sacerdote da nossa confissão. Ele é fiel. Ele é fiel! E nós? Nossa confissão é um eco vazio em salas vazias, ou é o grito de guerra de um povo que conhece a seu Capitão? Ele foi fiel até à morte, e morte de cruz. Nós, porém, tropeçamos na primeira contrariedade, murmuramos ao primeiro sinal de deserto, endurecemos o coração ao primeiro chamado que exige renúncia. Temos cantado hinos ao “Fiel Amigo”, mas temos negociado a nossa lealdade com o mundo em troca de um pouco de conforto, um pouco de aplauso, um pouco de paz falsa.
+Mas ai de nós, ó Pai de misericórdias, pois ao contemplarmos a fidelidade imutável de Cristo, nosso Apóstolo e Sumo Sacerdote, vemos com terrível clareza a infidelidade de nosso próprio coração. Ele foi fiel como Filho, e nós, que professamos ser da Sua casa, somos tão propensos à fraqueza, tão rápidos em duvidar! Tememos o deserto da provação e, em nosso medo, endurecemos nossos corações. Murmuramos contra a Tua provisão, questionamos os Teus caminhos e, como Israel em Massá e Meribá, pomos o Senhor à prova. Confessamos que a incredulidade, essa raiz venenosa, tenta secar a seiva de nossa confiança, tornando-nos estéreis e incapazes de entrar no Teu descanso.
 
-A advertência ecoa como um trovão em nossos ouvidos entorpecidos: “Não endureçais os vossos corações, como na provocação, no dia da tentação no deserto”. Senhor, nós conhecemos este deserto. É o deserto da prosperidade que anestesia, da rotina que apaga o primeiro amor, da doutrina estéril que não produz temor nem tremor. Vemos os milagres da Tua graça todos os dias – o sol que nasce, o pão em nossa mesa, o fôlego em nossos pulmões – e, ainda assim, nosso coração se torna gradualmente uma pedra. Perdemos a capacidade de nos maravilhar. Perdemos a disposição de confiar quando o maná é monótono e a água brota da rocha ferida.
+Ó fogo consumidor do céu, não passes de largo! Invade esta casa que somos, com todas as suas fortalezas de orgulho e autossuficiência. Derrete a frieza de nossa religião formal e acende em nós as chamas de um amor genuíno e obediente. Que o mesmo Espírito que testifica do Filho nos convença do pecado da descrença e nos quebrante em santo arrependimento. Não permitas que ouçamos a Tua voz hoje e a desprezemos amanhã, enganados pela fascinação do pecado. Apega-nos a Cristo, o firme fundamento, para que, retendo firme até ao fim a nossa confiança inicial, sejamos verdadeiramente participantes do Messias.
 
-Clamamos por avivamento, ó Deus, mas temos medo do fogo que consome. Desejamos o milagre, mas fugimos da rendição que o precede. Queremos ver corações quebrantados, contanto que o nosso permaneça intacto em seus compartimentos secretos de orgulho e autossuficiência. Hoje, diante deste espelho da Tua Palavra, vemos a terrível possibilidade: podemos ouvir a Tua voz hoje e, ainda assim, apartar-nos do Deus vivo pelo engano do pecado. O pecado do endurecimento. O pecado da incredulidade disfarçada de realismo. O pecado de tratar a graça com familiaridade barata.
+E assim, ó Deus fiel, edifica a Tua igreja. Constrói-nos sobre a Rocha que não falha, para que, quando os ventos sopram e as tempestades rugem, esta casa permaneça, não pela força de nossa resolução vacilante, mas pela imutável fidelidade do Teu Filho amado. Que nossa vida seja um cântico perene à Sua graça, até que, finda a peregrinação, entremos no descanso final, o Teu descanso, onde a dureza não mais existe e a fé se transforma em visão gloriosa.
 
-Por isso, vem, ó Espírito Santo! Sopra sobre estes ossos secos de nossa ortodoxia fria. Rasga o céu de bronze de nossa complacência e desce! Derrama lágrimas de arrependimento onde há apenas discussão teológica. Converte-nos outra vez, não a uma nova doutrina, mas ao temor amoroso e jubiloso do Teu Santo Nome. Realiza o milagre que mais precisamos: transforma nossos corações de pedra em corações de carne, sensíveis ao toque do Teu Espírito, dóceis ao comando do Teu Filho.
-
-Faze-nos participantes de Cristo, se é que retemos firme o princípio da nossa confiança até ao fim. Esta é a nossa súplica desesperada. Não nos deixes ser como aquela geração que viu Tua glória e, ainda assim, não entrou no Teu descanso por causa da descrença. Toma nossa vida, nossa igreja, nossos planos. Edifica-nos como casa espiritual, sobre o alicerce inabalável da fé nAquele que é fiel. Que nossa única glória seja a fidelidade dEle, e nosso único anseio, habitar na casa do Senhor para todo o sempre, livres da dureza, cheios do Teu amor.
-
-Em nome de Jesus, o Fiel, o Apóstolo da nossa salvação, oramos e esperamos.
-## Amém.
+## Amém

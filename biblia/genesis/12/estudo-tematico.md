@@ -17,14 +17,18 @@ tags: [""]
 
 <br>
 
+
 # Gênesis 12
 
 <br>
+
 <br>
+
 
 ## ***A Chamada Abraâmica: O Nascimento da Fé Histórica e a Reorientação da História da Salvação***
 
 <br>
+
 
 ---
 

@@ -12,25 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Samuel 21  Das Cinzas da Desobediência ao Fogo do Avivamento  Senhor, Deus de Abraão, Isaque e Jacó, nós nos prostramos diante de Ti, não como um povo que tem respostas,..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# 2Samuel 21
+<br>
+
+# 2samuel 21
+<br>
+
+<br>
+
 ## ***Das Cinzas da Desobediência ao Fogo do Avivamento***
+<br>
 
-Senhor, Deus de Abraão, Isaque e Jacó, nós nos prostramos diante de Ti, não como um povo que tem respostas, mas como filhos que trazem as cinzas de sua própria história. Olhamos para o capítulo vinte e um de Segundo Samuel e vemos um céu de bronze, uma terra que não dá seu fruto, e um povo que pergunta, atordoado, pelo motivo de sua fome. E nós, hoje, em nossa seca espiritual, em nossa esterilidade de alma, clamamos: há sangue sobre nossa casa? Há um juramento quebrado, uma aliança esquecida, uma misericórdia negada, que secou as fontes do Teu favor?
+Ó Deus eterno, Jeová, cujo trono é estabelecido sobre justiça inabalável e cuja memória se estende às gerações passadas, nós nos curvamos diante de Ti. Nós Te contemplamos como Aquele que guarda a aliança e a misericórdia, e cujos olhos de fogo perscrutam não apenas os atos, mas as intenções de cada casa e cada reino. Nós reconhecemos que Tu és santo, e que a Tua santidade é um fogo consumidor para a iniquidade, mas também é o sol da justiça que traz a cura em suas asas. Diante de Ti, o Altíssimo, toda a nossa justiça é como trapo imundo, e nossas conquistas, cinzas dispersas ao vento.
 
-Nós confessamos, ó Justo Juiz. Confessamos que, como Saul, frequentemente buscamos o zelo sem o conhecimento, a paixão sem a piedade, e em nosso ímpeto, profanamos o que era santo. Negociamos a verdade por conveniência, silenciamos a profecia por conforto, e tratamos com leviandade os pactos que firmamos diante dos Teus olhos. E assim, a colheita murcha. A alegria se esvai como água na areia. A nossa geração vagueia, faminta, sob um sol que não é de bênção, mas de julgamento. Senhor, vemos os nossos gibeonitas: os fracos, os estrangeiros, os esquecidos, a quem prometemos proteção e depois lhes viramos as costas. Suas lágrimas sobem até ao Teu trono, e a terra geme sob o peso da nossa infidelidade.
+Senhor, nós confessamos a nossa desolação. Confessamos que temos semeado ventos e agora colhemos tempestades; que temos quebrado os jugos suaves da Tua lei e agora carregamos as pesadas correntes da nossa própria consequência. Como Saul, nós temos agido com zelo tolo, profanando o que era sagrado, negligenciando o fraco e o estrangeiro, e tratando com leviandade os votos feitos sob o olhar do céu. E agora, a nossa alma está em fome, a nossa terra espiritual está ressequida, e o céu sobre as nossas cabeças parece bronze. Nós clamamos de um vale de ossos secos, perguntando se ainda há esperança. Há sangue sobre as nossas mãos? Há um juramento esquecido que secou as fontes do Teu favor? Nós trazemos a Ti as cinzas da nossa desobediência.
 
-Mas, ó Deus de maravilhas, também vemos em Tua palavra o caminho da expiação. Um caminho severo, custoso, que envolve a cruz antes da coroa. Tu não ignoraste o pecado, mas o trataste. E no tratar, mostraste que a justiça e a misericórdia se beijam no Calvário. Por isso, não clamamos por indulgência barata. Clamamos pelo fogo purificador do Teu Espírito. Arranca de nós, Pai, o que precisa morrer. Seja a nossa arrogância, a nossa autossuficiência, o nosso coração dividido. Entrega-nos à morte, como aqueles sete descendentes, para que a nação – a Tua Igreja – seja poupada da fome definitiva.
+Oh, maravilha das maravilhas! Tu não nos deixas na nossa ruína. Tu mostras um caminho de expiação, um caminho severo e custoso, que passa pelo vale da morte. Tu exiges que o pecado seja tratado, não ignorado. E nós vemos, na sombra daquelas sete mortes, a figura d'Aquele que seria pendurado no madeiro, carregando sobre Si a maldição que era nossa. A justiça e a paz se beijaram na cruz do Calvário. Portanto, não pedimos uma graça fácil, que ignore o pecado. Nós suplicamos pelo fogo do Teu Espírito Santo, para que consuma em nós tudo o que se levanta contra o Teu conhecimento. Arranca a nossa arrogância, a nossa autossuficiência, a nossa duplicidade de coração. Entrega à morte o que em nós precisa morrer, para que a Tua igreja, a Tua nação santa, seja salva da fome eterna.
 
-E depois da morte, Senhor, mostra-nos a Tua fidelidade que perdura por gerações. Mostra-nos a Rizpa, que com sacos de pano de cilício, velou os corpos da alvorada ao crepúsculo, defendendo-os das aves de rapina. Dá-nos este espírito de vigília, de intercessão obstinada, de amor que cobre uma multidão de pecados. Que nós, tua Igreja, sejamos os que velam sobre os mortos até que a chuva do avivamento desça. Até que o Deus a quem se ora, responda pela terra.
+E após a morte, ó Deus fiel, ensina-nos a velar. Dá-nos o espírito de Rizpa, que com saco de cilício e coração obstinado, guardou os corpos da alvorada ao crepúsculo. Faz-nos intercessores que cobrem com amor os frágeis e guardam, em oração, os que estão sob o julgamento, até que a chuva do Teu avivamento desça. Toma os ossos secos da nossa história, as memórias de fracasso e vergonha, e através do poder do Teu Espírito, une-os, reveste-os de carne e sopra neles o alento de vida. Que desta grande esterilidade surja um exército de viventes, que conhece o preço da redenção e arde com o fogo do primeiro amor. Aviva-nos, Senhor, para que o mundo saiba que ainda há um Deus em Israel, um Deus que perdoa, que restaura e que luta pelo Seu povo.
 
-Finalmente, contemplamos os ossos de Saul e Jônatas, trazidos da terra do esquecimento, e os ossos dos enforcados, recolhidos com honra. És o Deus que redime a memória, que santifica até a nossa história mais sombria. Faze isto conosco. Toma as cinzas dos nossos fracassos, os ossos secos das nossas velhas promessas quebradas, e sopra sobre eles, ó Espírito de vida. Ressuscita-nos.
-
-Senhor, clamo por milagres. Não por espetáculo, mas por conversão. Que a fome da terra se transforme em fome e sede de justiça. Que o céu de bronze se rasgue e desça sobre nós, não água apenas, mas fogo. Fogo que consome a palha e acende os corações. Fogo que nos faz arder dentro, como os valentes de Davi, dispostos a enfrentar gigantes em nome do Teu povo. Nós nos rendemos. Não temos mais forças. Toma o nosso cair, o nosso chorar, o nosso velar, e transforma-o em alvorecer.
-
-Vem, Espírito Santo. Vem como a chuva tardia. Vem como o fogo no altar. Vem e aviva-nos outra vez. Para que a terra conheça que ainda há um Deus em Israel, e que este Deus perdoa, restaura e luta pelas Suas ovelhas.
-
-Em nome do único Mediador, Jesus Cristo, o descendente real em quem toda maldição foi quebrada, oramos.
-
-## Amém.
+## Amém

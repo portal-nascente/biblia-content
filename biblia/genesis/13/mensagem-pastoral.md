@@ -17,14 +17,18 @@ tags: ["mudanca", "frustracao", "esperanca", "solidao"]
 
 <br>
 
+
 # Gênesis 13
 
 <br>
+
 <br>
+
 
 ## ***Quando a Bênção se Torna Conflito: A Sabedoria de Ceder para Ganhar***
 
 <br>
+
 
 ### Introdução
 

@@ -3,7 +3,7 @@ slug: "genesis-06-temas-controversos"
 titulo: "O Abismo e a Graça — Uma Travessia pelos Paradoxos do Texto Sagrado"
 tipo: "temas-controversos"
 origem: "biblia"
-livro: "Gênesis"
+livro: "genesis"
 capitulo: "6"
 data: "2025-12-30"
 autor: "Capelão Nascente"
@@ -17,14 +17,18 @@ tags: [duvida, medo, esperanca]
 
 <br>
 
+
 # Gênesis 6 
 
 <br>
+
 <br>
+
 
 ## ***O Abismo e a Graça — Uma Travessia pelos Paradoxos do Texto Sagrado***
 
 <br>
+
 
 
 Há textos bíblicos que se oferecem como planícies amplas, onde a luz do entendimento banha cada colina com clareza meridiana. E há textos como Gênesis 6 — abismos verticais onde a razão esbarra em mistérios que não se deixam planar. Aqui, em vinte e dois versículos, concentra-se uma densidade teológica que desafia séculos de exegese. Não estamos diante de um problema a resolver, mas de um mistério a habitar. Como observou o filósofo Gabriel Marcel, há problemas que se solucionam e mistérios que se contemplam. Gênesis 6 pertence a esta segunda categoria — um texto que preserva paradoxos como quem preserva pérolas em âmbar.

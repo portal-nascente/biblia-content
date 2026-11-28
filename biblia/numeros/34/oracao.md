@@ -12,18 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Números 34   Ó Deus dos Limites e da Terra Prometida  Senhor, Deus de Abraão, de Isaque e de Jacó, nós, Teus filhos errantes, viemos diante de Ti com o coração desnudo e o..."
 tags: ["batalha"]
 ---
-
 # ORAÇÃO
-# Números 34
+<br>
+
+# Numeros 34
+<br>
+
+<br>
 
 ## ***Ó Deus dos Limites e da Terra Prometida***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Jacó, nós, Teus filhos errantes, viemos diante de Ti com o coração desnudo e os olhos fitos no mapa da Tua vontade. Assim como delineaste, com precisão de Artífice, os limites de Canaã para um povo que ainda não os possuía, traça hoje, com a Tinta do Teu Espírito, as fronteiras da nossa alma. Nós somos uma terra de coração dividido, Senhor, uma herança ainda não totalmente conquistada pela cruz. Vemos os montes do Norte, as planícies do Sul, o Mar a Oeste e o Jordão a Leste, e confessamos: muitas vezes, preferimos o deserto conhecido à promessa que exige batalha. Aviva-nos! Faz-nos sedentos não pela segurança do acampamento, mas pelo suor santo da possessão.
+Ó Deus eterno, Tu que mediste os céus com Teu palmo e traçaste os confins da terra com a linha da Tua soberania, nós nos prostramos diante de Ti. Assim como delineaste, com infalível sabedoria, os termos da herança para Teu povo peregrino, ordenando montanhas e vales segundo Teu propósito, assim também contemplamos, com reverente temor, os limites da nossa própria vida. Tu és o Deus que designa um lugar e um propósito, e diante de Tua majestade, confessamos que somos uma terra de coração errante, vagueando além das fronteiras da Tua graça.
 
-Ah, Pai! Tu não deste um território vago, mas um domínio específico, medido pela corda da Tua aliança. Cada tribo, seu quinhão; cada família, sua porção. E nós, em nossa arrogância espiritual, queremos herdar sem obedecer, possuir sem os limites da Tua lei. Rasga o céu, ó Deus, e desce! Derrama sobre nós o milagre de um coração que ama os Teus estatutos mais do que as larguras do pecado. Que o Teu Espírito, como o prumo na mão do Divino Construtor, exponha as muralhas tortas da nossa autossuficiência e os vales fundos da nossa indiferença. Clamamos por conversão que seja terremoto – que derrube os ídolos escondidos nos vales e nos faça gemer por santidade.
+Ah, Senhor! Nossa alma é um campo de batalha não conquistado. Anelamos pela Terra Prometida da Tua plena vontade, mas nossos pés relutam em deixar o deserto da nossa própria autonomia. Vemos os montes da obediência e os tememos; olhamos para o Jordão da entrega total e hesitamos. Rasga o véu da nossa ilusão, ó Pai! Confessamos que amamos mais as vastidões do nosso ego do que os limites santos da Tua lei. Concede-nos um espírito contrito, que encontre sua verdadeira liberdade não na extensão sem lei, mas nos sagrados marcos que Tu mesmo estabeleceste. Quebranta nossa teimosa vontade, para que desejemos a herança, mesmo que ela exija a guerra santa contra todo pecado.
 
-Senhor dos Exércitos, Tu designaste príncipes para ajudar na distribuição da terra – Eleazar e Josué. Nós Te louvamos por Cristo, nosso Sumo Sacerdote eterno e Capitão da nossa salvação. É nEle, e somente nEle, que a herança se torna certa. Mas, ó Espírito Santo, executa em nós a obra que Ele consumou por nós! Faz de cada um de nós um Eleazar, que carrega o Urim e o Tumim da Tua presença, e um Josué, que avança com coragem onde Tu ordenas. Que não haja em nós o espírito acomodado dos que ficam à margem oriental, contentes com a visão distante da promessa. Arrebata-nos! Incendeia-nos! Dá-nos lágrimas de arrependimento pelo tempo perdido em debates infrutíferos, quando a ordem é avançar.
+E eis, Senhor, o mistério e a maravilha: Tu não apenas designas a terra, mas também apontas o Guia. Louvamos-Te por Cristo Jesus, nosso verdadeiro Josué e Sumo Sacerdote, que não apenas nos mostra os limites, mas nos conduz através do rio para dentro deles. Nele, a herança não é um mero mapa, mas uma possessão assegurada pelo Seu sangue. Portanto, ó Espírito do Deus vivo, executa em nós esta obra de conquista! Faz-nos soldados do Rei, dispostos a lutar contra toda fortaleza interior que se opõe a Cristo. Que não nos contentemos com uma visão distante da santidade, mas que, com coragem santa, avancemos para tomar posse de cada promessa.
 
-Neste momento, ó Deus, nós nos rendemos. Não como quem baixa uma bandeira em derrota, mas como quem ergue as mãos vazias para receber um milagre. Toma a nossa história confusa e, com a mesma autoridade com que traçaste os limites de uma nação, estabelece os novos marcos do Teu reino em nós. Que o Jordão da nossa morte para o eu seja atravessado, e que pisemos, finalmente, no solo sagrado da Tua vontade perfeita. Faz desta oração não apenas palavras no ar, mas o primeiro passo de possessão. Em nome de Jesus, o Herdeiro de todas as coisas, por cujo sangue temos direito à Canaã celestial, oramos e esperamos o Teu fogo.
+Assim, ó Deus dos limites e da infinita graça, nós nos lançamos sobre Tua fidelidade. Toma esta vida confusa, este território do coração ainda assolado por inimigos, e planta Tua bandeira no centro do nosso ser. Traça, com a linha vermelha da cruz, os novos limites do Teu reino em nós. Que cada passo para dentro da Tua vontade seja um ato de possessão, e cada obediência, um desfrutar da Canaã celestial que já nos pertence em Teu Filho. Nós esperamos o Teu fogo consumidor e Teu poder conquistador, em nome dAquele que é a nossa herança eterna.
 
-## Amém.
+## Amém

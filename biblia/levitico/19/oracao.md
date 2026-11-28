@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Levítico 19  Ó Fogo Santificador, Consome-nos!  Senhor, nós nos aproximamos deste capítulo santo como quem se achega às brasas de um altar — com temor e tremor, sabendo qu..."
 tags: ["amor", "medo"]
 ---
-
 # ORAÇÃO
-# Levítico 19
+<br>
+
+# Levitico 19
+<br>
+
+<br>
+
 ## ***Ó Fogo Santificador, Consome-nos!***
+<br>
 
-Senhor, nós nos aproximamos deste capítulo santo como quem se achega às brasas de um altar — com temor e tremor, sabendo que o teu fogo tanto aquece quanto consome. Aqui, em Levítico 19, a Tua voz ressoa não como um murmúrio distante, mas como o trovão que rasga o céu da alma: “Sede santos, porque eu, o Senhor vosso Deus, sou santo”. Esta palavra cai sobre nossos ouvidos modernos como uma sentença de vida, mas também como um diagnóstico de nossa morte. Nós, que domesticamos a santidade, reduzindo-a a uma lista de boas maneiras religiosas, somos confrontados pela Tua santidade radiante, que é o próprio tecido do teu ser. É um fogo que não se apaga. E nós, Senhor, somos palha seca.
+Ó Deus Altíssimo, Jeová, o Santo de Israel, nós nos prostramos diante da Tua Lei, não como diante de um monumento frio, mas como diante de um fogo que arde. Tua palavra em Levítico ecoa através dos séculos, e nós a ouvimos com as almas nuas e descalças. "Sede santos, porque eu sou santo." Este é o teu clamor eterno, e ele nos encontra em nossa mesquinhez, revelando que nossa justiça mais refinada não passa de trapo imundo perante a pureza incandescente do Teu ser. Nós nos escondemos na sombra de nossos rituais vazios, mas Tu chamas para a luz abrasadora da Tua presença. A tua santidade é um sol que não se pode fitar, e nós somos criaturas da poeira, acostumadas à penumbra do pecado.
 
-Oh, Deus da Aliança! Como podemos ler estas ordenanças — sobre os cantos do campo não colhidos, sobre a balança justa, sobre não odiar o irmão no coração — e não ver o retrato do teu caráter? Cada mandamento é uma faceta do teu diamante infinito. Não é um código frio; é a autobiografia do Santo. **Christopher J.H. Wright**, em *The Mission of God* (2006), nos lembra que a ética de Levítico é a “forma de vida do povo redimido”, a expressão prática de uma salvação já recebida. Nós, porém, trocamos esta forma de vida por uma religião de conveniência. Perdoa-nos, Senhor. Nossas vidas são campos onde colhemos até a última espiga para nosso conforto. Nossas relações são mercados onde usamos balanças adulteradas pelo egoísmo. Nossos corações são recâmaras onde o ódio e a mágoa se aninham, disfarçados de “justiça própria”. Nós violamos o teu padrão em cada respiração.
+Senhor, nós confessamos, com lágrimas de amargura, que temos profanado cada linha deste capítulo sagrado. Onde ordenaste amor, semeamos indiferença; onde mandaste justiça, usamos balanças enganosas; onde pediste verdade, forjamos máscaras de piedade. Nossos campos são colhidos com avareza, e os cantos para o estrangeiro e o pobre são devorados por nossa ganância. Nosso coração, que deveria ser um santuário, tornou-se um covil de ídolos, onde o amor próprio reina e o próximo é visto como um estorvo. Não temos amado o nosso próximo como a nós mesmos, pois nos amamos de modo tão doentio que não resta espaço para ninguém mais. Ah, Senhor! A tua Lei é um espelho, e nele vemos o rosto deformado de nossa alma. Somos culpados, inteiramente culpados, diante do teu tribunal imaculado.
 
-E no centro deste capítulo, como um coração pulsante, está o mandamento que resume a lei e os profetas: “Amarás o teu próximo como a ti mesmo”. Aqui, a santidade deixa o restrito espaço do santuário e invade a praça pública, a casa, o campo, o tribunal. Ela se torna social, comunitária, visceral. Não há santidade sem amor, e não há amor sem justiça tangível. Esta palavra nos acusa, Senhor! Nós que cantamos hinos de amor com lábios limpos, mas fechamos nosso coração ao estrangeiro, ao pobre, ao diferente. Nossa santidade é estéril, um museu de cerimônias, enquanto o teu chamado é para um jardim vivo de compaixão prática.
+Portanto, ó Fogo Consumidor, não nos poupes! Não rogamos por uma chama decorativa, que aqueça sem transformar. Suplicamos pelo fogo do teu Espírito que queime até as raízes. Consome a palha de nossa justiça própria, derrete a escória de nossa hipocrisia, incinera os ídolos que erguemos no lugar secreto. Que este avivamento não seja um mero frisson em nossas emoções, mas uma combustão divina que reduza a cinzas tudo o que não provém de Ti. Dá-nos o milagre do desespero santo — o desespero de toda força nossa — para que, esvaziados, sejamos cheios somente de Ti. Faz-nos santos, não pela força de nossa resolução, mas pelo poder da Tua graça que crucifica e ressuscita.
 
-Por isso, clamamos por avivamento! Não por um evento emocional, mas por um terremoto de santidade. Arranca de nós, ó Espírito Consumidor, toda a falsa piedade. Rasga o véu de nossa hipocrisia. Derrama sobre nós as lágrimas do verdadeiro arrependimento — não pelo medo do castigo, mas pela dor de havermos desfigurado a Tua imagem em nós. Queremos o milagre, Senhor! O milagre de um coração novo que, naturalmente, deixe os cantos do campo para o necessitado. O milagre de uma língua que não profira mentira, mas bênção. O milagre de um amor que não calcula, mas se dá.
+E assim, transformados pelo terror e pela glória da Tua santidade, que nossas vidas se tornem, elas mesmas, um Levítico vivo. Que nosso trabalho seja um campo com cantos deixados, nosso comércio uma balança exata, nossa palavra uma expressão de verdade, e nosso coração uma fonte de amor que flui sem cessar. Concede-nos isto, não para nossa exaltação, mas para que o mundo, vendo nossas boas obras, glorifique a Ti, o nosso Pai que está nos céus. Sê glorificado em nos santificar, ó Deus tremendo e amável. Em nome de Jesus, o Cordeiro sem mácula, que cumpriu toda a Lei por nós, oramos e esperamos.
 
-Rendemo-nos. Não temos mais forças para tentar ser santos. Nossa tentativa é o nosso maior pecado. Nós nos rendemos ao teu fogo. Santifica-nos na verdade; a Tua palavra é a verdade. Converte-nos de adoradores do “eu” para adoradores em espírito e em verdade. Faz de nossa vida comum — nosso trabalho, nossas conversas, nossos conflitos — um sacrifício vivo, santo e agradável a Ti.
-
-Que o avivamento comece aqui, agora, neste instante de oração. Que ele não seja um rumor distante, mas o choro contrito que brota de cada peito. Nós nos apegamos à Tua promessa, ó Deus que nos tiras do Egito. Tu que ordenas a santidade, também a concedes. Sê o nosso Santificador. Consome tudo, exceto a nossa confiança em Ti. Em nome de Jesus, o Cordeiro Santo que nos torna santos, oramos.
-
-## Amém.
+## Amém

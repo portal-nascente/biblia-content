@@ -12,20 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Juízes 18   Ó Deus dos Altares Vazios, Enche-nos de Novo!  Senhor, Deus de nossos pais, diante de Ti trazemos a memória um capítulo que nos envergonha, uma narrativa que é..."
 tags: ["futuro", "sonho"]
 ---
-
 # ORAÇÃO
-# Juízes 18
+<br>
+
+# Juizes 18
+<br>
+
+<br>
 
 ## ***Ó Deus dos Altares Vazios, Enche-nos de Novo!***
+<br>
 
-Senhor, Deus de nossos pais, diante de Ti trazemos a memória um capítulo que nos envergonha, uma narrativa que é um espelho da nossa própria alma coletiva. Lemos sobre uma tribo à deriva, buscando herança não pela Tua palavra, mas por espadas e ídolos roubados. Vemos o levita sem rosto, mercenário da fé, cujo coração se alegra apenas com o tilintar de moedas e o título vazio. E contemplamos, com um nó na garganta, a cidade de Laís, pacífica e desprevenida, sendo devorada por um povo que perdeu Teu temor e trocou Teu chamado por uma conquista sanguinária e conveniente. Este não é apenas um registro histórico, Senhor; é um diagnóstico da nossa condição quando Te deixamos de ser o centro.
+Ó Deus Eterno, Soberano dos céus e da terra, diante de Ti nos curvamos com corações contritos. Contemplamos, em temor e tremor, a narrativa de um povo que perdeu o Teu rumo, que trocou o Teu altar vivo por santuários de conveniência. Vemos a sombra longa de nossos próprios desvios refletida nesse espelho antigo, e confessamos que também nós temos erigido altares onde o fogo da Tua presença já não arde. Tu és o Deus que não habita em templos feitos por mãos humanas, mas que busca adoradores em espírito e em verdade. A Ti, único digno de toda honra, elevamos nossa voz fraca e nossa adoração falha.
 
-Nós confessamos, ó Jeová, que também temos levantado nossos altares particulares. Temos nossos ídolos domésticos — a segurança que não vem de Ti, a identidade construída sobre conquistas, a espiritualidade medida por bem-estar e não por santidade. Temos nossos levitas modernos, vozes que abençoam nossos empreendimentos carnais em troca de nosso sustento, dizendo “ide em paz” quando não há paz. E, como Dã, muitas vezes marchamos em busca de um território, de um sonho, de um futuro, sem jamais nos perguntarmos se a Tua coluna de fogo ainda vai à nossa frente. Perdemos o assombro. Perdemos o direcionamento. Perdemos-Te a Ti. E no silêncio da Tua voz consultada, ouvimos apenas o eco dos nossos próprios desejos, que soam como oráculos.
+Senhor, nós clamamos! O deserto da nossa alma grita por água viva. Confessamos que temos negociado a Tua glória por um prato de lentilhas, abençoando com lábios leves os empreendimentos que nasceram da nossa própria ambição. Como a tribo errante, temos marchado para conquistar heranças que Tu não designaste, guiados por oráculos comprados e por sacerdotes cujo coração está dividido. Nossos altares estão vazios, ó Deus, porque os enchemos com o incenso de nossos desejos, e não com o holocausto da nossa rendição. Arranca de nós este espírito mercenário! Rasga o véu da nossa autojustiça e mostra-nos a nudez da nossa alma peregrina, que anseia por um lar que não seja construído com pedras roubadas.
 
-Por isso, Senhor, clamamos por um milagre. Não um milagre espetacular de fogo do céu, mas o milagre silencioso e avassalador do arrependimento. Rasga os céus e desce sobre a Igreja, sobre este coração teu servo! Derrama o espírito de pranto, como sobre Josias, quando a Palavra esquecida foi redescoberta e ele rasgou suas vestes ao entender a profundidade do desvio. Que as lágrimas do reconhecimento lavem nossos altares ilegítimos. Que o fogo do Teu Espírito consuma o ídolo da autossuficiência, o bezerro de ouro da prosperidade sem cruz, o terafim da tradição vazia. Converte-nos, Senhor! Converte esta geração! Faz de nós um povo outra vez peregrino, dependente, que busca a herança no lugar que Tu escolheste, e não onde é mais cômodo e fértil.
+Eis o milagre que suplicamos: não um sinal no céu, mas o tremor silencioso e profundo que precede o verdadeiro avivamento. Que o Espírito de graça e de súplicas seja derramado sobre nós, produzindo um quebrantamento que não pode ser fingido. Pois Tu não desprezas um coração quebrantado e contrito. Aquele que vem a Ti com as mãos vazias, confessando que sua Laís conquistada é uma cidade de morte, esse encontrará o Deus que restaura os anos devorados. A nossa força, Senhor, foi consumida em labuta inútil; nossa sabedoria, revelou-se loucura. Só nos resta lançar-nos sobre a Tua misericórdia, certos de que o Teu poder se aperfeiçoa na mais absoluta fraqueza.
 
-Aviva-nos, ó Deus da Aliança! Não nos deixes estabelecer nosso santuário em Dã, confortáveis e afastados do Teu propósito central. Puxa-nos de volta a Siló, ao lugar do sacrifício, ao centro da Tua vontade, mesmo que o caminho seja íngreme e a posição, aparentemente, menos estratégica. Que a história de Juízes 18 seja para nós um memorial de alerta, um epitáfio sobre o que acontece quando “cada um faz o que parece reto aos seus próprios olhos”. Nós não queremos isso. Queremos fazer o que é reto aos *Teus* olhos.
+Portanto, ó Deus dos altares vazios, enche-nos de novo! Enche-nos do Teu Espírito. Faze de nossos corações o Teu santuário móvel, para que não busquemos mais a Tua bênção em Dã, longe do Teu propósito, mas nos alegremos em habitar no lugar que Tu escolheste, ainda que ali a cruz se erga pesada. Que esta geração, advertida pelo eco solene de Juízes, possa ouvir não a sentença final, mas o chamado gracioso do Grande Sumo Sacerdote, que ofereceu Seu próprio sangue para nos redimir de toda obra morta. E assim, restaurados, seremos não um monumento ao fracasso humano, mas um testemunho vivo do Teu poder que ressuscita os mortos e chama à existência as coisas que não são. Em nome de Jesus, o Cordeiro conquistador, oramos.
 
-Rendemo-nos. Aqui e agora. Desmontamos o ídolo. Dispensamos o levita mercenário. Abandonamos o plano de conquista autônoma. Toma o trono, Senhor Jesus, único Sumo Sacerdote fiel, Cordeiro imaculado e conquistador verdadeiro. Só Tu podes nos dar uma herança que não seja manchada de sangue inocente e idolatria. Só Tu podes nos fazer um reino de sacerdotes. Vem, Espírito Santo. Sopra sobre estes ossos secos de religião e faze-nos viver, como um exército santo, para a glória do Pai. Em nome daquele que é o Sim e o Amém de todas as promessas de Deus, Jesus Cristo, oramos.
-
-## Amém.
+## Amém

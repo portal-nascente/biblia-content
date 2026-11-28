@@ -12,26 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Samuel 12   Das Cinzas do Silêncio, Um Cântico de Sangue  Senhor, nós viemos diante de Ti, não como Davi no esplendor do palácio, mas como Davi no chão do seu quarto, apó..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# 2Samuel 12
+<br>
+
+# 2samuel 12
+<br>
+
+<br>
 
 ## ***Das Cinzas do Silêncio, Um Cântico de Sangue***
+<br>
 
-Senhor, nós viemos diante de Ti, não como Davi no esplendor do palácio, mas como Davi no chão do seu quarto, após o silêncio ser quebrado. Viemos como o rei prostrado, com o pó da morte espiritual colado à alma, com o sal das lágrimas não derramadas queimando os olhos do espírito. Tu enviaste Natã, Senhor, e ele atravessou a cortina de nossas justificativas com uma história simples e terrível. Uma ovelha, um homem pobre, um homem rico, um cordeiro. E em um instante, a lança da verdade trespassou a couraça de nosso autoengano, e nós, como ele, só pudemos gritar: “Pequei contra o Senhor!”
+Ó Deus Eterno e Justo Juiz, nós nos aproximamos do Teu trono de graça, não com a ousadia dos inocentes, mas com o tremor daqueles cujas vestes foram manchadas na forja secreta de seus próprios desejos. Tu que sondas os abismos do coração e vês a traição urdida nos aposentos da alma, diante de Ti não há esconderijo, não há história que possa encobrir o fedor da culpa. Nós Te adoramos, ó Senhor, pois Tua luz é terrível e santa, e Tua palavra é um fogo que consome todo engano, revelando-nos a nós mesmos em nossa verdadeira nudez e miséria.
 
-Nós confessamos, ó Deus, que temos construído nossos próprias Jerusaléms de conforto, e dentro de seus muros, temos cometido nossos adultérios em segredo. Adulteramos a Tua verdade com nossas conveniências. Cobiçamos as águas de Batseba que não nos pertenciam – a fama, a segurança, o prazer, o controle – e para possuí-las, arquitetamos a morte de Urias. Matamos a integridade, sufocamos a consciência, silenciamos a voz do profeta em nosso peito, entregamos ao fogo da nossa ambição tudo o que era leal e puro. E depois, tentamos vestir a roupa da normalidade, como se o sangue nas nossas mãos não feder, como se o choro da viúva não ecoasse nos átrios do céu.
+Senhor, nós confessamos que temos sido o homem rico da parábola, possuindo tudo em Ti, e ainda assim cobiçando a única coisa que não nos pertencia. Assassinamos para obter, mentimos para cobrir, e sentamos em tronos de autojustificação enquanto o cadáver de nossa integridade jaz à porta. Quebramos a Tua lei no recôndito, pensando que as cortinas do palácio poderiam abafar o som do pecado aos Teus ouvidos. Agora, a sentença ecoa em nossos ossos: a espada não se apartará desta casa. As consequências de nosso pecado marcham em formação cerrada contra nós, e o fruto do nosso erro definha diante de nossos olhos. Não temos defesa. Nossa boca está fechada. Somos culpados, ó Senhor.
 
-Mas Tu não deixas os teus profetas em paz, ó Deus. Tu envias o Natã da Tua Palavra, o Natã do Espírito Santo que sussurra na insônia, o Natã de uma circunstância que desaba. E ele aponta o dedo, não com a fúria do acusador, mas com a dor do pastor: “Tu és esse homem!”. E aqui estamos. A sentença é justa: “Agora, portanto, a espada jamais se apartará da tua casa”. Nós sentimos o peso dessas palavras, o eco do caos que semeamos e que colheremos. O filho fruto do pecado, morto. A violência, o conflito, a vergonha pública, a desordem – tudo germinando da semente amarga que plantamos com nossas mãos sujas.
+Mas eis o mistério que faz os anjos se inclinarem e os corações desesperados acharem fôlego! Da sentença de morte, brota o perdão. Das cinzas do arrependimento, ascende o cântico. Tu não disseste que o pecado não teria seu amargo fruto, mas disseste ao pecador: "Não morrerás." A justiça exige o pagamento, mas a graça providencia o Cordeiro. O filho do pecado perece, para que o filho da graça, o Cristo, o eterno Filho de Davi, possa morrer no lugar do verdadeiro culpado. Nossa punição caiu sobre Ele, e Seu sangue clama mais alto do que o sangue de Urias. Ó profundidade insondável! A mesma voz que pronuncia o veredito, oferece a absolvição.
 
-Contudo, nesta hora de terrorosa luz, surge o milagre que nos arrebata. Davi, sob a sentença de morte, não se enforca em desespero. Ele rasga as vestes do orgulho e veste-se de saco. Ele cai no chão, no pó, e clama. E Tu, ó Senhor, Deus de graça inescrutável, fazes o impossível: “O Senhor perdoou o teu pecado; não morrerás.” O pecado permanece, suas consequências terríveis marcham em nossa direção, mas *nós* não morremos. A espada da ira eterna é embainhada. Por quê? Porque um Cordeiro foi morto antes da fundação do mundo. Porque a justiça que exigia nossa morte caiu sobre Outro. O filho de Davi morreu, mas o Filho de Davi, o Cristo, viria para morrer no lugar dos adúlteros e assassinos de coração.
+Portanto, recebe-nos, Pai, não com base em qualquer lamento eloquente nosso, mas com base no gemido do Teu Filho na cruz. Arranca de nós toda falsa tristeza e concede-nos aquele quebrantamento que é precioso aos Teus olhos. Que as lágrimas do arrependimento lavem nossa visão, para que, vendo a horrível feiura de nosso pecado, possamos ver também a glória ainda mais avassaladora de Tua graça. E que, caminhando pelo vale sombrio das consequências que ainda devemos enfrentar, o nosso coração não se encha de amargura, mas de um assombro humilde. Pois a espada que poderia nos separar de Ti para sempre foi embainhada no peito do Salvador. A sentença foi cumprida. Nós, os réus, estamos livres. Ensina-nos a viver nesta liberdade santa, cantando sempre o cântico do coração perdoado.
 
-É por isso que clamamos, Senhor! Não por um perdão barato que ignore o sangue. Clamamos pelo avivamento que começa no Vale de Hinom, no lugar do lixo e do fogo, onde nosso eu é consumido. Arranca de nós, Deus, a pedra de coração com a qual tentamos amortecer o golpe da Tua lei. Faze-nos chorar com o choro de Davi, um choro que não é teatral, mas o parto de uma nova criatura. Derrama sobre esta casa, sobre esta vida seca, o rio das lágrimas do arrependimento. Que elas lavem a cegueira e nos permitam ver, horrorizados e esperançosos, a cruz onde o Cordeiro de Deus foi imolado por nossa “ovelhinha” de pecado.
-
-Aviva-nos, Senhor! Não com emoção efêmera, mas com a convicção devastadora e doce do perdão comprado a preço de sangue. Que este perdão não nos torne levianos, mas profundamente reverentes. Que a espada das consequências que ainda enfrentamos não nos encontre rebeldes, mas prostrados, dependentes, agarrados à Tua graça como um náufrago ao único pedaço de madeira. E dessa rendição total, desse chão úmido de lágrimas, faze brotar o cântico novo. O Salmo 51. O cântico de um coração quebrado e refeito. Um coração que, tendo experimentado o abismo do seu pecado e o oceano da Tua misericórdia, nunca mais será o mesmo.
-
-Nós Te pedimos, Pai, por esse milagre de ressurreição interior. Converte-nos outra vez. Converte os nossos lares, os nossos desejos mais secretos, os nossos hábitos mais arraigados. Que Salomão – a paz – nasça do solo regado por nosso arrependimento genuíno. E que, até que a espada terrena cesse sua obra e sejamos levados para a casa do Pai, vivamos cada dia no espanto silencioso e jubiloso de uma sentença revogada: “Não morrerás.” Porque Aquele morreu em nosso lugar.
-
-Em nome do Profeta maior que Natã, do Rei maior que Davi, do Cordeiro que é o Leão da tribo de Judá, oramos e esperamos.
-
-## Amém.
+## Amém

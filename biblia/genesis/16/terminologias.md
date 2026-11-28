@@ -16,14 +16,18 @@ tags: [""]
 # TERMINOLOGIAS CHAVES
 <br>
 
+
 # Gênesis 16
 
 <br>
+
 <br>
+
 
 ## ***Desespero, Substituição e o Deus que Vê: As Palavras-Chave que Revelam a Crise e a Consolação em Gênesis 16***
 
 <br>
+
 
 # AS PALAVRAS QUE TEÇAM A TRAGÉDIA DOMÉSTICA E A REVELAÇÃO NO DESERTO: UMA DISSECÇÃO DOS TERMOS-CHAVE DE GÊNESIS 16
 

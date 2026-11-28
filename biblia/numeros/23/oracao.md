@@ -12,20 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Números 23   Ó Deus das Palavras Irrevogáveis  Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti, não como Balaão, de olhos abertos para o lucro..."
 tags: ["ansiedade"]
 ---
-
 # ORAÇÃO
-# Números 23
+<br>
+
+# Numeros 23
+<br>
+
+<br>
 
 ## ***Ó Deus das Palavras Irrevogáveis***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti, não como Balaão, de olhos abertos para o lucro, mas como um povo de olhos vendados pela própria história, que agora Te busca em lágrimas e rendição. Nós vimos, ao longo das eras, o deserto da nossa alma, árido e errante, e tantas vezes contratamos profecias baratas, buscamos bênçãos negociadas, tentamos dobrar a Tua vontade com o ouro das nossas intenções mesquinhas. E eis que, no capítulo silencioso da nossa existência, Tu te levantas, ó Deus, e colocas na boca do mundo palavras que não podem ser revogadas. Palavras que são como rocha. Palavras que são como o curso de um rio que não se desvia.
+Ó Deus Eterno, Jeová, que falas e está feito, que ordenas e tudo permanece, nós nos curvamos diante do Teu trono de majestade inabalável. Tu és o Senhor que não é homem para que minta, nem filho do homem para que se arrependa. Diante de Ti, as nações são como um pingo que cai de um balde, e os reis da terra levantam seus decretos frágeis, que o vento da Tua vontade dispersa. Nós Te adoramos, ó Deus das palavras irrevogáveis, cujo conselho permanecerá para sempre e os intentos do Teu coração de geração em geração. Em Ti não há sombra de variação; a Tua fidelidade é a nossa morada segura através de todas as eras.
 
-Nós clamamos por um milagre, Senhor. Não o milagre espetaculoso que deslumbra os olhos, mas o milagre íntimo e arrasador da conversão. O milagre de ver o que Balaão viu do alto de Peor: um povo que habita só, que não é contado entre as nações. Faze-nos ver a nossa identidade perdida! Converte a nossa solidão em separação santa, a nossa diferença em consagração. Arranca de nossos lábios toda palavra de maldição que lançamos contra nós mesmos, contra Teu povo, contra Teu propósito. Coloca em nossa boca, como colocaste na dele, um cântico forçado de bênção, uma profecia involuntária de graça. Que sejamos constrangidos pela Tua verdade, amarrados pelas cordas da Tua aliança, até que só nos reste abençoar, só nos reste declarar o que Tu já declaraste: “Este povo é bendito”.
+Eis-nos aqui, Senhor, um povo de lábios impuros, habitando no meio de um povo de lábios impuros. Confessamos que, como Balaão, nossos olhos muitas vezes se fixaram nas recompensas de Balaque, nas miragens de vantagem que este deserto oferece. Nossos corações se inclinaram à barganha, tentando dobrar o Teu braço com os sacrifícios de nossa própria justiça. Arrependemo-nos, ó Deus! Arranca de nós este espírito mercenário, esta ansiedade que sussurra que Tua bênção pode ser comprada ou que Tua maldição pode ser atraída por nosso erro. Coloca sobre nossa boca o freio da Tua soberania, para que mesmo quando intentarmos praguejar, só possamos abençoar; mesmo quando buscarmos nossa própria vontade, só possamos proclamar a Tua.
 
-Ah, Senhor! Como precisamos que as palavras humanas, ambíguas e mercenárias, sejam engolidas pela Tua Palavra definitiva! Como precisamos que os nossos altares erguidos em cada colina da nossa vida – altares à ansiedade, ao sucesso, ao reconhecimento – sejam superados pelo altar onde Tu decides o que será dito. Faze-nos ver, do alto do teu Gólgota, o acampamento das Tuas promessas. A Tua igreja, disposta em ordem, sob a sombra da cruz. E declara, mais uma vez, contra toda lógica deste mundo, contra toda evidência dos nossos fracassos: “Não observo iniquidade em Jacó”. Declara-nos justos em Teu Filho. Declara-nos amados. Declara-nos Teus.
+Oh, maravilha das maravilhas! Tu nos fazes ver do alto da rocha, não a nossa desordem, mas a ordem perfeita do Teu acampamento. Declaras sobre nós, marcados pelo sangue do Cordeiro, que não observas iniquidade em Jacó. Nossas falhas, tão visíveis a nós, são cobertas pelo manto imaculado de Cristo. Nossa identidade, outrora perdida, é selada pela Tua palavra que nos chama de "povo bendito". Que este seja o fim de toda nossa ansiedade: o saber-nos irrevogavelmente abençoados em Teu Filho amado. Não por nosso mérito, mas por Tua graça; não por nossa constância, mas por Tua fidelidade.
 
-Nós nos rendemos, Pai. Rendemos a nossa língua traiçoeira. Rendemos o nosso coração propenso a negociar a fé. Rendemos o olhar que busca augúrios. Toma-nos, como tomaste aquele profeta ambivalente, e sê Tu mesmo a voz que sai de nossa boca. Que nossa oração não seja um discurso, mas um eco. O eco da Tua bênção irrevogável, proferida antes da fundação do mundo, confirmada no Calvário, e que ecoará por toda a eternidade. Aviva-nos com o fogo dessa verdade. Aviva-nos com o tremor dessa graça que não se deixa subornar. Aviva-nos até que sejamos, finalmente, o povo abençoado que Tu, desde sempre, disseste que somos.
+Portanto, nos rendemos. Rendemos nossos augúrios, nossas leituras de presságios, nossa necessidade de controlar. Toma nossa língua, toma nosso coração. Sê Tu a voz em nós, para que nossa vida seja um eco perene da Tua bênção eterna. E que, firmados nesta rocha inabalável, habitemos em paz, separados para Ti, até que o eco se funda na fonte, e vejamos face a face Aquele que é a Palavra final, o "Amém" vivo a todas as Tuas promessas.
 
-Em nome Daquele que é a Palavra final, o Amém de todas as Tuas promessas, Jesus Cristo.
-
-## Amém.
+## Amém

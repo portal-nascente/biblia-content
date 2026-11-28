@@ -12,19 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Corintios 1  Das Profundezas ao Consolo: Uma Súplica por Avivamento  Senhor, Deus e Pai de nosso Senhor Jesus Cristo, o Pai das misericórdias e Deus de toda consolação, n..."
 tags: ["esperanca", "fe"]
 ---
-
 # ORAÇÃO
-# 2Corintios 1
+<br>
+
+# 2corintios 1
+<br>
+
+<br>
+
 ## ***Das Profundezas ao Consolo: Uma Súplica por Avivamento***
+<br>
 
-Senhor, Deus e Pai de nosso Senhor Jesus Cristo, o Pai das misericórdias e Deus de toda consolação, nós nos prostramos diante de Ti não de um monte de alegria, mas do vale. Chegamos a Ti carregando o peso do mundo, nossas costas curvadas sob fardos que não fomos feitos para carregar sozinhos. Nossas lágrimas são secretas, nossas aflições são particulares, nossos desesperos são silenciosos e solitários. Como o apóstolo Paulo, sentimos em nossos corpos a sentença de morte, a asfixia das circunstâncias, o nó na garganta da angústia que não se desfaz com palavras humanas. E clamamos a Ti, não por uma solução rápida, mas pelo milagre primordial: o milagre da Tua presença consoladora. Aviva-nos, ó Deus, a partir deste lugar de quebrantamento. Que nossa fraqueza não seja o fim da nossa história, mas o solo sagrado onde a Tua força se aperfeiçoa e se revela.
+Ó Pai das misericórdias e Deus de toda consolação, nós nos achegamos a Ti desde um lugar de profunda necessidade, desde o vale onde a sombra da morte parece alongar-se sobre nossa alma. Nós Te reconhecemos como o único Deus verdadeiro, o soberano Senhor que reina mesmo quando o nosso barco é sacudido pelas ondas mais furiosas. Tu és o Pai de nosso Senhor Jesus Cristo, a fonte inesgotável de onde brota todo lenitivo e toda paz verdadeira. Em Tua presença solene, nós confessamos que a nossa força se esvaiu como água sobre a terra seca, e que nossos recursos se mostraram uma ilusão. Nós dependemos inteiramente de Ti, ó Rochedo eterno e refúgio nosso.
 
-Nós confessamos, Pai, que tantas vezes buscamos consolo em poços secos. Procuramos alívio na distração, na fuga, na auto-suficiência orgulhosa que sussurra que podemos suportar tudo sozinhos. Mas o teu apóstolo nos ensina, com a autoridade de quem sofreu naufrágios, açoites e noites de insônia, que todo o nosso consolo transbordante vem de Ti, através de Cristo. É um consolo que não nega a dor, mas a habita. Não remove o espinho, mas concede graça suficiente. Senhor, neste instante, rasga o véu da nossa autonomia fingida. Faz-nos como barro no oleiro, completamente dependentes, totalmente rendidos. Que este avivamento comece não com fogo no altar, mas com lágrimas no coração – lágrimas de arrependimento por termos tentado viver uma vida cristã sem a necessidade diária, agonizante, do Teu consolo sobrenatural.
+Senhor, nós clamamos por um avivamento que nasça não do triunfo, mas da tribulação. Nós suplicamos por um consolo que não seja um mero alívio superficial, mas a profunda e transformadora presença do Teu Espírito habitando em nosso quebrantamento. Confessamos que temos buscado conforto em cisternas rotas, tentando saciar nossa sede com as poeirentas distrações deste mundo. Rasga o véu da nossa autossuficiência, ó Deus! Faz-nos saber, nas fibras mais íntimas do nosso ser, que sem Ti nada podemos fazer. Que este desespero santo, esta fome e esta sede de justiça, sejam o solo úmido e preparado onde o fogo do Teu reavivamento possa, enfim, acender-se.
 
-E assim como nos consolas em toda a nossa tribulação, ensina-nos, ó Espírito Santo, a sermos canais deste mesmo consolo para os que sofrem. Tira-nos do círculo narcísico do nosso próprio sofrimento e abre nossos olhos para a dor do irmão ao lado. Que a medida do consolo que recebemos de Cristo transborde em abraços sinceros, em ouvidos atentos, em presença silenciosa e santa junto aos atribulados. Faze da nossa igreja não um museu de santos perfeitos, mas um hospital de pecadores consolados, onde cada cicatriz testemunha a eficácia do teu poder ressuscitador. Que sejamos, de fato, participantes dos sofrimentos de Cristo, para que também sejamos participantes do Seu consolo – um consolo que salva, que redime, que aviva.
+E eis o mistério glorioso que nos confunde e nos enche de esperança: é precisamente nesta fraqueza confessada, nesta dependência radical, que a Tua força se aperfeiçoa. Tu nos consolas em nossa angústia não para que fiquemos em um êxtase egoísta, mas para que nos tornemos condutos da mesma graça que nos sustentou. O consolo que recebemos de Cristo não é um privilégio para ser guardado, mas um tesouro para ser distribuído. Portanto, aviva-nos, ó Espírito Santo, para que a nossa igreja seja um hospital de almas feridas, onde cada pecador consolado se torne, por sua vez, um consolador, participando dos sofrimentos de Cristo para também participar do Seu consolo abundante.
 
-Por isso, clamamos por milagres. Não necessariamente por milagres que alterem as circunstâncias, mas pelo milagre maior: a transformação de uma alma ressequida em uma fonte de consolo. O milagre de um coração de pedra que se torna sensível à dor alheia. O milagre de uma igria morna que se incendeia com a compaixão de Cristo. Converte-nos novamente, Senhor. Arranca de nós toda a frieza, toda a indiferença, toda a liturgia vazia. Enche-nos de uma santa insatisfação com a mediocridade espiritual. Batiza-nos, mais uma vez, no fogo do Teu Espírito, para que, consolados por Ti, possamos ser instrumentos de avivamento – um avivamento que começa no pranto, cresce no consolo e frutifica em consoladores.
+Que este avivamento, portanto, seja marcado não primeiro por cânticos altos, mas por lágrimas santas; não por programas, mas por compaixão palpável; não pelo ruído da celebração vazia, mas pelo silêncio reverente de corações que aprenderam a depender apenas de Ti. Transforma nossa dor em um ministério, nossa prova em um testemunho, e nosso vale de lágrimas em um vale de fontes. Para que o mundo, vendo a nossa fraqueza sustentada e o nosso pranto enxugado, seja forçado a reconhecer que só em Ti, ó Pai das misericórdias, há consolo verdadeiro e vida eterna.
 
-Nós Te entregamos este dia, estas lágrimas, estas esperanças adormecidas. Consola-nos. Converte-nos. Usa-nos. Para a glória do nome daquele que é o Consolador supremo, Jesus Cristo, em cujo nome e autoridade oramos.
-
-## Amém.
+## Amém

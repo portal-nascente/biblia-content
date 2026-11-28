@@ -12,58 +12,23 @@ imageUrl: ""
 tema_principal: "A fidelidade de Deus em cumprir Sua promessa no tempo certo, transformando o riso de incredulidade em riso de alegria, e a difícil providência divina na provação de Agar e Ismael."
 tags: ["luto"]
 ---
-
-
-
 # ORAÇÃO
-# Gênesis 21
+<br>
 
-## ***O Risco do Riso e o Dom da Dádiva***
+# Genesis 21
+<br>
 
+<br>
 
-Pai eterno e fiel,
+## ***O Risco do Riso e o Dom da Dádiva: Uma Oração sobre o Cumprimento da Promessa***
+<br>
 
-Tu és o Deus que ouve o clamor que nasce no silêncio,
-que vê o que envelheceu na espera
-e que age quando toda lógica humana já se esgotou.
-Nada Te escapa: nem o riso desacreditado,
-nem a lágrima contida,
-nem a promessa que parecia ter perdido o tempo.
+Ó Deus Altíssimo, Deus do pacto e da promessa imutável, diante de Ti nos prostramos, reconhecendo que Teus caminhos são perfeitos e Teus tempos são insondáveis. Tu és o Senhor que chama à existência as coisas que não são e que mantém, com fidelidade inabalável, cada palavra que sai de Tua boca. Nós Te adoramos, não pelo que fazes, mas pelo que Tu és: o Deus que não pode mentir, o Alfa e o Ômega, em quem a esperança nunca morre, mas apenas aguarda o momento designado por Tua soberana sabedoria.
 
-Diante de Ti, reconhecemos nossa fragilidade.
-Rimos quando deveríamos confiar,
-duvidamos quando deveríamos descansar,
-tentamos proteger com as próprias mãos
-aquilo que só pode ser guardado pela Tua fidelidade.
-Ainda assim, Tu permaneces Deus que cumpre o que diz.
+Ah, Senhor! Quão frequentemente somos como Sara, rindo dentro de nossa tenda com um riso amargo de incredulidade, duvidando que Tua mão possa operar onde a natureza já falhou. E quão frequentemente somos como Abraão, angustiados pelo fruto de nossa própria impaciência, vendo o conflito que nasce quando tentamos forçar Tua bênção com nossa própria força. Confessamos nossa fé débil, nossa visão curta e nosso coração precipitado. Nossas lágrimas de desespero clamam a Ti, assim como o choro do menino no deserto clamou. Ensina-nos a esperar, não passivamente, mas agarrados à rocha de Tua promessa, crendo que o que Tu disseste, Tu também o farás.
 
-Ensina-nos a aceitar o risco da promessa.
-O risco de crer quando o corpo já não responde,
-quando a história parece encerrada,
-quando a esperança soa imprudente.
-Que aprendamos que o Teu poder não se submete
-à força, à idade ou às circunstâncias.
+Eis, então, o mistério de Tua graça! Tu transformas o riso de escárnio em riso de júbilo. O que era impossível ao homem, tornas possível; o que estava morto em nosso peito, Tu ressuscitas. A dádiva que vem de Tua mão, Isaque, o filho da promessa, é um testemunho perpétuo de que Tu és fiel. Mas em Tua providência, também há espaço para a difícil dádiva, para o deserto e para o poço de água visto apenas por Ti. Tu sustentas Ismael, o filho da carne, mostrando que Teu cuidado se estende além dos limites de nosso entendimento, e que até mesmo nossas falhas são entrelaçadas em Teu plano soberano.
 
-Recebemos de Ti o dom da dádiva:
-o presente que não fabricamos,
-o filho que não produzimos,
-a alegria que não controlamos.
-Que o riso que antes foi incredulidade
-seja transformado em testemunho.
-Que aquilo que nasceu da Tua palavra
-seja consagrado novamente a Ti.
+Portanto, ó crente, aprende esta lição sublime: a promessa cumprida não é para nosso orgulho, mas para nossa humilhação; não é para nosso descanso final, mas para um novo começo de dependência. O Deus que deu Isaque também pediu Isaque no monte Moriá. A fé que recebe a bênção deve estar preparada para devolvê-la ao Doador. Que nosso riso de alegria seja sempre temperado com o temor do Senhor, e que nossa posse mais preciosa seja mantida com mão aberta, sabendo que Aquele que deu é infinitamente mais valioso que o dom. Assim, cada cumprimento nos aponta para o Único que é a promessa final, o verdadeiro Isaque, em quem todas as famílias da terra são abençoadas. Amém.
 
-Guarda-nos do orgulho da posse
-e do medo da perda.
-Que saibamos devolver a Ti
-tudo aquilo que recebemos das Tuas mãos,
-confiando que o Deus que dá
-é também o Deus que sustenta.
-
-Em Ti descansamos.
-Em Ti esperamos.
-Em Ti aprendemos que promessa cumprida
-não é o fim da fé,
-mas o início de uma vida de gratidão e obediência.
-
-Amém.
+## Amém

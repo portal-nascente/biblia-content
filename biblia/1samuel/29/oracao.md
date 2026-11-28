@@ -12,17 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Samuel 29  Das Cinzas do Desterro ao Fogo do Teu Propósito  Senhor, nós nos prostramos diante de Ti, não com a certeza arrogante de quem traça seus próprios mapas, mas co..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# 1Samuel 29
+<br>
+
+# 1samuel 29
+<br>
+
+<br>
+
 ## ***Das Cinzas do Desterro ao Fogo do Teu Propósito***
+<br>
 
-Senhor, nós nos prostramos diante de Ti, não com a certeza arrogante de quem traça seus próprios mapas, mas com o coração partido de Davi, errante em Ziclague, vestindo a armada pesada e falsa dos filisteus. Vemos nossa própria imagem refletida nesse pantanoso vale da indecisão: quantas vezes, ó Deus, temos nos alistado sob bandeiras estranhas, buscando abrigo em acordos profanos, tentando apaziguar os filisteus do nosso tempo com a silenciosa negação do Teu Nome sobre nós? Nossas vidas, muitas vezes, são um Ziclague fumegante—um refúgio conquistado por estratégias carnais, onde habitamos com nossas famílias e posses, mas onde a alma permanece em exílio, longe do lugar do Teu pleno favor.
+Ó Deus eterno, cujos caminhos são mais altos que os nossos caminhos, e cujos pensamentos transcendem os nossos pensamentos, nós nos curvamos diante do Teu trono de graça. Reconhecemos que Tu és o Senhor dos exércitos, que ordena os passos dos reis e dos pastores, e que até mesmo a hostilidade dos homens executa o Teu secreto conselho. Em Tua soberana sabedoria, Tu permites que Teus servos vagueiem por vales sombrios, para que aprendam que todo refúgio fora de Ti é uma fortaleza de areia. Nós Te adoramos, ó Pai, pois mesmo quando nos perdemos em terras estranhas, Tua mão nunca nos abandona, e Teu olhar nunca se desvia da ovelha desgarrada.
 
-Ah, Senhor! As palavras do príncipe filisteu ecoam como um juízo gracioso e amargo: *“Que têm estes hebreus a ver conosco?”*. Rasga-nos, Pai, com esta pergunta! Abre nossos ouvidos para o clamor dos teus princípios, que nos rejeitam dos arraiais do mundo. Nós Te agradecemos, com lágrimas de paradoxal gratidão, pela rejeição dos filisteus. Graças Te damos porque o mundo, em sua sabedoria cega e hostil, não consegue suportar por muito tempo o cheiro do ungido, mesmo quando este tenta disfarçar seu aroma com a cinza do compromisso. Tu nos expulsas, à força se necessário, dos lugares onde nossa presença nos corrompe e onde nossa vocação se apaga. Tu nos devolves, manchados e envergonhados, ao caminho da dependência, ao deserto onde apenas Tu és o nosso escudo.
+Senhor, nossa alma geme sob o peso de nossas próprias escolhas insensatas. Como Davi em Ziclague, nós também temos buscado abrigo entre os filisteus do nosso coração—a concupiscência, o orgulho, o temor do homem. Vestimos a armada pesada do mundanismo, tentando apaziguar aquele que é Teu inimigo, e em nosso torpe engano, quase negamos o santo óleo da nossa unção. Ah, rasga este disfarce, nós Te suplicamos! Que a pergunta cortante—“Que têm estes hebreus a ver conosco?”—soe em nossos ouvidos como uma trombeta de juízo e de livramento. Nós Te damos graças, ainda que com um coração partido, pela rejeição do mundo. Graças Te damos quando as portas do compromisso se fecham, pois é Tua misericórdia que nos empurra para fora do acampamento errado, de volta ao deserto onde só Tu podes ser nossa porção.
 
-Assim como **A. W. Tozer**, em *A Busca pela Santidade* (1957), clamava por um povo que preferisse o deserto com Deus ao palácio sem Ele, nós clamamos: Arranca-nos, Senhor! Arranca-nos das fileiras daquilo que nos nega. Que a rejeição do mundo seja o nosso avivamento. Que o portão fechado de Afeque seja a porta aberta de volta à Tua vontade. Incendeia nossa mediocridade. Derrama sobre nós um espírito de contrição tão profundo que as cinzas de Ziclague se tornem o solo fértil para um novo começo.
+Eis, então, o fogo glorioso do Teu propósito! Tu transformas a vergonha do desterro em escola de dependência, e as cinzas de nossos refúgios falidos em adubo para uma fé mais pura. O mesmo caminho que nos leva para trás, humilhados e rejeitados pelos filisteus, é o caminho que nos conduz de volta aos fundamentos da Tua aliança. A rejeição dos homens torna-se, nas mãos do Teu amor, o instrumento que nos separa para o Teu uso exclusivo. Oh, maravilha da Tua graça ordenadora! O que intentávamos para nosso mal-estar, Tu intentas para o nosso bem, para nos trazer ao lugar onde nossa única bandeira é o Teu Nome, nossa única guerra é a Tua causa, e nosso único lar é a sombra das Tuas asas.
 
-Nós nos rendemos. Não à força dos filisteus, mas à força do Teu amor que nos disciplina. Converte-nos outra vez. Realiza o milagre de transformar nossa fuga em firmeza, nosso exílio em destino, nossa vergonha em testemunho. Que desta vez, ao sermos enviados para trás, não caminhemos de volta para a velha estratégia, mas para os Teus braços. Faze de nós, outra vez, o povo que carrega apenas o Teu Nome, que luta apenas as Tuas guerras, que habita apenas na sombra das Tuas asas. Em nome Daquele que foi verdadeiramente rejeitado para que nós fôssemos eternamente aceitos, Jesus Cristo, oramos.
+Portanto, recebe-nos, ó Deus, não como heróis que retornam vitoriosos, mas como filhos errantes que retornam à casa. Aceita-nos no Amado, naquele que foi verdadeiramente rejeitado para que nós fôssemos eternamente aceitos. Que nossa vida, a partir das cinzas, arda apenas com o fogo do Teu propósito, até que se consuma em adoração perene diante do Teu rosto.
 
-## Amém.
+## Amém

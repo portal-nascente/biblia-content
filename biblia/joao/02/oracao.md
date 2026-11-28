@@ -12,19 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  João 2  Das Águas da Rotina ao Vinho da Graça  Senhor, nós, teus servos, nos prostramos diante de Ti, não com a alegria transbordante das bodas de Caná, mas com as talhas..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# João 2
+<br>
+
+# Joao 2
+<br>
+
+<br>
+
 ## ***Das Águas da Rotina ao Vinho da Graça***
+<br>
 
-Senhor, nós, teus servos, nos prostramos diante de Ti, não com a alegria transbordante das bodas de Caná, mas com as talhas vazias da nossa rotina religiosa. Chegamos a Ti com a água insípida dos nossos hábitos, das nossas liturgias esvaziadas de assombro, dos nossos corações que aprenderam a funcionar sem esperar por Ti. Estamos aqui, como aqueles servos diante das talhas de pedra, cumprindo ordens, fazendo o que sempre se fez, mas sem a expectativa do milagre. A água está lá, Senhor. A água da nossa obediência mecânica, da nossa doutrina ortodoxa mas fria, da nossa prática sem paixão. E o vinho acabou. A alegria da primeira conversão, o fervor do primeiro amor, o sabor doce da Tua presença inegável—tudo isso parece uma memória distante, um relato de algo que aconteceu outrora, em outra festa, a outro povo.
+Ó Deus eterno e imutável, cujo poder não conhece limites e cuja graça não reconhece barreiras, nós nos curvamos diante de Ti neste momento solene. Nossos espíritos contemplam com temor aquele dia em Caná, onde a glória do Unigênito do Pai se manifestou de forma tão simples e, no entanto, tão divina. Tu és o Senhor da criação, que falou e os mundos surgiram; és também o Senhor da festa, que intervém nas necessidades mais humanas para revelar Teu caráter compassivo. Nós Te adoramos, não pelo que possamos extrair de Tua mão, mas pelo que Tu és em Tua própria e soberana essência—o Deus que transforma, que renova, que faz novas todas as coisas.
 
-Nós Te clamamos, ó Deus das transformações silenciosas e gloriosas! Tu que ordenaste que as talhas fossem cheias até à borda, enche-nos outra vez. Enche-nos da água pura da Tua Palavra, mesmo quando não entendemos o propósito. Faze-nos obedientes no ordinário, no enchimento das talhas, na execução das tarefas simples, confiando que a Tua hora—a hora da Tua glória—há de chegar. E então, Senhor, opera o Teu milagre secreto. Toma a água da nossa existência comum, dos nossos dias previsíveis, das nossas capacidades limitadas, e transforma-a. Transforma-a no vinho novo da Tua graça, vinho superior, vinho que guardaste até agora, vinho que faz o mestre-sala se admirar e o noivo se regozijar.
+Aqui estamos, Senhor, com as talhas de nossa existência dispostas perante Ti, cheias apenas da água morna e insípida da rotina. Confessamos que nossa religião, por vezes, tornou-se um hábito vazio, um cumprir de deveres sem expectativa, um enchimento de vasilhas sem a fé de que possam conter algo mais. O vinho da alegria, do primeiro amor e do assombro genuíno diante de Tua pessoa, secou-se em nossos corações. Clamamos a Ti, ó Autor de todo milagre! Ordena-nos que enchamos estas talhas até à borda com a água pura da Tua obediência. Dá-nos a simplicidade de coração dos servos que, sem compreender o propósito, cumpriram a palavra de sua Senhora e, por fim, a Tua própria ordem. Faze-nos fiéis no ordinário, para que Tu possas operar o extraordinário.
 
-Assim como **Agostinho de Hipona**, em *Confissões* (397–398 d.C.), bradou que nosso coração é inquieto até repousar em Ti, nós confessamos a nossa inquietação dentro das paredes da normalidade. Estamos sedentos do extraordinário. Arranca-nos, Pai, do comodismo do “já sabemos”. Rasga o céu de bronze da nossa indiferença e desce! Desce com o fogo purificador que varreu o Templo, com a indignação santa contra o comércio que instalamos nos átrios da nossa alma. Expulsa os cambistas dos nossos motivos, derruba as mesas da nossa ganância espiritual, disperse as ovelhas do nosso egoísmo. Que este seja um avivamento de limpeza, começando pelo Teu próprio templo, que somos nós.
+E eis o mistério que nos humilha e nos enche de esperança: Tu guardaste o bom vinho até agora. A graça mais doce, a alegria mais profunda, a manifestação mais gloriosa de Teu poder, Tu as reservaste para o momento de maior necessidade, para a hora que determinaste. Não operas conforme nossa ansiedade, mas segundo Teu conselho perfeito. Assim, ensina-nos a confiar não na rapidez de Teu agir, mas na fidelidade de Teu caráter. Que nossa obediência no enchimento das talhas seja o solo onde o milagre da transformação germina. Toma esta água de nossos dias comuns, de nossas capacidades medíocres, de nossa fé vacilante, e transubstancia-a no vinho novo do Teu reino—um vinho que declare ao mundo que o melhor estava por vir, que a plenitude da alegria se encontra somente em Ti.
 
-Clamamos por conversões, Senhor. Não conversões superficiais, de emoção passageira, mas transformações radicais como a da água em vinho—invisíveis no processo, incontestáveis no resultado. Que muitos, ao verem os sinais que operas, creiam no Teu nome. Que a fé nasça não do espetáculo, mas da autoridade do Teu poder que intervém no cotidiano e o transfigura. Faz de nós, os Teus servos, os primeiros a sabermos de onde veio o vinho. Que carreguemos em nossos corações o segredo do milagre: a obediência à Tua palavra, ainda que absurda, e a confiança na Tua hora, ainda que tardia.
+Portanto, rendemos a Ti nossos esquemas e nossos relógios. Quebramos nossos ídolos de previsibilidade e controlo. Nós Te entregamos a festa de nossas vidas, mesmo quando ela parece desprovida de sabor e cor. Opera, Senhor, como somente Tu podes. Transforma a água da nossa existência mundana no vinho da Tua graça gloriosa, para que o mestre-sala deste século—a própria razão, o desespero, a morte—seja obrigado a testemunhar que guardaste o melhor para o fim. E que, ao provarmos deste vinho, nossa fé seja firmada não em sinais espetaculares, mas na autoridade quieta e poderosa de Tua palavra que ordena e transforma. Para Tua honra, somente. Amém.
 
-Nós nos rendemos. Rendemos o controle, a agenda, a expectativa limitada. Toma a nossa água. Toma a nossa rotina. Toma a nossa festa sem graça. E faze o que só Tu podes fazer. Derrama sobre nós o Teu Espírito, o vinho novo do Teu reino, até que transbordemos e o mestre-sala deste mundo—a cultura, a filosofia, a própria morte—proclame que guardaste o melhor até agora. Aviva-nos, Senhor. Para a Tua glória. Para o Teu nome.
-
-Amém.
+## Amém

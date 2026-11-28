@@ -12,20 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2 Coríntios 13   A Última Corda do Coração  Senhor, nós nos apresentamos diante de Ti, no fim desta carta, no fim de nossas próprias forças. O apóstolo escreveu sobre exam..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# 2 Coríntios 13
+<br>
+
+# 2corintios 13
+<br>
+
+<br>
 
 ## ***A Última Corda do Coração***
+<br>
 
-Senhor, nós nos apresentamos diante de Ti, no fim desta carta, no fim de nossas próprias forças. O apóstolo escreveu sobre examinar-se a si mesmo, sobre provar se estamos na fé, e nossas almas tremem. Viemos como a igreja de Corinto, fragmentada, duvidosa, ainda balançando entre o mundo e a cruz. E Tu nos falas, não com a voz branda de um conselheiro, mas com a urgência solene de um cirurgião que agarra o bisturi: “Examinem-se para ver se vocês estão na fé; provem-se a si mesmos”. Esta palavra, ó Deus, é a última corda que Tu puxas em nossos corações antes do silêncio. Nós a ouvimos. E nós choramos.
+Ó Senhor, Deus Eterno e Justo Juiz, diante de quem os próprios céus não são puros, nós nos prostramos. Nós viemos ao fim de nossa própria eloquência, ao fim de nossos argumentos e de nossa força, como um navio que chega ao porto após uma tormenta, com as velas em farrapos. Tu nos falaste através de Teu servo, e a palavra final é um espelho, não para nossa vaidade, mas para nossa realidade mais profunda. É um chamado ao tribunal da consciência, iluminado pelo fogo do Teu olhar. E nós trememos, pois quem pode suportar o dia da Sua vinda? Quem poderá permanecer quando Ele aparecer? Nós nos apresentamos, não com méritos em nossas mãos, mas com a necessidade clamando de nossos corações.
 
-Porque o exame que Tu ordenas, Pai, não é o balanço superficial de boas obras. É a sondagem profunda, sob a luz implacável do Teu Espírito, para ver se Cristo habita em nós. É colocar o ouvido no peito da própria alma e escutar: há ali o ritmo da graça? O pulsar da fé genuína? Ou apenas o eco vazio do ritual, o tique-taque seco da religião sem vida? Nós nos provamos e, muitas vezes, encontramos falhas. Encontramos o “talvez” onde deveria haver um “sim, Senhor”. Encontramos a resistência onde deveria haver rendição. Encontramos, escondido nos porões do ser, um ídolo que ainda não foi derrubado. E esta descoberta não nos traz desespero, mas nos traz de joelhos. É aqui, no chão da constatação de nossa pobreza, que o avivamento começa. Não no cume de nossa santidade, mas no vale de nossa necessidade confessada.
+Sim, Senhor, nós ouvimos o mandamento solene: “Examinai-vos a vós mesmos”. É uma palavra que corta mais fundo que qualquer espada de dois gumes, pois ela atinge a divisão entre a alma e o espírito, entre o mero assentimento e a fé viva. Nós nos provamos e, ah, que achados miseráveis somos! Encontramos a fé morna onde deveria haver fogo consumidor; encontramos o amor calculado onde deveria haver entrega incondicional; encontramos, escondido nos recantos, o ídolo do eu, ainda entronizado. Este exame não é para os fortes, mas para os quebrantados; não é para os que se consideram justos, mas para os que, desesperados de si mesmos, clamam por justiça alheia. Puxa esta última corda do nosso coração, ó Deus, até que ela soe a nota pura do arrependimento e nos traga, quebrantados e nus, para fora das ruínas de nossa própria justiça.
 
-Por isso clamamos, ó Espírito Santo, por um milagre de conversão contínua. Arranca de nós a pretensão de estarmos bem. Rasga o véu da autojustiça que nos cega. Conduz-nos, com mão firme e amorosa, através do vale da humilhação, até os pés da cruz. Que o exame não termine em mera melancolia, mas nos lance nos braços de Cristo, a única prova aceitável diante de Ti. Ele, o crucificado, é a nossa única fé. Ele, o ressuscitado, é a nossa única esperança. Que estejamos nele, e não apenas perto dele. Que ele seja formado em nós, não apenas admirado por nós.
+E aqui, no pó da nossa humilhação, eis a maravilha do Teu evangelho! Não nos deixas no desespero da autorreprova. O exame que ordenas não termina em nós, mas nos aponta, com dedo inexorável, para Cristo. Ele é a prova! Ele é o teste! Estamos nEle? Temos nós a Cristo? Não um Cristo da doutrina apenas, mas o Cristo vivo, habitando no coração pela fé? Esta é a questão que decide tudo. Que possamos, ao sondarmos, encontrar não as robustas obras da carne, mas os tênues, preciosos e inegáveis indícios da vida divina – um suspiro por santidade, um ódio pelo pecado, um amor vacilante mas real pelo Salvador. Que encontremos, não a perfeição, mas a direção; não a plenitude, mas a fome e a sede.
 
-Nós Te pedimos, ó Deus da paz, o milagre que o apóstolo encerrou como bênção. Dá-nos a Tua paz, não como o mundo a dá – uma trégua frágil –, mas como uma realidade que sela corações partidos, que reconcilia irmãos divididos, que integra cada fragmento de nossa vida à Tua vontade perfeita. Aviva-nos! Faz de nossa fraqueza, tão exposta nesta carta, o palco da Tua força. Faz de nossa prova, tão temida, o portal da Tua aprovação. Que não sejamos reprovados. Que, ao nos examinarmos, encontremos, não a nós mesmos, mas os traços de Cristo, ainda que fracos, ainda que em formação. E que isso nos baste.
+Portanto, ó Deus da Paz, realiza em nós o milagre que só Tu podes operar. Sela-nos. Aprova-nos. Sê Tu mesmo em nós a resposta à pergunta que nos fazes. Santifica-nos por completo. Guarda todo o nosso ser – espírito, alma e corpo – para que, no grande dia, sejamos encontrados nEle, não tendo nossa própria justiça, mas a que vem pela fé em Cristo. Nós nos lançamos, inteiramente, sobre a Tua graça. A Tua graça, Senhor Jesus. A Tua graça. Que ela nos baste, pois o Teu poder se aperfeiçoa na mais absoluta fraqueza. Conclui a Tua obra em nós. Amém.
 
-Nós nos rendemos, Senhor. Não à desesperança, mas à esperança que é Cristo. Não ao nosso poder, mas ao Teu poder que se aperfeiçoa na fraqueza. Concluí a Tua obra em nós. Sê o Deus da paz que nos santifica por completo. E que todo o nosso ser – espírito, alma e corpo – seja guardado irrepreensível para a vinda de nosso Senhor Jesus Cristo. A Ele, à Tua graça, ao Teu amor, e à Tua comunhão, nos entregamos agora, em lágrimas e em fé.
-
-## Amém.
+## Amém

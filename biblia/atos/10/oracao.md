@@ -12,22 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Atos 10   Ó Deus, Que Derribas Muros  Senhor, Deus de Abraão, de Isaque e de Jacó, Deus de Pedro e de Cornélio, nós nos prostramos diante de Ti, não em um cenáculo fechado..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Atos 10
+<br>
+
+<br>
 
 ## ***Ó Deus, Que Derribas Muros***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Jacó, Deus de Pedro e de Cornélio, nós nos prostramos diante de Ti, não em um cenáculo fechado, mas neste vasto e desafiador mundo que Tu mesmo criaste. Nossos olhos se enchem de lágrimas ao contemplar, no espelho deste capítulo sagrado, a nossa própria mesquinhez, os nossos preconceitos entranhados, os muros altivos que, em nome da tradição ou do zelo mal compreendido, erguemos no meio do Teu povo. Nós confessamos, ó Pai, que temos sido, tantas vezes, Pedro antes do lençol: fiéis ao ritual, devotos no horário de oração, mas profundamente resistentes ao milagre da Tua graça ampla, surdos ao gemido do Espírito que sopra onde quer, sobre quem quer.
+Ó Deus eterno, cujo trono está acima de todos os reinos e cujos pensamentos são mais vastos que os mares, nós nos curvamos diante de Ti. Tu és o Deus que chama estrelas pelo nome e que, com o mesmo cuidado, traça o caminho de uma oração desde o coração de um soldado gentio até os céus. Nós Te adoramos, pois Tu não habitas em templos feitos por mãos humanas, mas Te revelas no cenáculo do judeu e no quartel do romano, demonstrando que o teu amor é um oceano sem margens, destinado a banhar toda costa da humanidade caída.
 
-Tu conheces, ó Onisciente, as Cesareias de nossas almas. Aqueles lugares de autoridade, de cultura, de aparente autossuficiência, onde um homem como Cornélio, com toda a sua retidão moral e piedade sincera, ainda vagueia nas sombras, ansiando pela Palavra que salva. Tu vês a angústia de sua busca, as esmolas que são clamores mudos, as orações que sobem como incenso, mas que ainda carecem do Nome sobre todo nome. E aqui, Senhor, nossas lágrimas se misturam ao pranto de gratidão e vergonha. Gratidão, porque Tu não deixas nenhum coração sincero sem resposta. Vergonha, porque quantos Cornélios estão às nossas portas, e nós, enclausurados em nossos tabus, hesitamos em chamá-los de irmãos?
+Senhor, nós confessamos com angústia que temos sido construtores de muros quando Tu nos chamaste para ser construtores de pontes. Nossas tradições, tão caras, tornaram-se jaulas que aprisionam a Tua graça; nossos zelos, supostamente por Tua honra, ergueram barreiras que a Tua cruz pretendeu derrubar. Vemos o Pedro em nós, aquele que ora no eirado, mas cuja alma está cercada por preconceitos profundos. E vemos os Cornélios ao nosso redor, homens de oração e esmolas, ansiando pela palavra que só nós, teu povo relutante, podemos levar. Ah, quebranta-nos! Repete o milagre duplo: envia a visão perturbadora ao teu povo preso, e envia o mensageiro urgente ao buscador sincero. Rasga o céu sobre nossas certezas estreitas e sobre a busca honesta daqueles que ainda não nomeiam o Teu Filho.
 
-Ah, Senhor! Repete hoje o milagre duplo! Desce sobre a casa dos piedosos e sobre a casa dos distantes com a mesma visão clara e perturbadora. Rasga o céu, não apenas sobre o nosso lugar de reunião, mas sobre os telhados daqueles que nós, em nosso íntimo, ainda consideramos imundos. Envia o Teu anjo à Cesareia do empresário íntegro, do filósofo sincero, do vizinho gentil que busca sentido. E, ao mesmo tempo, envia-nos a nós, Tua Igreja, uma trégua no julgamento, um êxtase de perplexidade diante do lençol repleto de criaturas que Tu declaraste puras. Derriba, pelo fogo do Teu Espírito, a parede de inimizade que nossa carne insiste em preservar.
+Faz-nos ouvir outra vez a voz que sacode a alma: “Ao que Deus purificou não consideres comum.” Que este decreto celestial anule todos os nossos editos terrenos. Constrange-nos a ir, sem debate, à casa daqueles que nossa cultura rejeita, levando apenas a Cristo crucificado, Senhor de todos. Pois eis o glorioso mistério: quando a obediência rompe as barreiras, o Espírito Santo inunda os corações sem distinção. O mesmo dom é derramado sobre o circuncidado e o incircunciso, provando que a salvação é pela fé somente, e que a mesa do Senhor é mais ampla que todos os nossos tabuleiros humanos.
 
-Faze-nos ouvir, de novo, a voz inconfundível: “Ao que Deus purificou não consideres comum.” Que esta palavra ecoe como um trovão em nossos conselhos, em nossas pregações, em nossos corações. Constrange-nos a ir, sem hesitar, sem argumentar, para a casa daqueles que são diferentes. Dá-nos a ousadia santa de Pedro, que cruzou fronteiras geográficas e culturais, não por estratégia missionária, mas por simples obediência ao Teu chamado miraculoso. E quando lá chegarmos, que nossa boca se abra não para dogmas secos, mas para proclamar, com lágrimas e poder, Jesus Cristo – Ele é o Senhor de todos.
+Portanto, ó Deus que derribas muros, faz desta oração um princípio de avivamento. Que a Igreja, nascida em Jerusalém e alargada em Cesareia, encontre em nós uma nova expansão de amor obediente. Derrama o Teu Espírito sobre toda carne, para que homens e mulheres de toda tribo e língua, alcançados pela mesma graça, proclamem uníssonos que Jesus Cristo é, de fato, o Senhor de todos. E que estejamos nós, humildes e assombrados, no centro deste Teu milagre contínuo, até que os confins da terra sejam alcançados e o Cordeiro que foi imolado receba a recompensa da Sua paixão. Amém.
 
-Porque foi isto que o Teu Espírito gritou através de Pedro, e é isto que anelamos ver hoje: o derramamento do Teu Espírito Santo sobre toda carne. Sobre o judeu e o grego. Sobre o rico e o pobre. Sobre o religioso de berço e o buscador de primeira hora. Faz chover, ó Deus! Faz inundar! Que o milagre de Cesareia se repita em cada rua, em cada nação. Que os Cornélios de nossos dias recebam, com o Espírito Santo e o batismo nas águas, a plena certeza de que foram alcançados, amados e adotados por Ti.
-
-Nós nos rendemos, Senhor. Rendemos nossos preconceitos. Rendemos nosso comodismo. Rendemos nossa visão pequena do Teu reino. Toma-nos, assim como tomaste a Pedro, e faze de nós instrumentos do Teu avivamento inclusivo e glorioso. Que a Igreja que nasceu em Jerusalém e se expandiu em Cesareia encontre, em nossa geração, uma nova explosão de graça, até que os confins da terra sejam, de fato, alcançados.
-
-Em nome de Jesus, o Cordeiro que comprou para Deus homens de toda tribo, língua, povo e nação. Amém.
+## Amém

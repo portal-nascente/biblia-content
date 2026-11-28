@@ -12,18 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Juízes 7   O Sopro que Reduz e o Silêncio que Vence  Senhor, Deus dos Exércitos, nós nos prostramos diante de Ti não como um exército numeroso, mas como um remanescente at..."
 tags: ["amor", "ansiedade", "batalha", "medo", "sonho"]
 ---
-
 # ORAÇÃO
-# Juízes 7
+<br>
+
+# Juizes 7
+<br>
+
+<br>
 
 ## ***O Sopro que Reduz e o Silêncio que Vence***
+<br>
 
-Senhor, Deus dos Exércitos, nós nos prostramos diante de Ti não como um exército numeroso, mas como um remanescente atônito. Olhamos para nossos próprios vales, para nossos próprios Midianitas de ansiedade e desespero, e clamamos: “Somos poucos, somos fracos, estamos aterrorizados”. E Tu, em Tua sabedoria insondável, nos ordenas a descer às águas. Não para nos fortalecer, mas para nos revelar. Reduzes-nos, Senhor. Reduzes nosso número, nossa confiança em braço de carne, nossa ilusão de força. E no silêncio angustiante que segue à partida dos temerosos, sussurras a Tua verdade mais perturbadora e mais gloriosa: a vitória não será pela espada de trinta e dois mil, mas pelo toque de trezentos corações rendidos.
+Ó Senhor, Deus de Abraão, Isaque e Jacó, nós nos achegamos a Ti nesta hora solene, reconhecendo que Tu és o Senhor dos Exércitos, Aquele para quem não há impossíveis. Nós Te contemplamos como o General Divino que ordena as fileiras dos anjos e dispõe os corações dos reis como ribeiros de águas. Diante de Tua presença majestosa, toda a nossa força se desfaz como névoa ao sol, e percebemos que a batalha verdadeiramente pertence ao Senhor. Nós Te adoramos, não pela multidão de nossos recursos, mas pela suficiência de Teu poder, que se aperfeiçoa em nossa mais completa fraqueza.
 
-Ah, Senhor! Conceda-nos a coragem de Gideon. A coragem de ouvir Tua voz na eira escondida, de aceitar o cântaro vazio, a tocha e a trombeta. Nós trazemos apenas cântaros de barro, frágeis e comuns, mas dentro deles arde o fogo do Teu Espírito. Dá-nos ouvidos para ouvir o sonho do inimigo sendo interpretado por seu próprio medo: “A espada de Gideon, a espada do Senhor!”. Faze-nos compreender que o terror já foi semeado no coração deles antes que levantemos um só dedo. Nossa batalha, ó Deus, não é contra carne e sangue, mas contra principados de descrença que habitam em nossos vales interiores. Quebra nossos cântaros, Senhor! Quebra nosso orgulho, nossa autossuficiência, nossa necessidade de controle. Deixa apenas a tocha acesa e o grito uníssono: “Pelo Senhor e por Gideon!”.
+E agora, ó Deus, nós confessamos nossa insensatez. Quantas vezes temos nos apresentado diante dos vales de nossa vida como um grande exército, confiando no número de nossos planos, na agudeza de nossas estratégias e na força de nosso próprio braço! Reduz-nos, nós Te suplicamos, como reduziste os exércitos de Gideão. Leva-nos às águas da prova e revela os temerosos e apressados que há em nós. Afasta de nosso coração toda confiança carnal, até que, atônitos e assombrados, nos vejamos como aqueles trezentos homens com suas tochas e seus cântaros vazios. Concede-nos a graça de aceitar Tua redução não como um castigo, mas como a preparação misericordiosa para uma vitória que será somente Tua.
 
-Nós clamamos por um milagre, Pai. Mas o milagre que pedimos é muitas vezes a multiplicação de nossas próprias forças. Tu, porém, operas o milagre da redução. O milagre da dependência absoluta. O milagre de um exército que vence sem lutar, que triunfa no escuro, que confia mais no som de cântaros quebrados do que no tilintar de suas próprias armaduras. Aviva-nos, ó Espírito Santo! Não com números, mas com fidelidade. Não com estratégias humanas, mas com obediência temerosa e tremenda. Reúne Teus trezentos. Aqueles que bebem da água da vida com vigilância, de joelhos, com a mão no lábio, atentos apenas à Tua ordem.
+Ah, bendito Espírito de Deus, ensina-nos a estranha lógica do Teu reino! Tu nos chamas não para acumular, mas para esvaziar; não para construir fortalezas, mas para quebrar cântaros; não para gritar nossas próprias palavras de guerra, mas para erguer um clamor uníssono em nome do Senhor. A verdadeira batalha é travada primeiro no silêncio da obediência, no escuro do vale, quando tudo o que nos resta é a tocha da fé e a trombeta da promessa. O inimigo já está aterrorizado por um sonho que Tu mesmo lançaste em seu acampamento. Nossa parte é tão somente permanecer de pé, com a mão no lábio, aguardando o momento em que ordenares que nossa frágil luz brilhe.
 
-Rasga o céu e desce, Senhor dos Exércitos! Faze com que nossos vales se encham do fogo de Tuas tochas e do clamor de Tuas trombetas. Que as nações, que os principados, que os nossos próprios corações desesperançados ouçam e saibam: a espada é do Senhor. A vitória é do Cordeiro. O poder pertence apenas a Ti. E nós, Teu povo frágil e escolhido, somos apenas os cântaros quebrados através dos quais a Tua luz irrompe, e as bocas através das quais o Teu grito de vitória ressoa. Em nome Daquele que reduziu-Se a Si mesmo até à cruz para esmagar a cabeça do inimigo, Jesus Cristo, oramos.
+Portanto, faze-nos Teus trezentos, ó Senhor. Reúne um remanescente que beba das águas da tribulação com vigilância, de joelhos, pronto para a ordem. Que em nossos dias, os vales do desespero humano sejam iluminados pelo súbito clarão de mil tochas da Tua igreja, não com o brilho de sua própria sabedoria, mas com o fogo do Teu Espírito Santo. E que o grito que ecoe não seja de autoconfiança, mas o brado eterno da cruz: “A espada é do Senhor!”. Assim, todo o mérito, toda a honra e toda a glória serão para Ti somente, pois a vitória foi conquistada antes mesmo de a batalha começar, no silêncio que vence e no sopro que reduz tudo, exceto a Tua soberana e graciosa vontade.
 
-## Amém.
+## Amém

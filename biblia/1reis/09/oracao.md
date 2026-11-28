@@ -12,20 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Reis 9  Ó Fogo que Não se Apaga, Ó Casa que Não se Abandona  Senhor, Deus de Israel, Deus da Aliança, que habitas entre os querubins, nós nos prostramos diante do eco sol..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# 1Reis 9
+<br>
+
+# 1reis 9
+<br>
+
+<br>
+
 ## ***Ó Fogo que Não se Apaga, Ó Casa que Não se Abandona***
+<br>
 
-Senhor, Deus de Israel, Deus da Aliança, que habitas entre os querubins, nós nos prostramos diante do eco solene desta página. Lemos, e nosso espírito treme. Ouvimos novamente Tuas palavras a Salomão, após a dedicação daquele templo de glória inefável: “*Eu ouvi a oração e a súplica que fizeste perante mim; consagrei este templo que construíste, para pôr ali o meu nome para sempre. Os meus olhos e o meu coração estarão sempre nele*”. Ah, Senhor! Que promessa que abrasa, que consolo que invade a alma! Tu prometeste Tua presença perpétua, Teus olhos vigilantes de Pai, Teu coração amoroso de Esposo, fixos na casa que levou o Teu Nome.
+Ó Deus Eterno, Deus de Abraão, Isaque e Jacó, nós nos curvamos diante do esplendor de Tua glória habitável. Tu fizeste promessa a Teu servo, de que Teus olhos e Teu coração estariam para sempre na casa que levou Teu Nome. Nós contemplamos, com assombro reverente, o mistério de Tua presença condescendente, o fogo da Tua atenção que não se apaga sobre o altar que consagraste. Tu não és um Deus distante, mas Aquele que estabelece Sua morada no meio do povo que escolheu, e essa verdade enche nossa alma de um temor jubiloso e santo.
 
-Mas, ó paradoxo da Tua santidade e do nosso pecado, a narrativa se desdobra e nosso júbilo se mistura com um temor profundo. Pois a mesma boca que profere a bênção eterna delineia, com precisão cirúrgica, a maldição da infidelidade. “*Mas, se vocês ou os seus filhos se afastarem de mim... se forem servir a outros deuses e prestar-lhes culto... então arrancarei Israel da terra que lhes dei e rejeitarei este templo que consagrei ao meu nome*”. Senhor! Estas palavras não são um antigo registro arqueológico; são um espelho heldo contra a face da Tua Igreja hoje. Vemos a casa gloriosa, vemos a promessa magnífica, e vemos o abismo aberto pela apostasia. E choramos. Choramos pela facilidade com que trocamos a glória incorruptível por ídolos de barro. Choramos porque conhecemos a trajetória de nosso próprio coração, tão propenso a desviar-se, a negociar a consagração, a buscar bênçãos enquanto esvaziamos o altar.
+Mas, oh! Como nossos corações se contorcem ao ouvir o outro lado da Tua aliança santa. Tu falaste com clareza solene: se nos desviarmos, se vendermos nossa primogenitura por outros deuses, Tu arrancarás a planta que não dá fruto e rejeitarás a casa vazia de devoção. Senhor, nós confessamos que esta não é uma história antiga, mas o diagnóstico preciso de nossa própria condição. Vemos a tendência de nosso coração para erguer altares em Meguido, para buscar cavalos no Egito, para confiar em riquezas e reputações enquanto o fogo do primeiro amor se torna cinza fria. Nós nos prostramos, expostos, clamando por misericórdia, pois conhecemos o caminho da bênção, mas nossos pés são tão rápidos para seguir a senda da maldição.
 
-Por isso, nesta hora, clamamos por um avivamento que seja, antes de tudo, um retorno. Um retorno assustado e amoroso aos termos simples e solenes da Tua Aliança. Não pedimos sensações, Senhor, pedimos submissão. Não buscamos espetáculo, buscamos obediência. Incendeia nossas almas com o fogo do Teu zelo, aquele zelo santo que não divide a glória com ninguém. Que nosso culto não seja o de Salomão em seus deslizes posteriores, erguendo altares à conciliação política e ao afeto dividido. Que seja o culto de um povo que lembra, com lágrimas nos olhos, o preço da presença e o horror do abandono.
+Portanto, nosso clamor não é por prosperidade mundana, nem por templos de mármore. É por um retorno. Um retorno visceral e total aos termos da Tua graça. Incendeia-nos com o zelo da Tua própria casa, para que nada, nem riqueza, nem afeto, nem tradição, ocupe o lugar que é somente Teu. Que nosso culto não seja um monumento à nossa própria piedade, mas um altar continuamente fumegante de dependência e rendição. Faze de nós uma casa de oração, não de comércio; um santuário onde Teus olhos encontrem descanso, porque aqui habitam corações quebrantados e contritos, que Tu não desprezas.
 
-Olhamos para o final do capítulo, para os cavalos e carros trazidos do Egito, para a riqueza que ofusca, e vemos a semente da queda. Ensina-nos, Pai, que a verdadeira prosperidade não está nos estábulos de Meguido, mas no coração que treme diante da Tua Palavra. O milagre que suplicamos, ó Deus, é o milagre da conversão sustentada. O milagre de um povo que, tendo ouvido tanto a bênção quanto a advertência, escolhe, diariamente, o caminho estreito da fidelidade. Arranca de nós toda idolatria sutil, todo pacto com o Egito do mundo, toda confiança na força dos cavalos e no brilho da prata.
+E assim, ó Fogo que não se apaga, nós nos agarramos não à solidez de pedra do templo, mas à promessa imutável feita na Pessoa do Verdadeiro Templo, Cristo Jesus. Nele, a casa nunca é abandonada, pois Ele a sustentou com Sua obediência perfeita. Nele, o fogo do juízo caiu, consumindo o sacrifício, para que o fogo da Tua presença habite conosco em graça eterna. Mantém-nos nEle, ó Deus. Preserva-nos na Terra da Promessa de Tua comunhão, para que, por Tua pura misericórdia, se possa dizer de nós, Tua Igreja, que ali, para sempre, estão Teus olhos e Teu coração.
 
-Faz de nós, Tua Igreja, novamente, uma Casa de Oração. Não uma casa de comércio, de entretenimento ou de reputação. Uma casa onde Teus olhos e Teu coração encontrem repouso, porque aqui habitam corações quebrantados e contritos, que Tu não desprezas. Consagra-nos outra vez, Senhor. Consagra nossos lábios para confessar apenas o Teu Nome. Consagra nossas mãos para trabalhar apenas para o Teu reino. Consagra nossos afetos, para que nenhum outro senhor tenha lugar. Mantém-nos na Terra da Promessa, não por nosso mérito, mas por Tua graça perseverante. E que, até o fim dos dias, se possa dizer de nós: “*Ali, os olhos e o coração do Senhor estarão para sempre*”.
-
-Em nome de Jesus, o verdadeiro Templo, destruído e ressuscitado, em quem a promessa se torna “Sim” e “Amém” para sempre. Por Ele, com Ele e nEle, oramos.
-## Amém.
+## Amém

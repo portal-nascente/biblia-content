@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Efésios 6  Vesti-nos de Sol, Senhor, nesta Noite de Guerra  Senhor, Deus dos Exércitos, Pai das Luzes, nós nos prostramos diante de Ti não como vencedores, mas como mendig..."
 tags: ["amor", "batalha", "medo"]
 ---
-
 # ORAÇÃO
-# Efésios 6
+<br>
+
+# Efesios 6
+<br>
+
+<br>
+
 ## ***Vesti-nos de Sol, Senhor, nesta Noite de Guerra***
+<br>
 
-Senhor, Deus dos Exércitos, Pai das Luzes, nós nos prostramos diante de Ti não como vencedores, mas como mendigos de força. Nossa geração caminha em sono profundo, vestida com as roupagens leves da autoajuda e do entretenimento vazio, alheia ao estrondo da batalha que rasga o tecido do invisível. Acordai-nos, ó Espírito! Soprai sobre estes ossos secos de religião formal e fazei-nos sentir, nas entranhas da alma, o peso glorioso e terrível do conflito. Não contra carne e sangue, Senhor, mas contra principados, contra potestades, contra os dominadores deste mundo tenebroso. Nós nos esquecemos da guerra. Perdoa-nos. Nós brincamos nos arraiais do inimigo. Tem misericórdia.
+Ó Senhor Deus dos Exércitos, Pai das Luzes, diante de Ti nos curvamos, reconhecendo que nossa verdadeira condição não é de força, mas de profunda necessidade. Envoltos nas sombras deste mundo, muitas vezes caminhamos como sonâmbulos, ignorantes do grande conflito que se trava nas regiões celestiais. Tu, porém, em Tua infinita misericórdia, não nos deixaste sem advertência ou sem socorro. Acorda o nosso espírito, ó Espírito Santo, para que sintamos o peso solene desta batalha espiritual, não contra homens, mas contra forças espirituais da maldade. Concede-nos a graça de levantar os olhos da trivialidade e enxergar, com temor e tremor, a guerra pela qual nossa alma é o prêmio.
 
-E, no entanto, em Tua graça que precede todo despertar, Tu não nos deixas nus e despreparados. Em Tua Palavra, gritas para nós, da carta aos Efésios, um chamado às armas que é, em si mesmo, um milagre de antecipação. Tu nos ordenas a *fortalecer-nos no Senhor e na força do seu poder*. É Tua força, não a nossa. É o poder que ressuscitou Cristo dos mortos, que agora nos é oferecido como couraça e escudo. Vesti-nos, Pai. Com lágrimas de verdadeiro arrependimento, clamamos: Vesti-nos!
+Eis-nos aqui, portanto, como mendigos à porta de Tua armaria celestial. Clamamos, não por armas de nossa própria invenção, mas pela completa panóplia que Tu mesmo preparaste. Vesti-nos, ó Pai, pois estamos nus. Fortalece-nos em Ti, pois somos fracos. Cinge nossos lombos com a verdade que é Cristo, para que nossa vida não se desfaça em desordem. Reveste nosso peito com a justiça do Teu Filho, nossa única defesa contra a acusação que vem de dentro e de fora. Calça nossos pés com a prontidão do evangelho, para que não fiquemos imóveis no medo, mas sejamos ágeis portadores da Tua paz.
 
-Cinge os nossos lombos com a Tua verdade, aquela que não é um conceito, mas uma Pessoa: Teu Filho, que disse “Eu sou o Caminho, a **Verdade** e a Vida”. Que esta verdade não seja um adorno em nossa mente, mas o cinto que segura tudo, que dá direção a cada passo, que impede que as vísceras de nossa fé se derramem no chão da dúvida. Reveste o nosso peito, tão vulnerável ao desânimo e à acusação, com a couraça da Tua própria **justiça**. Não a nossa, que é trapo imundo, mas a justiça de Cristo, imputada, perfeita, que nos torna aceitos no Amado e nos ergue de cabeça erguida diante do diabo, do mundo e da nossa própria consciência acusadora.
+E sobre tudo isto, imploramos: dá-nos o escudo da fé. A fé simples, robusta, que se apodera das Tuas promessas e com elas apaga os dardos inflamados da dúvida, do pecado e do desespero. Coloca sobre nossa mente, tão vulnerável, o capacete da salvação consumada, para que cada pensamento seja cativo à certeza de que somos Teus. E põe em nossa mão a espada do Espírito, que é Tua Palavra viva e eficaz. Ensina-nos a usá-la, não com ira vã, mas com a precisão divina que despedaça as fortalezas do erro.
 
-Calça os nossos pés com a prontidão do **evangelho da paz**. Que não sejamos soldados paralisados pelo medo ou pela discórdia, mas mensageiros ágeis, que correm sobre as montanhas para anunciar que a paz com Deus foi conquistada na cruz. Que cada passo, em qualquer direção, seja um passo de paz que pisa na cabeça da serpente. E, sobre tudo isto, tomai o **escudo da fé**. Ah, Senhor, a fé! A fé que não é um sentimento positivo, mas a mão vazia que se agarra à Tua promessa, o olhar fixo no Cristo crucificado e ressuscitado. Com este escudo, podemos extinguir todos os dardos inflamados do maligno: a seta da incredulidade, do pecado recorrente, da desesperança, da calúnia. Que a fé seja nosso abrigo constante.
+Faze-nos, então, um povo que ora. Um exército que, vestido por Ti, não confia na armadura, mas no Armeiro. Um povo que vigia e persevera, sabendo que a luta é do Senhor, e a vitória, desde a eternidade, já está garantida no sangue do Cordeiro. Para Tua glória, somente para Tua glória, nos rendemos e suplicamos: Vesti-nos de Sol, Senhor, nesta noite de guerra.
 
-Salva-nos da presunção de lutar sem o capacete. Coloca sobre nossas mentes, tão propensas a serem envenenadas por filosofias vãs e paixões desordenadas, o **capacete da salvação**. Que a realidade consumada da nossa redenção guarde nossos pensamentos, lembre-nos de quem somos e para onde vamos. E, por fim, põe em nossas mãos trêmulas a única arma ofensiva: a **espada do Espírito, que é a Tua Palavra**. Não a usamos para ferir irmãos, Senhor, mas para desferir golpes mortais contra a mentira. Ensina-nos a manejá-la não com arrogância, mas com precisão e amor. Faze de nós, Teu povo, uma comunidade de oração, “orando em todo tempo no Espírito e para isto vigiando com toda perseverança”.
-
-Eis o milagre que clamamos, ó Deus: não um espetáculo, mas uma rendição. Não um fogo de palha emocional, mas um incêndio de santidade que consuma nossa tibieza. Aviva a Tua igreja! Converte o coração dos que estão longe! Faz brotar, das cinzas do nosso comodismo, soldados de oração, poetas da verdade, mestres da Palavra, servos humildes que conhecem sua força apenas em Ti. Lutaremos, Senhor, mas só porque Tu primeiro lutaste por nós na cruz. Despertarás, Senhor, mas só porque o Teu Filho já venceu o mundo. Rendemo-nos. Vesti-nos. Envia-nos. Para a glória do Teu Nome.
-
-Amém.
+## Amém

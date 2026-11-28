@@ -12,16 +12,21 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Provérbios 11   Ó Deus da Balança Justa  Senhor, Deus da aliança e da verdade, nós nos prostramos diante de Ti, não como quem apresenta um inventário de virtudes, mas como..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Provérbios 11
+<br>
+
+# Proverbios 11
+<br>
+
+<br>
 
 ## ***Ó Deus da Balança Justa***
+<br>
 
-Senhor, Deus da aliança e da verdade, nós nos prostramos diante de Ti, não como quem apresenta um inventário de virtudes, mas como mendigos que reconhecem a fome de retidão. Nosso coração é uma praça de comércio barulhenta, onde a alma se leiloa por migalhas de aprovação, onde o orgulho se veste de humildade teatral e a ganância sussurra que a vida é um jogo de soma zero. O capítulo onze de Provérbios rasga este véu de ilusões, ó Deus, e expõe as entranhas de nossas transações cotidianas. Ele fala de balanças enganosas, e nós confessamos: quantas vezes pesamos o amor com o prato do interesse, a lealdade com a medida da conveniência, a verdade com a régua torta do proveito próprio? Nossa justiça, Senhor, frequentemente não passa de um bem de consumo, exibido quando convém, guardado no cofre quando custa caro. Aviva-nos! Faz-nos chorar não pelas consequências da falsidade, mas pela própria feiura da mentira que habita em nós. Quebranta este nosso espírito mercantilista que até mesmo na piedade busca um retorno. Queremos a integridade que vem do temor, não a reputação que vem do cálculo.
+Ó Deus Eterno, cujas balanças são perfeitas e cuja justiça é a base do Teu trono, nós nos achegamos a Ti com temor e tremor. Reconhecemos que nossos corações são fábricas de engano, onde pesamos a verdade com pesos adulterados e medimos a misericórdia com réguas de interesse próprio. Tu vês o íntimo, onde a vaidade se disfarça de virtude e a ganância sussurra que a vida é um comércio. Diante da Tua luz imaculada, confessamos que nossa retidão mais refinada não passa de trapo imundo. Nós nos prostramos, não com mérito, mas com a necessidade gritante do Teu caráter santo para nos refazer.
 
-Ah, Pai de misericórdia! O texto sagrado grita sobre a futilidade da riqueza injusta no dia da calamidade. E nós, uma geração que idolatra a segurança construída sobre a areia dos ativos financeiros, sobre a instabilidade dos mercados e a fragilidade da saúde, nós clamamos por um milagre de perspectiva. Um milagre que nos faça ver que a verdadeira riqueza é semear generosidade, é ser canal, não cisterna. O justo é como uma árvore frutífera, diz a Sabedoria. Mas nossas raízes estão secas, Senhor, porque as plantamos nos poços rasos do egoísmo. Rega-nos com o orvalho do Teu Espírito, para que nossa vida seja liberta da mesquinhez e transborde em uma liberalidade alegre e discreta. Clamamos por conversão — não apenas uma decisão passada, mas uma revolução contínua nas pequenas escolhas: no imposto declarado, no troco recebido a mais, no crédito dado ao irmão, no elogio não dito por inveja. Faz de nós, ó Deus, semeadores de paz, cuja vida é um antídoto para a discórdia, cujas palavras curam em vez de ferir.
+Senhor, somos um povo que constrói celeiros para almas vazias, que confia em riquezas que as traças corroem. Aviva-nos com o terror salutar da Tua Palavra, que declara vão todo tesouro acumulado com mãos desonestas. Arranca de nós este espírito mercantil que até na oração busca lucro! Concede-nos a integridade que treme diante de um pensamento falso, a generosidade que se alegra em ser canal, não depósito. Transforma nossa ganância em liberalidade, nossa astúcia em simplicidade, nosso cálculo em confiança tola no Teu cuidado. Que nossas mãos abertas semeiem paz, e que nossa vida, enraizada no temor do Senhor, seja uma árvore frutífera em meio ao deserto da desconfiança.
 
-Senhor, a palavra final deste capítulo é solene: “quem ganha almas sábio é”. E aqui nossas lágrimas verdadeiras despencam. Nós nos temos contentado em ganhar argumentos, em ganhar status, em ganhar seguidores. Perdemos a paixão pelas almas. Perdemos o fôlego missionário que vê cada pessoa como um campo pronto para a colheita da Tua graça. Aviva a Tua Igreja, ó Cristo! Arranca-nos da letargia da autorreferência. Concede-nos a sabedoria que vem do alto, que é primeiramente pura, depois pacífica, moderada, tratável, cheia de misericórdia. Que esta sabedoria, manifesta em uma vida de integridade irresistível, seja o maior argumento que apresentamos a este mundo. Nós nos rendemos. Não à força do nosso esforço, mas à beleza irresistível do Teu caráter. Transforma-nos, milagrosamente, de dentro para fora, para que a nossa vida seja um provérbio vivo, uma narrativa da Tua fidelidade. Em nome dAquele que é a Sabedoria encarnada, Jesus Cristo, oramos.
+Eis então a suprema lição, ó Deus: que a sabedoria final não está em ganhar ouro, mas em ganhar almas. Aqui somos atingidos em nossa indiferença. Temos buscado conquistar tudo, exceto corações para Cristo. Temos adornado nossa reputação e negligenciado o grande negócio da eternidade. Oh, inflama Tua igreja novamente! Dá-nos uma santa insatisfação com nossa segurança egoísta. Concede que nossa vida transformada—honesta nas pequenas coisas, pura nos motivos, generosa nas crises—seja um sermão mudo e irresistível. Que sejamos provérbios vivos, narrativas da Tua graça, para que os homens, vendo nossas obras, glorifiquem ao nosso Pai que está nos céus. Faze-nos, pois, sábios para a salvação, instrumentos nas Tuas mãos, até que a balança final seja colocada e a justiça eterna seja revelada em glória.
 
-## Amém.
+## Amém

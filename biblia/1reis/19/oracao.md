@@ -10,20 +10,25 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  1Reis 19  O Sussurro que Abala os Céus  Senhor, nós viemos a Ti como Elias veio ao Horebe, à caverna do nosso próprio desespero. Nossos altares estão derrubados, nossos pr..."
-tags: ["sonho"]
+tags: ["sonho", "depressao"]
 ---
-
 # ORAÇÃO
-# 1Reis 19
+<br>
+
+# 1reis 19
+<br>
+
+<br>
+
 ## ***O Sussurro que Abala os Céus***
+<br>
 
-Senhor, nós viemos a Ti como Elias veio ao Horebe, à caverna do nosso próprio desespero. Nossos altares estão derrubados, nossos profetas parecem mortos, e o zelo que um dia ardia em nossos corações agora se esfriou em cinzas de decepção. Clamamos por fogo do céu, por demonstrações espetaculares da Tua força, por ventos que partam montanhas e por terremotos que reordenem a paisagem da nossa nação. E, no entanto, Tu nos recebes não no estrondo, mas no silêncio que dói; não no espetáculo, mas no sussurro que exige que nos inclinemos para ouvir. Nossa alma está exausta da jornada, Senhor, e o zizílio do junípero parece um convite mais doce do que o combate.
+Ó Deus Altíssimo, Senhor dos exércitos do céu, diante de Quem os montes se derretem como cera, nós nos achegamos. Não ousamos vir com a presunção de vitórias passadas, pois nossos carmelos se transformaram em desertos e nossos riachos secaram. Nós nos escondemos nas cavernas da nossa própria alma, onde o eco do nosso desalento é mais alto que o som da Tua promessa. Tu, porém, não nos deixas ali. Tu nos chamas para fora, para o limiar da revelação, não para nos mostrar a força da tempestade, mas para nos revelar a ternura do Teu silêncio. Em reverência, nós nos calamos.
 
-Ó Deus de Abraão, Isaque e Jacó, Tu que alimentaste Teu servo com pão cozido sobre pedras quentes e água da torrente, sustenta-nos agora com o maná da Tua graça perseverante. Nós fugimos da Jezabel do nosso tempo – a idolatria sutil do sucesso, a crueldade fria da indiferença, a perseguição sorrateira à verdade. Nós dissemos, como Elias: “só eu fiquei”. E a solidão desse grito nos esmaga. Mas Tu, Senhor, nos mostras os sete mil joelhos que não se dobraram a Baal. Restaura a nossa visão da Tua Igreja, invisível e fiel. Tira-nos da caverna da nossa autopiedade e coloca-nos de pé no limiar, onde o Teu sopro suave possa nos tocar.
+Senhor, nossa força se esvaiu. A jornada foi longa demais para nós. A sombra do zimbro nos parece um túmulo mais ameno do que o campo de batalha. Confessamos que buscamos o terremoto e o fogo, os sinais grandiosos que validariam nosso zelo e justificariam nosso cansaço. Em nossa solidão autoimposta, gritamos que só nós ficamos fiéis. Mas Tu conheces os sete mil. Tu vês a Igreja que nossos olhos cansados não conseguem enxergar. Alimenta-nos, não com o banquete da vitória, mas com o pão simples da Tua provisão diária. Dá-nos água da torrente, mesmo sabendo que ela há de secar, para que aprendamos a depender não da fonte, mas do Dono da fonte.
 
-Senhor, dá-nos ouvidos para o Teu sussurro. No caos das nossas culturas barulhentas, no vendaval das opiniões, no terremoto das crises, fala à nossa alma com a voz mansa e delicada da Tua Palavra. Que ela nos corte mais fundo do que qualquer espada, nos console mais ternamente do que qualquer brisa. E depois, como ao Teu profeta, ordena-nos de volta ao caminho. Unge os nossos Hazael e Jeú, os instrumentos inesperados da Tua providência, sejam eles políticos, artistas ou vizinhos. Unge o nosso Eliseu, a próxima geração que há de pegar a nossa capa caída e fazer ainda mais.
+Eis, então, a maravilha do Teu governo, ó Deus! Tu não desprezas o quebrantado nem rejeitas o fugitivo. A Tua glória não se manifesta apenas naquilo que destrói os ídolos, mas, com poder ainda mais assombroso, naquilo que sustenta o desanimado. O sussurro que abala os céus é aquele que primeiro abala o nosso orgulho, reduzindo-nos ao silêncio absoluto, para que ouçamos a única Voz que pode ordenar a vida a partir do pó. A força que esmaga rochas é a mesma que, em voz mansa, levanta um profeta caído e o comissiona novamente.
 
-Nós clamamos por avivamento, ó Deus. Mas não o avivamento dos nossos sonhos de glória. Clamamos pelo avivamento do sussurro – aquele que primeiro nos esvazia, nos humilha e nos quebranta, para depois nos recompor como vasos úteis nas Tuas mãos. Arranca de nós a necessidade de sermos heróis. Dá-nos a graça de sermos servos obedientes, que ouvem a Tua voz no silêncio e se levantam para a tarefa comum, mas sagrada, que lhes é designada. Faz de nós uma geração que busca não o fogo do monte Carmelo, mas a voz da caverna; não o aplauso das multidões, mas a aprovação do “Vai, volta”.
+Portanto, fala, Senhor. Fala na brisa leve da Tua Palavra ao nosso espírito. E depois, com a mesma autoridade com que ordenaste a criação, ordena-nos: “Vai, volta pelo teu caminho”. Envia-nos para ungir os Hazael do mundo, os instrumentos severos da Tua justiça. Concede-nos a graça de lançar nossa capa sobre um Eliseu, passando o legado a quem fará mais. Não nos deixes morrer sob o zimbro da autocomiseração. Levanta-nos pelo Teu sussurro onipotente, para que, obedientes, caminhemos de volta ao deserto da tarefa comum, tendo aprendido que o Deus do fogo é, sobretudo, o Deus do fôlego suave que ressuscita os mortos de espírito.
 
-Senhor, rendemo-nos. Rendemos o nosso cansaço, a nossa lista de feitos, o nosso orgulho ferido. Aqui estamos. Fala, porque o Teu servo ouve. E depois, envia-nos.
-## Amém.
+## Amém

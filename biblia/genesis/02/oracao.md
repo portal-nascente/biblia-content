@@ -12,55 +12,23 @@ imageUrl: ""
 tema_principal: "Intimidade com Deus, Vocação e Comunhão"
 tags: ["amor", "solidao", "mudanca", "sonho", "esperanca"]
 ---
-
 # ORAÇÃO
 <br>
 
-# Gênesis 2
-
+# Genesis 02
 <br>
+
 <br>
 
 ## ***O Sopro da Vida***
+<br>
 
+Ó Deus Eterno, cujos dedos moldaram o pó da terra e cujo próprio fôlego deu vida à argila sem forma, nós nos curvamos diante de Ti. Reconhecemos que toda a vida e todo o movimento têm sua origem no sopro de Tua boca. Tu não és um relojoeiro distante, mas um Pai que se inclina para dar o beijo da vida à Sua criação. Em Tua soberania, escolheste infundir Tua imagem em vasos de barro, tornando o homem uma criatura singular, um habitáculo do Espírito, um ser feito para comunhão contigo. Nós Te adoramos por este ato íntimo e poderoso.
 
+Ah, Senhor! Mas quão frequentemente esquecemos nossa nobre origem! Perdoa-nos quando vivemos como meros animais, satisfazendo apenas os desejos do pó, enquanto sufocamos o sopro celestial dentro de nós. Confessamos que trocamos a viração do dia, a doce comunhão contigo, pela poeira agitada de nossas próprias preocupações. Sentimos a profunda solidão que só pode ser preenchida por Ti, e ainda assim, corremos para poços vazios. Sonda-nos, ó Deus. Restaura em nós o senso de vocação sagrada, para que vejamos nosso trabalho como culto e nossos relacionamentos como santuários onde Tua imagem pode ser refletida.
 
-Ó Divino Oleiro, cujas mãos moldaram o pó e cujos lábios sopraram a vida,
-Diante da Tua majestade criadora, nos prostramos em reverência e assombro.
-Tu não apenas ordenaste que existíssemos de longe,
-Mas desceste ao nosso barro, tocaste a nossa fragilidade,
-E nos fizeste morada do Teu Espírito eterno.
+Contemplamos, então, com temor e tremor, que o mesmo Deus que soprou vida no primeiro Adão, soprou sobre os discípulos após a ressurreição, dizendo: "Recebei o Espírito Santo". Vemos que a criação física foi um prelúdio para a nova criação espiritual. O sopro no jardim apontava para um sopro maior ainda no cenáculo. E assim, nossa maior necessidade não é meramente recordar que fomos formados do pó, mas crer que podemos ser renovados pelo mesmo Espírito que ressuscitou Cristo dos mortos. O sopro que deu vida agora dá vida eterna.
 
-Senhor, reconhecemos que somos pó da terra, frágeis e passageiros,
-Mas exultamos porque somos pó beijado pela Tua graça,
-Animados pelo fôlego do Todo-Poderoso.
-Obrigado, Pai, porque não somos acidentes cósmicos,
-Mas projetos pessoais do Teu amor, desenhados antes da fundação do mundo.
+Portanto, não nos deixes viver como mortos-vivos, ó Senhor. Que cada respiração que tomamos seja um eco consciente do Teu dom inicial, e cada suspiro, uma oração por um reavivamento do Teu Espírito dentro de nós. Faz de nossos corações o verdadeiro Éden, onde Tu caminhas livremente, até que no último dia, este sopro imperecível seja absorvido no oceano infinito da Tua presença, e sejamos totalmente vivos para sempre.
 
-Perdoa-nos quando esquecemos nossa vocação sacerdotal,
-Quando transformamos o trabalho em fardo ou idolatria,
-Esquecendo que nos colocaste em nossos jardins particulares
-Para cultivar a beleza e guardar a verdade para a Tua glória.
-Renova em nós a consciência de que cada tarefa honesta é um ato de culto a Ti.
-
-Ó Deus de toda comunhão, que viste a solidão de Adão e proveste companhia,
-Cura a solidão que ainda assola tantos corações.
-Fortalece os laços matrimoniais que Tu mesmo instituíste,
-Para que sejam reflexos vivos da união entre Cristo e a Sua Igreja.
-Onde houver isolamento, que haja comunidade;
-Onde houver vergonha, que haja a transparência da inocência restaurada.
-
-Dá-nos, Senhor, a intimidade da viração do dia,
-Aquela conversa sem barreiras, aquela amizade sem medo.
-Que o nosso coração seja o Teu Éden restaurado,
-Onde a Tua presença passeia livremente.
-
-E enquanto aguardamos o Jardim Eterno, onde não haverá mais dor,
-Ajuda-nos a caminhar como filhos amados,
-Carregando a Tua imagem com dignidade,
-E espalhando o perfume do Teu Reino nesta terra sedenta.
-
-Em nome dAquele que é o Último Adão, nosso Redentor e Amigo,
-Jesus Cristo, o Senhor.
-
-## **Amém.**
+## Amém

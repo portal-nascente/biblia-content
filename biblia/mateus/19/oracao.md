@@ -12,18 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Mateus 19   Ó Fogo que Não se Apaga, Vem!  Senhor, Deus da Aliança, nós Te buscamos com as mãos vazias e o coração pesado. Diante das palavras duras e gloriosas de Teu Fil..."
 tags: ["amor", "ansiedade", "futuro", "sonho"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Mateus 19
+<br>
+
+<br>
 
 ## ***Ó Fogo que Não se Apaga, Vem!***
+<br>
 
-Senhor, Deus da Aliança, nós Te buscamos com as mãos vazias e o coração pesado. Diante das palavras duras e gloriosas de Teu Filho neste capítulo, nós nos vemos. Vemos nossos corações agarrados a riquezas que enferrujam, a relacionamentos que despedaçam, a uma justiça própria que é trapo imundo. Vemos aquele jovem rico caminhando para longe, cabisbaixo, e sabemos que somos ele. Apegamo-nos aos muitos bens da nossa autossuficiência, da nossa moralidade farisaica, dos nossos amores desordenados, e nos afastamos tristes do único Bem, que és Tu. Ah, Senhor! Rasga este véu de tristeza que nos cobre! Quebra este ídolo do possível, deste reino que podemos construir com as nossas mãos. Nós clamamos pelo impossível. Clamamos pelo milagre.
+Ó Deus Eterno e imutável, cujo trono está firmado sobre a justiça e a misericórdia, nós nos curvamos diante de Ti. Reconhecemos que Tu és o autor da vida, o defensor da aliança, e que todas as coisas, desde o laço mais sagrado até o menor dos bens, estão sob o Teu governo soberano. Tu ordenaste o mundo com Tua sabedoria inescrutável, e até mesmo as palavras duras e cortantes de Teu Filho são um aroma de vida para os que são salvos. Nós Te adoramos, não pelo que podemos compreender, mas pelo que Tu revelaste de Ti mesmo: um Pai que chama, um Rei que governa, um Salvador que exige tudo para poder dar tudo de Si mesmo.
 
-Ó Espírito do Deus Vivo, sopra sobre nós o vento abrasador do arrependimento. Faze-nos chorar não pelas coisas que deixamos, mas pela alegria insondável de Te possuir. Tu disseste, através do Profeta, que darias um coração de carne no lugar do coração de pedra. Realiza este milagre em nós. Transforma nossos casamentos em espelhos pálidos, mas reais, da fidelidade de Cristo com Sua Igreja. Converte nossas finanças em instrumentos de graça, não em correntes de ansiedade. Faze-nos como crianças, não na ignorância, mas na dependência absoluta, na recepção humilde de um Reino que só se recebe de braços abertos e vazios. Nós queremos, Senhor. Ajuda a nossa incredulidade. Ajuda-nos a crer que contigo, e somente contigo, todas as coisas são possíveis — até a salvação de um rico, até a restauração de um casamento desfeito, até a cura de uma alma cínica e cansada.
+Ah, Senhor! Nossa condição é desesperadora. Vemos aquele jovem caminhar para longe, e vemos nossa própria imagem refletida em seus passos vacilantes. Estamos agarrados a ídolos de barro: à nossa reputação de justos, às nossas posses que prometem segurança, aos nossos afetos desgovernados. Confessamos que temos amado os dons mais do que o Doador, e temos buscado a vida em coisas que só podem dar a morte. Nossas mãos estão cheias de tralhas, e por isso não podem receber o tesouro do céu. Nosso coração está apegado ao possível, ao calculável, e por isso recua diante do milagre do impossível. Rasga, ó Deus, este véu de tristeza que nos cega! Quebra estas algemas de nossa própria forja! Concede-nos o dom do arrependimento, que é mais precioso que todo o ouro da terra, pois só ele nos faz chorar pelo pecado de termos preferido as riquezas à riqueza de Te possuir.
 
-Senhor Jesus, Tu que recebestes as crianças e as abençoaste com o toque de Tuas mãos cravadas, recebe-nos. Nós viemos como elas. Sem discurso, sem barganha, sem mérito. Apenas com a necessidade gritante da Tua bênção. Nós nos rendemos. Rendemos nosso controle. Rendemos nosso entendimento limitado do que é bom. Rendemos nosso futuro à Tua soberania boa e perfeita. Toma-nos. Toma a nossa vida, os nossos relacionamentos, os nossos bens, os nossos sonhos. E em troca, dá-nos a Ti mesmo. Dá-nos o cem por um, mesmo com perseguições. Dá-nos a vida eterna, que não é um lugar distante, mas a posse jubilosa de Ti, já aqui, já agora. Aviva-nos, ó Deus. Aviva Tua Igreja. Que este capítulo não seja um registro antigo, mas o diagnóstico vivo e o remédio poderoso para a nossa geração. Faze-nos obreiros para esta seara madura, cheios de uma coragem que só a graça pode dar, prontos a deixar tudo para seguir somente a Ti.
+Eis, então, o glorioso mistério do Teu evangelho: Tu exigis tudo para que possamos receber tudo. Tu ordenas o impossível para que aprendamos que só contigo o impossível se torna realidade. A salvação do rico, a cura do casamento, o coração de criança – tudo isso é obra da Tua graça onipotente. Não é por abandonarmos coisas que somos salvos, mas por sermos salvos que abandonamos tudo com alegria. O cem por um que prometes não é um negócio, é a própria experiência de que Cristo é suficiente, que Cristo é o tesouro. A cruz, que parece uma exigência intolerável, é na verdade a porta aberta para a liberdade. O jugo, que parece pesado, é na verdade o descanso para a alma.
 
-Vem, Fogo Santo. Consome o que deve ser consumido. Derrete o que deve ser moldado. Ilumina o que está em trevas. Nós estamos aqui. Esperamos no Teu milagre. Em nome de Jesus, o Bom Mestre, o Cordeiro de Deus, o Rei Eterno.
+Portanto, nós viemos como essas crianças. Sem argumentos, sem méritos, com as mãos vazias e abertas. Toma-nos, Senhor Jesus. Toma a nossa vida, os nossos sonhos, os nossos amores, os nossos bens. Consome no fogo do Teu Espírito tudo o que não provém de Ti. E dá-nos, em troca, apenas a Ti mesmo. Sê Tu a nossa herança, a nossa porção, o nosso gozo perene. Que a Tua Igreja, avivada por esta verdade, não ande cabisbaixa, mas proclame com coragem que só há uma pérola de grande valor, só há um tesouro escondido no campo: o conhecimento de Cristo Jesus, nosso Senhor. Para Ele seja a glória, agora e para sempre. Amém.
 
-## Amém.
+## Amém

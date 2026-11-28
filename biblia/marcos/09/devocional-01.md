@@ -33,7 +33,7 @@ A lição se estende aos debates de grandeza que surgem depois. Enquanto Jesus l
 
 ### Conclusão
 
-Portanto, se hoje você se encontra no vale, diante do demônio que não sai — seja ele a depressão que resiste, o vício que retorna, o luto que não cicatriza, a dúvida que sussurra —, ouve a palavra do Capelão: não se condene pela fraqueza da sua fé. Apresente-a a Cristo, exatamente como ela é. Grite, com o pai de Marcos nove: "Creio! Ajuda a minha incredulidade!". A compaixão dEle não está condicionada à força da nossa convicção, mas à veracidade do Seu caráter. E descanse neste paradoxo glorioso: a fé que é forte o suficiente para clamar por ajuda é a fé que Ele honra. Desça do monte das suas expectativas de triunfo fácil e engaje-se no vale com a única arma infalível: a oração dependente que se agarra não a uma fórmula, mas a uma Pessoa. O poder para o vale emana do Senhor do monte.
+Portanto, se hoje você se encontra no vale, diante do demônio que não sai — seja ele a depressão que resiste, o vício que retorna, o luto que não cicatriza, a dúvida que sussurra —, ouve esta palavra: não se condene pela fraqueza da sua fé. Apresente-a a Cristo, exatamente como ela é. Grite, com o pai de Marcos nove: "Creio! Ajuda a minha incredulidade!". A compaixão dEle não está condicionada à força da nossa convicção, mas à veracidade do Seu caráter. E descanse neste paradoxo glorioso: a fé que é forte o suficiente para clamar por ajuda é a fé que Ele honra. Desça do monte das suas expectativas de triunfo fácil e engaje-se no vale com a única arma infalível: a oração dependente que se agarra não a uma fórmula, mas a uma Pessoa. O poder para o vale emana do Senhor do monte.
 
 ### Oração
 

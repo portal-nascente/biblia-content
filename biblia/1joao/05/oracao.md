@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1 João 5  Derrama, Ó Fogo, Tua Chama  Senhor, Deus da Vida, nós viemos diante de Ti com o coração sequioso, como terra ressecada sob um sol impiedoso. Lemos as palavras do..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# 1 João 5
+<br>
+
+# 1joao 5
+<br>
+
+<br>
+
 ## ***Derrama, Ó Fogo, Tua Chama***
+<br>
 
-Senhor, Deus da Vida, nós viemos diante de Ti com o coração sequioso, como terra ressecada sob um sol impiedoso. Lemos as palavras do amado João, que ecoam como trovões de uma tempestade distante: “Todo aquele que crê que Jesus é o Cristo é nascido de Deus”. E, ó Pai, confessamos que muitas vezes professamos esse nascimento com lábios áridos, com uma fé que é mais assentimento intelectual do que parto do espírito, mais tradição herdada do que milagre visceral. Queremos crer, Senhor! Ajuda-nos na nossa incredulidade. Rasga os céus de bronze da nossa rotina e desce. Faz-nos nascer de novo, não de semente corruptível, mas da incorruptível, pela palavra de Deus, viva, e que permanece para sempre.
+Ó Deus Eterno, Fonte de toda vida e Autor da fé que vence o mundo, nós nos prostramos diante do Teu trono de graça. Reconhecemos que só em Ti há luz, e fora de Ti só há trevas e mentira. Tu és o Verdadeiro, e Teu Filho, Jesus Cristo, é a própria Vida Eterna manifestada. Nós Te louvamos, pois o Teu testemunho sobre Ele é maior que qualquer testemunho humano; o Espírito, a água e o sangue clamam em uníssono celestial, e esta é a verdade inabalável sobre a qual nossa alma deseja repousar. Bendito sejas, pois deste aos que creem o nascimento divino, fazendo-nos Teus próprios filhos.
 
-A tua Palavra declara que este é o amor de Deus: que guardemos os seus mandamentos. E os teus mandamentos, afirma o apóstolo, não são pesados. Mas, ó Espírito de graça, quantas vezes transformamos a leveza do teu jugo em um fardo de regras, a liberdade da obediência amorosa em uma lista de obrigações que esmaga a alma! Nossas forças se esvaem, nossa vontade fraqueja. Precisamos do teu milagre. Precisamos que o amor seja derramado em nossos corações pelo Espírito Santo que nos foi dado. Só então a guarda dos teus preceitos deixará de ser um peso e se tornará a respiração natural da nova criatura, o ritmo alegre do coração que sabe: “o seu mandamento é a vida eterna”.
+Mas, ó Senhor, nós confessamos nossa secura e nossa pobreza de espírito. Professamos crer que Jesus é o Cristo, mas quantas vezes nossa fé é um mero eco frio, e não o fogo consumidor de um coração regenerado! Tua Palavra diz que Teus mandamentos não são pesados, mas nós os transformamos em fardos insuportáveis de obrigação, e a obediência amorosa torna-se um trabalho penoso para nossa carne cansada. Derrama, portanto, o Teu amor em nossos corações pelo Espírito Santo que nos deste. Só assim guardaremos Teus preceitos com o júbilo da liberdade, e não com o gemido da escravidão. Ajuda nossa incredulidade; faz-nos nascer de verdade, não da vontade da carne, mas de Deus.
 
-E há essa testemunha, Senhor! A tríplice testemunha na terra: o Espírito, a água e o sangue. O Espírito que sussurra à nossa consciência a verdade do Evangelho. A água do batismo, selo visível da lavagem regeneradora. O sangue vertido no Calvário, preço infinito da nossa redenção. Estes três concordam. Eles gritam, em uníssono divino, que Jesus é o Filho de Deus. No entanto, nossos ouvidos estão muitas vezes surdos ao concerto celestial. Nossos olhos, cegos para a evidência esmagadora. Abre-nos os ouvidos, ó Deus, para ouvir o testemunho interno do Espírito. Abre-nos os olhos do entendimento para vermos, na água e no sangue, a narrativa completa da tua graça: a purificação que inicia e a expiação que consuma. Faz-nos crer no testemhança de Deus, que é maior do que a dos homens. Dá-nos a fé que vence o mundo, essa fé ousada e obstinada que não se curva aos ídolos do nosso tempo, que não se intimida com o ceticismo, que não se rende ao desespero.
+Eis, então, o milagre que suplicamos: que esta fé, que é a vitória, se torne em nós uma chama viva. Não queremos apenas uma crença que assente a verdades, mas uma confiança visceral que derrote o mundo, seus encantos e seus terrores. Que conheçamos, com certeza que arde nas entranhas, que temos a vida eterna em Teu Filho. Que esta vida nos afaste de todo ídolo, seja ele visível ou escondido nos altares secretos do nosso coração. Que ela nos faça orar com ousadia, amar com pureza e guardar-nos do maligno.
 
-Por isso, clamamos por avivamento. Não por um evento eclesiástico, mas por um tremor da alma. Não por emoção efêmera, mas por um reacender das brasas sob as cinzas da nossa indiferença. Queremos conhecer, com uma certeza que arde nas entranhas, que temos a vida eterna. A vida que é a própria pessoa do teu Filho. A vida que não teme a morte, porque a morte já foi tragada na vitória. A vida que ora com ousadia, segundo a tua vontade, certa de que és ouvido. A vida que se aparta do pecado que leva à morte, não por temor servil, mas por horror santo àquilo que crucificou o Amado.
+Portanto, ó Fogo Consumidor, aviva a Tua obra em nós. Vem sobre esta terra ressecada de nossa alma. Que o testemunho interno do Espírito ecoe mais alto que todas as dúvidas, e que a evidência da água e do sangue—a purificação e a expiação—sejam para nós a narrativa completa e gloriosa da Tua graça. Converte-nos, transforma-nos e usa-nos, para que, estando no Verdadeiro, em Teu Filho Jesus Cristo, sejamos achados fiés até o fim. Este é nosso clamor, fundado não em nosso mérito, mas na Tua fidelidade. Amém.
 
-Senhor, vemos o mundo todo jazendo no Maligno. Vemos a mentira se vestindo de verdade, a escravidão se anunciando como liberdade, a morte sendo vendida como vida. E nosso coração se parte. Derrama sobre nós um espírito de intercessão guerreira. Ensina-nos a orar pelos irmãos presos em pecado que não leva à morte, para que lhes seja devolvida a plenitude da comunhão contigo. Acende em nós o fogo santo que deseja ver os cativos livres, os perdidos encontrados, os mortos vivificados.
-
-Faz-nos guardar-nos dos ídolos. Dos ídolos visíveis do altar e dos invisíveis do coração: a aprovação dos homens, o conforto do dinheiro, a segurança do controle, a idolatria do próprio “eu”. Arranca-os de nossos altares secretos, ó Deus zeloso. Quebranta-nos em lágrimas de arrependimento até que só reste, no templo do nosso ser, a imagem do teu Filho, o Deus verdadeiro, que é a Vida Eterna.
-
-Vem, Fogo Consumidor. Vem, Espírito Santo. Vem, Jesus, Autor e Consumador da fé. Aviva a tua obra, ó Senhor. Aviva-a no meio dos anos. Em ira, lembra-te da misericórdia. Converte-nos. Transforma-nos. Usa-nos. Para que, conhecendo o Filho de Deus, possamos estar nele, que é o Verdadeiro, em Jesus Cristo, nosso Senhor. Este é o nosso clamor, mistura de quebrantamento e esperança, de confissão e ousadia. Porque Tu és fiel, e nos ouviste. Amém.
+## Amém

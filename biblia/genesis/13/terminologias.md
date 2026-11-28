@@ -16,14 +16,18 @@ tags: [""]
 # TERMINOLOGIAS CHAVES
 <br>
 
+
 # Gênesis 13
 
 <br>
+
 <br>
+
 
 ## ***A Anatomia do Conflito e da Graça: Termos-Chave que Revelam a Crise da Abundância e a Resposta da Fé em Gênesis 13***
 
 <br>
+
 
 # AS PALAVRAS QUE REVELAM A CRISE DA BÊNÇÃO: UMA DISSECÇÃO DOS TERMOS-CHAVE DE GÊNESIS 13
 

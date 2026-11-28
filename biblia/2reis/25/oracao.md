@@ -12,19 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Reis 25  Das Cinzas do Cativeiro, Um Grito por Avivamento  Senhor, nós nos prostramos diante de Ti, não no esplendor de um templo de cedro, mas nas ruínas fumegantes de n..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# 2Reis 25
+<br>
+
+# 2reis 25
+<br>
+
+<br>
+
 ## ***Das Cinzas do Cativeiro, Um Grito por Avivamento***
+<br>
 
-Senhor, nós nos prostramos diante de Ti, não no esplendor de um templo de cedro, mas nas ruínas fumegantes de nossa própria Jerusalém. Nossas almas são este cenário desolado de 2Reis 25: os muros da nossa fé, derrubados; as portas da nossa esperança, queimadas; e a arca da Tua presença, há muito levada para um exílio de nossa própria indiferença. Vemos, ó Deus, a carruagem de fogo do juízo passar, e o que resta é o pó da nossa autossuficiência e o silêncio ensurdecedor de uma harpa pendurada nos salgueiros de Babilônia. Nossos Zedequias estão cegos, acorrentados a escolhas tolas, e nossos filhos, a futura promessa, foram levados cativos pelos ídolos deste século. Senhor, tem misericórdia.
+Ó grande e temível Deus, Jeová dos Exércitos, nós nos aproximamos de Ti não de um palácio, mas de um montão de ruínas. Nossas almas são a Jerusalém incendiada, os muros de nossa piedade estão derrubados e as portas de nosso primeiro amor estão consumidas pelo fogo da nossa negligência. O esplendor partiu, e a arca da Tua comunhão parece um troféu distante em terra estranha. Nós contemplamos a desolação que o nosso pecado acarretou, e o silêncio em nossos altares é mais eloquente que qualquer cântico. Tu és soberano, mesmo no juízo, e reconhecemos que a Tua mão, que fere, é a mesma que, somente ela, pode sarar.
 
-Das fundações rachadas desta cidade interior, clamamos. Não por uma restauração política, mas por um terremoto do Espírito. Não por um retorno geográfico, mas por uma volta cataclísmica ao primeiro amor. Arranca, Jeová, os nossos olhos da contemplação vã de tronos efêmeros, como fizeras com Zedequias, para que, na escuridão da nossa humilhação, finalmente possamos *ver*. Faz-nos chorar as lágrimas amargas e purificadoras do cativeiro, aquelas que o salmista prometeu serem o prelúdio da ceifa com alegria. Que a fome dentro de nossos muros, mais severa que a de Jerusalém sitiada, nos leve a desejar, não o pão que perece, mas cada palavra que procede da Tua boca.
+Ah, Senhor! Das cinzas deste cativeiro interior, surge um grito que não pode ser contido. Nossos Zedequias interiores estão cegos, arrastando as correntes de suas próprias escolhas insensatas, e nossa posteridade espiritual está cativa a deuses de bronze. Tem misericórdia! Não clamamos por uma reconstrução superficial, por um retorno confortável ao que era. Suplicamos por um terremoto da Tua graça, por um sopro abrasador do Teu Espírito que derrube não apenas as fortalezas inimigas, mas os altares secretos que erguemos em nossos próprios corações. Faze-nos conhecer a fome da alma, mais severa que qualquer cerco, até que nosso espírito anele somente pelo pão do céu, pela água viva que só Tu podes dar.
 
-Eis-nos aqui, como aqueles pobres do país, deixados entre as vinhas e os campos. Parecemos livres, mas nossa alma está em servidão. Incendeia esta terra árida, ó Espírito Santo! Faz brotar das cinzas do nosso orgulho reformado, da nossa ortodoxia sem fogo, um renovo de paixão cruciforme. Que o milagre que suplicamos não seja espetáculo, mas transformação. O milagre de um coração quebrantado. O milagre de um amor reacendido. O milagre de uma igreja que, nascida das ruínas, não reconstrói altares a Baal, mas se torna, ela mesma, um altar vivo, onde o fogo do céu consome continuamente a oferta de nossas vidas.
+E eis o mistério sublime que a nossa dor revela: Tu preservas um remanescente entre as vinhas. Entre os escombros da nossa autossuficiência, deixas os pobres de espírito, aqueles que nada têm a oferecer senão seu quebrantamento. É ali, no solo da humilhação completa, que o renovo pode brotar. O verdadeiro avivamento não é o barulho da reconstrução egoísta, mas o milagre silencioso de um coração quebrantado e contrito, que Tu não desprezarás. É o fogo do altar celestial consumindo a nossa própria vontade, transformando-nos, de ruínas ambulantes, em sacrifícios vivos.
 
-Senhor, assim como preservaste a Joaquim, levantando-o da prisão e dando-lhe lugar à mesa do rei, ergue-nos. Tira-nos da masmorra da rotina espiritual, da cela fria do intelectualismo estéril, e coloca-nos à Tua mesa. Que a graça, inesperada e imerecida, seja nosso único sustento. E que, alimentados por ela, nossa vida proclame, não nossa dignidade, mas a Tua fidelidade covenantal que persegue o teu povo até os confins da desgraça para redimi-lo.
+Portanto, ergue-nos, ó Rei gracioso, como fizeste com Joaquim na corte de Babilônia. Tira-nos da prisão da nossa frieza e coloca-nos à mesa da Tua graça imerecida. Que sejamos sustentados por Tua mão, e nossa vida, resgatada do pó, proclame uma única verdade: que a Tua fidelidade é mais forte que o nosso fracasso, e o Teu amor, mais profundo que o nosso exílio. Toma estes cacos, ó Oleiro divino, e refaz o vaso para Tua própria glória. Que deste grito das cinzas, nasça um púlpito de testemunho, não sobre nossa restauração, mas sobre o poder inexaurível da Tua redenção. Em nome de Jesus, a verdadeira e eterna Jerusalém, oramos. Amém.
 
-Nós nos rendemos. Não à espada caldeia, mas ao cetro do Cordeiro. Toma estes cacos de nossa história, estes fragmentos de um vaso quebrado pela rebeldia, e refaz-nos nas mãos do Oleiro. Que o avivamento comece neste instante, no silêncio quebrado deste clamor, no coração que diz: “Eis-me aqui. De Babilônia, me tira. Para Ti, me consagra.” Em nome daquele que é a verdadeira e definitiva Casa de Davi, destruída e reconstruída em três dias, Jesus Cristo.
-
-## Amém.
+## Amém

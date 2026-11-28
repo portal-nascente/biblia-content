@@ -12,17 +12,21 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Hebreus 10  Ó Sangue que Rasga o Véu  Senhor, nós viemos. Não com passos firmes de quem tem mérito, mas com o arrastar cansado de pereginos que, após longa jornada no dese..."
 tags: ["amor", "batalha", "medo"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Hebreus 10
+<br>
+
+<br>
+
 ## ***Ó Sangue que Rasga o Véu***
+<br>
 
-Senhor, nós viemos. Não com passos firmes de quem tem mérito, mas com o arrastar cansado de pereginos que, após longa jornada no deserto dos próprios esforços, aprenderam a inutilidade de toda oferta que não seja a Tua. Nossas mãos estão vazias. Nossos altares, erguidos a deuses de eficiência e autojustificação, jazem em ruínas. E neste silêncio pós-batalha, ouvimos o eco da Palavra eterna: *“Sacrifício e oferta não quiseste, mas um corpo me preparaste”*. Ah, Senhor! É sobre este *corpo preparado* que nossa oração se esvai, em lágrimas de alívio e vergonha. Nós, que tanto oferecemos de nós mesmos, fomos finalmente alcançados pelo único Oferecimento que vale: o de Cristo, uma vez por todas.
+Ó Deus eterno e tremendo, nós nos prostramos diante de Ti, não na escuridão do tabernáculo terreno, mas na luz ofuscante do Santo dos Santos agora aberto. Nós Te louvamos, pois o que era símbolo e sombra se consumou em substância gloriosa. O altar de ouro, o incensário de fogo, o propiciatório sagrado — todos encontram seu sim e amém no corpo preparado de Teu Filho. Nós Te adoramos, ó Pai, porque a tua justiça, que exigia um sacrifício infinito, e o teu amor, que ansiava por uma reconciliação eterna, se beijaram no madeiro sangrento. A tua lei foi magnificada, a tua graça foi exaltada, e o caminho novo e vivo foi inaugurado para nós, os que outrora estávamos longe.
 
-**John Owen**, em sua monumental *An Exposition of the Epistle to the Hebrews* (1668), clama com a Igreja de todos os tempos ao descrever este ato: “Aqui reside o milagre que desfaz todos os nossos pseudomilagres: a vontade humana, santificada, tornou-se o instrumento perfeito da vontade divina no corpo do Filho”. É este o milagre que suplicamos, ó Deus. Não um espetáculo para os olhos, mas a operação silenciosa e tremenda do Teu Espírito, aplicando-nos, aqui e agora, a realidade consumada do Calvário. Nós nos aproximamos, não mais trementes diante de um Sinai fumegante, mas ousadamente, através do véu rasgado, que é a carne de Cristo. Rasga, portanto, os véus remanescentes em nossos corações! Os véus da dúvida que insiste em olhar para trás, para os velhos sacrifícios inúteis. Os véus do medo que sussurra que este acesso tão livre é grande demais para ser verdade. Os véus do pecado acariciado que tenta costurar novamente o tecido da separação.
+E agora, com corações que vacilam entre o assombro e a incredulidade, nós nos aproximamos. Rasga, ó Espírito Santo, os véus que ainda pendem em nossas almas! O véu grosso da consciência acusadora, que insiste em contar nossos fracassos. O véu sutil do orgulho religioso, que ainda busca um mérito em suas próprias lágrimas. O véu paralisante do medo, que treme diante da santidade como se o sangue de Cristo não fosse suficiente. Nós Te suplicamos: aplica-nos, com poder irresistível, a realidade consumada do Calvário. Deixa-nos sentir o peso daquela oferta única, para que o peso dos nossos pecados se desvaneça. Deixa-nos ver a grandeza daquele rasgar, para que todas as nossas pequenas separações sejam para sempre destruídas.
 
-Senhor, a Palavra adverte com fogo pastoral: *“Quem pisar o Filho de Deus… terá muito pior castigo”*. Esta solenidade nos abate. Ela expõe a frivolidade com que, tantas vezes, tratamos o sangue da aliança como coisa comum. Arrependimento não é um estado de espírito, é uma revolução no trono do coração. Converte-nos! Realiza o milagre do novo nascimento em cada recanto ressequido de nossa alma coletiva. Que a memória do sangue de Jesus, mais precioso que o de Abel que clamava por vingança, e que clama por perdão, nos leve a uma rendição incondicional. Não nos permitas “lançar fora a nossa confiança”, ainda que o caminho se faça estreito e a zombaria do mundo seja feroz. Aferra-nos à promessa: *“Ainda daqui a pouco, e o que há de vir virá, e não tardará”*.
+Ah, Senhor, eis o milagre que humilha e enche de ousadia santa: não somos chamados a um templo que pode ser fechado, mas a um Santuário vivo que é o próprio Cristo. Nossa confiança não é a força do nosso agarramento, mas a fidelidade do Teu juramento. A nossa esperança não é a constância do nosso sentimento, mas a perfeição da Sua obra. Portanto, toma esta assembleia, estes corpos frágeis, estas vontades vacilantes. Faz de nós um povo que vive no lado de dentro do véu rasgado, onde a condenação não pode entrar e a tua comunhão é o ar que respiramos. Que o mundo, vendo nossa paz e nossa ousadia, saiba que o caminho está aberto, que o sacrifício foi aceito, e que a porta do trono da graça nunca mais será fechada. Em nome d’Aquele que é o Caminho, a Verdade e a Vida.
 
-Por isso, nesta esperança que é âncora da alma, firme e segura, nós nos entregamos. Não como ato heroico, mas como resposta inevitável ao amor heroico demonstrado na cruz. Toma nossa vontade, toma nossos corpos, toma nossa assembleia. Faz de nós, não uma multidão de espectadores gratificados, mas um povo possuído, ardente, que ousa crer no impossível porque crê no Deus que ressuscitou Jesus dos mortos. Que nossa vida comum seja o milagre contínuo, a prova visível de que o sacrifício foi aceito, o caminho foi aberto, e a esperança é viva. Em nome d’Aquele que, com uma única oferta, aperfeiçoou para sempre os que estão sendo santificados. Jesus.
-
-Amém.
+## Amém

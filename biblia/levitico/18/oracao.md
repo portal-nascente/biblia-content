@@ -12,20 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Levítico 18   Ó Fogo Consumidor, Ó Graça Santificadora  Senhor, Deus Santo, que habitas em luz inacessível, nós nos aproximamos do capítulo de Tua Lei como quem se achega..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Levítico 18
+<br>
+
+# Levitico 18
+<br>
+
+<br>
 
 ## ***Ó Fogo Consumidor, Ó Graça Santificadora***
+<br>
 
-Senhor, Deus Santo, que habitas em luz inacessível, nós nos aproximamos do capítulo de Tua Lei como quem se achega às brasas de um altar. Diante de Levítico 18, diante deste muro de fogo que traças em torno do Teu povo, nossas almas se encolhem. É um texto que corta, que separa, que diz “não” com a solenidade de um trovão no Sinai. E nós, Senhor, filhos de uma geração que trocou o “não” por um “talvez”, que domesticou o pecado em “estilo de vida” e a santidade em “bem-estar emocional”, nós nos prostramos. Não temos sequer linguagem para nomear nossa própria degradação. Falamos de liberdade enquanto erguemos novas escravidões dentro dos mesmos cercados que Tu, com amor feroz, ordenaste demolir. “Não fareis segundo as obras da terra do Egito... nem fareis segundo as obras da terra de Canaã... os meus estatutos cumprireis e os meus juízos guardareis, andando neles” (Lv 18:3-4). Ouvimos, e é como se um clarim soasse sobre os escombros de nossa civilização.
+Ó Senhor, Deus vivo e verdadeiro, cuja santidade é um fogo consumidor e cuja lei é um muro inabalável em torno do Teu povo, nós nos curvamos diante de Ti. Nós nos aproximamos destas palavras solenes, não como de letras gravadas em pedra, mas como de brasas vivas tiradas do Teu próprio altar. Elas nos confrontam com a pureza absoluta do Teu caráter, uma pureza que faz tremer os céus e diante da qual toda a terra deve calar-se. Tu nos chamas a um padrão que os nossos corações, por natureza, não podem desejar e as nossas mãos não podem alcançar. Em Tua presença, toda a nossa justiça própria se desfaz como trapo imundo, e vemos a profundeza do abismo que a nossa desobediência cavou.
 
-Ah, Pai! Este capítulo não é um manual de regras arcaicas. É um diagnóstico do coração humano em sua mais profunda desorientação. **Christopher J.H. Wright**, em *The Mission of God* (2006), nos lembra que estas leis de santidade sexual e familiar eram “um muro de proteção” para preservar a identidade da comunidade da aliança e a própria dignidade da pessoa, criada à Tua imagem. Cada “não” era, na verdade, um “sim” a uma humanidade mais plena, a relacionamentos que não fossem espoliação, a uma sociedade que não se devorasse a si mesma. Nós rasgamos o muro. E agora, ó Deus, colhemos a tempestade: corações partidos, laços dissolvidos, uma solidão essencial que nenhuma conexão digital pode preencher. A terra “vomitou” seus habitantes (Lv 18:28), e nossos lares, nossas cidades, nossa cultura dão sinais de um enjôo moral terminal.
+E assim clamamos a Ti, do fundo deste abismo. Confessamos que temos amado os caminhos do Egito, onde os desejos são deuses, e temos cobiçado as práticas de Canaã, onde a paixão é a única lei. Nossas vidas, nossas famílias e nossa própria nação dão testemunho contra nós, mostrando as marcas da desordem que semeamos quando rejeitamos os Teus limites amorosos. Ó Espírito de graça, sopra sobre este vale de ossos secos! Concede-nos o dom do quebrantamento, aquele santo temor que é o princípio da sabedoria. Rasga o véu da nossa autojustiça e mostra-nos a feiura do pecado que temos chamado de liberdade. Que este capítulo nos julgue, nos condene e nos reduza a uma dependência total de Ti, pois só então poderemos ser levantados.
 
-Por isso clamamos, ó Espírito de graça! Não com a frieza de quem estuda um artefato, mas com as lágrimas quentes de quem vê o próprio rosto no espelho quebrado da desobediência. Aviva-nos! Sopra sobre estes ossos secos de religião formal e acende em nós o fogo do teu zelo. Que este texto nos alcance como uma sentença de morte para o nosso “eu” autônomo e, ao mesmo tempo, como uma promessa de ressurreição. Porque no centro desta lei impossível, ergue-se a sombra da Cruz. Ali, o Único que cumpriu perfeitamente toda a justiça da Lei tornou-Se maldição por nós. Em Cristo, o “não” que nos condena transforma-se no “sim” da Tua aceitação (2 Co 1:20). Ele é o Santo que entrou em nossa terra contaminada, tocou nossos leprosos corações e, pelo Seu sangue, nos santifica.
+E eis, então, o glorioso mistério que transforma a condenação em esperança. Este muro da Lei, que nos exclui e nos envergonha, aponta profeticamente para Aquele que viria para cumprir perfeitamente toda a sua justiça. Nosso Senhor Jesus Cristo entrou na terra contaminada do nosso coração, tocou o nosso leproso pecado e, pela oblação de Si mesmo, tornou-Se a nossa santidade. A Cruz é o lugar onde o fogo consumidor da Tua ira contra o pecado encontrou o fogo consumidor do Teu amor pelo pecador. Em Cristo, o "não" da Lei que nos silencia transforma-se no "sim" do Evangelho que nos adota.
 
-Senhor, rendemo-nos. Não temos defesa. A luz deste capítulo nos acha em trevas. Mas suplicamos: faz desta exposição um milagre. Um milagre de conversão para o coração endurecido que lê estas linhas e reconhece, talvez pela primeira vez, o abismo entre a tua santidade e seus caminhos. Um milagre de quebrantamento para o religioso que cumpre aparências, mas nutre impurezas secretas. Um milagre de restauração para os lares quebrados, para as sexualidades feridas, para as identidades confusas. Que a Tua Palavra, aguda como espada de dois gumes, opere a cirurgia divina que a terapia humana não pode realizar.
+Portanto, recebemos esta palavra não como sentença final, mas como instrumento de Tua graça santificadora. Santifica-nos, ó Senhor, pela verdade; Tua Palavra é a verdade. Opera em nós, pelo Teu Espírito, o querer e o realizar segundo a Tua boa vontade. Que a nossa vida seja um "sim" ressonante à Tua vontade revelada, não por obrigação, mas por amor transbordante Àquele que nos amou primeiro e nos cercou com os muros da Sua salvação eterna.
 
-Nós nos apegamos à Tua promessa, dada no próprio contexto da Lei: “Eu sou o SENHOR que vos santifica” (Lv 20:8). Não somos capazes. Mas Tu és. Santifica-nos, Senhor. Purifica-nos pelo fogo do Teu amor, que é mais severo e mais doce do que podemos conceber. Que saiamos deste lugar não com uma lista de proibições a temer, mas com o rosto voltado para Aquele que é a nossa Santidade, com passos decididos a andar no caminho estreito e glorioso da obediência amorosa. Por Jesus Cristo, nosso Cordeiro e nosso Rei.
-
-## Amém.
+## Amém

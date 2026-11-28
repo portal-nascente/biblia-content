@@ -10,21 +10,25 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  2Crônicas 19  Ó Fogo do Teu Tribunal, Consome-nos!  Senhor, Deus de Josafá, Deus do nosso desespero e da nossa única esperança, nós nos prostramos diante de Ti não como ju..."
-tags: ["amor"]
+tags: ["amor", "depressao"]
 ---
-
 # ORAÇÃO
-# 2Crônicas 19
+<br>
+
+# 2cronicas 19
+<br>
+
+<br>
+
 ## ***Ó Fogo do Teu Tribunal, Consome-nos!***
+<br>
 
-Senhor, Deus de Josafá, Deus do nosso desespero e da nossa única esperança, nós nos prostramos diante de Ti não como juízes, mas como réus. Vimos a narrativa do rei, seu retorno daquela aliança funesta, a repreensão do vidente Jeú como um golpe de martelo sobre a alma, e depois, seu laborioso, meticuloso, quase angustiado esforço para estabelecer juízes e tribunais em Judá. Ele ergueu uma estrutura, Senhor. Ele ditou normas: “Não julgueis da parte do homem, mas da parte do Senhor”. Ele bradou: “Temei ao Senhor, fiel e integralmente”. E nós, aqui, agora, contemplamos essa obra de reforma administrativa e judicial, e nosso coração não se comove com a eficiência, mas se parte com a distância abissal entre o *sistema* que se pode ordenar e o *avivamento* que só Tu podes soprar.
+Ó Deus Altíssimo, Juiz Eterno de toda a terra, diante de quem os reinos e os corações são desnudados, nós nos curvamos. Tu és o Fogo Consumidor que arde sem se apagar, o Trono inabalável de onde emana todo juízo verdadeiro. Nós Te contemplamos na santidade da Tua lei e na severidade da Tua justiça, e trememos. Pois Tu não vês como vê o homem; Teus olhos são chamas de verdade, pesando motivos e medindo pensamentos. Em reverência e temor, reconhecemos que só em Ti habita a justiça perfeita, e só de Ti procede a ordem que redime.
 
-Nós temos erguido tribunais, ó Deus. Tribunais da nossa própria religiosidade, onde julgamos os outros com a lei escrita em pedras de farisaísmo, e não em tábuas de carne do coração. Tribunais da nossa cultura, onde a justiça é um conceito retórico, esvaziado do Teu temor. Tribunais íntimos, onde absolvemos nossos pecados preferidos com a caneta barata da autojustificação. E ouvimos, como um eco distante e aterrador, Tua voz através do cronista: “Convosco está o juízo do Senhor”. Este peso nos esmaga. Não temos capacidade para carregá-lo. Josafá pôde instituir juízes, mas só o Espírito Santo pode instituir o *temor* no centro do juiz. Ele pôde ordenar que se julgasse “da parte do Senhor”, mas só o fogo do Teu amor crucificado pode queimar o ego do trono do nosso próprio juízo.
+Eis-nos aqui, ó Senhor, não como Josafá, reformadores de sistemas exteriores, mas como almas desesperadas, cujos tribunais internos são um caos de autoengano. Confessamos que temos julgado da parte do homem e para o homem, buscando nossa própria glória e defendendo nosso próprio nome. Erguemos altares à nossa reputação e assentamo-nos no trono de nosso orgulho, pronunciando sentenças de condenação sobre o irmão enquanto absolvemos nossos pecados mais queridos. Este peso, Senhor, é grande demais para nós. O juízo do Senhor está conosco, e ele nos esmaga. Não temos integridade, não temos fidelidade, não temos o temor santo que purifica o íntimo. Clamamos, pois, pelo fogo do Teu tribunal celestial: não para nos destruíres, mas para nos consumires. Queima em nós todo o joio da justiça própria, toda a palha da religiosidade vazia. Derrete o ouro impuro de nossas melhores intenções no crisol da Tua presença.
 
-Por isso, clamamos por um milagre, ó Deus de Abraão, Isaque e Jacó. Não um milagre externo, um espetáculo para os olhos. Clamamos pelo milagre íntimo, violento e doce do Teu fogo consumidor. Invade nossos tribunais aparentes, Senhor! Invade a câmara municipal da nossa alma, onde presidimos com tanta arrogância. Derruba a cadeira do nosso orgulho e assenta-Te Tu, com Teu cetro de graça e Teu olhar de fogo. Faze-nos ver, como **Jonathan Edwards** descreveu em **Pecadores nas Mãos de um Deus Irado**, que a verdadeira justiça começa no reconhecimento de nossa absoluta indignidade perante a Tua santidade. Que todo nosso “bem” é como trapo imundo se não for lavado no sangue do Cordeiro e aquecido pelo calor do Teu Espírito.
+Ah, maravilhosa e terrível graça! Pois o mesmo fogo que consome é o que refina. O mesmo tribunal que nos condena é aquele onde o Cordeiro imaculado tomou nosso lugar. Tu nos chamas ao temor, não para nos lançar no desespero sem fim, mas para nos conduzir aos pés da cruz, onde o juízo foi totalmente esgotado. A sentença foi proferida e cumprida em Cristo. E assim, esse fogo que pedimos, ó Deus, é o fogo do Teu Espírito Santo, que primeiro nos convence do pecado, da justiça e do juízo, e depois nos sela com o carvão vivo do perdão, tirado do altar onde a expiação foi completa. Ele nos transforma de juízes presunçosos em servos humildes, de réus condenados em herdeiros justificados.
 
-Senhor, rendemo-nos. Não à força da Tua lei, mas ao abraço da Tua graça que primeiro nos condena para depois nos levantar. Converte-nos. Não uma conversão de hábitos, mas de fundamentos. Arranca de nós a ideia de que podemos ser justos por nossa própria reforma, como Josafá tentou reformar um sistema. Planta em nós o terror santo de que “convosco está o juízo do Senhor”, e depois, maravilha das maravilhas, cobre-nos com o manto da justiça de Cristo, que cumpriu todo o juízo em nosso lugar. Faze desta oração não palavras ao vento, mas lágrimas de arrependimento que reguem a terra seca da nossa ortodoxia sem paixão e da nossa obediência sem amor.
+Portanto, possua-nos, ó Espírito de temor e de amor. Governa cada pensamento, cada decisão, cada palavra. Que nossa vida seja um tribunal reformado, não pela força da nossa vontade, mas pela presença constante do Teu Cristo. Que julguemos todas as coisas à luz do Calvário, onde a justiça e a misericórdia se beijaram. E que, vivendo no santo tremor da Tua graça, sejamos canais da Tua retidão para um mundo que perece por falta de juízo verdadeiro. Em nome de Jesus, o Justo Juiz que por amor se fez réu, oramos. Amém.
 
-Sopra, ó Espírito. Sopra como vento impetuoso sobre nossas estruturas mortas. Incendeia-nos com o desejo pela Tua justiça, que é misericórdia para os quebrantados e fogo para o mal. Que saiamos deste lugar não com um novo código de conduta, mas com o coração marcado, transformado, possuído pelo temor que é princípio da sabedoria e pelo amor que é cumprimento da lei. Em nome de Jesus, o único Juiz justo que se fez réu por nós, oramos e esperamos o milagre.
-
-## Amém.
+## Amém

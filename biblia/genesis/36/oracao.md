@@ -12,15 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Gênesis 36  Das Raízes Secas aos Ramos do Teu Espírito  Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti, contemplando este capítulo que, à pri..."
 tags: ["amor", "sonho"]
 ---
-
 # ORAÇÃO
-# Gênesis 36
+<br>
+
+# Genesis 36
+<br>
+
+<br>
+
 ## ***Das Raízes Secas aos Ramos do Teu Espírito***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti, contemplando este capítulo que, à primeira vista, parece um deserto genealógico, um rol de nomes e clãs que se espalham como poeira ao vento. És o Deus que registra. És o Deus que vê. A nossa alma se inquieta, ó Soberano, pois vemos em Esaú, em Edom, o fruto de uma escolha: a prosperidade terrena, a multiplicação de gado, de príncipes, de poder temporal, tudo sem a promessa, tudo longe do altar. Eles encheram a terra, mas, Senhor, a terra deles é um mapa sem Ti. É um reino sem o Teu rosto. E o nosso coração se parte, porque reconhecemos o Edom dentro de nós. A tentação de construir um legado que o mundo aplauda, um nome que ressoe nos vales de Seir, enquanto a voz suave que chama para o monte Moriá se torna um eco distante.
+Ó Deus Eterno, Deus de pactos e promessas, nós nos curvamos diante da majestade da Tua soberana vontade. Ao contemplarmos os vastos registros da humanidade, as genealogias que se estendem como rios secos sob o sol, vemos que Tu és o grande Arquivista da história. Cada nome, cada clã que prospera longe do Teu altar, está escrito não apenas no pergaminho, mas no livro do Teu conhecimento infinito. Nós Te adoramos, ó Senhor, porque mesmo os ramos que crescem selvagens, nutridos pelo orgulho e pela força própria, não escapam ao alcance do Teu olhar onisciente. Tu permites que as raízes se espalhem em solo estéril, para que a contrastante beleza da Tua graça eleita brilhe com mais intensidade.
 
-Ah, Pai! Diante desta crônica de conquistas vazias, clamamos por lágrimas. Lágrimas que sejam como o orvalho do Carmelo sobre a aridez da nossa alma prática, calculista e auto-suficiente. Lágrimas que lavem o pó de Seir dos nossos olhos, para que possamos ver, não os dotes e as herdades, mas a pérola de grande preço que é o Teu favor. **John Piper**, em *A Supremacia de Deus na Pregação* (1990), brada que “o avivamento é um retorno soberano de Deus ao centro do palco de nossas afeições”. É isto que suplicamos, ó Fogo Consumidor! Arranca-nos do centro. Desaloja os nossos edomitas internos, esses desejos de grandeza que brotam sem a Tua bênção. Que a lista dos nossos feitos seja incinerada pelo Espírito, e que, das cinzas, surja apenas um nome gravado: o Teu.
+E diante deste espetáculo de força humana, de legados construídos com as mãos e coroas forjadas na ambição, a nossa alma se desfaz em confissão. Pois nós vemos o Edom dentro de nós. Vemos a atração fatal pela herança que se pode tocar, pelo reino que se pode ver e medir, enquanto o Teu sussurro celestial se torna um som distante e esquecido. Confessamos, ó Pai, que temos regado com nosso suor as sementes da auto-suficiência e nos alegrado com a sombra de árvores que não plantaste. Arranca de nós, nós Te suplicamos, esta sede por um império terrenal. Inunda os desertos do nosso coração com um choro santo, com lágrimas de arrependimento que sejam mais preciosas do que todas as riquezas de Seir. Quebranta a nossa alma prática, para que ela anele apenas pelo orvalho do Teu favor.
 
-Faz de nós, Senhor, não um povo que apenas se multiplica, mas um povo que *herda*. Não um povo que conquista terras, mas um povo conquistado pelo Teu amor. O milagre que pedimos não é de riquezas ou de poder, mas o milagre da rendição. O milagre de um coração que, ao ler a história de Esaú, não sente inveja de suas tendas, mas um santo terror de estar fora da Tua aliança. Converte-nos, outra vez e sempre. Converte os nossos sonhos, as nossas ambições, os nossos legados. Que cada filho que geramos, cada “obra” que construímos, não seja um nome a mais num rol de conquistadores, mas uma louvora viva, um ramo enxertado na Videira Verdadeira.
+Eis então o mistério que nos humilha e nos eleva: Tu, em Tua sabedoria insondável, traças os mapas dos reinos terrenos para que sirvam como sombra e contraste ao Teu reino eterno. A prosperidade sem promessa é a mais solene sentença, e a aparente secura do deserto, quando percorrida contigo, torna-se o caminho para a fonte da vida. O verdadeiro legado não é uma lista de conquistas, mas um coração conquistado. O verdadeiro fruto não brota do solo da ambição, mas do enxerto na Videira verdadeira. Portanto, dá-nos isto, ó Deus: dá-nos a Ti mesmo.
 
-Senhor, assim como deste a Esaú a montanha de Seir, dá-nos o deserto, se for preciso. Mas não nos dês a Terra Prometida sem a Tua presença. Preferimos chorar no vale de Baca, tendo-Te a Ti, do que reinar em Sela com um coração de pedra. Aviva-nos. Sopra sobre estes ossos secos de religião e rotina. Faze-nos um povo de lágrimas e de fogo, um povo que, ao contrário de Edom, não busque um reino que tenha fim, mas que anseie, com gemidos inexprimíveis, pelo Teu eterno e glorioso Reino. Em nome de Jesus, o verdadeiro Herdeiro, a quem toda genealogia aponta e em quem toda promessa se cumpre. Amém.
+Faze-nos um povo que tema, acima de tudo, habitar fora da Tua aliança. Que os nossos sonhos sejam reduzidos a pó, e os Teus sonhos para nós se tornem nossa única herança. Preferimos ser peregrinos no deserto, guiados pela Tua coluna de fogo, do que monarcas em palácios vazios. Sopra, ó Espírito, sobre a aridez das nossas genealogias mortas e faz surgir, das cinzas de todo o nosso Edom, uma nova criação. Um povo cujo único nome, cuja única linhagem, seja estar em Cristo, o Herdeiro de todas as coisas, em quem toda promessa é "Sim" e "Amém". Para que, no fim dos dias, nosso registro não seja de terras e títulos, mas apenas desta graça: pertencíamos ao Senhor.
+
+## Amém

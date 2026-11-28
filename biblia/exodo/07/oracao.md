@@ -12,15 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Êxodo 7  O Coração Endurecido e a Mão Estendida  Senhor, Deus dos impossíveis, Deus que fala a Faraós e quebra cetros com o sopro de Teu juízo, nós viemos a Ti nesta hora..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Êxodo 7
+<br>
+
+# Exodo 7
+<br>
+
+<br>
+
 ## ***O Coração Endurecido e a Mão Estendida***
+<br>
 
-Senhor, Deus dos impossíveis, Deus que fala a Faraós e quebra cetros com o sopro de Teu juízo, nós viemos a Ti nesta hora com o coração apertado. Vimos, nas páginas antigas deste capítulo, um espelho terrível para nossas almas. Ali, diante de sinais incontestáveis, um rei endureceu seu coração. Aqui, diante de Tua graça manifesta em Cristo, nossos corações também se encolhem, resistem, buscam desculpas na lama do Nilo de nossa autossuficiência. Clamamos, ó Deus, não por pragas sobre os outros, mas por um dilúvio de misericórdia sobre nós. Arranca de nós este coração de pedra, este Faraó interior que se assenta no trono de nosso eu e diz: “Quem é o Senhor para que eu ouça a sua voz?”. Faze-nos tremer não com a visão de uma vara que se torna serpente, mas com o temor santo de que Tu és Deus, e não há outro.
+Ó Deus eterno, cujo poder não conhece limites e cuja justiça é um fogo consumidor, nós nos curvamos diante de Ti, o Soberano que comanda as eras e os corações. Tu és o Deus que falou a Faraó através de sinais e maravilhas, cuja palavra é uma espada afiada que divide a alma e o espírito. Nós Te adoramos, pois mesmo quando a rebelião se ergue como um muro, Tua glória não é diminuída; ela brilha mais intensamente contra o fundo escuro da obstinação humana. Tu permaneces Rei, e todo joelho, voluntário ou não, um dia se dobrará diante do teu nome tremendo e glorioso.
 
-Nós Te louvamos, Pai, porque mesmo diante da obstinação declarada, Tu não retiras Tua mão. A vara de Aarão engoliu as varas dos encantadores. Teu poder não foi neutralizado; foi exaltado. E é nesta tensão que nos prostramos: entre o nosso pecado que endurece e a Tua glória que se revela irresistível. Suplicamos por um avivamento que comece nesta contradição íntima. Que a primeira praga deste despertar seja transformar as águas de nossa religião rotineira, nossas fontes de prazer e identidade, em sangue. Que tudo o que bebemos sem Ti se torne repugnante à nossa alma, para que a sede nos leve, por fim, ao Rochedo ferido, a Cristo, de quem jorram águas vivas. Desejamos o milagre, Senhor! Não o espetáculo que maravilha os olhos, mas o tremor que quebra almas. O milagre da conversão. O milagre do quebrantamento. O milagre de um “sim” brotando de um coração que só sabia dizer “não”.
+Eis-nos aqui, Senhor, confessando com lábios trêmulos que também temos um Faraó habitando em nosso peito. Nosso coração, por natureza, é um terreno árido e duro, que resiste ao toque suave da tua graça e se revolta contra o teu governo suave. Clamamos a Ti, não por pragas sobre os outros, mas por um terremoto de misericórdia em nossa própria alma. Estende a tua mão poderosa sobre o rio Nilo de nossa autossuficiência, sobre as águas tranquilas de nossa complacência, e transforma-as em sangue. Que toda fonte de prazer e identidade que não brota de Ti se torne repugnante para o nosso espírito. Arranca este coração de pedra, este trono onde o nosso eu se assenta e desdenha o teu senhorio. Quebra-nos, ó Deus, para que sejamos refeitos.
 
-Por isso, nesta hora, rendemos nossos cetros. Arrancamos as coroas de autojustiça, de ressentimento, de indiferença fria, e as depositamos aos pés da cruz. Assume o trono, ó Cristo. Sê Tu o Faraó sobre esta nossa vida, o Rei contra quem não há rebelião que prevaleça. Estende Tua mão sobre as águas paradas de nossa comunhão, sobre o rio morto de nossa oração, sobre os reservatórios secos de nosso amor. Transforma‑os. Faze‑nos ver Tua glória não na destruição do inimigo distante, mas na rendição do inimigo íntimo. Que este capítulo de nossa história não seja registrado como mais um episódio de coração endurecido, mas como o dia em que, vendo Tua mão estendida, nós finalmente nos curvamos e dissemos: “O Senhor é justo”. Derrama‑nos, como as pragas sobre o Egito, uma santa e irresistível convicção, até que não reste em nós outra resposta senão o clamor por libertação e o canto de louvor ao Cordeiro que venceu. Em nome dAquele que é o “EU SOU”, maior que Moisés e Aarão, maior que todas as pragas e todos os faraós, oramos.
+Nós Te louvamos, porque tua mão estendida em juízo é também uma mão estendida em graça. A vara que se tornou serpente e engoliu as outras, revela que o teu poder é soberano e o teu propósito, inabalável. A praga que tornou as águas em sangue foi um ato de misericórdia severa, para revelar a futilidade de todo refúgio que não és Tu. Assim, suplicamos: que o milagre que buscamos não seja um espetáculo para os olhos, mas uma convicção devastadora para a alma. Que a primeira e maior praga sobre a nossa vida seja a morte de nossa velha natureza rebelde, para que, sedentos e desesperados, corramos para o Rochedo ferido, Cristo Jesus, a única fonte de água viva.
 
-## Amém.
+Portanto, neste momento, nós rendemos nossos cetros. Depomos as coroas enferrujadas de nossa justiça própria, de nosso orgulho silencioso e de nossa indiferença calculada. Assume o trono, ó Cordeiro que venceu. Sê Tu o Rei absoluto contra quem nenhuma rebelião interna poderá prevalecer. Que a história de nossas vidas não seja registrada como mais um capítulo de coração endurecido, mas como o dia em que, vendo a tua mão estendida em amor redentor, nós finalmente nos curvamos e confessamos: "O Senhor é justo, e seu amor dura para sempre". Derrama sobre nós essa santa e irresistível convicção, até que nosso único clamor seja por Tua libertação, e nossa única canção, o louvor eterno ao teu nome.
+
+## Amém

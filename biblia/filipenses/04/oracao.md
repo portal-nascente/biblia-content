@@ -12,23 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Filipenses 4  O Milagre da Paz que Excede Todo o Entendimento  Senhor, nós nos prostramos diante de Ti, não com palavras polidas de uma devoção fria, mas com o coração des..."
 tags: ["ansiedade", "batalha", "medo", "sonho"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Filipenses 4
+<br>
+
+<br>
+
 ## ***O Milagre da Paz que Excede Todo o Entendimento***
+<br>
 
-Senhor, nós nos prostramos diante de Ti, não com palavras polidas de uma devoção fria, mas com o coração despedaçado e a alma sequiosa. Chegamos a Ti como homens e mulheres que conhecem o cansaço da ansiedade, o peso esmagador do amanhã, o nó na garganta que aperita quando o mundo desaba. Nossas noites são vigílias de tormento silencioso, e nossos dias, uma corrida contra fantasmas de falta e fracasso. E, no meio deste turbilhão, ouvimos o eco antigo e doce do apóstolo preso, escrevendo com tinta de esperança: *Não andem ansiosos por coisa alguma*. Parece um milagre inalcançável, Senhor. Uma promessa para outros, para os santos de vitrine, não para nós, cujas mãos tremem e cujas mentes não param de girar.
+Ó Deus Altíssimo, cujo trono está estabelecido acima da agitação dos ventos e das ondas do coração humano, nós Te adoramos. Tu és o Rei eterno, imutável e sábio, que seguras os tempos e as estações em Tua mão. Diante de Ti, os impérios se levantam e caem, mas Tua promessa permanece firme como os céus. Nós nos aproximamos, não como espectadores de uma verdade distante, mas como filhos necessitados, famintos por uma realidade que nossos olhos não podem ver, mas que nossa alma desesperadamente clama por sentir. Tu és o autor da paz, o próprio Deus de paz, e sem Ti nossos corações são mares revoltos, incapazes de sossego.
 
-Ah, Pai! Nós Te confessamos nossa descrença funcional. Nós oramos, mas carregamos o fardo. Professamos confiança, mas fazemos planos de contingência movidos pelo pânico. Vivemos como se o teu governo fosse uma teoria bonita para os cultos de domingo, e não a realidade fundante do universo. O apóstolo ordena: *Sejam conhecidas, diante de Deus, as vossas petições, pela oração e pela súplica, com ações de graças*. E nós, Senhor, temos transformado a súplica em uma lista de demandas, e as ações de graças em um ritual apressado, se tanto. Não sabemos entregar. Não sabemos *lançar*. Nossas mãos, calejadas de tanto segurar o que não nos pertence, não se abrem para receber o Teu dom.
+Eis-nos aqui, Senhor, confessando a miséria de nossa independência. Nós lemos o mandamento solene: “Não andeis ansiosos por coisa alguma”, e nossos espíritos se encolhem, pois nossa vida é uma longa história de ansiedade. Carregamos fardos que Tu nunca nos destes para carregar, e corremos com pressa para lugares onde Tu nunca nos chamaste para estar. Nossas orações, muitas vezes, são apenas o eco de nosso medo, e não o exercício de nossa fé. Ensina-nos a suplicar! Ensina-nos a lançar, com um gesto decisivo de abandono, toda a nossa ansiedade sobre Ti, porque Tu cuidas de nós. Rasga o véu de nossa incredulidade prática e permite que, com ações de graças, nossas petições sejam conhecidas diante do Teu trono de graça.
 
-E qual é o Teu dom, ó Deus? É a Tua paz. Não a paz dos homens, que é a mera ausência de conflito, um frágil armistício. É a *Tua paz*, que excede todo o entendimento. Uma paz que não faz sentido para a lógica do mundo. Uma paz que habita o coração do mártir na fogueira, do pai diante do caixão pequeno, do falido que perdeu tudo menos a Ti. É um milagre sobrenatural, Senhor! Um milagre que guarda os nossos corações e os nossos pensamentos em Cristo Jesus. Guarda-nos. Protege-nos. Cerca-nos. Como uma fortaleza inexpugnável no centro do nosso ser, onde a ansiedade não tem senha, o desespero não tem brecha, e o medo não tem autorização de entrada.
+Oh, a gloriosa contradição do Evangelho! A paz que Tu ofereces não é a ausência de tormenta, mas uma calmaria celestial no centro do furacão. Ela excede todo o entendimento porque floresce em solo que a lógica humana consideraria estéril: na prisão, na perda, na fraqueza. Ela guarda o coração e a mente, não como um mero sentimento, mas como uma guarnição divina, uma fortaleza de Cristo dentro de nós. Esta paz é um milagre sobrenatural, o resultado direto de uma mente rendida e renovada, ocupada não com os fantasmas do amanhã, mas com tudo o que é verdadeiro, nobre, justo, puro e amável.
 
-Por isso, clamamos por avivamento, Senhor. Não um avivamento de emoções baratas e espetáculo, mas o avivamento do milagre cotidiano. O avivamento que começa no quarto escuro, de joelhos, quando uma alma cansada finalmente solta as rédeas e sussurra: “Toma, é Teu”. O avivamento que transforma a nossa mente, para que nela habite, não a repetição obsessiva das nossas crises, mas tudo o que é verdadeiro, tudo o que é nobre, tudo o que é justo, puro, amável e de boa fama. Ensina-nos a pensar, ó Espírito Santo! Porque nossa paz flui do que ocupamos os nossos pensamentos. Arranca de nós a fascinação mórbida pela desgraça e planta em nossa mente um jardim de Tua beleza.
+Portanto, realiza este milagre em nós, ó Espírito Santo. Toma o nosso “não posso” e sepulta-o no “todas as coisas posso” daquele que nos fortalece. Que nossa vida se torne um testemunho irrefutável, um enigma santo para o mundo: como pode um coração tão atribulado estar tão guardado? Como pode uma mente tão assaltada estar tão em paz? A resposta, gloriosa e simples, é Cristo em nós. Ele é a nossa paz. Nós nos rendemos, nós lançamos, nós descansamos. Para a glória do Teu nome, que assim seja.
 
-Neste momento, Senhor, há alguém cujo coração é um campo de batalha. Há alguém à beira de desistir, achando que a paz é um conto para ingênuos. Há alguém cujo “não posso” é mais real do que o Teu “o meu Deus suprirá”. Realiza o milagre, Pai. A Tua paz que excede. A Tua paz que guarda. A Tua paz que é fruto de uma entrega radical, não de circunstâncias favoráveis. Nós nos rendemos. Nós lançamos. Nós entregamos. Aqui estão nossas ansiedades, nossas dívidas, nossos relacionamentos quebrados, nossos diagnósticos assustadores, nossos sonhos adiados. Toma-os. Em troca, dá-nos a Ti mesmo. Porque aprender a contentar-nos em toda e qualquer situação, na fartura e na fome, na abundância e na escassez, só é possível quando Te temos, e sabemos que podemos todas as coisas naquele que nos fortalece.
-
-Aviva-nos com o milagre simples e profundo de confiar. De descansar. De agradecer antes da resposta. De pensar naquilo que é digno de Ti. Que a nossa vida se torne um testemunho vivo e arrepiante desta paz que ninguém consegue explicar, mas que todos desejam possuir. A paz de Cristo. Para a glória do Pai.
-
-Em nome daquele que é a nossa Paz, Jesus Cristo, oramos e esperamos o milagre.
-
-## Amém.
+## Amém

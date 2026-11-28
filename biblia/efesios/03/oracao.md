@@ -12,19 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Efésios 3  Das Profundezas do Mistério ao Fogo do Avivamento  Senhor, Deus dos deuses, Luz das luzes, nós nos prostramos diante de Ti, não com palavras leves ou fórmulas v..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Efésios 3
+<br>
+
+# Efesios 3
+<br>
+
+<br>
+
 ## ***Das Profundezas do Mistério ao Fogo do Avivamento***
+<br>
 
-Senhor, Deus dos deuses, Luz das luzes, nós nos prostramos diante de Ti, não com palavras leves ou fórmulas vazias, mas com o coração desnudo, arrancado das profundezas de nossa letargia pelo fogo do Teu capítulo. Aqui, em Efésios três, o apóstolo cai de joelhos, e nós, Senhor, caímos com ele. Caímos porque vimos, outra vez, o milagre. O milagre do mistério escondido, agora revelado. O milagre de judeus e gentios, paredes derrubadas, inimigos reconciliados, feitos um só corpo. E este milagre, ó Pai, não é um relato histórico para nossa admiração distante; é o próprio combustível do avivamento que suplicamos.
+Ó Pai eterno, cujos pensamentos são mais altos que os nossos pensamentos e cujos caminhos são insondáveis, nós nos curvamos diante da majestade do Teu plano eterno. Diante de Ti, que em sabedoria infinita escondeste um mistério por eras e gerações, mistério este que nem os anjos puderam perscrutar, nós nos prostramos em adoração silenciosa. Tu revelaste, na plenitude dos tempos, o Teu propósito grandioso em Cristo Jesus, de fazer de judeus e gentios um só corpo, um só edifício, habitado pelo Teu Espírito. Esta é a multiforme sabedoria de Deus, manifestada agora à Igreja e aos principados nas regiões celestes, e nós nos maravilhamos.
 
-Nós Te clamamos, Espírito Santo, com lágrimas de arrependimento. Porque temos tratado este mistério sublime — a Igreja, o Corpo de Cristo, a plenitude Daquele que a tudo enche — como uma instituição, uma rotina, um endereço. Esquecemos o assombro. Esquecemos que somos parte de um plano cósmico, eterno, que principiou no Teu coração antes da fundação do mundo. Esfriamos, Senhor. Nossos cultos tornaram-se previsíveis, nossos corações, calculistas. Onde está o tremor? Onde está a maravilha de saber que as riquezas insondáveis de Cristo são pregadas aos gentios? Derrama sobre nós, outra vez, o espírito de sabedoria e de revelação no pleno conhecimento de Ti. Abre os olhos do nosso coração, como abriste os de Paulo, para que vejamos a esperança do Teu chamado, a riqueza da glória da Tua herança nos santos.
+Mas, ó Deus, confessamos nossa cegueira e nossa pequenez de alma. Temos ouvido estas verdades com ouvidos surdos e contemplado este mistério com olhos embaçados pela rotina. Nossos corações perderam o assombro; nossas igrejas, muitas vezes, perderam o fogo. Clamamos a Ti, Espírito de sabedoria e de revelação, para que abras os olhos do nosso coração. Fortalece-nos com poder no homem interior, para que Cristo habite pela fé em nossos corações. Arranca-nos da mesquinhez de nossos interesses e mergulha-nos na largura, no comprimento, na altura e na profundidade. Concede-nos compreender, com todos os santos, o amor de Cristo que excede todo entendimento.
 
-E, ao ver, não podemos ficar inertes. Por isso clamamos por conversão. Conversão verdadeira, radical, que nasce do entendimento deste mistério. Não uma decisão emocional passageira, mas uma rendição total à lógica do Teu evangelho. Que homens e mulheres, em nossos lares, em nossos locais de trabalho, nas esquinas de nossa cidade, sejam confrontados não com uma religião, mas com uma Persona. Com Cristo Jesus, nosso Senhor, em quem temos ousadia e acesso com confiança, pela nossa fé nEle. Que o milagre de Efésios se repita hoje: corações de pedra feitos carne, inimigos da cruz transformados em filhos da aliança, o orgulho dissolvido no sangue do Cordeiro.
+Pois este conhecimento não é para nos inflar, mas para nos esvaziar. Não é para nosso deleite intelectual, mas para nossa transformação visceral. Que sejamos cheios de toda a Tua plenitude, não para nossa exaltação, mas para que a Tua glória transborde. E então veremos que o avivamento pelo qual suspiramos não é um mero sentimento, mas a operação prática daquele poder que ressuscitou Cristo dos mortos, operando em nós e através de nós. É o poder que derruba paredes de hostilidade e cria, em Cristo, um novo homem.
 
-Faze isso, Senhor. Faz este milagre. E começa em nós. Começa na Tua Igreja. Paulo orou para que fôssemos fortalecidos com poder pelo Teu Espírito no homem interior. É este o avivamento que buscamos: não um espetáculo exterior, mas um terremoto interior. Que Cristo habite, pela fé, em nossos corações de tal forma arraigados e alicerçados em amor, que sejamos capazes de compreender, com todos os santos, qual é a largura, e o comprimento, e a altura, e a profundidade. Dá-nos esta medida, Pai. A medida do amor de Cristo, que excede todo entendimento. Só então seremos cheios de toda a Tua plenitude.
+Portanto, a Ti, ó Pai, que és poderoso para fazer infinitamente mais do que tudo quanto pedimos ou pensamos, conforme o poder que opera em nós, a Ti seja a glória. Glória na Igreja, este vaso do Teu mistério revelado. Glória em Cristo Jesus, o cabeça deste corpo. Por todas as gerações, pelos séculos dos séculos. Amém.
 
-E assim, cheios de Ti, a oração do apóstolo se torna a nossa realidade: Àquele que é poderoso para fazer infinitamente mais do que tudo quanto pedimos ou pensamos, conforme o poder que opera em nós, a Ele seja a glória, na igreja e em Cristo Jesus, por todas as gerações, para todo o sempre. Este é o fim do avivamento: não nossa fama, nosso conforto ou nosso crescimento numérico, mas Tua glória. Tua glória manifesta em um povo unido, amoroso, cheio do conhecimento do Filho de Deus, transbordando de Tua graça. Concede-nos isto, ó Pai. Em nome de Jesus, o Cristo do mistério revelado, oramos e esperamos.
-
-## Amém.
+## Amém

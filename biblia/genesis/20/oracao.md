@@ -12,20 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Gênesis 20  O Milagre da Intercessão Imperfeita  Senhor, Deus de Abraão, Deus que vês o coração quebrado e o medo que se arrasta como sombra antiga, nós nos aproximamos. A..."
 tags: ["desemprego", "medo", "sonho"]
 ---
-
 # ORAÇÃO
-# Gênesis 20
+<br>
+
+# Genesis 20
+<br>
+
+<br>
+
 ## ***O Milagre da Intercessão Imperfeita***
+<br>
 
-Senhor, Deus de Abraão, Deus que vês o coração quebrado e o medo que se arrasta como sombra antiga, nós nos aproximamos. Ajoelhamos diante do relato de um homem que, mesmo sendo amigo Teu, ainda carregava o mesmo fantasma, a mesma mentira gêmea que já havia manchado sua jornada. Ele desceu a Gerar, e o coração, em vez de descer em confiança, ergueu novamente o muro frágil da meia-verdade: “ela é minha irmã”. Oh, que espelho terrível e consolador ele é para nós! Vemos nele a nossa própria propensão a tropeçar na mesma pedra, a temer o mesmo tipo de rei, a acreditar, em algum recesso obscuro da alma, que a nossa astúcia pode ser mais segura do que a Tua promessa.
+Ó Deus Eterno, Soberano dos corações e Senhor dos sonhos, nós nos prostramos diante de Ti com o silêncio do espanto. Tu és o Deus que vê o medo que se aloja nas profundezas da alma, que observa o homem justo tropeçar na mesma pedra da desconfiança, e ainda assim, não retiras o Teu olhar de amor. Tu és fiel quando nós somos frágeis, santo quando nós nos contaminamos com meias-verdades. Em Tua presença, confessamos que a nossa história é um eco daquele descer a Gerar, um repetir-se de velhos fantasmas e de mentiras familiares que erguemos como escudos frágeis contra as ameaças que imaginamos.
 
-E é aqui, ó Soberano das noites e dos sonhos, que o Teu milagre nos arrebata. Não foi o caráter impecável de Abraão que deteve a tragédia. Foi a Tua fidelidade irredutível. Tu entraste no quarto de um rei pagão, Abimeleque, e falaste em sonhos. Tu, o Deus da Aliança, foste o guardião da santidade do casamento e do vaso da promessa quando o próprio patriarca dormia. Tu protegeste Sara da contaminação, não porque seu marido fosse vigilante, mas porque o Teu propósito é inquebrantável. Esta é a graça que nos faz chorar: a Tua intervenção onde a nossa vigilância falha, a Tua santidade cobrindo onde a nossa integridade se racha.
+E assim, com o coração desnudo, clamamos por Tua intervenção graciosa. Entra, nós Te suplicamos, nos quartos escuros dos poderes deste mundo. Fala aos Abimeleques modernos, aos reis da nossa angústia, aos governantes do nosso medo, com uma voz que os faça tremer. Sê Tu o guardião dos nossos sonhos e das nossas promessas, daquilo que mais amamos e que, em nosso pavor, estamos prontos a negociar. Protege onde a nossa vigilância adormece; santifica onde a nossa integridade se racha. Nós confessamos a tentação de acreditar que a astúcia humana é mais segura do que a Tua promessa, e pedimos: opera o milagre de nos guardar de nós mesmos.
 
-Senhor, nós clamamos por este mesmo milagre de intervenção em nossas Gerares particulares. Nos lugares onde, por medo da autoridade, do desemprego, da opinião alheia ou da ameaça velada, nós preparamos nossas meias-verdades. Nos corredores do poder onde cremos que a astúcia mundana é a única moeda corrente. Entra, nós Te suplicamos, nos sonhos dos Abimeleques de nosso tempo! Fala aos reis e aos governantes, aos chefes e aos poderosos, com uma voz que os paralise de temor reverente. Sê Tu o guardião daquilo que nos confiaste, quando nós, assustados, soltamos a guarda. Mostra-nos que a história não avança pela nossa coragem perfeita, mas pela Tua soberania graciosa.
+Oh, maravilha das maravilhas! O Deus que impede o pecado do Seu amigo, então, chama o tropeço para ser um canal. Aquele cuja fraqueza foi exposta é constituído profeta e intercessor. A oração do homem imperfeito torna-se o remédio para a casa amaldiçoada. Ensina-nos, ó Pai, este mistério sublime: que as cicatrizes do nosso medo não são motivo de desqualificação, mas de uma dependência mais profunda. A intercessão que Tu aceitas não brota de uma vida imaculada, mas de um coração que conhece o preço da graça e a urgência da misericórdia.
 
-E depois, ó Deus de paradoxos maravilhosos, vemos o ápice do Teu milagre. Aquele que errou, que foi confrontado e cuja fraqueza foi exposta diante de todos, é chamado a interceder. “Agora, restitui a mulher ao seu marido, porque ele é profeta, e orará por ti, e viverás.” A instrumentalidade da Tua graça é avassaladora. Tu não descartas o vaso rachado; tu o usas como canal de bênção. Abraão, o mentiroso temeroso, torna-se Abraão, o intercessor eficaz. Sua oração subiu, e as entranhas fechadas de uma casa inteira se abriram para a vida. Ensina-nos, Pai, esta lição sublime: que o nosso passado de tropeços não nos desqualifica do ministério da intercessão; pelo contrário, pode nos tornar mais urgentes, mais dependentes, mais conscientes de que todo fechamento de ventre, toda esterilidade espiritual, toda maldição só é revertida pelo poder de uma oração que se apoia, não na nossa retidão, mas na Tua misericórdia.
+Portanto, aqui estamos, vasos rachados, cheios de nossa própria Gerar. Usa-nos. Faze de nossa oração, manchada de memórias de fracasso, um instrumento para abrir ventres espiritualmente fechados. Que o milagre da Tua intercessão através de nós, imperfeitos, proclame ao mundo que a história avança, não pela força do homem, mas pelo poder da Tua fidelidade que transforma até mesmo o nosso erro em palco para a Tua glória. Em nome de Jesus, o Intercessor perfeito, oramos. Amém.
 
-Por isso, nós clamamos. Arrependidos dos nossos Gerares repetidos, confiantes na Tua intervenção soberana, e ousados na intercessão que nos confias. Oramos pelos Abimeleques. Pelas estruturas de poder. Pelas casas que estão sob juízo. Usa-nos, com todas as nossas falhas, como canais do Teu milagre. Faze-nos profetas que oram, mesmo quando ainda carregamos as marcas do nosso próprio medo. Porque o milagre maior não é a nossa perfeição, mas a Tua graça que transforma nosso erro em oportunidade para a Tua glória e em bênção para os outros.
-
-Em nome Daquele que é o Intercessor perfeito, no qual toda oração imperfeita encontra seu “Amém”.
-## Amém.
+## Amém

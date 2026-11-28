@@ -12,18 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  João 6   O Pão Que Desce do Céu e a Fome Que Não Cessa  Senhor, nós nos aproximamos de Ti com a mesma multidão faminta que seguiu Teus passos ao longo do mar da Galileia...."
 tags: ["esperanca", "fe"]
 ---
-
 # ORAÇÃO
-# João 6
+<br>
+
+# Jo 6
+<br>
+
+<br>
 
 ## ***O Pão Que Desce do Céu e a Fome Que Não Cessa***
+<br>
 
-Senhor, nós nos aproximamos de Ti com a mesma multidão faminta que seguiu Teus passos ao longo do mar da Galileia. Vimos os milagres, comemos do pão multiplicado, e nossos estômagos foram saciados. Mas, ó Cristo, nossa alma ainda geme. Como aquela multidão, corremos atrás de Ti por causa dos pães que perecem, e nossos corações são lentos para crer no Pão que desce do céu, que dá vida ao mundo. Nossas vidas são uma peregrinação contínua em busca de alimento que não sacia, de água que não mata a sede. Arrastamo-nos para este mundo, para seus banquetes efêmeros, e voltamos para casa com o espírito esvaziado, a consciência pesada, e um vazio que nenhuma conquista, nenhum prazer, nenhum reconhecimento pode preencher. Senhor, temos fome. Temos uma fome de eternidade que Tu mesmo plantaste em nós.
+Ó Deus eterno e bendito, nós nos prostramos diante de Ti, reconhecendo que os céus são o Teu trono e a terra o estrado dos Teus pés. Tu és o Autor de toda vida, o manancial de toda bondade, e diante de Ti a nossa fome mais profunda se revela. Nós Te louvamos, ó Senhor, porque em Tua insondável sabedoria, enviaste do céu o verdadeiro Pão, Teu Filho amado, para nutrir uma raça que perecia de inanição espiritual. A Tua mão é que prepara a mesa no deserto, e a Tua compaixão é que ouve o gemido das almas vazias.
 
-Ah, Pão da Vida! Tu nos falas palavras duras, palavras de espírito e vida. “A carne para nada aproveita”. E nós, como muitos dos Teus discípulos naquele dia, nos escandalizamos. Queremos um Cristo que apenas cure, que apenas alimente, que apenas resolva. Não queremos um Cristo que exija tudo, que diga: “Quem come a minha carne e bebe o meu sangue permanece em mim e eu nele”. Recuamos diante do custo, da rendição total, da ideia de mastigar Tua realidade, de fazer de Tua essência a nossa própria substância. É muito íntimo. É muito exigente. É muito sobrenatural. E assim, muitos se retiram. E Tu, com um olhar que atravessa as eras, nos pergunta também a nós, hoje, aqui, neste lugar seco de alma: “Vocês também não querem ir?”.
+Senhor, nós confessamos a nossa cegueira e a nossa pobreza de espírito. Como aquela multidão, temos corrido atrás das migalhas que o mundo oferece, saciando-nos com a comida que perece e deixando a nossa alma definhar. Temos ouvido as Tuas palavras de vida eterna e, ainda assim, muitas vezes nos escandalizamos com a simplicidade e a profundidade da Tua exigência: que nos alimentemos de Ti, que tomemos a Tua cruz como nosso sustento. A nossa carne se rebela, o nosso orgulho resiste, e o nosso coração, enganoso, prefere o banquete dos efêmeros ao pão humilde do céu. Temos fome, ó Cristo, uma fome que nada neste deserto pode saciar. Dá-nos, pois, de comer!
 
-Senhor, para quem iremos? Só Tu tens as palavras de vida eterna. Derrama sobre nós, nesta hora, um avivamento que comece não com barulho, mas com um silêncio quebrantado. Um avivamento de fome. Fome genuína por Ti. Fome que rejeita a comida dos porcos deste mundo e anseia pelo banquete da casa do Pai. Quebra nossa autossuficiência, nossa teologia cerebral e estéril, nossa religião de aparência. Conduz-nos, como Pedro, ao ponto da confissão desesperada e gloriosa: “Nós cremos e sabemos que és o Santo de Deus”. Não nos deixes ser daqueles que creem apenas por causa dos sinais, mas daqueles que creem porque viram e tocaram a Verdade encarnada, e não há mais volta.
+Concede-nos, Espírito Santo, um avivamento santo de fome genuína. Quebra a nossa autossuficiência e dissipa a ilusão de que podemos ser nutridos por qualquer outra coisa que não seja o próprio Cristo. Atrai-nos irresistivelmente ao Pai, para que sejamos trazidos ao Filho. Faze com que, como Pedro, sejamos levados àquela confissão desesperada e doce: “Senhor, para quem iremos? Só Tu tens as palavras da vida eterna”. Que esta não seja uma crença superficial, nascida do milagre visto, mas uma fé profunda, nascida do milagre experimentado no secreto da alma.
 
-Faz-nos comer. Faz-nos beber. Faz da Tua crucificação o nosso sustento diário. Que cada manhã seja um novo partir do Pão celestial, uma nova assimilação de Tua graça, uma nova rendição à Tua vontade. Que este milagre íntimo e silencioso—o milagre da fé que se alimenta de Cristo—seja mais real para nós do que qualquer pão material. Aviva Tua Igreja, Senhor. Não com espetáculo, mas com substância. Não com emoção vazia, mas com convicção profunda. Que sejamos uma geração que não apenas segue pelo pão, mas que permanece pela Palavra. Que não se retira quando a doutrina é difícil, mas que se apega mais firmemente, sabendo que só em Ti há vida.
+Faz de nós, portanto, uma geração que permanece. Alimenta-nos diariamente com Tua verdade, com Tua graça, com Tua própria vida. Que cada dia seja um novo partir deste Pão celestial, uma assimilação mais profunda de quem Tu és. E assim, saciados por Ti, que nossas vidas, finalmente, transbordem para a glória dAquele que é o Pão vivo que desceu do céu. Amém.
 
-Vem, Espírito Santo. Convicção-nos do pecado de buscarmos qualquer coisa antes de buscarmos Aquele que é o Pão. Atrai-nos irresistivelmente ao Pai, como o próprio Senhor Jesus disse: “Ninguém pode vir a mim, se o Pai, que me enviou, não o atrair”. Atrai-nos. Arrebata-nos. Sacia-nos. Para que, alimentados por Ti, possamos, enfim, viver—e viver para a glória dAquele que é o Pão vivo que desceu do céu.
+## Amém

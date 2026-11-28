@@ -17,14 +17,18 @@ tags: ["esperanca", "futuro", "duvida"]
 
 <br>
 
+
 # Gênesis 15
 
 <br>
+
 <br>
+
 
 ## ***Quando a Promessa Atrasada Atinge o Coração: A Fé que Deus Conta como Justiça***
 
 <br>
+
 
 ### Introdução
 

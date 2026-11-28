@@ -12,16 +12,21 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Provérbios 10   Ó Sabedoria, Derrama-te em Lágrimas de Arrependimento  Senhor, nós nos prostramos diante de Ti, não como sábios, mas como mendigos da Tua graça. O capítulo..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Provérbios 10
+<br>
+
+# Proverbios 10
+<br>
+
+<br>
 
 ## ***Ó Sabedoria, Derrama-te em Lágrimas de Arrependimento***
+<br>
 
-Senhor, nós nos prostramos diante de Ti, não como sábios, mas como mendigos da Tua graça. O capítulo que hoje meditamos, este tesouro de Provérbios, é como um espelho que nos mostra a nossa verdadeira face: a face do tolo que escolheu o caminho largo, a boca que profere insensatez, as mãos que se negam ao trabalho diligente. Nós lemos sobre o justo, cuja boca é fonte de vida, e nosso coração se contorce, porque conhecemos a fonte de morte que tantas vezes brotou de nossos lábios. Lemos sobre a bênção do Senhor que enriquece, e choramos, porque buscamos riquezas que a traça corrói, e negligenciamos o tesouro que é o Teu favor. Ó Deus, este salmo da sabedoria prática nos acusa, nos condena, nos revela a distância abissal entre o que sabemos ser correto e o que praticamos em nossa fraqueza.
+Ó Pai Eterno, Deus de toda sabedoria e verdade, nós nos achegamos a Ti com corações humildes, reconhecendo que a verdadeira luz só emana do Teu trono. Tu ordenaste os céus com inteligência e estabeleceste a terra sobre os pilares do Teu entendimento. Este tesouro de Provérbios que contemplamos é um raio da Tua mente santa, uma oferta da Tua orientação paternal para filhos errantes que, em sua cegueira, tropeçam nas trevas de seu próprio conselho. Nós nos curvamos diante da excelência do Teu conhecimento, confessando que toda a sabedoria do mundo é loucura diante da simplicidade majestosa da Tua vontade revelada.
 
-Clamamos por um milagre, Pai. Não um milagre espetacular diante das multidões, mas o milagre silencioso e tremendo da conversão diária. O milagre de um coração transformado que, de sua plenitude, fale a sabedoria que vem do alto. O milagre de uma vontade rendida, que escolhe o temor do Senhor como seu princípio orientador, mesmo quando a insensatez do mundo sussurra promessas mais doces e imediatas. Converte-nos, ó Espírito Santo! Faze com que a sabedoria destes provérbios não seja um código exterior que condena, mas uma lei interior de amor, escrita pelo Teu dedo em tábuas de carne, em nossos corações. Que a nossa memória se torne um celeiro do Teu conhecimento, para que nas horas de decisão, nas encruzilhadas da vida, não nos falte o pão do entendimento.
+Eis-nos aqui, ó Senhor, uma assembleia de insensatos, mendigando compreensão. Nossas almas estão ressequidas, nossas fontes estão contaminadas, e nossos caminhos, tortuosos. Clamamos por uma inundação de arrependimento, por um dilúvio de graça que lave a nossa língua dupla e dissolva o orgulho que se disfarça de conhecimento. Converte-nos, Espírito poderoso! Não nos deixes apenas admirar a sabedoria como um espectador admira uma joia distante; implanta-a em nossas entranhas, faz dela o sangue que corre em nossas veias, o instinto que move nossos passos. Que o temor do Senhor, que é o princípio do saber, torne-se em nós um tremor santo, um amor reverente que afugente toda a sombra do mal.
 
-Nós nos rendemos, Senhor. Rendemos nossa língua precipitada, para que seja governada pela prudência. Rendemos nossa preguiça disfarçada de ocupação, para que as mãos se movam com diligência, honrando-Te no suor do trabalho. Rendemos nosso coração que esconde ódio sob máscaras de civilidade, para que o Teu amor o purifique e o transborde em palavras de retidão. Como **Agostinho de Hipona** clamou em suas *Confissões* (397-398 d.C.), “Concede o que ordenas e ordena o que quiseres”. Ordenas a sabedoria, a integridade, a justiça. Concede-nos, pois, este dom. Derrama-Te sobre nós como um rio de sabedoria viva, que lave nossa insensatez, irrigue nossa aridez e produza em nós o fruto da justiça que tem a paz por seu efeito tranquilo. Que nossas vidas, remidas e transformadas, se tornem elas mesmas um provérbio vivo, uma narrativa da Tua graça operante, para que o mundo veja e conheça que só em Ti há caminho de vida. Em nome de Jesus, a Sabedoria de Deus encarnada, oramos.
+Oh, que paradoxo glorioso Tu nos revelas! A sabedoria que desejamos não é conquistada pela arrogância do estudo, mas recebida na humildade do quebrantamento. Ela não floresce no solo adubado da auto-suficiência, mas brota do terreno úmido das lágrimas. Portanto, aceitamos com gratidão este espelho da Lei que nos mostra nossa deformidade, pois é somente ao vermos nossa nudez e pobreza que corremos para ser vestidos pela justiça de Cristo. Ele é, para nós, a Sabedoria feita carne, o Provérbio vivo do céu. Que Ele seja formado em nós, para que nossa vida seja um dito sábio, uma palavra eloquente do Teu poder transformador, e nossa partida deste mundo não seja o silêncio do tolo, mas o testemunho eterno do justo, cuja memória será sempre uma bênção.
 
-## Amém.
+## Amém

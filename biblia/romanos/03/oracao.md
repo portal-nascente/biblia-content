@@ -12,20 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Romanos 3   Ó Justiça que nos Veste  Senhor, nós nos prostramos diante de Ti, não com as vestes de nossa própria justiça, que não passam de trapos imundos, mas com o coraç..."
 tags: ["luto"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Romanos 3
+<br>
+
+<br>
 
 ## ***Ó Justiça que nos Veste***
+<br>
 
-Senhor, nós nos prostramos diante de Ti, não com as vestes de nossa própria justiça, que não passam de trapos imundos, mas com o coração nu, exposto à luz cegadora do Teu tribunal. Vimos, neste capítulo, o silêncio sepulcral que se abate sobre a humanidade. A boca fechada. A garganta que não pode emitir um único som de defesa. Todo o mundo encerrado sob o pecado, e nós, Senhor, estávamos lá. Nós éramos a multidão muda, a assembleia condenada, o coro que perdeu o direito de cantar. E diante desse abismo de nossa própria ruína, clamamos. Não por equidade, mas por misericórdia. Não por mérito, mas por milagre.
+Ó Senhor Deus, nós nos achegamos a Ti com corações despidos, rasgando de nós mesmos os farrapos da nossa própria justificação. Nós nos curvamos diante daquele tribunal onde toda boca se cala e todo o mundo se torna réu perante Ti. Não temos argumento, não temos defesa; só nos resta o silêncio esmagador da culpa e o veredito terrível da Tua santa Lei, que nos mostra a profundidade do abismo entre a Tua pureza e a nossa corrupção. Em adoração temerosa, reconhecemos que a Tua retidão é um fogo consumidor, e nós somos palha. Aqui, na luz da Tua santidade, toda a nossa glória se desfaz, e só nos cabe prostrar-nos.
 
-Ah, Pai, que golpe em nossa soberba! Que lâmina afiada a Tua Lei, que nos mostra o câncer, mas não traz a cura. Ela nos acusa, nos sela a sentença, e nos deixa ali, contemplando a fenda intransponível entre a Tua santidade e a nossa corrupção. Nossas lágrimas, Senhor, são de um luto verdadeiro. Choramos não pela consequência, mas pela essência. Choramos porque vimos, de relance, a horrível beleza da Tua retidão e o que somos à sua sombra. Não há um justo, nem um sequer. Não há quem busque. Não há. As palavras ecoam em nossa alma como um dobre de sino. É o fim de nós. É o fim de qualquer projeto de auto-salvação, de qualquer barganha religiosa, de qualquer orgulho disfarçado de virtude.
+Ah, Pai! Esta é a morte. Este é o luto mais profundo da alma, quando vemos que não há em nós um justo, nem um sequer. Choramos não apenas pelos nossos atos, mas pela nossa própria natureza, enlaçada e vendida ao pecado. A Lei, essa espada brilhante, aponta para o nosso mal, mas não pode trazê-lo cura; ela nos acusa, mas não pode nos salvar. Ela nos deixa nus, envergonhados e sem esperança, diante da fenda intransponível que nós mesmos cavamos com nossas rebeliões. Este é o fim de toda a jactância humana, o sepultamento de qualquer projeto de auto-salvação. Nós estamos perdidos, Senhor, e sabemos que estamos.
 
-Mas, ó mistério insondável! Ó milagre que racha a história! É justamente aqui, no fundo deste poço de desespero, que ouvimos o primeiro acorde da mais doce melodia. "Mas agora", grita o apóstolo. "Mas agora", sussurra o Teu Espírito ao nosso espírito morto. Manifestou-se a justiça de Deus! Não a justiça que condena, mas a justiça que justifica. A justiça que vem pela fé em Jesus Cristo. Senhor, nós nos agarramos a esta verdade como náufragos à tábua única. A Tua justiça não foi relaxada, foi satisfeita. A Tua ira não foi ignorada, foi esgotada na cruz do Teu Filho. O sangue de Cristo, o sangue do Cordeiro sem mácula, tornou-se a nossa propiciação. Ele foi posto por Ti como sacrifício de expiação, recebendo em Si o golpe que era nosso, para que recebêssemos em nós a benção que era dEle.
+Mas ó insondável riqueza da Tua graça! Ó mistério que confunde a sabedoria dos sábios! É no fundo deste desespero, nesta cova escura da condenação, que brilha a luz da Tua justiça vindoura. “Mas agora”, eis o grito que parte da cruz! Manifestou-se a justiça de Deus, não a que condena, mas a que justifica. A justiça que é pela fé em Jesus Cristo. Nós nos agarramos a Ele, ó Pai, como o condenado se agarra ao perdão real. Teu Filho, o Cordeiro imaculado, foi posto como propiciação pelo seu sangue. Nele, a Tua justa ira foi satisfeita; nele, a sentença sobre nós foi cumprida; nele, a justiça que exigias se tornou a justiça que nos ofereces. Que troca maravilhosa! Que amor incompreensível!
 
-Por isso, neste momento de oração, não oferecemos promessas vazias. Oferecemos rendição. Nós nos rendemos, Senhor, à lógica gloriosa e subversiva da graça. Destronamos o nosso ego e coroamos a Cristo como nossa única justiça, nossa única paz, nossa única esperança. Clamamos por um avivamento que comece neste lugar de rendição. Um avivamento que não seja barulho de emoção, mas o silêncio profundo de corações que finalmente pararam de tentar e começaram a confiar. Um avivamento de conversões genuínas, onde homens e mulheres deixam de confiar em sua própria bondade e se lançam, de corpo e alma, sobre a justiça alienígena e perfeita de Cristo.
+Portanto, aqui nos rendemos. Destronamos para sempre o nosso eu e coroamos a Cristo como nossa única justiça. Que esta verdade não seja apenas doutrina em nossa mente, mas o ar que respiramos, a fundação sobre a qual caminhamos. Faz de nós testemunhas deste evangelho estranho e glorioso: que Deus é justo e justificador daquele que tem fé em Jesus. Que nossas vidas, vestidas com a justiça dAquele que não conheceu pecado, sejam hinos visíveis ao Teu louvor, até que a fé se torne visão e a graça se dissolva em glória. Em nome de Jesus, o Autor da nossa fé, oramos.
 
-Faz de nós testemunhas desta justiça que veste o nu, que justifica o ímpio, que dá voz ao mudo. Que nossas vidas, remidas e declaradas justas, sejam cânticos ambulantes do Teu louvor. Que a lei da fé ecoe de nossos lábios não como dogma frio, mas como o anúncio do maior milagre: que Deus é justo e justificador daquele que tem fé em Jesus. Nós Te louvamos, ó Pai, pelo sangue que fala melhor coisas que o de Abel. Nós Te adoramos, ó Cordeiro, pela justiça que nos veste como manto nupcial. Derrama sobre nós o Teu Espírito, para que, firmados nesta graça, vivamos para a glória do Teu nome. Em nome de Jesus, o Autor e Consumador da nossa fé, oramos.
-
-## Amém.
+## Amém

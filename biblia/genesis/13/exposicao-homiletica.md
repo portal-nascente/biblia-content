@@ -17,14 +17,18 @@ tags: ["mudanca", "frustracao", "esperanca", "solidao"]
 
 <br>
 
+
 # Gênesis 13
 
 <br>
+
 <br>
+
 
 ## ***A Geografia da Graça: Conflito, Escolha e a Reafirmação da Aliança em Gênesis 13***
 
 <br>
+
 
 ## Texto-base: Gênesis 13:1-18
 ## Eixo Teológico: A crise da prosperidade na comunidade da aliança e a resposta da fé generosa que desencadeia uma confirmação cósmica das promessas divinas, estabelecendo um contraste perene entre a visão que se apodera e a visão que recebe.

@@ -12,18 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Atos 27   No Olho do Furacão, a Tua Voz  Senhor, nós Te invocamos do meio da nossa própria tempestade. Como Paulo e aqueles duzentos e setenta e seis homens naquele navio..."
 tags: ["ansiedade", "medo"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Atos 27
+<br>
+
+<br>
 
 ## ***No Olho do Furacão, a Tua Voz***
+<br>
 
-Senhor, nós Te invocamos do meio da nossa própria tempestade. Como Paulo e aqueles duzentos e setenta e seis homens naquele navio de carga, nós também sentimos o vento nordeste, violento e impiedoso, soprar contra os nossos planos mais bem traçados. Vemos a carga das nossas seguranças sendo lançada ao mar, os aparelhos do nosso próprio engenho desfeitos, e o sol e as estrelas, os pontos de referência da nossa razão, sumidos há muitos dias por detrás de uma escuridão cerrada. A esperança de sermos salvos vai-se gradualmente desvanecendo, e o desespero, como um frio úmido, penetra até a alma. É aqui, no centro do caos, onde toda a vanglaria humana é reduzida a silêncio, que nós clamamos. Nós Te clamamos, ó Deus da bonança e do furacão.
+Ó Deus Eterno, Soberano sobre os ventos e as ondas, nós nos prostramos diante de Ti no meio deste vendaval que sacode as nossas almas. Tu és Aquele que traça o curso das tempestades e estabelece os limites para o mar furioso. Nós Te reconhecemos como o único Porto de verdadeira segurança, a âncora imutável da alma, escondida atrás do véu. Ainda que os céus pareçam de bronze e a terra se dissolva, o Teu trono permanece firme, e o Teu propósito não pode ser frustrado. Nós Te adoramos, não apenas pelo abrigo tranquilo, mas pela própria tempestade que nos leva de volta aos Teus braços.
 
-Tu, que falaste a Paulo naquela noite de angústia total, através da visita de um anjo, fala também a nós. Não por mérito nosso, pois como aquele navio, nós também zarparam contra o Teu conselho, insistindo em rotas mais cômodas, em portos mais amenos, ignorando os ventos contrários da Tua Palavra. Nós navegamos com a carga pesada do nosso orgulho, com as velas inchadas da nossa auto-suficiência. E agora, o temporal nos alcançou. A tempestade da nossa era, a Euroaquilão da cultura, da ansiedade, da descrença, nos arrasta para os bancos de areia do desespero. Nós lançamos a âncora, mas ela arrasta. Tememos naufragar. Tememos a morte espiritual, a separação eterna. Senhor, tem misericórdia.
+Senhor, nós confessamos a nossa insensatez. Como aqueles marinheiros, muitas vezes insistimos em zarpar quando Tu ordenavas que ficássemos no porto. Confiamos nos frágeis cascos da nossa própria prudência e nas velas rotas da nossa força. Agora, a Euroaquilão da angústia nos arrasta, a carga da nossa vaidade foi lançada ao mar, e a escuridão nos cerca. A esperança de salvação parece desvanecer-se. Clamamos a Ti do fundo deste abismo, do olho deste furacão que nós mesmos ajudamos a conjurar. Não por qualquer mérito nosso, mas pela Tua infinita compaixão, fala-nos. Quebra o rugido do vento com a Tua voz suave e forte. Dá-nos ouvidos para ouvir, no caos, a Tua promessa imutável.
 
-Assim como disseste a Paulo: “Não tenha medo”, diz-nos hoje. A Ti pertencem este mar e esta fúria. A Ti pertence a nossa vida e a nossa morte. Nós nos rendemos. Nós nos rendemos ao Teu senhorio, como aqueles soldados cortaram os cabos dos botes e se abandonaram à correnteza da Tua providência. Nós clamamos pelo milagre. O milagre da conversão que aconteceu naquele barco à deriva, quando centenas de corações endurecidos pelo medo ouviram a palavra de esperança e creram no Deus de Paulo. Faz isso conosco, Senhor. Arrebata-nos do olho deste furacão. Converte-nos no meio do caos. Que a nossa tempestade seja o vento que nos leva, não ao naufrágio, mas à praia da Tua graça, onde todos chegaremos sãos e salvos, sem perder uma única vida que Tu amas.
+Ó Pai, nós nos agarramos à Tua palavra como homens que se agarram a tábuas de um naufrágio. Tu disseste: "Não temas". E essa ordem é a nossa única certeza. Nós nos rendemos. Cortamos os cabos dos nossos botes salva-vidas, desses planos de fuga que são apenas ilusões. Abandonamo-nos à correnteza da Tua providência, confiantes de que ainda que o navio da nossa vida se despedace, a Tua mão nos conduzirá à praia. Converte-nos neste tumulto. Que o nosso medo seja transformado em fé, e o nosso desespero, em dependência sagrada. Que esta tempestade não seja o nosso fim, mas o vento contrário que, pela Tua graça, nos impele diretamente para os Teus braços.
 
-Nós Te agradecemos, Pai, porque mesmo quando o navio se fez em pedaços no choque com os recifes, a Tua promessa se manteve firme. Todos chegaram à terra. A nossa fé, hoje, é essa tábua solta à qual nos agarramos. É Cristo. Ele é a nossa passagem segura através do mar revolto. Ele é o anjo da aliança que vem na noite mais escura. Nós O agarramos. Nós nos lançamos sobre Ele. E com lágrimas de arrependimento e de uma esperança que já não é nossa, mas Tua, nós nos comprometemos. Comprometemo-nos a, chegando a terra firme, a viver somente para Aquele que acalma os mares e salva os náufragos. Faze-nos instrumentos do Teu milagre para outros que ainda estão à deriva. Em nome de Jesus, o nosso Porto Seguro, oramos.
+E assim, com o coração aliviado por uma esperança que não vem de nós, nós Te agradecemos. Agradecemos porque o naufrágio não é a última palavra para aqueles que estão em Cristo. Ele é a própria tábua de salvação, o rochedo eterno no mar da ira. Quando tudo mais se desfizer, Ele permanecerá. E nós, chegando à margem da Tua misericórdia, molhados e exaustos, mas vivos, levantaremos altares de gratidão. Comprometemo-nos a viver, daqui em diante, como náufragos salvos, apontando para outros, na escuridão, a luz do único Farol que pode guiá-los em segurança para casa. Em nome de Jesus, o nosso Piloto e Salvador, oramos.
 
-## Amém.
+## Amém

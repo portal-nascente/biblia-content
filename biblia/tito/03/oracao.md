@@ -12,20 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Tito 3   Ó Fonte da Graça, Derrama-Te Sobre Nós  Senhor, Deus da bondade e do amor pela humanidade, nós nos prostramos diante de Ti, não com mérito algum em nossas mãos, m..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Tito 3
+<br>
+
+<br>
 
 ## ***Ó Fonte da Graça, Derrama-Te Sobre Nós***
+<br>
 
-Senhor, Deus da bondade e do amor pela humanidade, nós nos prostramos diante de Ti, não com mérito algum em nossas mãos, mas com a consciência nua daquilo que fomos. Lembramo-nos, ó Eterno, e a lembrança nos corta a alma: éramos insensatos, desobedientes, desgarrados e escravos de paixões e prazeres diversos. A nossa vida era malícia e inveja, odiosos e odiando-nos uns aos outros. Esta é a paisagem desolada do nosso coração natural, o retrato que Tito, teu servo, nos apresenta como espelho. E ao olharmos, Senhor, só nos resta gemer. São lágrimas de vergonha, de arrependimento tardio, de constatação amarga. Nós éramos isso. E, por Tua graça, não somos mais.
+Ó Pai eterno, Deus de toda bondade e amor pela humanidade, nós nos prostramos diante do Teu trono de graça, não trazendo em nossas mãos obras de justiça, mas a consciência nua e trêmula daquilo que fomos. Contemplamos a paisagem desolada de nossa antiga condição, a insensatez, a desobediência, o ser arrastado por paixões vãs e prazeres que levam à morte. E diante desse espelho, só nos resta confessar nossa miséria e clamar pela Tua compaixão, pois Tu és o único que pode olhar para tal ruína e ainda assim chamar por amor.
 
-Mas, ó Pai de misericórdias, não nos deixes contemplar apenas o abismo de onde fomos tirados. Fixa os nossos olhos, arrebata os nossos corações para o milagre! Pois, quando se manifestaram a tua bondade e o teu amor por nós, não foi por atos de justiça que praticamos, mas **segundo a tua misericórdia**. Esta é a palavra que nos desarma, que nos faz cair de joelhos: *misericórdia*. Tu nos salvaste mediante o lavar regenerador e renovador do Espírito Santo, que Tu derramaste sobre nós generosamente, por meio de Jesus Cristo, nosso Salvador. Ó mistério inesgotável! Não foi uma limpeza superficial, um ajuste moral. Foi um novo nascimento, uma ressurreição interior. Fomos regenerados. Fomos renovados. O Espírito foi derramado… *generosamente*. A abundância desta linguagem nos afoga em gratidão. É um milagre que pede, a cada dia, para se repetir em fogo vivo em nossas entranhas.
+Senhor, nossa alma se agarra não ao abismo de onde fomos tirados, mas ao milagre que nos arrancou dele. Quando se manifestou a Tua bondade, não foi por causa de algo que havíamos feito; foi segundo a Tua misericórdia. Esse é o alicerce que faz tremer nossa alma: misericórdia, pura, soberana, imerecida. Tu nos lavaste com o banho regenerador, Tu nos renovaste pelo Teu Espírito, derramado sobre nós com abundância generosa, através de Jesus Cristo. Ó mistério glorioso! Não foi um remendo, foi um novo nascimento. Não foi um conserto, foi uma ressurreição. O Espírito foi derramado… generosamente. Esta palavra nos inunda, nos humilha e nos enche de um assombro grato que não cessa.
 
-Por isso, clamamos por avivamento, Senhor! Não um mero entusiasmo passageiro, mas essa renovação profunda do Espírito, essa torrente generosa que lava a nossa letargia, que incendeia a nossa frieza. Aviva-nos na memória constante da nossa antiga condição, para que a humildade seja o nosso manto permanente. Aviva-nos na contemplação diária da tua misericórdia, para que a gratidão transborde em louvor autêntico. Aviva-nos na certeza da herança eterna, para que vivamos neste tempo presente com os pés no chão da tua obra, mas o coração no céu da tua promessa.
+Por isso, com corações sedentos, clamamos por um derramamento contínuo, por um avivamento que não seja apenas sentimento, mas essa mesma torrente renovadora inundando nossa aridez. Aviva em nós a memória da escravidão passada, para que a humildade seja nosso hálito. Aviva em nós o frescor da Tua misericórdia, para que a gratidão seja nossa força. Aviva em nós a certeza da herança eterna, para que vivamos este tempo presente como estrangeiros conscientes, com os pés firmes na Tua obra e o coração ancorado na Tua promessa.
 
-Faze-nos, ó Deus, zelosos na prática de boas obras, como Tito tão pragmaticamente instrui. Que nossa fé, recebida de graça, não seja infrutífera, mas ativa em amor. Que nos apliquemos a fazer o bem, a atender às necessidades urgentes, a viver de modo piedoso neste mundo presente. Que sejamos, de fato, teus agentes de bondade, a extensão prática do teu amor pela humanidade. Reaviva a tua igreja, Senhor. Converte os que ainda caminham na insensatez de outrora. Realiza o milagre da nova criação em corações endurecidos. Derrama o Teu Espírito. Faze-nos chorar pelo que fomos, celebrar pelo que somos em Ti, e lutar, com santa paixão, por viver o que seremos.
+E, assim avivados, faze-nos zelosos nas boas obras, ó Deus. Que a fé recebida de graça não seja infrutífera, mas ativa e prática em amor. Aplica-nos às boas obras, às necessidades urgentes, a uma vida piedosa neste mundo. Que sejamos canais da mesma bondade que nos alcançou. Reaviva Tua Igreja, converte os que ainda vagueiam na insensatez, realiza o milagre da nova criação em corações de pedra. Nós nos rendemos, mais uma vez, não aos nossos esforços, mas ao Teu governo gracioso e ao Teu Espírito, generosamente derramado. Toma-nos, transforma-nos, usa-nos, para a glória daquele que nos justificou pela Sua graça, Jesus Cristo, nosso Salvador.
 
-Nós nos rendemos, outra vez, ao teu governo gracioso. Não aos nossos esforços, não aos nossos planos, mas ao teu Espírito, generosamente derramado. Toma-nos, transforma-nos, usa-nos. Para a glória daquele que nos justificou pela sua graça, Jesus Cristo. Em cujo nome oramos e esperamos, tremendo e confiantes.
-
-## Amém.
+## Amém

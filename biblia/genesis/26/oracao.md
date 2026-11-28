@@ -12,24 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Gênesis 26   Das Sementes na Seca ao Cântico no Deserto  Senhor, Deus de Abraão, Deus de Isaque, Deus do juramento que atravessa gerações, nós nos prostramos diante de Ti,..."
 tags: ["medo"]
 ---
-
 # ORAÇÃO
-# Gênesis 26
+<br>
+
+# Genesis 26
+<br>
+
+<br>
 
 ## ***Das Sementes na Seca ao Cântico no Deserto***
+<br>
 
-Senhor, Deus de Abraão, Deus de Isaque, Deus do juramento que atravessa gerações, nós nos prostramos diante de Ti, não como espectadores de uma história antiga, mas como herdeiros desesperados da mesma promessa. Nossas almas são como a terra de Gerar, áridas, fendidas pela incerteza, espremidas entre a fome do mundo e a memória do Teu pacto. Vemos Isaque, Senhor, plantando naquele ano de fome, e nosso coração se contorce. Quem semeia no deserto? Quem investe esperança onde só há poeira e desalento? Nossas mãos estão vazias, nossa fé é uma semente minúscula e ressequida, e o vento quente do ceticismo sopra, sussurrando que é loucura, que é tempo de emigrar, de buscar pastos mais verdes longe do lugar da Tua voz.
+Ó Deus eterno, Jeová dos pactos imutáveis, cuja fidelidade atravessa as gerações como um rio poderoso que não pode ser contido, nós, Teus filhos errantes, nos curvamos diante do esplendor do Teu caráter. Tu és o Deus que Se revela a Abraão, a Isaque e a Jacó, o Deus que amarra a Tua glória a promessas que os séculos não podem desgastar. Nós Te adoramos, não por aquilo que nossos olhos veem, mas pela certeza do que a Tua boca falou. Em meio às paisagens áridas de nossa jornada, é o Teu juramento que sustenta os céus e a nossa frágil esperança. A Ti, que ordenas as estações e governas a fome e a fartura, pertencem a honra e a adoração.
 
-Ah, mas Tu, ó Deus, não és prisioneiro das estações do mundo! A fome que assola a terra é o cenário escolhido para a Tua glória. Isaque semeou, e colheu cem por um. Não foi um acaso, não foi sorte. Foi o milagre da obediência no lugar errado, no tempo errado, aos olhos de todos. É sobre isso que choramos, Jeová-Jiré. Nós temos buscado a colheita em terras estrangeiras, em filosofias áridas, em poços cavados por mãos humanas que só dão lodo. E nos encontramos, outra vez, sedentos, em conflito com os filisteus da nossa própria alma, tapando os poços da herança espiritual com a terra do pragmatismo e do medo.
+Senhor, nossas almas são um deserto. A seca do medo ressecou a terra do nosso coração, e a fome do mundo sussurra que devemos fugir, abandonar o lugar da Tua promessa em busca de alívio imediato. Confessamos que temos cobiçado os poços entulhados do Egito, as soluções rápidas que só dão lodo. Temos olhado para a semente da obediência em nossa mão e, vendo a terra ressequida ao redor, a temos guardado, considerando loucura lançá-la ao pó. Perdoa nossa incredulidade. Perdoa nossa disposição para negociar a herança por um prato de lentilhas, para trocar Berseba por Gerar, se assim pudermos evitar o conflito. Nós clamamos, ó Deus de Isaque, pela graça de semear na seca. Dá-nos a fé visceral que revolve a terra da desobediência e planta, com lágrimas e suor, no lugar exato onde Tu nos ordenaste ficar.
 
-Rasga os céus e desce, ó Deus de Isaque! Derrama sobre nós um espírito de *retorno*. Retorno ao poço de Esequiel, o “lugar espaçoso”. Retorno à obediência simples de semear onde Tu ordenaste, mesmo que a paisagem grite escassez. Nossas vidas são um campo de Gerar, Senhor. Dá-nos a coragem de revolver a terra dura do nosso coração com a enxada da Tua Palavra. Planta em nós a semente do Teu Verbo, ainda que as nuvens se neguem e a lógica nos abandone. Faze-nos crer, com uma fé que suja as mãos de terra, que a Tua bênção não é produto das circunstâncias, mas a causa delas.
+Eis o mistério glorioso que nos humilha e nos enche de assombro: Tu escolhes o ano da fome para manifestar a Tua provisão. A obediência no tempo errado, aos olhos do mundo, é o solo predileto para o milagre. A colheita centuplicada não vem da fertilidade da terra, mas da fidelidade do Deus da terra. O poço das águas vivas não jorra do acaso, mas do labor incessante daquele que cava nos lugares do juramento do seu pai. Tu nos ensinas, ó Senhor, que a verdadeira prosperidade nasce não da fuga do deserto, mas da permanência nele com Ti. A bênção não é uma recompensa pelas circunstâncias favoráveis; é a causa que transforma as circunstâncias.
 
-Vemos Isaque cavando de novo os poços de seu pai. Os filisteus os entulhavam de terra, e ele os desentulhava. Eles disputavam os nomes, e ele seguia cavando. Até que veio Reobote, o “lugar espaçoso”, e depois Berseba, o “poço do juramento”. Esta é a nossa súplica lírica, ó Deus da aliança: concede-nos a perseverança santa do cavador de poços. Que não desistamos diante do entulho do pecado, da oposição, do cansaço. Dá-nos força para cavar, no silêncio da oração, na disciplina secreta, na fidelidade invisível, até que jorrem em nosso interior as águas vivas do Teu Espírito, as águas de Reobote, que nos darão espaço no espírito, e as águas de Berseba, onde renovaremos o pacto contigo, e diremos: “O Senhor agora nos deu espaço, e prosperaremos na terra”.
+Portanto, mantém-nos em nosso Gerar, ó Pai. Prendenos pelo Teu Espírito no lugar da Tua ordenança, ainda que a fome assola e os filisteus nos confrontem. Que nossa vida seja um cavar contínuo, paciente, até que encontremos Reobote, o lugar espaçoso da alma, e Berseba, o poço do renovado pacto. E que, ao fim, nossa simples e teimosa obediência seja um testemunho tão claro que até os incrédulos sejam forçados a declarar: "Verdadeiramente, o Senhor está neste lugar". A Ti seja toda a glória, pelo milagre da semente que frutifica no deserto e do cântico que brota da seca.
 
-Senhor, este capítulo termina com Esaú, e nosso coração se parte. Dois filhos. Um, herdeiro da promessa, habitando em Berseba. O outro, desprezando a primogenitura, casando-se com mulheres que eram amargura de espírito. É um espelho terrível para nossas almas. Clamamos por um avivamento que não seja apenas emoção, mas *discernimento*. Um avivamento que ensine nossos filhos a valorizar o poço sobre o prato de lentilhas, a herança espiritual sobre o alívio imediato. Toca as novas gerações, Pai. Que elas vejam em nós, não filisteus espirituais cheios de contenda, mas cavadores de poços, semeadores no deserto, homens e mulheres em cujas vidas se cumpre o juramento feito a Abraão.
-
-Por fim, clamamos pelo milagre. O milagre da colheita centuplicada no ano da fome. O milagre da água jorrando onde só havia pedra. O milagre da paz no campo da contenda. Mas, sobretudo, clamamos pelo maior de todos os milagres: o milagre da rendição. Quebra nossa teimosia, como quebraste a de Isaque, impedindo-o de descer ao Egito. Mantém-nos em Gerar, no lugar da Tua ordem, ainda que seja o lugar da seca. Porque preferimos a seca contigo, do que os rios do Egito longe da Tua face. Faze-nos prosperar no deserto, para que o mundo filisteu olhe e diga, constrangido: “Verdadeiramente, o Senhor é contigo”. E que toda a glória, como para Isaque, seja claramente Tua.
-
-Nós nos rendemos. Toma a nossa semente, toma o nosso cajado, toma o nosso coração. Cavaremos até que a água brote, e cantaremos no deserto.
-
-**Amém.**
+## Amém

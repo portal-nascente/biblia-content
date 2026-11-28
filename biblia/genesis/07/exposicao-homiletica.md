@@ -17,15 +17,19 @@ tags: ["medo", "ansiedade", "duvida", "mudanca", "esperanca", "futuro", "batalha
 
 <br>
 
+
 # Gênesis 7 
 
 <br>
+
 <br>
+
 
 
 ## ***A Arca da Misericórdia: Quando o Julgamento Divino Revela a Graça Salvadora***
 
 <br>
+
 
 
 

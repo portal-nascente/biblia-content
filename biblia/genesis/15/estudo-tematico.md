@@ -17,14 +17,18 @@ tags: [""]
 
 <br>
 
+
 # Gênesis 15
 
 <br>
+
 <br>
+
 
 ## ***Fé, Estrelas e Pacto Sangrento: A Aliança da Promessa e a Gramática da Esperança em Gênesis 15***
 
 <br>
+
 
 ---
 

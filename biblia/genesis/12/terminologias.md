@@ -17,14 +17,18 @@ tags: [""]
 # TERMINOLOGIAS CHAVES
 <br>
 
+
 # Gênesis 12
 
 <br>
+
 <br>
+
 
 ## ***A Anatomia da Promessa: Uma Disseção Profunda dos Termos Teológicos que Estruturaram a Aliança Abraâmica***
 
 <br>
+
 
 
 # AS PALAVRAS QUE FUNDARAM UMA JORNADA: UMA DISSECÇÃO DOS TERMOS-CHAVE DE GÊNESIS 12

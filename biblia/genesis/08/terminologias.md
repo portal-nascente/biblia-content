@@ -19,14 +19,18 @@ tags: []
 <br>
 
 
+
 # Gênesis 8 
 
 <br>
+
 <br>
+
 
 ## ***Terminologias do Recomeço***
 
 <br>
+
 
 
 ## Introdução
@@ -664,6 +668,5 @@ Que ao estudarmos estas palavras, não apenas **conheçamos** mais, mas **adorem
 
 &nbsp;
 
-***
 
 **Este estudo é oferecido como contribuição ao estudo lexical reverente — que honra cada palavra como dádiva divina digna de contemplação.**

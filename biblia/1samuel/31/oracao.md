@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Samuel 31  Das Cinzas de Gilboa, Um Cântico Novo  Senhor, Deus dos Exércitos, Deus da Aliança que não falha, nós nos prostramos diante de Ti neste momento, não de um palá..."
 tags: ["amor", "batalha", "luto"]
 ---
-
 # ORAÇÃO
-# 1Samuel 31
+<br>
+
+# 1samuel 31
+<br>
+
+<br>
+
 ## ***Das Cinzas de Gilboa, Um Cântico Novo***
+<br>
 
-Senhor, Deus dos Exércitos, Deus da Aliança que não falha, nós nos prostramos diante de Ti neste momento, não de um palácio, mas das encostas áridas de Gilboa. Nossos olhos veem, através da névoa da história, a cena final de uma tragédia que ecoa em nossas próprias almas: a armadura real manchada de poeira e sangue, o corpo do ungido trespassado, a coroa trocada de mãos em desonra, e o silêncio pesado de uma esperança que se apaga. É das cinzas desta derrota, ó Jeová, que nossa oração se ergue—não em triunfo, mas em tremendo reconhecimento de que todo reino construído sobre a vontade própria termina aqui. Todo Saul que habita em nós, toda rebeldia sutil, toda confiança na própria estatura e no brilho das armas humanas, encontra seu fim soberano e terrível em Gilboa. E diante deste monte de juízo, nós clamamos: aviva-nos!
+Ó Deus Eterno, Jeová dos Exércitos, cujo trono permanece inabalável sobre as ruínas de todos os reinos terrenos, nós nos curvamos diante de Ti no vale sombrio de Gilboa. Nossas almas contemplam, com temor e tremor, o cenário solene de Tua justiça irrefutável: a coroa arrancada, a espada silenciosa, o fim de uma unção desperdiçada. Diante desta montanha de juízo, confessamos que toda altivez humana é pó, e toda armadura forjada pela vontade própria não passa de um frágil escudo contra o Teu soberano desígnio. Em meio às cinzas da nossa própria rebeldia, nós, contritos, reconhecemos que só em Ti há refúgio, e só de Ti vem a verdadeira coroa.
 
-Nós choramos, Pai, não apenas pela queda de um rei, mas pela queda que ele representa—a queda do coração que Te ouviu e depois Te desprezou; que foi cheio do Teu Espírito e depois se esvaziou em busca de fantasmas; que começou pequeno em seus próprios olhos e terminou grande apenas em sua própria ruína. Esta narrativa é um espelho, Senhor, e nele vemos nossos próprios desvios, nossa própria propensão a erguer monumentos ao nosso próprio nome sobre a terra que deveria ser altar ao Teu. As flechas do inimigo que encontraram Saul e seus filhos encontram, simbolicamente, o alvo de nossa autossuficiência. A espada que o poupou da zombaria foi, em sua última e trágica misericórdia, um severo lembrete de que há coisas piores do que a morte física: há a morte da vocação. E assim, com lágrimas de arrependimento que lavam a poeira de nossas próprias batalhas mal-orientadas, nós suplicamos: derrama sobre nós um avivamento que comece no quebrantamento!
+Senhor, nosso espírito geme ao ver no espelho desta história a nossa própria imagem decaída. Choramos pelo Saul que habita em nós—pelo coração que ouve Tua voz e depois a sussurra, que recebe Teu Espírito e depois O entristece, que começa humilde e termina edificando monumentos à sua própria glória. As flechas que findaram aquela vida são as mesmas que perfuram nossa vã confiança; a espada que trouxe o fim terreno foi um ato severo de misericórdia, revelando que há uma morte mais terrível: a morte do propósito para o qual fomos chamados. Em nosso quebrantamento, clamamos por Tua mão cirúrgica. Arranca de nós este coração obstinado, este temor aos homens, esta paixão por reinos efêmeros.
 
-Faze-nos ver, ó Deus, que o teu juízo sobre a casa de Saul não foi o fim da Tua história, mas a limpeza do palco para a Tua verdadeira graça. Enquanto Jabes-Gileade chora e queima seus corpos com fogo piedoso, nós discernimos um lampejo da Tua preservação misericordiosa—até os restos mortais são resgatados do escárnio. Isto nos dá esperança! Se Tu guardaste os ossos do rei rejeitado da profanação, quanto mais guardarás os vivos que se arrependem e se voltam para Ti? Nós clamamos por um milagre, Espírito Santo: o milagre da ressurreição interior. Tira o coração de pedra, o coração de Saul que é obstinado e temeroso dos homens, e dá-nos um coração segundo o Teu, um coração como o de Davi—um homem segundo o Teu próprio coração, mesmo em suas falhas, sempre voltado para Ti em dependência e canto.
+E ainda, ó Deus de inesgotável graça, vemos em Jabes-Gileade um raio de Tua fidelidade. Se Tu preservaste os ossos do rejeitado do escárnio, quanto mais guardarás vivos os que se arrependem e buscam Tua face? O Teu juízo sobre um rei não é o fim da Tua história, mas a preparação do caminho para o Teu Rei. Assim, suplicamos: faze morrer em nós o último vestígio de Saul, para que em nós ressurja a imagem de Davi—não um homem sem falhas, mas um homem segundo o Teu coração, cuja vida é um cântico de dependência. Que nossa derrota seja o solo onde a semente do Teu avivamento germina.
 
-Senhor, rendemo-nos. Rendemos nossa coroa de autojustiça, nossa armadura de realizações vazias, nosso cetro de controle ilusório. Assumimos o lugar de verdadeiros mortos em Gilboa, para que somente Tu, Cristo Jesus, o verdadeiro Ungido e Rei vitorioso, possas viver em nós. Que a derrota de Saul seja o solo fertilizado pelo arrependimento onde a semente do Teu avivamento brota. Aviva a Tua igreja, não para glória nossa, mas para a glória do Teu Nome. Aviva-nos com fogo de santidade, com paixão pela Tua Palavra, com amor sacrificial pelos Teus, com ousadia para enfrentar os verdadeiros gigantes da nossa era com a pedra lisa da Tua verdade, e não com a pesada armadura da sabedoria deste mundo.
+Portanto, rendemos nossos cetros quebrados. Assumimos o lugar de mortos em Gilboa, para que somente Cristo, o Verdadeiro Ungido, viva em nós. Das cinzas de nossos fracassos, levanta um cântico novo—um hino nascido não de vitórias fáceis, mas de uma dependência forjada no vale. Aviva-nos com o fogo da Tua santidade, para que, como aqueles homens piedosos de Jabes, nos levantemos na noite deste mundo para resgatar, com coragem, tudo o que foi perdido, honrando sempre a unção que vem só de Ti. E que este avivamento comece no silêncio do meu próprio espírito quebrantado.
 
-Faz de nós um povo de Jabes-Gileade, que se levanta na noite com coragem piedosa para resgatar o que foi perdido, para honrar, mesmo no fracasso, o que um dia foi ungido por Ti. Que nosso luto por um tempo que se foi se transforme em labor por um reino que não pode ser abalado. Nós Te pedimos um milagre de conversão em massa, um mover que encha ruas e lares, que transforme corações endurecidos em fontes de adoração, que reverta derrotas em portais para a Tua graça redentora. Começa em mim, Senhor. Começa neste coração que ora. Das cinzas do meu Gilboa pessoal, levanta um cântico novo de total dependência e louvor inabalável.
-
-Em nome do Rei que venceu a morte, do Ungido que nunca foi rejeitado, Jesus Cristo, oramos e esperamos o Teu avivamento.
-
-## Amém.
+## Amém

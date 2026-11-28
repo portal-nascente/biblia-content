@@ -17,14 +17,18 @@ tags: [""]
 
 <br>
 
+
 # Gênesis 11
 
 <br>
+
 <br>
+
 
 ## ***Questões Controversas sobre a Torre de Babel***
 
 <br>
+
 
 A narrativa da Torre de Babel em Gênesis 11:1-9 representa um dos pontos mais discutidos e polissêmicos da pré-história bíblica. Em apenas nove versículos, o texto apresenta uma concentração de questões teológicas, históricas e éticas que têm desafiado intérpretes por milênios. Este breve episódio, situado estrategicamente entre a Tabela das Nações (Gn 10) e a chamada de Abraão (Gn 12), levanta pelo menos quatro controvérsias fundamentais: a natureza histórica e literária do relato — é registro factual, mito etiológico ou parábola teológica?; a moralidade do juízo divino — por que um Deus benevolente puniria a humanidade por buscar unidade e progresso tecnológico?; a tensão entre unidade e diversidade — a diversidade linguística é maldição ou bênção disfarçada?; e a relação entre Babel e Pentecostes — como a maldição da confusão se relaciona com a reversão escatológica em Atos 2? Estas questões não são meramente acadêmicas; elas tocam no cerne da compreensão bíblica sobre a natureza humana, a soberania divina, a cultura e a missão. Explorá-las exige navegar entre a crítica histórica radical e as afirmações confessionais tradicionais, entre a leitura literal e a simbólica, sempre com atenção ao contexto canônico mais amplo.
 

@@ -10,20 +10,25 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Neemias 5  Ó Deus dos Muros Caídos e dos Corações Endividados  Senhor, Deus de Neemias, Deus dos muros que choram em silêncio, nós Te buscamos nesta hora com o coração pes..."
-tags: ["amor"]
+tags: ["amor", "dividas"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Neemias 5
+<br>
+
+<br>
+
 ## ***Ó Deus dos Muros Caídos e dos Corações Endividados***
+<br>
 
-Senhor, Deus de Neemias, Deus dos muros que choram em silêncio, nós Te buscamos nesta hora com o coração pesado, não pelo peso das pedras de Jerusalém, mas pelo peso das pedras que carregamos dentro de nós. Vemos, ó Soberano, o teu relato santo e nos vemos nele. Vemos o grito dos nossos irmãos, oprimidos pela fome, esmagados pela dívida, vendendo seus filhos para comprar um pouco de pão. E confessamos, com lágrimas que não conseguimos mais conter, que esse grito não é apenas de Judá, há dois milênios e meio. É o grito que ecoa nas casas ao nosso redor, nos olhares vazios, nas contas impagáveis, na angústia silenciosa que corrói a alma de um povo que Te chama pelo Nome, mas vive como se Tu não ouvisses. Nós erguemos muros de aparência, Senhor, mas permitimos que a usura, o egoísmo e a ganância construíssem fossos intransponíveis entre os Teus. Perdoa-nos.
+Ó Deus Eterno, Senhor dos céus e da terra, cujos ouvidos estão abertos ao gemido dos oprimidos e cujo coração arde de justiça santa, nós nos prostramos diante de Ti. Reconhecemos que Tu és o Juiz de toda a terra, Aquele que vê não apenas os muros caídos das cidades, mas as fortalezas de ganância e os fossos de indiferença que levantamos em nossos próprios corações. A Ti pertencem a prata e o ouro, e todo pão que sustenta a vida é um dom de Tuas mãos generosas. Nós Te adoramos, ó Deus de Neemias, pois Tu não mudaste; ainda hoje, Teu olhar penetra as aparências e sonda as transações secretas onde o irmão é devorado pelo irmão.
 
-Tu, que destes a Neemias não apenas lágrimas, mas uma ira santa; não apenas um clamor, mas uma assembleia solene; não apenas uma denúncia, mas um pacto escrito e selado, concede-nos hoje esse mesmo espírito de avivamento. Não um avivamento de emoções superficiais, de cânticos que não tocam o bolso nem a despensa. Mas um avivamento que começa no bolso, que passa pela despensa, que examina a taxa de juros que cobramos do irmão e o salário que negamos ao empregado. Um avivamento que, como aquele, seja marcado pelo som arrepiante do “Amém” coletivo e pelo gesto concreto de restituição. Faze-nos tremer, ó Deus, não diante do inimigo externo, mas diante da injustiça que hospedamos em nosso seio. Converte-nos do conforto da nossa indiferença. Arranca de nós essa piedade barata que chora no culto e explora na semana.
+E assim, com temor e tremor, nós confessamos. Confessamos que temos edificado altares de louvor com os lábios, enquanto nossas mãos pesam com a usura e nosso coração se fecha ao clamor do próximo. Vemos a fome, ouvimos o lamento dos que são forçados a vender seus filhos para o futuro, e nossa piedade muitas vezes se resume a uma tristeza passiva. Perdoa-nos, ó Deus. Perdoa nossa prosperidade egoísta, nosso conforto construído sobre a angústia alheia, nossa religião que canta "amém" no templo, mas nega o "vai em paz" ao necessitado. Acende em nossas almas a mesma ira santa que consumiu Teu servo, não uma fúria vingativa, mas um fogo purificador de amor que não pode tolerar a injustiça entre os que levam Teu nome.
 
-Fala ao nosso ouvido, como falaste ao de Neemias: “Não é isso que temes?”. Sim, Senhor, é isso que tememos. Tememos a Tua ausência. Tememos o silêncio do Teu favor. Tememos ser um povo de muros reconstruídos e corações em ruínas. Por isso, clamamos por um milagre. Não o milagre espetacular que desvia os olhos, mas o milagre silencioso e revolucionário da generosidade. O milagre da mão que se abre e solta as moedas. O milagre da promessa que é cumprida. O milagre do governador que, como Neemias, prefere o temor de Deus ao lucro de seu cargo. Derrama sobre nós esse espírito de rendição total, de abnegação custosa, de amor que se prova não em palavras, mas em grãos, em vinho, em óleo e em prata devolvida.
+Portanto, suplicamos por um avivamento que comece na bolsa e na dispensa. Não nos dê, Senhor, apenas emoções elevadas, mas dê-nos uma assembleia solene de consciências despertas. Constrange-nos a convocar os nossos irmãos, a abrir os livros, a examinar as taxas e os salários, a restaurar o que foi tomado por ganância. Que o som do nosso "Amém" seja selado com o ato de devolver o grão, o vinho e o óleo. Faze-nos temer, acima de tudo, o pecado da opressão interna mais do que qualquer ameaça externa. Pois um povo com muros reconstruídos e corações em bancarrota é uma cidade fantasma para a Tua glória.
 
-Que este capítulo, Senhor, não seja apenas uma história antiga em nossas Bíblias. Que ele seja o espelho onde contemplamos nossa própria face, e o martelo que parte ao meio nossa dureza. Converte-nos. Aviva-nos. Começa em mim. Começa pelo meu coração, pela minha conta, pela minha mesa. Faz de nós, outra vez, um povo do Pacto, um povo que teme o Teu Nome e honra o rosto do irmão, pois em seu rosto, ainda que marcado pela dívida e pela fome, vemos o reflexo do Teu próprio rosto, o Cristo que Se fez pobre para nos enriquecer com a Sua graça infinita.
+E eis o mistério sublime que nos humilha e nos ergue: Tu, ó Deus, nos chamas a imitar a justiça de Neemias, mas nos apontas para a graça infinita de Cristo. Ele é o verdadeiro Governador que, sendo rico, fez-Se pobre por nossa causa, pagando a dívida impagável do nosso pecado com Sua própria vida. Que essa verdade inunde nossa alma! Que a nossa restituição e nossa generosidade não sejam um mérito, mas um eco grato, uma oferta de amor movida pelo espanto de termos sido tão ricamente perdoados e resgatados. Transforma-nos, então, num povo do Novo Pacto, onde o temor do Senhor se revela no rosto cuidado do irmão, e onde cada ato de justiça é um hino de gratidão Àquele que nos amou primeiro.
 
-Em nome Daquele que pagou a dívida que nós jamais poderíamos saldar, oramos e esperamos pelo milagre.
-## Amém.
+## Amém

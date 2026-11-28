@@ -12,26 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Romanos 11   Ó Profundidade! Ó Mistério!  Senhor, Deus de Abraão, Isaque e Jacó, Deus que não rejeitas o teu povo, nós nos prostramos diante do teu mistério insondável. Di..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Romanos 11
+<br>
+
+<br>
 
 ## ***Ó Profundidade! Ó Mistério!***
+<br>
 
-Senhor, Deus de Abraão, Isaque e Jacó, Deus que não rejeitas o teu povo, nós nos prostramos diante do teu mistério insondável. Diante deste capítulo que é um abismo de graça, um oceano de fidelidade, nós só podemos exclamar, com o apóstolo, a nossa pequenez: “Ó profundidade das riquezas, tanto da sabedoria, como da ciência de Deus! Quão insondáveis são os seus juízos, e quão inescrutáveis os seus caminhos!”. Nossas mentes se dobram, nossos joelhos se curvam. Nós viemos, não com explicações, mas com lágrimas; não com teoremas, mas com tremor.
+Ó Deus eterno, cujos caminhos são mais altos que os nossos caminhos e cujos pensamentos transcendem os nossos pensamentos, nós nos prostramos diante do abismo da tua soberania. Diante da profundidade das riquezas, tanto da tua sabedoria como do teu conhecimento, nossos espíritos se calam em reverente admiração. Tu és o oleiro, nós somos o barro; tu és o agricultor, nós somos os ramos. Teus juízos são insondáveis e teus caminhos inescrutáveis, e ainda assim, na tua fidelidade que se estende de geração em geração, encontramos um fundamento para nossas almas vacilantes. A ti pertencem a glória e a majestade, desde sempre e para sempre.
 
-Ah, Senhor! Quantas vezes nós, ramos enxertados da oliveira brava, olhamos com soberba para os ramos naturais quebrados? Quantas vezes, na segurança de uma eleição que não compreendemos, nos esquecemos de que é pela fé que permanecemos, e não por mérito? O teu juízo sobre a incredulidade de Israel é severo, mas a tua bondade para conosco, gentios, é assustadora. É uma bondade que deve nos levar ao chão, ao pó, a um silêncio reverente. Nós fomos incluídos num milagre, Senhor. Um milagre de misericórdia que deveria derreter o coração mais duro. E, no entanto, quanta frieza! Quantas rotinas espirituais! Quantas ortodoxias sem lágrimas!
+Ah, Senhor! Nossos corações se contorcem diante do mistério da tua graça eleitoral. Nós, ramos de uma oliveira brava, fomos enxertados contra a natureza na tua oliveira cultivada. E essa bondade, tão imerecida e assustadora, deve nos manter humildes no pó. Confessamos que, muitas vezes, a contemplamos com uma frieza acadêmica, em vez de com lágrimas de espanto. Nós domesticamos o teu mistério em sistemas doutrinários e perdemos o tremor da alma. Perdemos o amor pelo teu povo antigo e nos inflamos com uma segurança vã. Quebra-nos, ó Espírito! Rasga os nossos corações como rasgarias vestes, até que nosso único clamor seja um gemido de dependência total e de gratidão avassaladora.
 
-Clamamos por avivamento, ó Deus! Não um avivamento de espetáculo, mas um avivamento de espanto. Um despertar que comece com este espasmo de gratidão no peito, com este reconhecimento de que estamos de pé sobre o terreno sagrado da tua pura graça. Que a tua Igreja, enxertada de forma contra-natura, chore. Chore por sua dureza. Chore por sua falta de amor pelo teu povo antigo. Chore por ter domesticado o teu mistério em doutrinas áridas. Derrama sobre nós um espírito de pranto, como sobre Josias, quando descobriu a Lei e rasgou as suas vestes. Nós descobrimos Romanos 11, Senhor! Rasga o nosso coração!
+Eis o efeito uau da tua Palavra: que a tua fidelidade é o lastro de toda a história. Os teus dons e a tua vocação são irrevogáveis. A incredulidade humana não pode anular a tua fidelidade, pois tu não podes negar a ti mesmo. Portanto, até o endurecimento parcial de Israel serve ao teu glorioso propósito de trazer salvação aos confins da terra e, por fim, despertar teu povo com um santo ciúme. Esta é a esperança que nos proíbe de desesperar de qualquer pessoa ou de qualquer época. Esta é a lógica divina que transforma nosso pranto em esperança ardente.
 
-E, no meio deste pranto, acende em nós a chama da esperança ardente que este capítulo termina! “E assim todo o Israel será salvo”. Esta é a promessa que brilha no fim do túnel da tua justiça. É a promessa que nos proíbe de desesperar, de considerar qualquer coração, qualquer povo, qualquer geração como caso perdido. A tua fidelidade é o lastro do universo. Tu não falhas. Nem com os patriarcas, nem com os profetas, nem com a Igreja vacilante. O teu “dom” e a tua “vocação” são irrevogáveis.
+Portanto, nós nos rendemos. Rendemos nossa necessidade de entender e controlar. Rendemos nossos ministérios e planos a este drama cósmico da tua redenção. Aviva a tua obra, ó Deus! Que vejamos milagres de conversão que espelhem teu poder insondável. Que a plenitude dos gentios entre e que um remanescente seja salvo, até que, no teu tempo perfeito, todo o Israel clame: “Bendito o que vem em nome do Senhor!”. Até aquele dia, nós esperamos. Esperamos com lágrimas, esperamos com clamor, esperamos na certeza de que Aquele que começou esta boa obra há de completá-la, para louvor da glória da tua graça.
 
-Por isso, clamamos por milagres, Pai. Milagres de conversão que espelhem o teu poder. Quebra a dureza. Ilumina as mentes obscurecidas. Toca os corações que parecem de pedra e faze jorrar água deles. Que vejamos, em nossos dias, um mover tão claro da tua mão, que seja como um sinal vivo deste capítulo: judeus e gentios, unidos não pela política, mas pelo espanto comum diante do Messias crucificado e ressuscitado. Que a plenitude dos gentios entre, e que um santo ciúme, conforme o teu plano, desperte o teu povo Israel.
-
-Nós nos rendemos, Senhor. Rendemos nossa necessidade de entender tudo. Rendemos nossa teologia que quer colocar-te numa caixa. Rendemos nosso ministério, nossos planos, nossa força. Toma-nos. Usa-nos, se for da tua vontade, como instrumentos humildes neste drama cósmico da tua redenção. Que a nossa vida seja uma oração contínua, um clamor silencioso: “Vem, ó Profundidade! Vem, ó Mistério! Vem, ó Graça Irrevogável! E aviva a tua obra, no meio dos anos, no meio dos anos faze-a conhecida; na ira, lembra-te da misericórdia”.
-
-Nós esperamos. Esperamos em silêncio. Esperamos com lágrimas. Esperamos com a certeza de que Aquele que começou a boa obra em Abraão, e a continuou na cruz, e a estendeu até nós, há de completá-la. Até que a plenitude entre. Até que todo joelho se dobre. Até que o “Amém” final ecoe do trono.
-
-Em nome dAquele que é a raiz santa, o descendente de Davi, o Yeshua prometido, a quem seja a glória para sempre.
-
-Amém.
+## Amém

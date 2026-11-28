@@ -12,24 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Gênesis 37   Das Cisternas da Inveja aos Poços da Providência  Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti, não no palácio do favorito, ma..."
 tags: ["amor", "sonho"]
 ---
-
 # ORAÇÃO
-# Gênesis 37
+<br>
+
+# Genesis 37
+<br>
+
+<br>
 
 ## ***Das Cisternas da Inveja aos Poços da Providência***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti, não no palácio do favorito, mas no fundo seco da cisterna. Nós, que como José, trazemos em nosso peito os sonhos coloridos da Tua promessa, mas que, também como ele, conhecemos o gosto amargo da traição, o frio da solidão imposta e o silêncio aparente do céu. Nós clamamos, ó Deus das alianças, das histórias entrelaçadas e dos desígnios insondáveis. Nós clamamos por um avivamento que comece no fundo do poço.
+Ó Senhor, Deus de nossos pais, cujos caminhos são profundezas insondáveis e cujos pensamentos são mais altos que os nossos, nós nos achegamos a Ti com temor e tremor. Nós Te contemplamos, o Autor da história, que escreve os capítulos de nossa vida com uma pena de soberano amor, ainda que a tinta pareça, aos nossos olhos embaçados, o próprio sangue de nossas decepções. Nós Te adoramos, não porque compreendemos Teus desígnios, mas porque confiamos em Teu caráter. Tu és o Deus que veste um filho com uma túnica de distinção apenas para, em seguida, permitir que ela seja rasgada e manchada pela inveja dos irmãos. A Ti seja a glória, mesmo no silêncio da cisterna.
 
-Nossas famílias, Senhor, estão doentes de inveja. Vemos as túnicas coloridas da graça sobre alguns irmãos e, em vez de celebrar Teu favor soberano, nossas mãos se fecham, nossos corações fermentam em rancor silencioso. Como os filhos de Jacó, nós nos aproximamos do nosso "José" com palavras de paz, mas em nossos bolsos carregamos as cordas da rejeição e no olhar, a intenção de lançá-lo na cova do esquecimento. Perdoa-nos, Pai. Perdoa esta nossa violência doméstica, esta teologia distorcida que acredita que para brilharmos, o outro deve ser apagado. Arranca de nós este veneno fratricida. Que um rio de arrependimento corra de Dothã até os nossos lares e igrejas, lavando a mancha do ciúme e restaurando o amor que cobre multidão de pecados.
+Eis-nos aqui, ó Pai, confessando as cisternas que cavamos com nossas próprias mãos. Nossos corações são o campo de Dothã, onde a cobiça e o ciúme conspiram contra o Teu ungido, seja ele um irmão ao nosso lado ou o próprio sonho que Tu mesmo plantaste em nossa alma. Nós vendemos por vaidade o que Tu deste por graça. Lançamos na cova do desprezo os dons que nos incomodam, os ministérios que nos ofendem, as vocações que nos humilham. Perdoa-nos, Senhor! Nossa religião é, tantas vezes, uma conspiração contra a Tua providência. Derrama sobre nós um espírito de quebrantamento, que nos faça ver, nas mãos que lançam pedras, as nossas próprias mãos sujas de traição. Arranca de nós este veneno mortal que nos faz acreditar que o Teu favor sobre outro é uma afronta a nós.
 
-E quanto a nós, os lançados na cisterna? Aqueles que, obedientes, carregam os sonhos recebidos, mas só encontram o desprezo dos seus e o fundo escuro da decepção? Senhor, aviva-nos com a certeza da Tua presença na escuridão. José, naquela cova, não estava fora do Teu plano; estava no centro do Teu milagre em gestação. Ensina-nos, ó Deus, a orar com lágrimas no poço. Ensina-nos a clamar não apenas pela retirada da aflição, mas pela revelação do Teu propósito nela. Que nosso pranto se transforme em cântico de esperança, pois sabemos que a caravana dos ismaelitas que passa ao longe não é um acaso, mas os mensageiros inconscientes da Tua providência. Aviva em nós uma fé que vê, nas mãos que nos vendem, as mãos invisíveis que nos conduzem ao palácio.
+Mas ah, bendito seja Teu nome, que a cisterna não é o fim! A cova escura e seca é, na verdade, a antecâmara do palácio. A caravana que passa, aparente acaso, é a carruagem invisível da Tua providência infalível. Tu, ó Deus, transformas a venda em viagem, o poço em degrau, a rejeição em preparação. Ensina-nos a orar no fundo do abismo, não apenas por escape, mas por olhos para ver o Egito no horizonte. Que nossa fé, mais preciosa que o ouro, seja provada pelo fogo da solidão, para que, no tempo determinado, possamos sustentar vidas com o trigo da experiência que ali colhemos.
 
-Porque é para um palácio que Tu nos conduzes, ó Senhor dos sonhos! Não um palácio de vaidade, mas de serviço. Não de ostentação, mas de preservação. O menino sonhador da túnica colorida precisou passar pela cisterna e pela cadeia para se tornar o homem de Deus, sustentáculo de nações. Nós Te suplicamos, Pai: realiza este milagre de transformação em nós. Toma nossos sonhos egoístas, nossas ambições mesquinhas, e mergulha-os na cisterna da Tua disciplina. Depois, resgata-nos, não para nossa glória, mas para sermos instrumentos de preservação da Tua igreja, canais de graça em um mundo faminto. Que nosso avivamento não seja marcado apenas por emoção, mas por uma rendição incondicional ao Teu desígnio, ainda que ele passe pelo vale da sombra da morte.
+Portanto, nós Te bendizemos pelos poços da providência. Bendizemos-Te porque o menino sonhador precisou ser quebrado para se tornar o homem que sustenta. Assim também, os nossos sonhos mais caros, nossas túnicas mais belas, devem ser lançados na cova e vendidos aos ismaelitas, para que, purificados da vaidade, possam cumprir um propósito que excede em glória todo o nosso entendimento. Que nossa história seja um hino à Tua sabedoria tortuosa e reta. E que, no fim de todos os nossos caminhos, nós nos curvemos, não diante do irmão que magoamos, mas diante do Cristo que foi vendido, rejeitado e lançado na cova da morte por nós, e que, por isso mesmo, foi exaltado à destra do Pai, como único Senhor e Salvador, a fonte inesgotável do verdadeiro sustento para toda a fome do mundo.
 
-Por fim, clamamos pelos "irmãos de José" que ainda estão no campo, mentindo para o pai, convencidos de que controlam a história. Converte-os, Senhor! Que o dia chegue em que, diante da fome de suas almas, eles tenham que se curvar diante daquele que rejeitaram. Que o avivamento seja também um despertar para a verdade: que Aquele que nós, em nossa insensatez, rejeitamos e "vendemos" por trinta moedas de prata, é o mesmo que Deus, em Sua soberana sabedoria, constituiu como Senhor e Salvador, único capaz de saciar a fome do mundo. Derrama, Espírito Santo, uma torrente de convicção de pecado, de justiça e de juízo. Faze-nos chorar como Jacó, rasgando nossas vestes de autojustiça, até que encontremos, na Pessoa de Cristo, o "José" ressuscitado, vivo e reinante, a quem devemos nos curvar em adoração e de quem recebemos, graciosamente, o sustento para a vida eterna.
-
-Nós Te rendemos, ó Trino Deus. Nosso ciúme, nossa dor, nossa incredulidade. Toma-nos. Escreve nossa história, mesmo com as tintas sombrias da traição e da cisterna, sabendo que o capítulo final, já revelado em Cristo, brilha com as cores indeléveis do Teu amor redentor e do Teu propósito triunfante.
-
-Faz de nós, assim, um povo avivado. Do fundo do poço ao centro do Teu plano. Em nome dAquele que desceu à mais profunda cisterna para nos elevar ao Seu palácio eterno, Jesus Cristo.
-
-## Amém.
+## Amém

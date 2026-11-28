@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Levítico 7  O Fogo do Altar e o Frio do Coração  Senhor, Deus Santo, que habitas entre os querubins, cujo trono é de fogo e justiça, nós nos achegamos. Não trazemos um nov..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Levítico 7
+<br>
+
+# Levitico 7
+<br>
+
+<br>
+
 ## ***O Fogo do Altar e o Frio do Coração***
+<br>
 
-Senhor, Deus Santo, que habitas entre os querubins, cujo trono é de fogo e justiça, nós nos achegamos. Não trazemos um novilho, nem um cordeiro sem defeito. Nossas mãos estão vazias de ofertas de manjares e de paz. Trazemos apenas este coração, este altar frio de pedra que deveria arder em chamas perpétuas, mas que jaz coberto de cinzas de rotina e de um formalismo que mata. Diante das ordenanças minuciosas do capítulo sete de Levítico, diante da meticulosa teologia da oferta pela culpa e da oferta pacífica, nós nos prostramos não como sacerdotes vestidos de linho fino, mas como mendigos espirituais, vestidos de trapos de justiça própria.
+Ó Senhor, Deus de Israel, que ordenaste o fogo no altar para nunca se apagar, nós, que conhecemos a letra da lei mas perdemos o seu espírito, nos prostramos diante de Ti. Nossos altares são monumentos de doutrina, erguidos com pedras de conhecimento, mas o fogo da paixão por Tua glória se reduziu a brasas fumegantes. Adoramos a sombra do sacrifício enquanto o coração, a verdadeira oferta, permanece frio e intocado. Vemos a precisão de Tuas ordenanças, a gordura que era Tua porção, o sangue aspergido, a carne comida no lugar santo, e em nossa soberba, pensamos que compreender o ritual é o mesmo que possuir a realidade. Confessamos que transformamos a coreografia da graça em uma dança de mortos, e o aroma suave que buscavas tornou-se o fedor de nossa complacência.
 
-Ah, Senhor! Tu estabelecestes um caminho. Um caminho tão claro, tão ordenado. A gordura era Tua. O peito e a coxa direita eram para Aarão e seus filhos. A carne devia ser comida no lugar santo. Tudo tinha seu lugar, seu tempo, seu propósito. Era um sistema de graça tornado visível, uma coreografia divina da reconciliação. Mas nós, ó Deus, tomamos a coreografia e arrancamos dela o coração. Estudamos as regras da oferta pela culpa—que animal, que gesto, que disposição—e esquecemos o peso esmagador da culpa que nos levou até ali. Cantamos sobre a oferta pacífica, sobre a comunhão contigo, enquanto nossos corações estão em guerra contigo e com o nosso próximo. A forma tornou-se nosso ídolo, e o Fogo da Tua presença, que deveria consumir a oferta, nós o apagamos com o sopro gelado de nosso orgulho teológico e de nossa devoção programada.
+Ai de nós! Pois somos sacerdotes que servem com mãos limpas e corações congelados. Estudamos a oferta pela culpa, discutimos seus pormenores, e no entanto, a consciência da nossa própria culpa não nos quebra nem nos humilha. Falamos da oferta pacífica, da comunhão contigo, enquanto nossos corações estão em discórdia, guardando rixas e amarguras. O fogo que deveria consumir o nosso orgulho, nós o sufocamos com as cinzas do formalismo e o gelo da indiferença. Senhor, temos o nome de estar vivos, mas estamos mortos. Temos a forma da piedade, mas negamos o seu poder. O altar está pronto, a lenha está posta, mas onde está o cordeiro? Onde está o fogo do céu?
 
-Por isso clamamos, Jeová-Rafá, o Senhor que sara. Rasga estes céus e desce! Que o fogo que consumia o holocausto no altar desça agora sobre o altar de nossos corações petrificados. Não um fogo de destruição, mas o fogo do Espírito Santo, o mesmo que pousou como línguas em Pentecostes. Incendeia-nos! Derrete esta frieza que nos permite ler sobre sacrifícios e não chorar; que nos permite administrar a Tua casa sem temor e tremor. Faz de nós, outra vez, um povo de lágrimas. Lágrimas de arrependimento, como as de Pedro após a negação. Lágrimas de gratidão, ao compreendermos que cada oferta daquela lei era uma seta apontando para o Cordeiro perfeito, teu Filho, que uma vez por todas se ofereceu a Si mesmo, não no pátio do tabernáculo, mas no monte Calvário.
+Portanto, ó Deus, não pedimos mais conhecimento. Pedimos fogo. O mesmo fogo que consumiu o holocausto de Elias, que desceu em pentecostes, o fogo do Teu Espírito Santo. Incendeia este altar de pedra que é o nosso peito! Derrete a geada da rotina, queima o junco seco da nossa justiça própria, faz arder em chamas vivas a palha da nossa devoção fingida. Que este fogo não seja para nossa destruição, mas para nossa purificação. Que ele nos leve às lágrimas do arrependimento, ao quebrantamento do orgulho, ao desespero santo de quem vê a frieza de sua própria alma contrastada com o zelo consumidor da Tua casa.
 
-Opera o milagre, ó Deus de Abraão, Isaque e Jacó. O milagre que não é espetáculo para os olhos, mas revolução nas entranhas da alma. Converte-nos. Converte o estudioso que conhece a lei da oferta pela culpa mas não sente a culpa de seu próprio pecado. Converte o pastor que reparte o peito da doutrina mas cujo coração não partilha da paixão de Cristo. Converte o adorador que ergue as mãos em cânticos de paz enquanto guarda rancor no íntimo. Faz de cada um de nós uma oferta pacífica viva, consumida pelo fogo do Teu amor, e assim, verdadeiramente em paz Contigo.
+E assim, Senhor, realiza o Teu milagre silencioso e terrível. Que aquele que conhece Levítico seja por ele conhecido, não como um sistema, mas como um espelho que mostra a necessidade do Cordeiro. Que a compreensão da oferta pela culpa nos leve, ajoelhados e quebrantados, aos pés da cruz, onde a culpa foi realmente expiada. Faz de nós, então, ofertas pacíficas vivas, verdadeiramente consumidas por Ti. Que o nosso estudo termine em susto, o nosso conhecimento em adoração, e a nossa frieza seja transformada em um fervor que não se pode conter, um fogo que, uma vez aceso por Ti, jamais se apagará. Pois só então entenderemos que toda a lei, em seu esplendor e rigor, nos conduzia a Cristo, o fim da lei, e o princípio do fogo eterno do amor divino.
 
-Nós nos rendemos. Não à letra morta, mas ao Espírito vivificador. Não ao sistema, mas ao Autor do sistema. Toma a gordura da nossa auto-suficiência, Senhor. Toma o peito de nossas afeições mais profundas e a coxa direita de nossa força. Declara-nos limpos da nossa culpa, não pelo sangue de bodes e touros, mas pelo sangue precioso de Cristo, o nosso *asham*, a nossa oferta pela culpa definitiva. E então, saciados por Ti, que nossas vidas se tornem um festim de gratidão, uma oferta de manjares de louvor, um aroma suave que sobe desde este altar do coração, agora, finalmente, incendiado pela Tua graça.
-
-Em nome de Jesus, o Sumo Sacerdote e o Sacrifício perfeito, oramos.
-
-## Amém.
+## Amém

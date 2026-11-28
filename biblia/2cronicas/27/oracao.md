@@ -12,15 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Crônicas 27  Ó Fogo Que Não Se Apaga  Senhor, Deus de nossos pais, Deus de Jotão, nós nos prostramos diante de Ti, não com a arrogância de quem construiu portas e torres,..."
 tags: ["esperanca", "fe"]
 ---
-
 # ORAÇÃO
-# 2Crônicas 27
+<br>
+
+# 2cronicas 27
+<br>
+
+<br>
+
 ## ***Ó Fogo Que Não Se Apaga***
+<br>
 
-Senhor, Deus de nossos pais, Deus de Jotão, nós nos prostramos diante de Ti, não com a arrogância de quem construiu portas e torres, mas com a nudez de quem reconhece: sem Ti, somos pó que o vento leva. Contemplamos, entre lágrimas, a crônica breve de um rei que fez o que era reto, que se fortaleceu porque ordenou os seus caminhos, e nosso coração se parte. Porque vemos a nossa própria crônica, tão longa em anos e tão curta em fidelidade. Nós edificamos, Senhor, mas muitas vezes, os alicerces são vaidade. Nós nos fortalecemos, mas a força que buscamos é a do braço carnal, não a que vem do teu santo temor. Acende em nós, ó Deus, o fogo do avivamento que consome a palha da religiosidade vazia e preserva, intacto, o ouro da obediência simples.
+Ó Deus Eterno, Fonte de toda retidão e Fortaleza dos que em Ti confiam, nós nos curvamos diante do teu trono de graça. Contemplamos, com reverência, o registro breve de um rei que andou em teus caminhos e, por isso, se tornou poderoso. Nós vemos a tua mão sustentando aquele que escolheu o temor do Senhor como seu alicerce. Em tua luz, reconhecemos que toda construção humana, toda torre de sucesso, é vaidade e aflição de espírito se não for erguida sobre a rocha da obediência. Tu és o Arquiteto do universo, e só o que é edificado segundo o teu plano permanece. Nós te adoramos, ó Deus de Jotão, porque tu és fiel àqueles que, em silêncio e determinação, ordenam os seus passos diante de Ti.
 
-Ah, Senhor! O milagre que suplicamos não é de portentos no céu, mas de conversão na terra. O milagre de um coração que, como o de Jotão, aprende a temer-Te desde a juventude, que não se desvia para a direita nem para a esquerda, ainda que o povo ao redor corrompa os seus caminhos. O milagre de uma vida que, na solidão do seu andar contigo, se torna forte, não para a glória própria, mas para a estabilidade do teu povo. Nós clamamos por esse milagre silencioso e profundo. Arranca de nós, Pai, a síndrome de Uzias, a soberba que segue a força, a presunção que invade o santuário. Planta em nós a síndrome de Jotão, a humildade que constrói sem alarde, que obedece sem exigir espetáculo.
+Eis que nossa alma clama por esse mesmo espírito! Conceda-nos, ó Pai, o milagre profundo de um coração restaurado. Afasta de nós a soberba de Uzias, que busca grandeza em sua própria força e invade os lugares santos com presunção. Em vez disso, grava em nossas entranhas a humildade de Jotão, que aprendeu a temer-Te desde a juventude e construiu para a estabilidade do povo, não para a glória de seu próprio nome. Nós somos um povo de crônicas longas em fracasso e curtas em fidelidade. Acende em nós o fogo santo do teu avivamento, que não é barulho de multidões, mas a quieta e poderosa combustão da vontade submissa. Que este fogo consuma a palha da nossa religiosidade vazia e refine o ouro puro de uma confiança simples e inabalável em Ti.
 
-Nós nos rendemos, Espírito Santo. Sopra sobre os esqueletos secos da nossa ortodoxia sem paixão, da nossa doutrina sem devoção. Faze-nos ver que a verdadeira grandeza não está registrada nos anais dos homens, mas no Livro da Vida. Que o nosso legado não seja um monumento de pedra, mas uma linhagem de fé. Aviva-nos! Começa em mim. Rasga o céu e desce, para que os vales da nossa indiferença sejam levantados, e os montes do nosso orgulho sejam abatidos. Que o caminho tortuoso do nosso coração seja endireitado, e o áspero, aplanado.
+Oh, bendito Espírito, sopra sobre a aridez de nossa ortodoxia sem vida! Mostra-nos que a verdadeira grandeza é invisível aos anais dos homens, mas está eternamente registrada no Livro do Cordeiro. Faze-nos entender que o legado que permanece não é um monumento de pedra, mas uma linhagem de fé que atravessa gerações. Este avivamento pelo qual suplicamos começa no vale secreto de cada coração individual. Rasga, portanto, o céu da nossa rotina e desce! Endireita os caminhos tortuosos da nossa ambição e aplaina o terreno áspero do nosso orgulho.
 
-E então, Senhor, veremos a tua glória. Não a glória efêmera de um reino, mas a glória eterna do Rei. O milagre do avivamento é este: transformar servos em templos, pecadores em adoradores, crônicas curtas em eternidades. Faz isso conosco. Hoje. Agora. Em nome de Jesus, o Rei que edificou para sempre o seu templo com o madeiro da cruz, e cujo reino não terá fim. Amém.
+E então, ó Senhor, veremos a tua glória se manifestar. Não na pompa efêmera de um reino terrestre, mas na transformação silenciosa de servos em templos habitados por Ti. Este é o milagre supremo: que crônicas humanas, marcadas pelo pecado e pela brevidade, sejam redimidas e fundidas na eterna narrativa do teu reino. Concede-nos viver, a partir deste momento, como cidadãos dessa realidade celestial, edificados não por nossas mãos, mas pela obra consumada de Jesus, o Rei cujo templo é o seu corpo glorioso e cujo governo não terá fim. Amém.
+
+## Amém

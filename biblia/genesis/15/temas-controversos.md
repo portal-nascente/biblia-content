@@ -17,14 +17,18 @@ tags: [""]
 
 <br>
 
+
 # Gênesis 15
 
 <br>
+
 <br>
+
 
 ## ***A Fé que é Justiça e o Pacto Sangrento: As Controvérsias de Gênesis 15***
 
 <br>
+
 
 Gênesis 15 emerge como um dos pontos mais teologicamente densos e exegeticamente disputados de todo o Pentateuco. Após o drama externo da guerra e do resgate no capítulo 14, a narrativa realiza uma virada introspectiva radical, mergulhando nas profundezas da crise existencial do patriarca diante da promessa não cumprida. Este capítulo, que alguns chamam de "o coração da teologia abraâmica", concentra em seus breves vinte e um versículos questões fundamentais que atravessam séculos de interpretação bíblica e teológica. No centro está a declaração lapidar do versículo 6: "E creu ele no Senhor, e foi-lhe imputado isto por justiça" — fórmula que se tornaria o *locus classicus* da doutrina paulina da justificação pela fé e, consequentemente, uma das pedras angulares da teologia da Reforma Protestante. Mas ao redor deste verso gravitam controvérsias igualmente profundas: a natureza do ritual de aliança que ocupa a segunda metade do capítulo, com seu simbolismo sangrento e sua estrutura unilateral; a tensão entre a promessa divina imediata e o cumprimento histórico mediado por séculos de sofrimento e espera; e a própria estrutura literária e composicional do texto, que exibe camadas de tradição e redação que desafiam leituras simplistas. Estas questões não são meramente acadêmicas — elas tocam no cerne da compreensão bíblica da relação entre Deus e a humanidade, entre graça e responsabilidade, entre a palavra promissora e a realidade histórica.
 

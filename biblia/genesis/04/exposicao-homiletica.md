@@ -17,14 +17,18 @@ tags: ["batalha", "frustracao", "perdao"]
 
 <br>
 
+
 # Gênesis 4 
 
 <br>
+
 <br>
+
 
 ## ***O Sangue que Clama: Religião, Violência e a Marca da Graça***
 
 <br>
+
 
 ## Introdução Contextual
 

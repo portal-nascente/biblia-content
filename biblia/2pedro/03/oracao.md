@@ -12,18 +12,21 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Pedro 3  Ó Fogo da Tua Paciência, Consome a Nossa Frieza  Senhor, Deus dos séculos, Autor do tempo e Senhor da eternidade, nós, teus filhos tão pequenos, tão distraídos,..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# 2Pedro 3
+<br>
+
+# 2pedro 3
+<br>
+
+<br>
+
 ## ***Ó Fogo da Tua Paciência, Consome a Nossa Frieza***
+<br>
 
-Senhor, Deus dos séculos, Autor do tempo e Senhor da eternidade, nós, teus filhos tão pequenos, tão distraídos, nos prostramos diante da majestade da Tua Palavra. O apóstolo Pedro, em seu derradeiro suspiro de tinta e paixão, nos fala de um mundo que se dissolve, de céus que se incendeiam, de uma terra que aguarda, em dores de parto, a manifestação dos filhos de Deus. E nós, Senhor? Nós, que deveríamos viver na ponta dos pés, na expectativa do amanhecer, como temos vivido? Com os pés pesados de lama, os olhos vidrados nos efêmeros, o coração amortecido pela rotina do pecado. Acende em nós, ó Espírito Santo, o fogo santo da última hora, aquele que ilumina mais do que aquece, que consome a palha mas refina o ouro.
+Ó Deus Eterno, cujo trono está fixado além do rodar das estrelas e cujo propósito santo governa os séculos como um rio profundo, nós, criaturas de um dia, nos curvamos diante de Ti. Tu és o Alfa e o Ômega, o princípio sem princípio e o fim que consome todo fim. Em Tua sabedoria insondável, prendeste o tempo em Tua mão e mediste as eras com a vara de Tua vontade. Nós Te adoramos, ó Soberano, pois mesmo os céus que passarão com estrondo e os elementos que se desfarão abrasados existem apenas para proclamar a glória do Teu nome e o triunfo do Teu reino que não terá fim.
 
-Nós Te louvamos, Pai, porque a Tua paciência não é indiferença. É longanimidade. **John Owen**, em *A Morte da Morte na Morte de Cristo* (1647), nos lembra que a divina demora é a mais clara demonstração do Teu propósito salvífico, um espaço sagrado concedido para o arrependimento. Tu não retardas a promessa por tardança, mas por misericórdia. E essa verdade, que deveria nos levar a joelhos em gratidão tremenda, frequentemente nos leva à cadeira do relaxamento. Perdoa-nos, Senhor. Perdoa nossa capacidade satânica de transformar a graça em desculpa. Nós zombamos do mundo, mas vivemos como ele. Falamos da Tua vinda, mas não a desejamos de verdade, pois ela encontraria nossos altares vazios e nossas lâmpadas apagadas.
+Ah, Senhor! Nossa condição é miserável e nossa culpa é grande. Tu, em Tua longanimidade que é a própria essência do Teu amor, retardas o dia do juízo, transformando Tua demora em uma ponte de misericórdia para os perdidos. E nós, que deveríamos estar em vigília solene, com os lombos cingidos e as lâmpadas acesas, nos acomodamos na frieza. Transformamos Tua paciência, que é espaço para o arrependimento, em licença para a indolência. Nossos corações, que deveriam arder com o fogo do Espírito e ansiar pelo aparecimento do Amado, estão mornos como pedras à beira de um riacho esquecido. Ó Fogo Consumidor, não poupes nossa palha! Invade este acampamento de preguiça espiritual e incendeia a nossa alma com um santo e impaciente desejo pela Tua volta.
 
-Por isso, com as palavras de Pedro ecoando como um toque de trombeta em nossos ouvidos surdos, clamamos: Vem, Fogo Consumidor! Vem, não apenas para o fim dos tempos, mas para o fim dos nossos reinos de vaidade. Arranca de nós esta soberba disfarçada de piedade, esta frieza mascarada de maturidade. Queremos ser uma geração que aguarda e apressa a vinda do dia de Deus. Não com cálculo, mas com paixão. Não com especulação ociosa, mas com santidade prática. Faz de nossas vidas um contínuo ato de esperança, uma oração ambulante que sussurra e grita: “Maranata! Ora vem, Senhor Jesus!”.
+Eis então o maravilhoso mistério que Tua Palavra revela: a mesma paciência que tolera o escárnio do mundo é o combustível que alimenta o fogo do nosso zelo. Não nos chamas para um cálculo frio dos tempos, mas para uma paixão santa que apressa, pelo clamor e pela santidade, a vinda do grande dia. Faze-nos compreender que cada ato de justiça, cada lágrima de intercessão, cada negação do pecado, é um golpe contra o reino das trevas e um grito que ecoa nos átrios do céu: "Vem, Senhor Jesus!" Que nossa vida se torne uma profecia ambulante, um anseio contínuo pelos novos céus e pela nova terra, onde a justiça habitará para sempre. Até que o dia raie e a estrela da manhã brilhe em nossos corações, guarda-nos em Tua paz, que é a sentinela da alma e o penhor da glória que há de ser revelada.
 
-Converte-nos outra vez, ó Deus. Converte a Tua Igreja. Dá-nos lágrimas pelos que perecem na incredulidade cínica dos “escarnecedores” que Pedro descreve. Que nossa vida santa seja o milagre mais eloquente, o argumento mais forte. Realiza o prodígio de nos fazer anelar, acima de todas as prosperidades e confortos, pela nova criação. Pelos novos céus e nova terra, onde habita a justiça. Onde a beleza que hoje apenas vislumbramos em fragmentos será o ar que respiraremos. Até lá, guarda-nos irrepreensíveis em paz. A paz que não é a ausência de conflito, mas a presença do Príncipe da Paz, que um dia rasgará os céus não com um rolo de trovões, mas com um grito de vitória e um abraço de eternidade.
-
-Nós Te pedimos, não por mérito algum, mas pelo sangue do Cordeiro que foi morto antes da fundação do mundo e que vive para todo o sempre. No nome que é sobre todo nome, Jesus Cristo, nosso Senhor que vem.
-## Amém.
+## Amém

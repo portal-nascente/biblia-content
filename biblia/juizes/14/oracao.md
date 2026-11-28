@@ -12,22 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Juízes 14   Das Cinzas do Ego, Faz-nos Arder em Teu Fogo  Senhor, Deus dos Exércitos, nós viemos diante de Ti com as páginas deste capítulo em nossas mãos e um peso de rec..."
 tags: ["amor", "medo"]
 ---
-
 # ORAÇÃO
-# Juízes 14
+<br>
+
+# Juizes 14
+<br>
+
+<br>
 
 ## ***Das Cinzas do Ego, Faz-nos Arder em Teu Fogo***
+<br>
 
-Senhor, Deus dos Exércitos, nós viemos diante de Ti com as páginas deste capítulo em nossas mãos e um peso de reconhecimento em nossos corações. Juízes 14 é um espelho quebrado, e ao olharmos para ele, não vemos apenas a figura trágica de Sansão, vemos os contornos de nossa própria alma desgarrada. Vemos a teimosia que se veste de inspiração divina, a paixão que ignora o conselho, o poder que serve ao capricho. E diante desta crônica sombria da força desgovernada, nós clamamos. Clamamos não por um juiz como Sansão, mas pelo Juiz definitivo. Clamamos por avivamento.
+Ó Deus eterno, Soberano sobre todas as coisas, nós nos curvamos diante de Ti com humildade e temor. Contemplamos, em Tua santa Palavra, a narrativa de um homem dotado de Tua força, mas escravizado por sua própria vontade. Vemos a força consagrada dissipada em paixões desordenadas, e o poder do Espírito misturado à obstinação do coração. Em Tua luz, reconhecemos que este espelho reflete, de forma trágica, as sombras de nossa própria alma. Nós Te adoramos, ó Senhor, porque mesmo através de relatos tão sombrios, Tu revelas Tua paciência inesgotável e Tua soberania que utiliza até mesmo as fraquezas humanas para cumprir Teus desígnios profundos.
 
-Nós nos prostramos, ó Soberano, confessando que temos sido filhos de Dalila em nossos corações, mais fascinados pelos segredos de nossa própria força do que pela fonte dela. Temos brincado com os laços do mundo, flertado com as raposas da concupiscência, e nos admirando de nossa própria astúcia, como Sansão no caminho de Timnate. Nossas vidas, tantas vezes, são um enigma não revelado, uma força consagrada gasta em caprichos. E o Espírito que deveria nos mover em santidade, vemos com terror que pode também se agitar em nós para cumprir os desígnios de nossa obstinação. Perdoa-nos, Pai. Perdoa esta religião utilitária que Te usa, mas não Te busca. Esta espiritualidade espetaculosa que deseja o milagre, mas evita o quebrantamento.
+E assim, com corações contritos, clamamos a Ti. Confessamos que temos sido como Sansão, caminhando em direção aos nossos próprios Timnates, guiados pelo desejo dos olhos e pela soberba do coração. Temos brincado com o fogo do pecado, fascinados por nossos próprios segredos e força, enquanto negligenciamos a fonte de toda a verdadeira virtude. O mel do prazer passageiro tem nos atraído mais do que a água viva da Tua graça. Rasga, ó Deus, o leão do nosso orgulho que ruge dentro de nós. Consome com o fogo do Teu arrependimento a palha de nossos motivos egoístas. Não permitas que nossa história seja um enigma de ruína, mas transforma-a em um testemunho de Tua misericórdia redentora.
 
-Por isso, hoje, clamamos por um milagre maior do que rasgar um leão ou matar trinta homens. Clamamos pelo milagre da conversão. Rasga, ó Deus, o leão do nosso orgulho que ruge em nosso peito. Dá-nos, não a doçura do mel roubado de uma carcaça imunda, mas o verdadeiro mel do teu favor, que escorre do rochedo Cristo, puro e gratuito. Queremos um poder que não nos encha de presunção, mas que nos esvazie de nós mesmos. Um fogo que não consuma os campos dos filisteus para nossa vingança, mas que consuma o altar de Baal que erguemos em nosso íntimo.
+Faze-nos compreender, ó Espírito de sabedoria, que o grande milagre não reside na força que destrói leões, mas na fraqueza que se rende ao Teu poder. O enigma final e glorioso do universo não é "do comedor saiu comida", mas "do fraco saiu força". O verdadeiro nazireu, o verdadeiramente consagrado, é Aquele que, sendo forte, Se fez fraco na cruz para que nós, sendo fracos, fossemos feitos fortes nEle. Que este paradoxo sublime governe nossas vidas. Arrebata-nos da busca por um avivamento de espetáculos e concede-nos um avivamento de quebrantamento, onde o ego seja reduzido a cinzas para que apenas Teu fogo sagrado arda em nós.
 
-Faz-nos ver, Espírito Santo, que o verdadeiro enigma, a grande adivinhação da história, não está em “Do comedor saiu comida”, mas em “Do fraco saiu força”. O milagre supremo não é a queixada que mata, mas a cruz que salva. Não é o homem que despedaça um leão, mas o Cordeiro que vence o Leão da tribo de Judá, rendendo-Se por amor. Nós nos rendemos a este paradoxo glorioso. Arrebata-nos desta lógica de auto-suficiência. Quebra nossos braços de ferro e nossos corações de pedra.
+Portanto, assume o comando deste coração errante, Senhor. Que nossa consagração não seja um voto quebrado, mas uma rendição diária. Que nossa força não seja um instrumento para nossa glória, mas um canal para Tua compaixão. E que, no fim de nossos dias, não haja um clamor cego por vingança, mas um cântico de gratidão pela graça que transformou até mesmo nossas falhas em parte de Tua história maior. Concede-nos isto, pelo poder do nome do único Juiz e Salvador verdadeiro, Jesus Cristo, nosso Senhor. Amém.
 
-Senhor, aviva a Tua obra. Não um avivamento de feitos espetaculares que enchem os olhos e incham o ego, mas um avivamento de lágrimas. Lágrimas de arrependimento por termos profanado o nazireado da nossa vocação. Lágrimas de compaixão por um mundo filisteu que perece na cegueira. Lágrimas de saudade por uma unção que não contamine, mas que santifique. Faz da nossa vida uma oração contínua, um clamor por Tua intervenção graciosa, para que, em nossa fraqueza rendida, a Tua força seja perfeita.
-
-Nós Te entregamos as rédeas. Assume o comando deste coração errante. Que a última palavra de nossa história não seja um enigma de morte, mas um cântico de vitória que só pode ser entoado por aqueles que aprenderam a força da rendição. Em nome Daquele que, verdadeiramente consagrado desde o ventre, Se rendeu por nós no madeiro, Jesus Cristo, nosso único Senhor e Salvador.
-
-## Amém.
+## Amém

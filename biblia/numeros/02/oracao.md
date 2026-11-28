@@ -12,18 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Números 2  O Acampamento da Graça e o Coração Disperso  Senhor, Deus de nossos pais, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti não como um exérc..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Números 2
+<br>
+
+# Numeros 2
+<br>
+
+<br>
+
 ## ***O Acampamento da Graça e o Coração Disperso***
+<br>
 
-Senhor, Deus de nossos pais, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti não como um exército ordenado, mas como um povo desgarrado. Contemplamos, nas páginas sagradas de Números, a imagem do Teu povo acampado ao redor do Tabernáculo, cada tribo sob sua bandeira, cada homem junto ao seu estandarte, e nossos corações se enchem de um anseio profundo e de uma dor lancinante. Vemos a ordem, a beleza simétrica da Tua santidade no centro, e as tribos dispostas como um exército celestial, guardando o mistério da Tua presença. E, ó Deus, nós choramos, porque nossos acampamentos são de confusão, nossas bandeiras são de vaidade, e nossos corações estão longe, tão longe do lugar onde a Tua glória habita.
+Ó Senhor, Deus de Israel, cuja palavra estabeleceu os céus e deu ordem ao caos, nós nos curvamos diante de Ti. Contemplamos, com olhos espirituais, aquele acampamento ordenado ao redor do santuário de Tua presença, cada tribo em seu lugar designado, cada estandarte uma promessa de Tua fidelidade. E diante dessa visão de beleza divina, nossos espíritos se quebrantam. Pois nossos próprios arraiais são de confusão e nossos corações, ó Deus, estão dispersos como ovelhas sem um redil. Nós habitamos em tendas de desordem, longe do centro onde brilha Tua glória, e confessamos que, sem Ti, somos um povo errante no deserto do próprio eu.
 
-Tu ordenaste, Senhor: “Os israelitas acamparão junto ao seu próprio estandarte, sob as insígnias das suas famílias; acamparão ao redor da Tenda do Encontro, mas à distância.” Aqui está o milagre que imploramos: o milagre da orientação divina. Nós somos como ovelhas sem pastor, ideias sem eixo, afetos sem rumo. Dá-nos, Pai, o Teu estandarte. Que a Cruz de Cristo seja o nosso único emblema, o centro imutável em torno do qual toda a nossa vida se organiza. Como **Augustus Toplady** cantou em seu hino, “Rocha da Eternidade”, nós clamamos: *“Nada em minhas mãos eu trago, somente à Tua Cruz me apego.”* Faz de nossas casas, de nossos trabalhos, de nossos pensamentos mais secretos, acampamentos da graça, posicionados não pela conveniência, mas pela revelação. Queremos estar à distância reverente, mas também na direção certa: de frente para o lugar onde Tu decides habitar.
+Tu ordenaste que cada homem se posicionasse sob sua bandeira, olhando para a tenda do encontro. Eis nosso clamor, ó Pai: nossos emblemas são muitos e nossa lealdade está dividida. Dá-nos, suplicamos, um único estandarte sob o qual nos reunir. Que a cruz de Cristo, esse madeiro sangrento e glorioso, seja o nosso único polo, o centro imutável em torno do qual toda a nossa vida deve orbitar. Coloca-nos no lugar que Tu determinaste, não aquele que nossa ambição cobiça. Reúne estes corações dispersos, estas afeições vagantes, e fixa-os, como as agulhas do norte, apontando inflexivelmente para o lugar onde Tu escolheste habitar, para o próprio Cristo, nosso tabernáculo.
 
-Senhor, vemos Judá ao oriente, Issacar e Zebulom com ele; Rúben ao sul, Simeão e Gade com ele; Efraim a oeste, Manassés e Benjamim com ele; Dã ao norte, Aser e Naftali com ele. Cada um no seu lugar, cada um com sua função. E nós? Nossas lealdades estão fragmentadas, nossas alianças são terrenas, nossa unidade é uma farsa. Clamamos por um avivamento de ordem sobrenatural! Um avivamento que não seja apenas emoção, mas reorganização. Que derrame sobre nós um espírito de rendição que nos coloque no lugar que Tu designaste. Não o lugar da nossa ambição, mas o lugar da Tua soberana e boa vontade. Como **Jonathan Edwards** descreveu em ***Uma História Narrativa do Avivamento***, que o fogo do Teu Espírito consuma os acampamentos do ego e levante as tendas da humildade e da obediência, para que, quando nos movermos, nos movamos juntos, e quando repousarmos, repousemos em Ti.
+Oh, maravilha da Tua graça ordenadora! Essa disposição simétrica não era para mera eficiência de marcha, mas uma parábola viva da alma redimida. Ela proclama que não há paz, não há propósito, não há poder, exceto quando Cristo é o sol no centro de nosso sistema e todas as órbitas de nossa existência giram em submissão alegre ao Seu senhorio. O acampamento da graça é aquele onde a vontade própria foi crucificada e o "eu" toma seu posto designado, seja ao oriente ou ao ocidente, contente apenas em estar no arraial e de frente para a habitação de Deus.
 
-Ó Deus do arraial, Tu que és fogo consumidor no meio das tendas, incendeia-nos! Esta ordem que contemplamos em Números 2 não é um mero arranjo logístico; é um sermão silencioso sobre a centralidade do Teu Filho. Jesus, o Cordeiro, é o nosso Tabernáculo. A Ele toda tribo, toda língua, toda família deve se orientar. Converte-nos desta dispersão interior! Realiza o milagre de atrair a Ti, com cordas de amor, estes corações rebeldes e errantes. Que a visão da Tua Igreja, ordenada e santa, nos arrebate ao arrependimento e nos comprometa com uma submissão alegre. Nós nos rendemos. Tomamos o nosso lugar, sob a bandeira do Cordeiro, olhando para o Leste, aguardando a alvorada da Tua volta.
+Portanto, realiza em nós este milagre de recolhimento. Atrai para Ti, com as cordas indestrutíveis do Teu amor, cada faculdade errante de nossa alma. Faz de nossa vida um acampamento para Tua glória, ordenado, vigilante e pronto para marchar ao som das Tuas trombetas. E enquanto aqui peregrinamos, que nossos olhos, fixos no Leste da promessa, aguardem a alvorada daquele grande dia quando o próprio Tabernáculo de Deus estará com os homens, e a dispersão será finda para sempre na cidade que tem fundamentos.
 
-Em nome dAquele que é o centro de todas as coisas, Jesus Cristo, oramos.
-## Amém.
+## Amém

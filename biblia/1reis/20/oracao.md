@@ -12,23 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Reis 20  Ó Deus das Vitórias Inesperadas  Senhor, Deus dos Exércitos, nós viemos diante de Ti como aquele rei fraco e vacilante de Samaria, cercado por uma força que nos..."
 tags: ["batalha", "medo"]
 ---
-
 # ORAÇÃO
-# 1Reis 20
+<br>
+
+# 1reis 20
+<br>
+
+<br>
+
 ## ***Ó Deus das Vitórias Inesperadas***
+<br>
 
-Senhor, Deus dos Exércitos, nós viemos diante de Ti como aquele rei fraco e vacilante de Samaria, cercado por uma força que nos esmaga. Vemos os vales de nossa alma ocupados pela síria da nossa própria mediocridade, pela hoste numerosa da nossa incredulidade. Os profetas do mundo nos sussurram, como os mensageiros de Ben-Hadade, que nossa sorte está selada, que a derrota é certa, que não há milagre que possa romper o cerco de nossos hábitos, o assédio de nossos pecados recorrentes. E, em nossa pequena fé, estamos prontos a entregar tudo, a negociar nossa dignidade por um pouco de paz falsa. Rendemo-nos antes mesmo da batalha começar.
+Ó Deus Altíssimo, Senhor dos Exércitos do Céu, nós nos prostramos diante de Ti, reconhecendo que Tu és o Rei sobre todos os reis. Tu és Aquele que governa os exércitos e determina o fim de toda batalha. Nossa alma se curva ante Tua majestade, pois vemos em Tua mão tanto o cetro da misericórdia quanto a espada da justiça. Tu és o Deus que cerca os montes e enche os vales, e diante de Ti toda força humana se reduz a pó e vaidade. Nós Te adoramos, não pelo que fazes por nós, mas pelo que Tu és em Ti mesmo: o Eterno, o Inabalável, a nossa Rocha e Fortaleza.
 
-Mas então, Pai de misericórdias, ergues um profeta no meio de nosso desespero. Um homem com Tua palavra, que rasga o véu da nossa resignação e grita: “Assim diz o Senhor”. Ele aponta para o exército diminuto, para os jovens líderes das províncias, para os sete mil joelhos que não se dobraram à Baal da nossa geração, e declara que a batalha é Tua. E nós vemos, com lágrimas nos olhos, que Tu não lutas com números, mas com verdade. Que a vitória não começa no campo de batalha, mas no ouvido obediente que capta Tua ordem específica: “À hora do oferecimento do sacrifício”. Ó Deus, ensina-nos a sincronizar nossa obediência ao ritmo do Teu altar celestial! Faze-nos crer que, no momento em que o Cordeiro é lembrado no céu, as trincheiras do inferno devem ruir.
+E, no entanto, ó Soberano Senhor, nós viemos a Ti como homens e mulheres cercados. Cercados por nossas próprias fraquezas, sitiados por dúvidas que sussurram nossa derrota certa. Como aquele rei em Samaria, nós olhamos para as hostes que se acumulam nos vales de nossa alma—o medo, o hábito antigo, a paixão desregrada—e nosso coração desfalece. Estamos prontos a negociar, a entregar nossos tesouros mais preciosos por um momento de trégua. Nossa fé é pequena e nossa visão é curta; vemos apenas o cerco e não vemos o Libertador. Por piedade, ó Deus, ergue em nós o profeta da Tua própria Palavra! Que o Teu Espírito clame em nosso íntimo o “Assim diz o Senhor” que dissipa todo o conselho dos ímpios. Ensina-nos que a vitória pertence à obediência, e que o momento do Teu agir está perfeitamente sincronizado com o sacrifício do Teu Cordeiro no altar celestial.
 
-Nós Te louvamos, ó Jeová-Nissi, pela vitória no monte. Pelas setes mil vidas anônimas que, em Nome Teu, puseram em fuga um exército. Tu mostraste que o impossível é Teu domínio habitual. No entanto, Senhor, nosso coração se contorce ao ler o final do capítulo. Porque após o milagre, após a glória manifesta, o rei poupou aquele a quem Tu designaste para destruição. A misericórdia humana, fora do Teu mandamento, tornou-se desobediência grave. E o profeta, com a dor de quem anuncia o juízo, teve de se disfarçar para entregar a sentença: “A tua vida será pela vida dele, e o teu povo pelo povo dele”.
+Ó maravilha das Tuas obras! Tu concedes a vitória aos fracos e aos poucos, para que ninguém se glorie senão na Cruz. Tu revelas Teu poder não na força do número, mas na fidelidade do remanescente que se mantém de joelhos. Louvamos-Te pelas vitórias inesperadas, pelos montes de Afeque onde o inimigo foge ante um punhado de fiéis. Mas, ah! Nosso espírito se angustia, pois conhecemos a traição de nosso próprio coração. Quantas vezes, após o milagre, nós poupamos o que Tu ordenaste destruir! Nós negociamos com o pecado que deveria ter sido aniquilado, e a misericórdia tola semeia a colheita amarga do juízo. A vida que poupamos torna-se a corda que nos amarra. O inimigo poupado retorna para nos assediar.
 
-É aqui que caímos de joelhos, ó Santo de Israel. Quantas vezes agimos assim? Tu nos dás vitórias espetaculares sobre vícios, sobre depressões, sobre medos antigos… e nós, em vez de exterminar a raiz do mal, negociamos com ela. Poupa-mos o nosso “Ben-Hadade” particular, o hábito secreto, o ressentimento nutrido, a idolatria sutil. Achamos que podemos controlá-lo, domesticá-lo, quando a Tua ordem era a aniquilação total. E assim, a vitória de ontem semeia a derrota de amanhã. A vida que poupamos se volta para nos matar.
+Portanto, não Te pedimos hoje, ó Deus, apenas por livramento. Nós Te suplicamos por um coração novo. Um coração que tema mais a desobediência do que a batalha. Um espírito que ame Tua vontade mais do que a própria paz. Arranca de nós essa tendência covarde de administrar o mal, de domesticar o pecado. Concede-nos a obediência radical do soldado que ouve a ordem e a cumpre, seja ao meio-dia do sacrifício ou na solidão da sentença. Que sejamos implacáveis apenas com o pecado, e infinitamente compassivos com os caídos, conforme o coração do nosso Rei Jesus. E que, no final de todos os nossos dias, possamos ser encontrados não apenas como beneficiários de Tuas vitórias inesperadas, mas como servos fiéis que cumpriram, até o fim, a Tua santa e boa vontade.
 
-Por isso, clamamos hoje por um avivamento de obediência radical. Não queremos apenas os milagres no vale de Afeque; queremos a coragem de cumprir Toda a Tua palavra, até as ordens que ferem nossa sensibilidade. Arranca de nós, ó Espírito de fogo, essa tendência acovardada de negociar com o inimigo. Quebra em nós o orgulho que, após uma vitória, pensa que pode administrar as sobras do pecado. Queremos ver Teus profetas, mesmo que venham disfarçados com cinza na testa, e ouvir deles o puro “Assim diz o Senhor”, sem adulteração.
-
-Aviva Tua Igreja, Senhor. Que sejamos um exército de joelhos dobrados, não perante Baal, mas perante o Cordeiro. E que, ao nos levantarmos, sejamos implacáveis apenas com o pecado, e infinitamente misericordiosos com os pecadores, conforme o Teu coração. Derrama sobre nós um espírito de discernimento, para sabermos a hora do sacrifício, o momento exato do Teu mover. E dá-nos, acima de tudo, um coração totalmente Teu, que tema mais a desobediência do que a batalha, e que veja Tua glória não apenas no estrondo da vitória, mas no silêncio obediente de quem cumpre, até o fim, Tua santa vontade.
-
-Em nome Daquele que é o Profeta perfeito e o Rei obediente, Jesus Cristo, oramos.
-
-## Amém.
+## Amém

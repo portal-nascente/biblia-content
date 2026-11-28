@@ -12,17 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Gênesis 43  O Cálice da Prova e o Milagre da Graça  Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti, como Jacó, com o coração partido entre a..."
 tags: ["amor", "medo"]
 ---
-
 # ORAÇÃO
-# Gênesis 43
+<br>
+
+# Genesis 43
+<br>
+
+<br>
+
 ## ***O Cálice da Prova e o Milagre da Graça***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti, como Jacó, com o coração partido entre a fome da alma e o medo de perder o que mais amamos. Este capítulo é um espelho de nossas próprias jornadas, onde a necessidade nos empurra para o vale da decisão, e o único caminho à frente parece ser aquele que atravessa o território do nosso maior temor. Vemos Judá, outrora o homem da promessa quebrada, agora erguendo-se como fiador, oferecendo sua própria vida como garantia por seu irmão. Aqui, Senhor, está o germe do milagre – não na ausência do perigo, mas na presença de uma graça que se oferece como resgate.
+Ó Senhor, Deus eterno e imutável, cujos caminhos são insondáveis e cujos pensamentos são mais altos que os nossos, nós nos curvamos diante da majestade da Tua providência. Contemplamos, com temor e tremor, como Tu conduzes os fios da história humana, mesmo através da fome, do medo e das escolhas desesperadas, para cumprir os Teus propósitos de graça. Tu és o Deus que reúne famílias dispersas pelo pecado e que transforma traições amargas em tramas de redenção. Nós Te adoramos, pois em Ti, até o cálice oculto da acusação se torna, nas mãos da Tua soberania, o instrumento do encontro salvador.
 
-Nós Te clamamos, ó Deus que vês o cálice escondido no saco de Benjamim. Nossas vidas são sacos de provisão, mas carregamos, escondido no fundo, o cálice da prova, o símbolo de acusações que poderiam nos condenar. Andamos temerosos, como os filhos de Jacó, certos de que seremos descobertos, aprisionados pela culpa passada, pela mentira antiga. E, no entanto, é justamente na descoberta desse cálice que o teu milagre se revela. José não queria a prata; ele queria os irmãos. Ele não desejava a condenação; almejava o reconhecimento e a restauração. Assim és Tu conosco, ó Senhor. Expões nossa culpa não para nos destruir, mas para nos conduzir ao ponto da rendição, onde Judá se oferece e José se revela.
+Ah, Senhor! Nossas almas se identificam com aqueles homens atemorizados diante do governador do Egito. Nós também carregamos, escondido no fundo do nosso ser, o peso do cálice roubado – a culpa do nosso pecado, a evidência silenciosa da nossa falha. Caminhamos pela vida temendo o momento do confronto, certos de que a descoberta nos levará à escravidão e à morte. Clamamos a Ti do abismo da nossa angústia, reconhecendo que não temos defesa, nem argumento, nem prata que possa comprar o nosso perdão. Estamos à Tua mercê, ó Juiz de toda a terra, e suplicamos que o Teu olhar sobre nós não seja o da justa condenação, mas o da busca amorosa.
 
-Derrama sobre nós, Pai, um avivamento que comece com as lágrimas do arrependimento. Que nossas confissões não sejam sussurros calculados, mas o pranto contrito daqueles que, frente à mesa posta do Governador, veem seu pecado retornar e se multiplicar em graça. Faze-nos compreender que a mesa farta do Egito – o sustento inesperado, o banquete da reconciliação – só é possível depois da jornada através do deserto da fome e do vale da rendição. Clamamos por milagres, sim! Milagres de conversão como a de Judá, que de traidor se torna fiador. Milagres de provisão em meio à escassez global. Milagres de reconciliação onde só há história de ódio e ciúme.
+Eis, então, o milagre que estilhaça nossa lógica e enche nossos olhos de lágrimas: o governador não queria o cálice. Ele queria os irmãos. A exposição da culpa não era o fim, mas o meio glorioso para um fim de abraço e restauração. Assim és Tu para conosco, ó Deus compassivo. Expões o nosso pecado não para nos aniquilar, mas para nos conduzir ao fim de nós mesmos, ao lugar onde, como Judá, já não podemos oferecer nada além da nossa própria vida como penhor – uma oferta que, sabemos, é totalmente insuficiente. E é precisamente ali, no fundo do saco vazio da nossa justiça própria, que encontramos o banquete preparado.
 
-Aqui estamos, Senhor, como Benjamim, recebendo porções cinco vezes maiores, não por nosso mérito, mas pelo amor insondável do Irmão que, sentado à cabeceira da mesa, já pagou o preço do resgate. Ele é o Fiador definitivo, aquele que disse: “Eu serei fiador por ele; das minhas mãos o requererás”. Arrebata nossa frieza! Incendeia nossa complacência! Que este capítulo não seja apenas uma história antiga, mas o retrato vivo da nossa alma diante de Ti. Rendemo-nos. Não temos mais argumentos. Só nos resta lançar-nos sobre a tua misericórdia, confiantes de que o cálice da ira foi esvaziado e, em seu lugar, nos é servido o cálice da nova aliança, do perdão e do festim eterno. Em nome daquele que é maior que José, oramos.
+A mesa está posta! O Irmão mais velho, aquele que foi vendido e dado por morto, revela-se vivo e assentado à destina do poder. Ele é o Fiador, o que deu a sua vida como garantia eterna por nós. A porção que recebemos é multiplicada, não por mérito, mas por pura e imerecida benevolência. O cálice da ira foi bebido por Ele até às fezes, e em seu lugar nos é entregue o cálice da nova aliança, o vinho da alegria e da comunhão eterna. Oh, graça inefável! O caminho para o banquete passa pelo vale da humilhação, e a porta da festa só se abre com a chave do arrependimento. Nós Te rendemos, ó Senhor. Toma-nos, culpa e tudo, e revela-Te a nós como nosso Redentor, nosso Irmão e nosso Rei.
 
-## Amém.
+## Amém

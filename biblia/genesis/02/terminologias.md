@@ -17,15 +17,19 @@ tags: []
 
 <br>
 
+
 # Gênesis 2
 
 <br>
+
 <br>
+
 
 
 ## ***A Gramática do Éden: Terminologias-Chave da Criação Relacional***
 
 <br>
+
 
 # Introdução
 

@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1 Crônicas 3  Das Linhagens Secas aos Ramos do Teu Espírito  Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti, não com a genealogia de nossos m..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# 1 Crônicas 3
+<br>
+
+# 1cronicas 3
+<br>
+
+<br>
+
 ## ***Das Linhagens Secas aos Ramos do Teu Espírito***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti, não com a genealogia de nossos méritos, mas com a aridez de nossas almas. Diante deste capítulo, esta lista de nomes que se estende como um rio seco através das gerações — de Davi a Salatiel, de Zorobabel a Hananias — nosso coração se enche de um clamor. Vemos a tinta da história, a sucessão de filhos, a promessa de um trono que nunca se apagaria. Mas, ó Deus, contemplamos também a nossa própria árvore genealógica: uma linhagem de corações ressequidos, de fé nominal, de heranças espirituais que se dissiparam como fumaça. Somos filhos de uma geração que conhece o Teu nome, mas que perdeu o tremor da Tua presença.
+Ó Deus Eterno, cujo trono está estabelecido sobre as gerações dos homens, nós nos curvamos diante de Ti, o Autor de toda linhagem e o Fim de toda história. Tu, que registras os nomes no Livro da Vida e contas as estrelas do céu, vês além da tinta e do pergaminho, até o coração da semente e o destino do ramo. Nós Te adoramos, ó Soberano, porque em Tuas mãos as linhas mais retas dos homens se tornam instrumentos de Tua vontade curva e gloriosa, e das genealogias mais secas Tu fazes brotar o Renovo da justiça.
 
-Ah, Senhor! Como os ramos de Obede, de Jessé, de Davi, apontavam para um Rebento, para o Cristo que há de vir, assim nossos rituais, nossas doutrinas corretas e nossas liturgias ordenadas apontam vazias para o céu, se não forem irrigadas pelo rio do Teu Espírito. Lemos “Davi”, e lembramos do homem segundo o Teu coração; lemos “Salomão”, e recordamos o esplendor de um templo cheio da Tua glória. Mas, Pai, onde está a unção que rasga os céus hoje? Onde está o fogo que consumia os holocaustos e agora deveria consumir nossa indiferença? Estamos como os nomes esquecidos de Azel e seus seis irmãos — registrados, mas sem eco na história do Teu reino. Dá-nos, ó Deus, não apenas um lugar no registro, mas uma chama na alma!
+Senhor, nós confessamos nossa aridez. Somos como uma lista de nomes sem história, uma sucessão de dias sem unção. Conhecemos os registros da Tua graça passada, cantamos os hinos de avivamentos antigos, e ainda assim nossos corações são como vales ressequidos, clamando por chuva. Temos a forma da piedade, mas negamos o seu poder. Temos a árvore genealógica da ortodoxia, mas nossos ramos estão nus, sem fruto e sem folhas. Ah, derrama sobre nós, nós Te suplicamos, o orvalho do alto! Quebra esta nossa confiança morta na herança que recebemos, na tradição que veneramos, no nome religioso que carregamos. Faze-nos pobres de espírito, para que possamos ser enriquecidos por Ti. Faze-nos sentir a fome, para que o Pão da Vida nos seja doce.
 
-Clamamos por avivamento, Senhor. Não por um evento eclesiástico, mas por um terremoto da alma. Um milagre que comece nas lágrimas secretas do arrependimento e irrompa como um rio no deserto da nossa normalidade religiosa. Quebra a crosta da nossa rotina, como quebraste a linhagem real pelo exílio, para que dela brotasse, milagrosamente, o Renovo. Assim, quebra-nos. Arranca de nós toda a confiança na herança recebida, no nome que carregamos, na tradição que veneramos. Planta em nosso espírito uma santa insatisfação, uma fome devoradora por Ti, e só por Ti.
+Eis, ó Deus, a maravilha do Teu mistério! Tu escolhes usar a própria secura para preparar o caminho da Tua glória. Foi do exílio e da aparente ruína da linhagem de Davi que o Cristo, a Raiz de Jessé, brotou mais glorioso. Assim, usa nossa esterilidade presente, nossa fome e nossa sede, como o solo preparado para um milagre. Que este nosso deserto interior, este clamor por algo mais real do que um mero registro, seja o prenúncio de um dilúvio do Teu Espírito. Não nos concedas um mero reavivamento de emoções, mas um retorno cataclísmico à Cruz, um redespertar para o poder sangrento e vitorioso do Cordeiro que foi morto.
 
-Faz de nós, ó Deus, não meros elos em uma cadeia, mas vasos transbordantes. Que a nossa oração não seja mais um item na agenda, mas o próprio ar que respiramos. Que a Tua Palavra não seja mais um texto a ser estudado, mas uma espada a nos transpassar. Converte-nos outra vez, como no primeiro amor. Traz milagres de restauração às nossas famílias, como restauraste a linhagem real do cativeiro. Traz milagres de conversão aos que estão perdidos, como da raiz seca fizeste brotar a Flor mais bela dos campos.
+Portanto, nós nos lançamos sobre Tua misericórdia prometida. Faz de nós, nesta geração, não um mero capítulo de transição, mas uma página manchada com o fogo do Pentecostes. Que nossas vidas, unidas a Cristo, o Verdadeiro Ramo, não sejam mais contadas entre as linhagens secas, mas sejam inscritas como vasos do Teu Espírito vivente. E que toda a glória pelo que vier a brotar desta terra árida seja, para sempre e incontestavelmente, somente Tua.
 
-Nós nos rendemos, Senhor. Não temos mais o que oferecer, senão esta sede. Esta fome. Este clamor. Enche-nos. Inunda nossas linhagens secas com o rio do Teu Espírito. Faz da nossa geração não mais um capítulo de nomes, mas um episódio de fogo. Para que, do pó dos nossos altares formais, se levante a chama viva de um avivamento que só pode ser explicado como obra das Tuas mãos.
-
-Em nome do Filho de Davi, o Cristo Jesus, o Único que pode fazer novas todas as coisas, oramos e esperamos.
-
-## Amém.
+## Amém

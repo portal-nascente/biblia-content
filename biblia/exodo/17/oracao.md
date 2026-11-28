@@ -12,19 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Êxodo 17  Das Rochas Secas aos Rios de Graça  Senhor, Deus de Abraão, de Isaque e de Jacó, nós, teus filhos errantes, viemos a Ti hoje com a garganta seca e o coração empo..."
 tags: ["batalha"]
 ---
-
 # ORAÇÃO
-# Êxodo 17
+<br>
+
+# Exodo 17
+<br>
+
+<br>
+
 ## ***Das Rochas Secas aos Rios de Graça***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Jacó, nós, teus filhos errantes, viemos a Ti hoje com a garganta seca e o coração empoeirado. Nossos pés caminham sobre a areia escaldante deste deserto que é a vida sem a plenitude do Teu Espírito. Olhamos ao redor e vemos apenas a aridez da rotina, a dureza dos corações não quebrantados, a sede insaciável por algo que o mundo não pode dar. Como Israel em Refidim, clamamos: “Está o Senhor no meio de nós, ou não?”. A pergunta ecoa em nossos lábios ressequidos, não como dúvida insolente, mas como o grito rouco de uma alma que definha longe dos mananciais do Teu avivamento.
+Ó grande Jeová, Deus dos patriarcas e Senhor dos exércitos, nós nos curvamos diante de Ti neste lugar árido, confessando que nossa alma está sequiosa como a terra ressecada de Refidim. Nós Te buscamos, pois só Tu és a fonte da água viva. Nossos corações clamam em meio à aridez deste tempo, e nossos espíritos anseiam por uma nuvem refrescante da Tua presença. Reconhecemos que sem Ti, somos apenas um deserto errante, e toda nossa força se dissipa como a poeira ao vento. Tu és o mesmo Deus que guiaste Teu povo com uma coluna de fogo e nuvem, e a Ti voltamos nossos olhos sedentos.
 
-Ah, Senhor! Nós nos lembramos. Lembramos da rocha em Horebe. A rocha seca, inerte, impotente. Um símbolo perfeito de nossa própria condição: corações de pedra, frios, incapazes de gerar vida. Mas Tu, ó Deus de milagres, ordenaste a Moisés: “Fere a rocha”. Que paradoxo tremendo! Da ferida, brotou o rio. Da obediência ao comando que parecia violento, jorrou a misericórdia. **John Owen**, em seu *The Glory of Christ* (1684), contempla este mistério e exclama que a graça mais abundante sempre flui das feridas de Cristo, a Rocha ferida por nós. É disso que precisamos, ó Pai! Fere a nossa dureza. Golpeia com a vara da Tua Palavra – que é “mais cortante do que qualquer espada de dois gumes” – a rocha de nossa autossuficiência, de nosso orgulho religioso, de nossa mornidão aceita. Não permitas que permaneçamos intactos e secos. Queremos ser quebrados, para que das nossas fissuras, não saia nosso ego, mas o rio do Teu Espírito.
+Senhor, nós Te suplicamos: fere a rocha! Fere a dureza de nosso coração, a nossa autossuficiência petrificada e a nossa religião estéril. Não permitas que permaneçamos intactos em nossa frieza, satisfeitos com uma piedade sem poder. Golpeia-nos com a vara da Tua verdade, quebra nossa resistência, e faze brotar das nossas feridas a torrente da Tua graça. Sabemos que da Rocha ferida, Cristo Jesus, jorra o rio da salvação; assim, que do nosso quebrantamento flua a vida para um mundo moribundo. Nós aceitamos o golpe do Teu amor, se dele nascer um avivamento.
 
-E enquanto a água flui, vemos outra cena, Senhor. Israel, no vale, lutando contra Amaleque. Moisés no alto do monte, com as mãos erguidas. As mãos que se cansavam, que caíam. E quando caíam, o povo perdia terreno. Arão e Hur vieram, sustentaram seus braços até o pôr do sol. Esta é a imagem da nossa oração, ó Deus! Nossas mãos de intercessão se fatigam. Nossa fé vacila. Nós começamos bem, clamamos por avivamento, mas a batalha é longa, e nossos braços se tornam de chumbo. Precisamos, desesperadamente, da comunidade dos santos. Precisamos de um Arão e um Hur que, quando nossa oração fraqueja, venham e sustentem nossos braços caídos. Avivamento não é um espetáculo solitário; é um milagre comunitário, nascido de intercessão persistente e sustentada. Clamamos por isso! Levanta, na Tua igreja, sustentadores de braços. Irmãos e irmãs que não nos deixem desistir, que nos lembrem, com suas próprias lágrimas e súplicas, de manter os olhos fixos na Rocha que foi ferida e no Cordeiro que venceu.
+Contudo, nosso braço é fraco para se manter erguido, e nossa oração facilmente desfalece. Sustenta-nos, ó Deus! Levanta ao nosso redor os Aarões e Hures da fé, irmãos que, quando nossas mãos caírem, as sustentem sobre a Rocha. Faz da Tua igreja um exército de intercessores, onde um sustenta o outro até o pôr do sol da batalha. Pois a vitória não vem da força do homem, mas da súplica persistente que se apoia no Teu poder. Ensina-nos que o verdadeiro avivamento nasce no monte da oração, onde mãos trêmulas são levantadas por mãos fiéis.
 
-Por isso, hoje, nós nos rendemos. Não queremos apenas ver o milagre; queremos ser parte dele. Quebra-nos. Une-nos. Sustenta-nos. Das rochas secas que somos, faze jorrar rios de água viva, para que o deserto de nossa geração floresça como o jardim do Senhor. Para que os sedentos venham e bebam. Para que o Nome de Jesus seja exaltado, não apenas em nossos lábios, mas em nossa transformação radical. Clamamos por conversões que sejam como terremotos, por vidas refeitas, por milagres que silenciem o ceticismo do nosso tempo. Faze-o, Senhor, para a Tua glória. E que, ao fim do dia, possamos erigir nosso próprio altar e chamar-lhe “O Senhor é a Minha Bandeira”, pois a vitória será somente Tua.
+Portanto, para Tua glória eterna, transforma nossas rochas secas em mananciais. Inunda este deserto com os rios do Teu Espírito, até que a morte ceda lugar à vida e o ceticismo se renda ao assombro. Que vejamos tal demonstração do Teu poder, que sejamos forçados a erguer nosso altar e proclamar: “Jeová-Nissi! O Senhor é a nossa Bandeira!”. A vitória é Tua, conquistada por Cristo, a Rocha eterna. A Ele seja a honra.
 
-Em Nome dAquele que é a Rocha Eterna e o Sumo Sacerdote que sempre vive para interceder por nós, Jesus Cristo.
-
-## Amém.
+## Amém

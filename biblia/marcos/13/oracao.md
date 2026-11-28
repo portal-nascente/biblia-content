@@ -12,19 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Marcos 13  Das Cinzas do Tempo, Faze-nos Vigias  Senhor, nós, teus filhos, chegamos a Ti com as almas em cinzas. O capítulo treze de Marcos se abre diante de nós não como..."
 tags: ["amor", "medo"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Marcos 13
+<br>
+
+<br>
+
 ## ***Das Cinzas do Tempo, Faze-nos Vigias***
+<br>
 
-Senhor, nós, teus filhos, chegamos a Ti com as almas em cinzas. O capítulo treze de Marcos se abre diante de nós não como um mapa, mas como um espelho. Vemos nele a nossa própria era: o rumor de guerras, a fome de sentido, a terra tremendo sob os pés de uma humanidade que ergue ídolos em cada esquina e chama de progresso a sua própria decadência. E o teu Filho, com uma solenidade que corta a alma, nos ordena: “Vigiai!”. Mas, ó Deus, confessamos que somos uma geração sonolenta. Vigiamos mais os nossos ecrãs do que os sinais dos tempos; cuidamos mais dos nossos celeiros do que da vinda do Ceifeiro. Acende em nós, Senhor, um fogo de vigília que consuma esta letargia espiritual.
+Ó grande Deus eterno, Soberano dos séculos, cujo trono está estabelecido antes que as montanhas fossem formadas, nós, criaturas do tempo, curvamo-nos perante Ti. Tu ordenaste os ciclos das eras e marcaste o fim desde o princípio. Em Tua sábia providência, até as convulsões do mundo e o gemido das nações servem aos Teus desígnios profundos. Nós Te adoramos, não por causa da confusão que vemos, mas porque Tu permaneces inabalável, o Alfa e o Ômega, o mesmo ontem, hoje e eternamente. A Tua palavra é a âncora lançada além do véu de toda esta agitação passageira.
 
-Nós Te suplicamos, Pai das Luzes, por um milagre de despertar. Não um despertar de curiosidade escatológica, que decifra datas e ignora o coração, mas um despertar de amor expectante. Que as palavras de Cristo sobre a figueira não sejam para nós um enigma a ser solucionado, mas um chamado a erguer a cabeça, porque a nossa redenção se aproxima. Faz de cada tribulação, de cada angústia deste mundo em agonia, não um motivo para pânico, mas um sussurro do Espírito a lembrar-nos: o Noivo vem. Que este conhecimento não nos paralise de medo, mas nos lance aos campos, com a lâmpada acesa e o azeite da comunhão transbordando.
+Eis-nos aqui, Senhor, uma raça sonolenta e distraída. Confessamos que nossos corações estão pesados com os banquetes deste mundo e os cuidados desta vida. Vigiamos tudo, exceto a Tua vinda; estamos atentos a todos os sinais, menos aos que apontam para o Teu Filho. Acende em nossas almas um fogo santo e solene! Que o teu mandamento – “Vigiai!” – ressoe em nossos ouvidos interiores mais alto do que todos os rumores da terra. Livra-nos da mera curiosidade intelectual que especula sobre os tempos, mas que não desperta a consciência nem inflama o amor. Em vez disso, faze com que cada tremor sob nossos pés seja um lembrete para erguermos a cabeça, pois sabemos que a nossa redenção se aproxima.
 
-Senhor, clamo por conversão. Conversão da nossa indiferença em compaixão urgente. Enquanto o céu e a terra passam, as tuas palavras permanecem. Que esta verdade eterna arranque os nossos pés da areia movediça dos projetos efêmeros e os plante na Rocha dos Séculos. Converte a nossa pregação, para que não seja um entretenimento, mas um grito de alerta e um bálsamo de esperança. Converte a nossa oração, para que deixe de ser uma lista de pedidos e se torne um clamor contínuo: “Maranata! Vem, Senhor Jesus!”. Faz de cada um de nós um milagre ambulante de esperança, um vigia que, mesmo na noite mais escura, canta as alvoradas do teu Reino.
+Ó que milagre de graia é este! A mesma verdade que aterroriza os negligentes é o conforto supremo dos que vigiam. A perspectiva do Juiz que retorna não nos paralisará de medo se, pela fé, O vermos primeiro como o Noivo que ansiamos. Esta esperança bendita arranca nossos afetos da poeira e os prende nas realidades celestiais. Ela converte nossa labuta diária em serviço sagrado, e nossa paciência na tribulação em testemunho vivo. Não somos deixados na escuridão para tropeçar; somos chamados para a luz, para sermos sentinelas da aurora, anunciando, mesmo na noite mais densa, que o dia está prestes a romper.
 
-Rendemo-nos, agora. Rendemos a nossa arrogância de achar que temos tempo. Rendemos a nossa falsa segurança alicerçada em coisas que o traça corrói e os ladrões roubam. Rendemos até a nossa vigilância, que é tão fraca, e Te pedimos: sê Tu o nosso Vigia. O Espírito que intercede por nós com gemidos inexprimíveis, que Ele mesmo mantenha em nossos espíritos uma santa insónia, um anseio que não se aquieta. Que a promessa da tua vinda não seja um dogma frio em nossos credos, mas a chama viva que aquece nossa devoção, purifica nossa conduta e nos lança, com lágrimas e ousadia, a proclamar as Boas-Novas a todas as criaturas, até aos confins da terra, até ao fim.
+Portanto, toma posse de nós, Espírito eterno. Sê Tu mesmo a insônia sagrada em nossos espíritos, o anseio que não se aquieta. Mantém nossas lâmpadas acesas com o azeite da comunhão contigo. Cinge nossos lombos com a veracidade, e que nossas mãos estejam ocupadas no trabalho que nos confiaste. Que sejamos encontrados assim – fiéis, amorosos, vigilantes – quando o Senhor da casa regressar. Até que a última sombra da noite se dissipe no esplendor do Seu rosto, e o próprio Filho do Homem venha nas nuvens com grande poder e glória.
 
-Faz-nos, ó Deus, como aqueles servos fiéis, encontrados trabalhando quando o Senhor da casa regressar. Que Ele não nos encontre discutindo datas, mas amando pessoas; não nos encontre adormecidos no conforto, mas vestidos de humildade, com os lombos cingidos e as lâmpadas acesas. Por Teu Espírito, realiza este avivamento: começa em meu coração, alcança minha casa, toma conta de Tua Igreja. Até que a noite passe e raie o Dia Eterno, e o próprio Filho do Homem, na glória de Seu Pai, venha nos buscar. É na autoridade desse nome, Jesus Cristo, nosso único Salvador e Senhor, que oramos e esperamos.
-
-## Amém.
+## Amém

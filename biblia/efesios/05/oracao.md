@@ -12,25 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Efésios 5  Derrama, Ó Fogo, Tua Chama  Senhor, Deus de toda santidade e Pai de misericórdias, nós nos prostramos diante de Ti, não com palavras leves, mas com o coração es..."
 tags: ["amor", "ansiedade", "luto"]
 ---
-
 # ORAÇÃO
-# Efésios 5
+<br>
+
+# Efesios 5
+<br>
+
+<br>
+
 ## ***Derrama, Ó Fogo, Tua Chama***
+<br>
 
-Senhor, Deus de toda santidade e Pai de misericórdias, nós nos prostramos diante de Ti, não com palavras leves, mas com o coração esmagado pela luz do Teu capítulo quinto. Aqui, em Efésios, o apóstolo nos descreve um abismo: o abismo entre as trevas do mundo e a luz assombrosa de Cristo. E nós, Senhor, confessamos que habitamos, demasiadas vezes, na penumbra. Falamos de luz, mas negociamos com as sombras. Cantamos de pureza, mas nosso coração abriga concupiscências disfarçadas. Clamamos por avivamento, mas tememos o fogo que consome a palha.
+Ó Deus Altíssimo, Pai das luzes, diante de quem as trevas não podem permanecer, nós nos achegamos com reverência e temor. Tua Palavra, como uma espada de dois gumes, penetrou até a divisão de nossa alma e espírito, expondo a vasta distância entre a nossa condição e o Teu chamado santo. Tu ordenaste que andássemos em amor, como Cristo nos amou, entregando-Se por nós como oferta e sacrifício a Ti. E nós, confessamos, temos andado em busca de nosso próprio prazer, e não em sacrifício vivo. Nossa natureza reclama contra a santidade, e nossos passos frequentemente vacilam para fora do caminho da luz. Ainda assim, Tu nos declaraste filhos amados, e é a esta misericórdia insondável que nos agarramos.
 
-Ó Espírito Santo, sopro do Deus vivo, sopra sobre nós! Lemos a ordem solene: “Sede, pois, imitadores de Deus, como filhos amados”. E nossas almas gemem, porque sabemos quão pálidas são nossas imitações. Queremos amar como Cristo amou, entregando-Se por nós, aroma suave e sacrifício a Ti. Mas nosso amor é condicional, nosso sacrifício, calculado. Rasga este véu de egoísmo, ó Deus! Converte-nos, não em parte, mas por completo. Faz de nossas vidas uma oferta contínua, um perfume que suba até o Teu trono, não pelo nosso mérito, mas pelo mérito infinito d’Aquele que Se deu por nós.
+Portanto, Espírito do Deus vivo, nós Te suplicamos com urgência: derrama sobre nós Tua chama consumidora! Não uma centelha que apenas aqueça, mas um fogo que transforme. Queime em nós toda a palha da impureza, da conversa tola, da ganância que é idolatria. Expurga nossos corações da embriaguez mundana que nos entorpece para as coisas do Espírito. Nós nos esvaziamos diante de Ti, reconhecendo que não temos em nós mesmos a capacidade de imitar nosso Deus. Enche-nos, transbordantemente, com Tua própria presença, até que nossa única embriaguez seja de louvor, nossa única linguagem seja de salmos e hinos, e nossa mais profunda satisfação seja a submissão uns aos outros no temor de Cristo.
 
-Senhor, este capítulo fala de luz. “Outrora vocês eram trevas, mas agora são luz no Senhor.” Esta é a declaração mais milagrosa que um ser humano pode ouvir. Não é que fomos iluminados; é que fomos *transmutados*, nossa essência foi alterada pela graça. De trevas, nos tornamos luz. E a luz, por natureza, não negocia com as trevas, expõe-as. Por isso clamamos: Expõe-nos, Senhor! Expõe nossos cantos escuros, nossos pensamentos impuros, nossa conversa fútil que não edifica. Não permitas que nos contentemos com uma vida cristã de aparências, onde “as coisas vergonhosas, ocultas” permanecem acariciadas no segredo. Queremos o milagre da transparência. Queremos andar como filhos da luz, onde o fruto seja bondade, justiça e verdade.
+Ó maravilha da graça! Tu não nos disseste para nos tornarmos luz, mas declaraste que já somos luz no Senhor. Este é o milagre que sustenta nossa alma: nossa essência foi alterada pela cruz. As trevas já não são nosso domínio, ainda que tentem nos cercar. Assim, faz-nos viver de acordo com esta nova realidade. Que nossa caminhada exponha as obras infrutíferas das trevas, não com orgulho farisaico, mas com a bondade, justiça e verdade que são o fruto inevitável da luz. Que nossos relacionamentos, nossos lares, nossa comunhão, sejam um reflexo terrestre do mistério sublime: a união sacrificial entre Cristo e Sua Igreja.
 
-E o apóstolo avança, e fala de sabedoria, de encher-nos do Espírito. Nós, porém, nos embriagamos com os vapores deste século: com a ansiedade que nos consome, com o entretenimento que nos anestesia, com a amargura que nos envenena. Esvazia-nos, Pai! Esvazia-nos de todo este vinho azedo do mundo. E enche-nos, transbordantemente, do Teu Espírito Santo. Que nossa embriaguez seja de louvor, de gratidão, de salmos que brotem da alma rendida. Faz de nossas reuniões não eventos sociais, mas câmaras de adoração onde Cristo seja o centro absoluto, e onde uns aos outros nos submetamos em reverência a Ti.
+Permite, então, que este fogo de avivamento comece no santuário secreto de cada coração e se alastre até que Tua Noiva, a Igreja, seja vista em sua beleira destinada: sem mácula, nem ruga, nem qualquer coisa semelhante, santa e irrepreensível. Que andemos em amor, não como um mero mandamento, mas como a evidência respirante de que fomos crucificados com Cristo e já não vivemos nós, mas Ele vive em nós. Para que em tudo, seja o Teu nome glorificado. Em nome de Jesus, o Amado, oramos.
 
-Fala-nos, Senhor, do mistério profundo: a relação entre Cristo e a Igreja, ilustrada no matrimônio. Aqui está o cerne do avivamento que suplicamos: uma Igreja lavada, santificada, gloriosa, sem mácula, sem ruga, sem qualquer coisa semelhante. Esta é a noiva pela qual Cristo Se entregou. E nós somos parte dela. Como anelamos por esta pureza coletiva! Como choramos pela unidade que reflete a união divina! Derrama sobre Teu povo um espírito de submissão amorosa a Ti, e de amor sacrificial uns pelos outros. Que nossos lares se tornem santuários deste evangelho vivo, e nossa igreja, um farol de amor santo em meio a uma geração perversa.
-
-Por fim, Senhor, voltamos ao início: “Andai em amor”. Este é o resumo de toda a lei, o fruto de todo avivamento genuíno. Não um amor sentimental, mas o amor que é sacrifício. O amor que é luz. O amor que é submissão ao outro por causa de Cristo. Nós não podemos gerar este amor. Ele é derramado em nossos corações pelo Teu Espírito. Por isso, nosso clamor final é um clamor de total dependência, de total rendição.
-
-Avança, ó Fogo consumidor e purificador! Passa por meio de nós. Queima a palha. Derrete nossas resistências. Ilumina nossos caminhos. Une nossos corações. E faz-nos, de verdade, imitadores de Deus, como filhos amados que andam em amor, para que o mundo, vendo nossas boas obras, glorifique a Ti, nosso Pai, que está nos céus.
-
-Em nome de Jesus Cristo, a Luz do mundo, o Amado da Igreja, oramos.
-
-## Amém.
+## Amém

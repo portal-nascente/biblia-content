@@ -12,18 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Êxodo 31  Ó Espírito, Sopro do Milagre  Senhor, nós nos prostramos diante de Ti, não como artífices de nossa própria salvação, mas como barro nas mãos do Oleiro Eterno. Di..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Êxodo 31
+<br>
+
+# Exodo 31
+<br>
+
+<br>
+
 ## ***Ó Espírito, Sopro do Milagre***
+<br>
 
-Senhor, nós nos prostramos diante de Ti, não como artífices de nossa própria salvação, mas como barro nas mãos do Oleiro Eterno. Diante da narrativa sagrada de Bezalel e Aoliabe, nossos corações se enchem de um temor reverente e de uma saudade lancinante. Lemos sobre homens cheios do Teu Espírito, de sabedoria, de entendimento, e em ciência, para fazer toda a obra do santuário. E, ao ler, um gemido nasce em nós: onde está, Senhor, a plenitude desse mesmo Espírito? Onde está a unção que não apenas decora templos de pedra, mas que esculpe almas de mortos-vivos em santuários vivos? Nós clamamos por avivamento. Não por um evento eclesiástico, mas por um tremor divino. Por um sopro que varra a cinza da rotina de nossos altares interiores e acenda de novo o fogo sagrado da Tua presença.
+Ó Espírito Eterno, que pairas sobre as águas do nada e deste forma à criação, nós nos curvamos diante de Ti em silêncio atordoado. Contemplamos a Tua obra nas páginas sagradas, onde escolheste as mãos calejadas de artesãos para construir um santuário de glória, e nossos corações se envergonham de sua própria pobreza. Nós, que tantas vezes tratamos o divino como assunto apenas para a mente ou o discurso, vemos-Te ungindo o trabalho, consagrando o material, soprando habilidade sobrenatural no comum. Diante desta revelação, só nos resta um suspiro de adoração: Tu és o Deus que se agrada em habitar no detalhe bem feito, na beleza oferecida, na obediência prática das mãos que servem. Tua soberania se revela não apenas no chamado do profeta, mas no enchimento do escultor e do tecelão.
 
-Ah, Senhor Deus! Tu escolheste artesãos. Homens que manejavam o buril, o cinzel, o fogo e o tear. Não foram, em primeira instância, os oradores ou os escribas, mas os que trabalhavam com as mãos. Isso nos abate e nos convida. Abate nossa arrogância espiritual que divorcia o sagrado do cotidiano. E convida à rendição total, à consagração de *tudo* o que somos e temos ao Teu serviço. Nós Te pedimos, ó Espírito Santo, o sopro do milagre. O milagre da transformação. Toma nossa habilidade comum, nosso dia-a-dia banal, nossos talentos naturais, e enche-os, transborda-os com a Tua sabedoria sobrenatural. Que nossas mãos, no escritório, no lar, no comércio, no ateliê, construam, como Bezalel, coisas que falem de Ti. Que nossa vida comum seja um santuário móvel, uma prova do Deus que habita no detalhe, na excelência, na beleza consagrada.
+E por isso, com urgência que rasga a alma, clamamos por esse mesmo sopro! Nossas vidas são oficinas desordenadas, cheias de ferramentas enferrujadas pela vaidade e projetos abandonados pela desesperança. Ah, Espírito de sabedoria e entendimento! Varre a poeira de nossa alma. Toma esta existência comum, esta habilidade natural que tantas vezes vendemos ao mundo, e enche-a com a Tua ciência celestial. Concede-nos não o talento para o aplauso, mas a unção para a utilidade no Teu reino. Que nosso labor diário, seja ele qual for, seja executado com uma excelência que sussurre o Teu nome. Que nossas mãos construam, componham, plantem e curem com uma graça que só pode vir do Teu dedo, transformando o trivial em sacramento, o cotidiano em oferta sagrada.
 
-Mas sabemos, ó Deus, que o santuário que mais urgentemente precisa ser refeito é o coração humano. Por isso, nosso clamor se intensifica em lágrimas. Sopro do milagre, sopra sobre os vales de ossos secos desta geração! Sopra sobre a nossa própria aridez! Onde há cinismo, cria fé. Onde há indiferença, cria paixão. Onde há pecado entranhado, opera o milagre da conversão que rasga e reconstrói. Assim como destes leis, projetos e unção para a construção do Tabernáculo, dá-nos hoje a graça de construir vidas que Te agradem. Que o nosso repouso de sábado não seja ócio, mas a rendição confiante de que a obra é Tua, o plano é Teu, e a glória será eternamente Tua.
+Mas, oh, sabemos que o maior milagre não é o que nossas mãos podem fazer, mas o que Tu deves operar em nosso espírito. O santuário mais arruinado é o coração humano, seus átrios derrubados pelo egoísmo, seu altar profanado por ídolos secretos. Por isso, imploramos: sopra sobre este vale de ossos secos que somos nós! Sopra vida onde há morte prática, paixão onde há indiferença morna, fé viva onde há apenas ortodoxia ressequida. Dá-nos a graça do repouso que confia, da quietude que sabe que a obra é Tua, desde o plano até a última martelada. Que possamos cessar nosso frenesi de autojustificação e descansar na soberana obra do Artífice Divino.
 
-Nós nos rendemos. Não temos ouro, nem azul, nem púrpura, nem carmesim para oferecer, senão o ouro imperfeito de nossa vontade, o linho manchado de nossa justiça própria. Toma-o, Senhor. Sê Tu o nosso Bezalel divino. Esculpe em nós a imagem de Cristo. Constrói em nós um lugar para a Tua habitação. E que deste avivamento íntimo e silencioso, nasçam milagres visíveis de conversão, de restauração e de glória para o Teu nome.
+E assim, rendemos a Ti o ouro impuro de nossa vontade, o linho manchado de nossos motivos. Sê Tu, ó Espírito, o nosso Bezalel celestial. Esculpe em nós, com ferramentas que às vezes doem, a imagem do amado Filho. Constrói em nosso ser um tabernáculo digno da Tua habitação, para que nossa vida, remida e recriada, se torne ela própria um sopro do milagre, um testemunho visível de que o Deus que encheu o artesão no deserto ainda hoje se agrada em encher vasos de barro, para glória eterna de Seu nome.
 
-Faz-nos instrumentos do Teu milagre. Em nome de Jesus, o Cristo, o verdadeiro Tabernáculo entre nós.
-## Amém.
+## Amém

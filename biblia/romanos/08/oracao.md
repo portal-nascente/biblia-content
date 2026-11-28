@@ -12,24 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Romanos 8   Das Profundezas à Glória: Uma Oração de Lágrimas e Milagre  Senhor, nós viemos a Ti nesta hora, não como quem tem respostas, mas como quem carrega perguntas qu..."
 tags: ["amor", "ansiedade", "batalha", "luto", "medo"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Romanos 8
+<br>
+
+<br>
 
 ## ***Das Profundezas à Glória: Uma Oração de Lágrimas e Milagre***
+<br>
 
-Senhor, nós viemos a Ti nesta hora, não como quem tem respostas, mas como quem carrega perguntas que pesam mais que o próprio fôlego. Viemos das profundezas de um mundo que geme, como diz o Apóstolo, em dores de parto. Nossas almas são esse gemido inexprimível, essa ânsia por uma liberdade que nossos olhos nunca viram, mas que nosso espírito, por Teu Espírito, reconhece como o único lar verdadeiro. Estamos cansados, Pai. Cansados da condenação que sussurra em nossos ouvidos internos, da lei do pecado e da morte que parece tecer suas cadeias com os fios de nossas próprias falhas. E hoje, diante do abismo do capítulo oito de Romanos, nós simplesmente nos rendemos. Não temos mais forças para fingir. Nossas lágrimas são a primeira palavra desta oração.
+Ó Deus Eterno e Soberano, cujo trono está firmado acima dos gemidos da criação e cujo coração inclina-se às profundezas de onde brotam nossas lágrimas. Nós Te adoramos, pois em Tua sabedoria insondável, traçaste um caminho que parte da mais escura cela da alma e culmina na glória inefável. Tu és o Pai das luzes, em quem não há sombra de variação, e diante de Ti nos prostramos, trazendo não a força de nossos braços, mas o peso de nossos quebrantamentos. Nossos espíritos, em fraqueza, buscam o Teu Espírito, pois só Ele conhece as profundezas de Deus e as profundezas de nossa necessidade.
 
-Oh, Deus do impossível, Deus que justifica os ímpios! Nós nos ajoelhamos diante do milagre primordial: nenhuma condenação há para os que estão em Cristo Jesus. Esta sentença, Senhor, não é um conceito teológico; é o estrondo que racha os céus de nossa desesperança. É o perdão que não negocia, a graça que não hesita, a adoção que não revoga. Nós clamamos por um avivamento que comece neste exato lugar: na experiência visceral, transformadora, esmagadora desta verdade. Que nossa geração seja atingida não por um mero emocionalismo passageiro, mas pelo tremor sísmico de saber-se absolvida pelo sangue do Cordeiro. Converte-nos, outra vez e profundamente, a esta realidade. Arranca de nossos corações qualquer vestígio de mérito e nos afunda na maré imerecida do Teu favor. Este é o milagre que pedimos primeiro: o milagre de crer, de verdade, no perdão total.
+Senhor, nós confessamos nossa total dependência daquele primeiro e maior milagre: nenhuma condenação há. Nossas almas, acostumadas ao sussurro da acusação, tremem diante desta sentença de absolvição gratuita. Nós clamamos por um avivamento que seja, antes de tudo, um despertar para esta realidade esmagadora. Que sejamos inundados, não por um mero sentimento passageiro, mas pelo conhecimento transformador de que fomos justificados, adotados e selados. Mortifica em nós toda tentativa de mérito e afunda-nos de vez no oceano do Teu favor imerecido, para que, livres do peso da culpa, possamos gemer com a liberdade dos filhos.
 
-E, tendo sido mergulhados nessa graça, invocamos Teu Espírito Santo. Ele, o mesmo que ressuscitou Jesus dos mortos, habita em nós. Habita em nós! Esta é a chave de toda mudança, a fonte de todo milagre subsequente. Nós Te suplicamos, ó Espírito da vida: realiza em nós o que a lei, fraca pela carne, nunca pôde realizar. Mortifica os feitos do corpo. Guia-nos. Testifica aos nossos espíritos que somos Teus filhos. Intercede por nós com gemidos inexprimíveis, quando nossa oração se esgota em lágrimas mudas. Clamamos por um avivamento de sensibilidade espiritual, onde a Igreja não busque apenas dons espetaculares, mas anseie, acima de tudo, pela doce, constante e soberana orientação d’Aquele que nos conduz nos caminhos da justiça. Que nossa vida não seja mais dirigida pelo temor do homem ou pela paixão da carne, mas pela suave e firme mão do Consolador.
+E assim, libertos, suplicamos a operação constante daquele mesmo Espírito que ressuscitou a Cristo dentre os mortos. Ó Divino Consolador, habita em nós com tão pleno domínio que os feitos do corpo sejam mortificados. Guia-nos pelos caminhos estreitos da justiça, sussurra ao nosso espírito a doce certeza da filiação e, quando as palavras nos faltarem, intercede por nós com gemidos que penetram os céus. Que nossa vida seja uma submissão alegre à Tua mão orientadora, para que o mundo veja um povo conduzido não por paixões efêmeras, mas pela vontade soberana e boa de Deus.
 
-Por isso, Pai, nós declaramos nossa confiança no meio do sofrimento. Este presente sofrimento, seja ele da alma ou do corpo, não se compara com a glória que em nós será revelada. Ajuda-nos a crer nisso quando a dor for aguda e a noite, longa. A criação geme, nós gememos, mas gememos na esperança. Clamamos por milagres de perseverança. Milagres de alegria no luto. Milagres de paz na ansiedade. Milagres de amor no ódio. Que o mundo veja em Teus filhos uma raça de pessoas que, embora esmagadas, não são destruídas; perplexas, mas não desesperadas. Que nossa esperança seja um farol tão real e tangível que atraia os perdidos a perguntar a razão dela.
+Portanto, Pai, nós nos agarramos à promessa de que este sofrimento presente não se compara com a glória vindoura. Concede-nos o milagre da perseverança que alegra, da paz que perplexa, da esperança que brilha nas trevas. E, finalmente, fixamos nossos corações na rocha da conquista consumada: que nem a morte, nem a vida, nem qualquer criatura poderá nos separar do Teu amor em Cristo Jesus. Que este seja o avivamento de nossas almas—viver cada dia na realidade inabalável de que somos mais que vencedores, inseparavelmente unidos Àquele que nos amou primeiro.
 
-E então, no clímax de nossa súplica, nós fixamos os olhos, pela fé, na realidade que encerra todo o argumento: estamos mais que vencedores. Nem morte, nem vida, nem anjos, nem demônios, nem o presente, nem o porvir, nem altura, nem profundidade, nem qualquer outra coisa na criação será capaz de nos separar do Teu amor, que está em Cristo Jesus, nosso Senhor. Este, ó Deus, é o milagre final e permanente. O milagre da união inseparável. Avivamento, para nós, não é um evento que passa; é o despertar constante para esta segurança absoluta. É viver a partir desta conquista consumada.
-
-Por isso, nos rendemos. Totalmente. Não nos pertencemos. Pertencemos Àquele que por nós morreu e ressuscitou. Toma nossa insegurança e transforma-a em ousadia santa. Toma nosso medo e forja dele uma fé inquebrável. Toma nossa religiosidade e incendeia-a com um amor apaixonado por Jesus. Faz de nós, simples vasos de barro, condutores do Teu poder e da Tua glória. Que nossa vida seja uma oração contínua, um gemido cheio de esperança, um cântico de vitória no meio da batalha. Nós Te pedimos, com lágrimas e com fé: realiza este milagre. Começa em mim.
-
-Em nome d’Aquele que nos amou primeiro e nos amou até o fim, Jesus Cristo.
-
-## Amém.
+## Amém

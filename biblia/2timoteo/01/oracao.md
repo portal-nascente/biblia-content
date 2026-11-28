@@ -12,17 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Timóteo 1  Reaviva o Fogo que em Nós se Apaga  Senhor, Deus de nossos pais e Senhor de toda a graça que nos foi dada em Cristo Jesus antes dos tempos eternos, nós viemos..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# 2Timóteo 1
+<br>
+
+# 2timoteo 1
+<br>
+
+<br>
+
 ## ***Reaviva o Fogo que em Nós se Apaga***
+<br>
 
-Senhor, Deus de nossos pais e Senhor de toda a graça que nos foi dada em Cristo Jesus antes dos tempos eternos, nós viemos a Ti com o coração exposto, como Timóteo diante de Paulo. Nós confessamos que a brasa, outrora viva e crepitante, muitas vezes se abriga sob cinzas mornas de rotina. A fé não fingida, que primeiro habitou em nossa avó Loide e em nossa mãe Eunice, parece, em nossos dias, uma herança distante, um relato de outros tempos, e não o fogo consumidor que deveria definir nossos ossos e incendiar nossas palavras. Nós nos lembramos do teu dom, ó Deus, mas, ah, com que facilidade deixamos de atiçá-lo! Como nos contentamos com uma espiritualidade de lembrança, em vez de uma vida de chama constante. O espírito de covardia, que não nos deste, insinua-se em nossos cantos mais íntimos, sussurrando que o silêncio é segurança, que a acomodação é sabedoria, e que guardar para nós mesmos o depósito da sã doutrina é suficiente.
+Ó Deus eterno, Pai de toda luz e origem de todo fogo sagrado, nós nos curvamos diante do teu trono de graça, reconhecendo que toda boa dádiva e todo dom perfeito vêm de Ti. Tu, que antes da fundação do mundo, nos concedeste graça em Cristo Jesus, e que pela tua vontade soberana acendeste a chama da fé em linhagens e corações, és o mesmo Deus vivo e verdadeiro. Nós te adoramos, não pelo que vemos em nós mesmos, mas pelo que sabemos de Ti: és fogo consumidor, és amor inextinguível, és aquele que não se deixa vencer pelas cinzas do tempo nem pelo cansaço dos homens. A ti pertence a glória, o poder e a honra, pelos séculos dos séculos.
 
-Por isso, Pai de misericórdias, nós clamamos por um dilúvio de lágrimas arrependidas. Arranca de nós, pelo teu Espírito, toda a vergonha do testemunho de teu Filho e do teu servo Paulo, preso por causa do Evangelho. Que a memória das lágrimas de Timóteo nos alcance e nos quebre. Faze-nos chorar não por dor mundana, mas pela santa saudade de um poder que não é nosso, pelo anseio agonizante de ver o evangelho da glória do Deus bem-aventurado, que nos foi confiado, romper cadeias, iluminar mentes e converter almas de modo sobrenatural. Nós não pedimos por emoção efêmera, Senhor, mas pelo milagre duradouro de corações regenerados que, uma vez frios, ardem; e de vontades, uma vez rebeldes, agora rendidas e obedientes ao teu chamado santo.
+Mas, oh, Senhor, nós confessamos a nossa frialdade. A brasa que um dia brilhou com o calor da primeira conversão agora jaz quase oculta sob montes de cinzas mornas—cinzas de rotina, de preocupação mundana, de um amor que esfriou. O espírito de temor, que não vem de Ti, nos acorrenta. A vergonha do teu testemunho nos faz calar quando deveríamos clamar, e nos faz recuar quando deveríamos avançar. Como Timóteo, temos o depósito precioso, mas, ah, com que negligência o guardamos! Como nos contentamos com uma fé de herança, ouvida de nossos pais, mas não experimentada em nossas próprias almas com poder e com muito tremor. Derrama sobre nós um espírito de arrependimento, quebranta nossa dureza, e faze-nos chorar lágrimas amargas por termos deixado o primeiro amor.
 
-Reaviva em nós, ó Espírito Santo, o dom de Deus que está em nós pela imposição de mãos. Não o dom de um momento, mas o dom de uma vida. Converte nossa timidez em poder, nosso amor-próprio em amor, e nossa disciplina mental em uma mente sã, capaz de guardar o bom depósito com a fidelidade de um soldado que sabe pela quem luta. Nós nos rendemos, outra vez, aos teus pés. Não à nossa visão, não ao nosso conforto, não ao nosso reino minúsculo. Nós nos rendemos ao teu sofrimento pelo evangelho, à tua graça que nos salvou e nos chamou com santa vocação, não segundo as nossas obras, mas segundo o teu próprio propósito e graça.
+Portanto, nós suplicamos, ó Espírito do Deus vivo: sopra sobre estas cinzas. Reaviva o dom que há em nós. Não permitas que a chama se apague. Nós não pedimos por um mero entusiasmo passageiro, que queima rápido e se consome a si mesmo. Pedimos pelo fogo do céu, aquele que desceu no Carmelo e que ardia no coração dos peregrinos de Emaús—o fogo que purifica, que ilumina, que consome o que é vil e preserva o que é precioso. Concede-nos o poder, o amor e a mente sã que só Tu podes dar. Que a nossa covardia seja transformada em coragem santa, e o nosso amor-próprio, em amor sacrificial que não recua diante das cadeias ou do opróbrio.
 
-Faz de nós, nesta geração, tochas humanas. Que a nossa vida, guardada em Cristo Jesus, seja um clarão que desmascare as trevas. Que o nosso testemunho, sustentado pelo poder de Deus, seja instrumento de conversões que surpreendam até os céticos. Que a nossa fidelidade, até à morte se necessário, propague, como fogo em palha seca, a chama da verdadeira religião. Nós cremos, Senhor. Ajuda a nossa incredulidade. Reaviva-nos. Começa em mim.
+E eis, ó Deus, a maravilha que contemplamos pela fé: que o mesmo fogo que nos consome em devoção é o que nos guarda para a salvação. Tu não nos chamas para uma labareda breve e espetacular, mas para uma combustão constante, sustentada pelo óleo da tua graça, guardada em Cristo Jesus. Que este reavivamento não termine em nós, mas que cada coração aquecido se torne um novo altar de onde o fogo se espalhe. Que sejamos tochas nas mãos do Senhor dos Exércitos, não para nossa própria glória, mas para incendiar este mundo frio com a verdade do evangelho, até que a terra se encha do conhecimento da tua glória, como as águas cobrem o mar. Assim seja.
 
-## Amém.
+## Amém

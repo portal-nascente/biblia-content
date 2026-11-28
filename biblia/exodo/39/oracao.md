@@ -12,23 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Êxodo 39  Das Vestes ao Coração: Um Clamor por Santidade  Senhor, Deus de Israel, Deus da Aliança, contemplamos hoje, com lágrimas nos olhos da alma, a narrativa sagrada d..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Êxodo 39
+<br>
+
+# Exodo 39
+<br>
+
+<br>
+
 ## ***Das Vestes ao Coração: Um Clamor por Santidade***
+<br>
 
-Senhor, Deus de Israel, Deus da Aliança, contemplamos hoje, com lágrimas nos olhos da alma, a narrativa sagrada das vestes sacerdotais. Lemos sobre o fio de ouro, o azul, o púrpura, o carmesim, o linho fino torcido, o peitoral cravejado de pedras preciosas com os nomes de Tuas tribos gravados sobre o coração de Arão. Vemos, nas palavras do texto, a meticulosidade, a obediência exata: “Fizeram como o Senhor ordenara a Moisés”. E um gemido nasce em nosso espírito, um gemido que é confissão e clamor.
+Ó Deus eterno, Jeová, nosso refúgio e nossa fortaleza, diante de Ti nos prostramos, não em vestes bordadas de nossa própria fabricação, mas na nudez de nossa necessidade. Contemplamos a glória de Tua antiga habitação, o esplendor do tecido ordenado, o brilho do ouro puro, e vemos neles um vislumbre de Tua santidade imaculada. Tu és um Deus de beleza terrível e de ordem perfeita, que prescreve com exatidão infinita como deseja ser abordado. Nossa alma se inclina ante a majestade de Tua Palavra, que é tão precisa como o trabalho do ourives, e tão gloriosa como as pedras do peitoral. Adoramos-Te, ó Arquiteto da redenção, que constrói não com pedra e argamassa, mas com obediência e sangue.
 
-Porque, ó Santo de Israel, nós sabemos fazer belas vestes. Sabemos construir altares ornamentados, erguer templos de pedra e palavras, criar liturgias impecáveis e doutrinas bem costuradas. Temos o ouro da ortodoxia, o azul da piedade, o púrpura da tradição. Nossas assembleias brilham com a pedraria da erudição e do fervor emocional. E, no entanto, Senhor, quantas vezes estas são apenas vestes vazias? Roupagens sagradas sobre corações distantes? Obediência técnica, sem a paixão do amor? Cumprimos o “como” do ritual, mas perdemos o “porquê” do relacionamento. Fizemos o efod, mas nosso coração não carrega, em gemas vivas de compaixão e intercessão, os nomes dos perdidos, dos quebrantados, das tribos de um mundo despedaçado.
+Mas ai de nós, Senhor! Pois somos artífices de fachadas e mestres na confecção de disfarces. Nossas mãos são hábeis em costurar mantos de religiosidade, em polir as gemas de nossa reputação, em exibir o azul de uma piedade superficial e o púrpura de uma posição elevada. Fizemos tudo "como o Senhor ordenara" em forma, mas não em fervor; em padrão, mas não em paixão. O peitoral está sobre nosso peito, mas os nomes das tribos não estão gravados em nosso coração. O sino de ouro toca, mas seu som não é o do amor que intercede; a romã de fios azuis balança, mas não há suco de compaixão em seu interior. Confessamos que temos cuidado das vestes e negligenciado o homem que as veste. Temos adornado o tabernáculo e expulsado a Tua glória.
 
-Por isso, Senhor, rasgamos as vestes de nossa autossuficiência religiosa e caímos de joelhos. Não pedimos por mais beleza externa. Clamamos por um milagre, um avivamento que comece no Lugar Santíssimo da alma. Arrasa-nos, ó Fogo consumidor! Derrete o ouro de nossa vaidade e forja em nós o caráter de Cristo. Tinge nosso ser não com o carmesim superficial do entusiasmo passageiro, mas com o carmesim profundo e eterno do sangue do Cordeiro. Que cada fio de nossa vida seja torcido com o linho fino da Tua justiça, não para exibição, mas para serviço.
+Portanto, ó Espírito do Deus vivo, rasga-nos! Não nossas vestes, mas o véu grosso de nosso próprio coração. Não pedimos novos bordados, mas um novo nascimento. Não suplicamos por melhores ornamentos, mas por uma natureza transformada. Derrama sobre nós o fogo do teu altar, que consuma o linho fino de nossa justiça própria e funda o ouro de nossa confiança carnal. Que o martelo da Tua lei esmague nossa pedra preciosa de autoestima, para que sejamos remoldados no tear da graça, fio por fio, à imagem do Teu Filho. Faze-nos sacerdotes não por genealogia, mas por um quebrantamento genuíno; não por vestimenta, mas por uma unção que penetra até à divisão da alma e do espírito.
 
-Assim como as pedras no peitoral levavam o peso e a glória dos nomes de Israel, coloca sobre nós, ó Deus, o peso glorioso e doloroso do Teu amor pelo mundo. Que nossa oração não seja um adorno, mas um labor de amor. Que nosso culto não seja uma performance, mas um verdadeiro “como o Senhor ordenara” – uma resposta de amor à Tua voz. Converte-nos, outra vez. Converte nossa piedade em compaixão ativa, nossa doutrina em devoção ardente, nossa obediência em adoração espontânea.
+E eis o mistério e a esperança: Tu não desejas um povo vestido apenas para a glória, mas um povo que é a Tua glória. O sumo sacerdote vestido carregava Israel sobre o coração para o juízo e para a memória. Tu nos chamas para carregar o mundo em intercessão, não como um peso leve de pedras ornamentais, mas como o fardo pesado e doce do amor redentor. Que nossa vida, então, seja uma obediência viva, um "fizeram como o Senhor ordenara" que brota não da escravidão ao manual, mas do amor ao Mestre. Veste-nos, finalmente, com as vestes da salvação, com o manto da justiça de Cristo, para que, em nós, o mundo não veja o brilho do ourives, mas o reflexo humilde do Teu rosto. Em nome dAquele que é nosso verdadeiro Efod e nosso Peitoral eterno, Jesus Cristo. Amém.
 
-Faze em nós, pela Tua graça soberana e pelo Teu Espírito poderoso, o milagre que a simples arte humana jamais poderia realizar: transformar o coração de pedra em coração de carne, sensível ao Teu toque e compassivo com a Tua criação. Que sejamos, não sacerdotes vestidos de glória alheia, mas vasos transparentes da Tua presença, tabernáculos ambulantes onde a Tua santidade habita e da qual flui misericórdia para um mundo em ruínas.
-
-Rendemo-nos, Senhor. Não aos nossos projetos, mas ao Teu padrão de santidade. Não à nossa beleza, mas à Tua glória. Toma estas vestes remendadas de nossas vidas e, no tear da Tua graça, refaze-nos por completo. Para que, quando a obra for examinada, não se diga apenas “fizeram bem feito”, mas se proclame, pelos séculos dos séculos: “Fizeram como o Senhor ordenara” – por amor.
-
-Em nome de Jesus, nosso Sumo Sacerdote perfeito, vestido não de linho e ouro, mas de humildade e glória eterna, oramos.
-
-## Amém.
+## Amém

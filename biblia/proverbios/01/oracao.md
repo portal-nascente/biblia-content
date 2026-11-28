@@ -12,18 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Provérbios 1   Ó Sabedoria Eterna, Derrama-Te Sobre Nós  Senhor, Deus de nossos pais, nós nos prostramos diante de Ti neste silêncio que grita. Nossas almas são ruas larga..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Provérbios 1
+<br>
+
+# Proverbios 1
+<br>
+
+<br>
 
 ## ***Ó Sabedoria Eterna, Derrama-Te Sobre Nós***
+<br>
 
-Senhor, Deus de nossos pais, nós nos prostramos diante de Ti neste silêncio que grita. Nossas almas são ruas largas, cheias do burburinho da autonomia tola, e nossos corações, praças públicas onde todos os ventos de doutrina sopram, menos o Teu vento impetuoso do Pentecostes. Lemos, outra vez, as palavras solenes de Salomão, e elas nos ferem como um golpe de verdade em pleno rosto da nossa ilusão. “O temor do Senhor é o princípio do saber”, mas nós, Senhor, temos sido filhos insensatos que desprezamos a instrução e rejeitamos o temor. A Sabedoria clama nas ruas, e nós tapamos os ouvidos com os algodões do entretenimento barato. A Prudência faz soar a sua voz nas esquinas, e nós desviamos o olhar para as vitrines reluzentes da insensatez. Temos amado a nossa própria estultícia, e abraçado a nossa própria perdição.
+Ó Deus Altíssimo, Senhor de toda verdade e fonte de toda luz, nós nos aproximamos de Ti com espíritos contritos, reconhecendo que em Ti habita a sabedoria original, o conselho perfeito e o entendimento eterno. Diante de Ti, a sabedoria dos sábios se revela loucura, e a inteligência dos inteligentes, vaidade. Tu ordenaste o mundo com o poder de Tua palavra e estabeleceste os limites do mar e da terra com Teu infinito saber. Nós, criaturas formadas do pó, ousamos buscar conhecimento à parte de Ti, e em nossa arrogância, tropeçamos nas trevas que nós mesmos escolhemos. Nós Te louvamos, pois somente Tu és sábio, e de Ti, por Ti e para Ti são todas as coisas.
 
-Ah, Senhor! Rasga os céus e desce! Converte este clamor poético em pranto real. Faz da leitura deste capítulo não um exercício intelectual, mas um altar de arrependimento. Nós Te pedimos o milagre. O milagre do quebrantamento. O milagre da inversão. Que aquele que é simples deixe a sua simplicidade e veja a vida. Que o escarnecedor pare, de repente, no meio do seu riso vazio, e sinta o calafrio da eternidade. Que o insensato, enfim, odeie o conhecimento. Faze isto, ó Deus! Por Tua graça soberana e irresistível. Não permitas que nossas lágrimas sejam teatrais, ou nossos apelos, retórica vazia. Arranca-nos do poço da nossa própria astúcia, da armadilha que nós mesmos, seduzidos pelo sussurro do mal, armamos para as nossas almas.
+Senhor, nossa condição é desesperadora. Clamamos nas ruas largas de nossa própria autossuficiência, mas nossos ouvidos estão surdos ao Teu chamado solene. A Sabedoria ergue sua voz em nossas praças interiores, e nós preferimos o ruído barato da insensatez. Confessamos que temos desprezado a instrução e nosso coração tem rejeitado a repreensão. Temos seguido conselhos perversos e nos deleitado em caminhos tortuosos. Agora, colhemos o fruto amargo de nossa própria escolha: um coração inquieto, uma mente confusa e uma alma sequiosa. Ó Espírito Eterno, convence-nos profundamente do pecado de nossa tola autonomia! Quebra o nosso orgulho com o martelo de Tua lei e derrete nossa resistência no fogo de Teu amor.
 
-Nós Te suplicamos, ó Espírito da Verdade: vem. Vem como chama. Vem como rio. Vem como vento. Inunda esta casa, estes lares, estes corações ressequidos. Sacia a nossa sede com o temor que é limpo, que permanece para sempre. Ensina-nos a ouvir a voz do nosso Pai. A voz que admoesta com amor infinito. Que não nos satisfaçamos mais com as migalhas da sabedoria mundana, que termina em morte. Que a nossa alma tenha fome e sede da Tua Palavra, do Teu conselho, da Tua correção. Rendemo-nos. Não temos mais argumentos. Nossa inteligência, diante do Teu mistério, é loucura. Nossa força, diante do Teu chamado, é paralisia.
+Portanto, aqui estamos, sem defesa e sem discurso. Nossa única esperança é o milagre de Tua graça. Suplicamos-Te que rasgues o céu de nossa dureza e desças sobre nós com Tua virtude transformadora. Concede-nos o dom do temor do Senhor, que é o princípio do verdadeiro saber. Faz-nos odiar o mal e amar a Tua correção. Que a leitura de Tuas verdades não seja mera letra em nossa mente, mas um poder vivificador em nosso espírito, nos convertendo de escarnecedores em discípulos, de insensatos em servos sábios para Teu serviço. Derrama sobre nós Tua sabedoria, que é primeiramente pura, depois pacífica, tratável, cheia de misericórdia e de bons frutos.
 
-Faz de nós um povo que escuta. Que treme diante da Tua Palavra. Que foge da sedução do pecado como se foge de um abismo. Que encontra refúgio, segurança e vida plena apenas no abrigo dos Teus mandamentos. Aviva-nos, Senhor. Começa em mim. Derrama sobre nós o espírito de sabedoria e de revelação, para que Te conheçamos, e conhecendo-Te, Temamos. E Temendo-Te, vivamos. Para a glória do Teu Nome, que é sobre todo nome.
+E assim, ó Deus, transformados pelo Teu poder, seremos feitos vasos úteis. Andaremos pelo caminho da retidão, e o conselho dos ímpios parecerá-nos uma armadilha mortal. Encontraremos segurança sob a sombra de Tuas asas, e a Sabedoria Eterna será nossa glória e nosso refúgio. O temor do Senhor, que nos foi dado por pura graça, será nosso tesouro e nossa paz, apontando-nos sempre para Aquele que se tornou para nós sabedoria de Deus, Cristo Jesus, nosso Senhor. Em Seu nome oramos. Amém.
 
-Amém.
+## Amém

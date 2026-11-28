@@ -20,17 +20,21 @@ tags: ["duvida", "esperanca", "amor", "futuro"]
 <br>
 
 
+
 # Gênesis 18
 
 
 <br>
+
 <br>
+
 
 
 ## ***A Visita Inesperada: Quando a Graça Senta à Mesa e a Fé Intercede***
 
 
 <br>
+
 
 
 **Amada Igreja e queridos irmãos em Cristo,**

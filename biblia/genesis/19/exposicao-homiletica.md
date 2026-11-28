@@ -21,17 +21,21 @@ tags: ["medo", "separacao", "esperanca", "futuro"]
 
 
 
+
 # Gênesis 19
 
 
 <br>
+
 <br>
+
 
 
 ## ***Quando a Misericórdia Arranca Pela Mão: Sodoma, Juízo e a Pedagogia da Fuga***
 
 
 <br>
+
 
 
 

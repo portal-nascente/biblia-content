@@ -12,52 +12,23 @@ imageUrl: ""
 tema_principal: "A confissão do cinismo secreto diante das promessas impossíveis e o clamor intercessório pela misericórdia sobre um mundo sob juízo."
 tags: ["duvida", "esperanca", "medo", "futuro"]
 ---
-
-
 # ORAÇÃO
-
-
 <br>
 
-
-# Gênesis 18
-
-
-<br>
+# Genesis 18
 <br>
 
+<br>
 
 ## ***Oração da Tenda Aberta: Entre o Riso da Dúvida e a Súplica pela Cidade***
-
-
 <br>
 
+Ó Deus eterno, Deus de Abraão, que em pleno calor do dia vieste visitar a tenda do Teu servo, eu Te adoro. Tu és o Senhor que não passa de largo, mas que deliberadamente Se aproxima, que Se assenta à nossa mesa pobre e aceita o pão que oferecemos com mãos trêmulas. A Tua glória não está confinada aos altares de ouro, mas resplandece na poeira do caminho, na simplicidade da água para os pés, na sombra da árvore. Tu és o Deus que vem, e o meu coração se prostra diante de uma bondade tão condescendente. Que a minha vida seja uma tenda com a porta sempre aberta, na expectativa humilde de que a qualquer momento, a Tua presença santificadora possa cruzar o meu limiar.
 
-***
+Senhor, Tu que escutaste o riso silencioso atrás da tenda, escuta agora a confissão do meu coração. Eu também tenho rido. Não o riso da fé alegre, mas o riso amargo e contido da incredulidade. Eu olho para as promessas que parecem mortas, para o futuro que parece estéril, e o meu espírito, em segredo, desdenha. "Como pode ser?" – este é o sussurro cínico da minha alma. Perdoa-me, ó Deus. Perdoa este pecado que se veste de realismo, esta descrença que se chama de prudência. Eu limitei o Santo de Israel aos meus cálculos, e reduzi o Todo-Poderoso à lógica da minha experiência falida. Aqui estou, com o meu Isaque ainda por nascer, e o meu coração já desistiu do milagre.
 
+Mas eis que a Tua voz troveja na minha alma abatida: "Acaso, para o SENHOR há coisa demasiadamente difícil?". Esta palavra é como um raio que rasga a escuridão da minha tenda. Sim, há coisas demasiadamente difíceis para mim – para a minha força, para a minha fé, para a minha esperança. Mas não para Ti. Portanto, não Te peço que adaptes a Tua promessa à minha pequenez; peço que expandas a minha fé para abraçar a Tua onipotência. Transforma o riso da minha dúvida no riso do espanto e do louvor. Faze com que o impossível que Tu realizares na minha vida não seja um monumento ao meu mérito, mas um farol que aponte para a glória do Teu nome, para que todos os que virem se admirem e digam: "Somente Deus poderia ter feito isto".
 
-Senhor, Juiz de toda a terra e Visitante da nossa tenda, volto-me a Ti no calor do meu dia, na poeira da minha rotina. Como Abraão, estou muitas vezes cansado, sentado à porta da vida, vendo o tempo passar. Mas peço-Te: não passes de Teu servo sem parar. Dá-me olhos espirituais para reconhecer a Tua visita, mesmo quando ela vem disfarçada nas necessidades de um estranho ou na simplicidade de uma refeição comum. Quebra a minha indiferença e a minha lentidão. Dá-me a prontidão de espírito para correr ao Teu encontro, para servir com o melhor que tenho, entendendo que cada ato de hospitalidade pode ser o altar onde a Tua glória se manifesta.
+E depois, ó meu Pai, depois que me tiveres levantado do pó da minha descrença, não me deixes sentado, contemplando apenas a minha bênção. Conduz-me, como ao Teu amigo Abraão, àquele lugar solene de intercessão, de onde se vê a cidade sob juízo. Arranca de mim a indiferença fria pelo perecimento dos outros. Dá-me o coração quebrantado que debate contigo, que apela à Tua justiça para encontrar um caminho de misericórdia. Que eu aprenda a importunar-Te pelos perdidos, não com base na sua retidão, que não têm, mas com base na Tua justiça, que não destruirá o justo com o ímpio. Faze da minha vida uma intercessão contínua, uma tenda que é também um altar, de onde sobe um clamor pelo mundo que Tu amaste o suficiente para enviar o Teu Filho, o Justo, pelos injustos.
 
-
-Pai, Tu sabes o que se passa atrás da "porta da tenda" do meu coração. Tu ouves o que eu não ouso dizer em voz alta. Confesso que, como Sara, muitas vezes eu rio. Não é um riso de alegria, Senhor, mas aquele riso seco de quem já viu muitos sonhos morrerem e tem medo de acreditar de novo. Eu olho para as minhas circunstâncias "amortecidas", para a lógica fria da vida, e acho impossível que algo novo possa nascer. Perdoa o meu cinismo disfarçado de realismo. Perdoa quando reduzo o Teu poder ao tamanho da minha biologia ou da minha economia.
-
-
-Ouve o meu riso de dúvida, ó Deus, mas não me deixes nele. Confronta-me com a Tua pergunta penetrante: "Haveria coisa alguma difícil ao Senhor?". Desarma as minhas defesas com a Tua onipotência. Eu Te peço: faze o impossível na minha vida não porque eu mereça, mas para que o Teu nome seja glorificado. Transforma o meu riso de incredulidade em "Isaque", em riso de pura gratidão e assombro. Que eu possa dizer, no tempo determinado por Ti: "Deus me trouxe riso, e todo aquele que o ouvir se rirá comigo".
-
-
-Mas Senhor, não me deixes parar na minha própria bênção. Vejo Abraão parado diante de Ti, olhando para a fumaça de Sodoma. Dá-me, ó Pai, esse coração sacerdotal. Não me deixes ser indiferente ao destino dos que estão perdidos na maldade. Arranca de mim o julgamento farisaico que apenas condena o mundo, e dá-me a ousadia da intercessão que clama por misericórdia. Ensina-me a "negociar" contigo pelas almas, a apelar ao Teu caráter justo e amoroso. Que eu não descanse enquanto houver uma possibilidade de salvação para os meus "Lós", para a minha cidade, para esta geração.
-
-
-Faze de mim um amigo de Deus, alguém a quem Tu não ocultas os Teus planos. Que eu guarde o caminho do Senhor, praticando justiça e juízo, e ensinando os meus a fazerem o mesmo. Que a minha casa seja um refúgio de retidão em meio a um mundo corrompido, e que a minha voz seja ouvida no céu quando clamo pela terra.
-
-
-Em nome dAquele que não apenas intercedeu, mas Se entregou para ser o Justo que salva os injustos, Jesus Cristo.
-
-
-Que assim seja.
-
-
-## Amém.
-
-
-> "Acaso, para o SENHOR há coisa demasiadamente difícil? Daqui a um ano, neste mesmo tempo, voltarei a ti, e Sara terá um filho." (Gênesis 18:14)
+## Amém

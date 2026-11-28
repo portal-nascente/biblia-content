@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Crônicas 7  O Fogo que Desce e o Coração que Arde  Senhor, Deus de Abraão, de Isaque e de Israel, nós Te invocamos neste momento de memória sagrada, recordando o dia em q..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# 2Crônicas 7
+<br>
+
+# 2cronicas 7
+<br>
+
+<br>
+
 ## ***O Fogo que Desce e o Coração que Arde***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Israel, nós Te invocamos neste momento de memória sagrada, recordando o dia em que a glória encheu a casa. Lembramos aquele instante em que o fogo desceu do céu, consumindo o holocausto e os sacrifícios, e a Tua glória, em nuvem tão espessa, encheu o templo a ponto de os sacerdotes não poderem permanecer para ministrar. Aquela foi uma resposta visível, uma irrupção do sobrenatural na história, um milagre de presença que fez todo o povo se prostrar com o rosto em terra, adorando e louvando, exclamando: “Ele é bom; o seu amor dura para sempre”.
+Ó Deus eterno, cujo trono está acima dos querubins e cuja glória enche a terra, nós nos curvamos diante de Ti como outrora o povo se prostrou quando o fogo consumiu o sacrifício e a nuvem densa da Tua presença encheu a casa. Tu és o mesmo Deus que responde com fogo, que habita na luz inacessível, e ainda assim Te inclinas para ouvir o clamor dos humildes. Nós Te adoramos, não apenas pelo esplendor daquele dia memorável, mas pela fidelidade imutável da Tua aliança, pelo amor que dura para sempre, que é o fundamento de toda a nossa esperança.
 
-E hoje, ó Deus, nós Te buscamos por esse mesmo fogo. Não por um espetáculo para os olhos, mas por um milagre para as almas. Clamamos por um avivamento que comece no escondido do coração, um incêndio de arrependimento que queime a palha da nossa religiosidade vazia, do nosso culto mecânico, da nossa fé acomodada. Desce, Senhor, com o fogo do Teu Espírito, não sobre altares de pedra, mas sobre estes altares de carne, estes corações que Te buscam – ou que, em sua secura, nem sabem mais que precisam de Ti. Derrama sobre nós um espírito de graça e de súplicas, para que olhemos para Aquele a quem traspassamos e pranteemos com choro amargo.
+Eis-nos aqui, Senhor, com nossos altares frios e nossos corações muitas vezes mais parecidos com pedra do que com carne sensível. Clamamos pelo mesmo fogo, não para consumo de animais, mas para consumo do nosso próprio eu. Queime em nós, ó Espírito Santo, toda a palha da vaidade religiosa, toda a cinza da rotina sem vida, todo o incenso da oração que não passa do teto. Derrama sobre esta geração um espírito de angústia santa, uma sede que só Tu podes saciar. Converte-nos dos nossos caminhos, pois nossos caminhos nos afastam de Ti. Humilha-nos sob a Tua poderosa mão, até que a oração não seja mais um dever, mas o suspiro vital da alma, e a busca da Tua face se torne a única paixão que governa nossos dias.
 
-Nós ouvimos de novo, com o coração apertado, as Tuas palavras solenes ditas a Salomão naquela noite: “Se o meu povo, que se chama pelo meu nome, se humilhar, e orar, e me buscar, e se converter dos seus maus caminhos, então, eu ouvirei dos céus, perdoarei os seus pecados e sararei a sua terra”. Esta é a nossa esperança e o nosso lamento, ó Senhor. Nós, Teu povo, nominalmente chamados pelo Teu nome, precisamos desesperadamente nos humilhar. Rasga os céus, ó Deus, e desce, para que os montes da nossa arrogância tremam diante de Ti. Quebra a dureza do nosso coração autossuficiente. Ensina-nos a orar não com palavras vãs, mas com gemidos profundos do espírito. Converte-nos dos nossos caminhos – os caminhos da indiferença, da cobiça, da murmuração, da idolatria sutil que coloca qualquer coisa no lugar que é só Teu.
+Oh, maravilha da Tua graça condescendente! Tu ligaste o avivamento do céu à humilhação da terra. Tu prometeste que, se o povo que leva o Teu nome se curvar, Tu ouvirás dos céus, perdoarás e sararás. Vemos, então, que o caminho para o fogo que desce é o coração que se abaixa. O milagre público começa no quebrantamento secreto. A cura da terra é precedida pela confissão do pecado. Ensina-nos esta verdade solene, para que não busquemos sinais no céu enquanto evitamos a joelheira no pó. Que o Teu fogo nos encontre primeiro como consumidor do nosso orgulho, para depois nos revelar como o calor do Teu amor e a luz do Teu rosto.
 
-Senhor, nós Te pedimos o milagre da conversão. Não uma emoção passageira, mas uma revolução da alma. Um voltar-se de todo o coração, de toda a mente, de toda a força. Que famílias sejam reconciliadas, que vícios sejam quebrados, que ódios se dissolvam, que vidas vazias encontrem propósito em Ti. Sê glorificado em milagres de graça, na transformação do caráter, no amor que perdoa o imperdoável, na esperança que ressuscita dos escombros. Sara a nossa terra, Senhor. Sara a nossa nação, dividida e enferma. Sara as nossas comunidades. Sara os lares. Sara o indivíduo solitário em seu quarto escuro. Nós nos rendemos à Tua soberana vontade. Não a nossa, mas a Tua seja feita. Não o nosso reino, mas o Teu venha.
+Portanto, nós nos agarramos à Tua promessa com mãos trêmulas e corações esperançosos. Os Teus olhos estão abertos, os Teus ouvidos, atentos. Nós confiamos não na força do nosso clamor, mas na fidelidade do Teu caráter. Começa o Teu avivamento, ó Deus, no templo interior deste servo. Que o coração que agora arde em desejo por Ti seja consumido e transformado pelo mesmo fogo que aceitou o sacrifício de Cristo, o Cordeiro perfeito, e que faz de cada crente um santuário para a Tua habitação eterna.
 
-Nós nos agarramos à segunda parte da Tua promessa, aquela que fala de ouvidos atentos e olhos abertos: “Os meus olhos estarão abertos, e os meus ouvidos atentos à oração”. É nisso que confiamos, ó Deus que ouves o clamor. Os Teus olhos estão sobre esta oração, sobre estas lágrimas, sobre este desejo fraco mas genuíno de ser Teu, completamente Teu. Os Teus ouvidos estão inclinados para este lugar. Por isso, nós nos lançamos sobre a Tua fidelidade, não sobre a nossa. Nós nos refugiamos na Tua promessa, não no nosso mérito.
-
-Faz de nós, Senhor, um povo que Te busca. Um povo do Teu coração. Reaviva-nos. Começa em mim. Que o fogo que desceu sobre o altar de Jerusalém desça hoje sobre o altar do meu peito, e que eu nunca mais seja o mesmo. Em nome de Jesus Cristo, o Cordeiro perfeito, o sacrifício aceito, o Templo verdadeiro, oramos.
-
-## Amém.
+## Amém

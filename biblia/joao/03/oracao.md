@@ -12,19 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  João 3  Das Trevas à Luz: Um Clamor pelo Novo Nascimento  Senhor, Deus da Luz Eterna, nós, que ainda tropeçamos na penumbra de nossos próprios corações, viemos até Ti. Vie..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# João 3
+<br>
+
+# Joao 3
+<br>
+
+<br>
+
 ## ***Das Trevas à Luz: Um Clamor pelo Novo Nascimento***
+<br>
 
-Senhor, Deus da Luz Eterna, nós, que ainda tropeçamos na penumbra de nossos próprios corações, viemos até Ti. Viemos como Nicodemos, sob o manto da noite, carregando perguntas que pesam mais do que a escuridão. Nossas almas são como aquela noite em Jerusalém: cheias de conhecimento, de posição, de uma religiosidade que sabe citar a Lei, mas que não conhece o calor do Teu rosto. E, nesta escuridão, ouvimos de novo a Tua voz, suave e devastadora como um vento que não se sabe donde vem nem para onde vai: “É necessário nascer de novo”.
+Ó Deus Altíssimo, Senhor dos céus e da terra, diante de quem os séculos são como um dia, nós, pobres criaturas de pó, nos prostramos. Tu, que habitas em luz inacessível, que ordenaste à luz brilhar das trevas, és o mesmo que visita a alma na sua noite mais profunda. A Ti pertence o mistério do nascimento e do renascimento, a Ti o poder de chamar à existência as coisas que não são. Nós Te adoramos, ó Pai das luzes, de quem desce todo dom perfeito, e confessamos que a nossa mais profunda necessidade só pode ser saciada pela Tua mão onipotente.
 
-Ah, Senhor! É este o milagre que nos falta. Conhecemos os ritos, decoramos as doutrinas, frequentamos os átrios, mas nosso espírito permanece árido, um deserto de pedras onde não brota a água viva. Nós Te pedimos, com as lágrimas que antecedem o verdadeiro arrependimento, que nos faças nascer do alto. Rasga o véu de nossa velha natureza, essa pele ressequida de orgulho e auto-suficiência. Sopra sobre o caos de nossa desordem interior, como Sopraste sobre as águas primordiais, e ordena que surja vida onde só há morte. Que o Teu Espírito, misterioso e soberano como o vento, invada as masmorras de nossa alma e derrube os muros que erguemos contra o Teu amor.
+Senhor, nossa condição é desesperadora. Conhecemos o caminho com a mente, mas nossos pés estão presos ao lodaçal. Recitamos a verdade com os lábios, enquanto nosso coração permanece um sepulcro fechado. Ah, essa sentença solene ecoa em nossos ouvidos e nos persegue: “É necessário nascer de novo!”. Necessário, como o ar para os pulmões; necessário, como a vida para o morto. Nós Te suplicamos, ó Espírito Eterno, realiza em nós esta obra impossível. Quebra a casca dura de nossa velha natureza. Sopra sobre o vale de ossos secos de nossa religiosidade morta. Concede-nos o batismo do fogo que consome a palha e acende a chama de um amor genuíno por Ti. Nascemos da carne, e eis que a carne para nada aproveita; faze-nos nascer do Espírito.
 
-Nós contemplamos, com olhos de fé, a serpente de bronze levantada no deserto. Vemos a imagem do nosso próprio pecado, da nossa rebeldia venenosa, erguida num madeiro. E então, Senhor, nossos olhos se elevam e vêem o Filho do Homem, o Teu Unigênito, levantado na cruz. Ele é o antídoto definitivo. Nele, o juízo se transforma em graça; a condenação, em perdão; a morte eterna, em vida que nunca finda. **John Stott**, em *A Cruz de Cristo* (1986), escreveu que na cruz “Deus nos amou ao máximo”. É este amor, tão alto, tão profundo, tão incompreensível, que nos despedaça e nos reconstrói. É por crer n’Ele que passamos da morte para a vida, das trevas para esta luz tremenda que já começa a raiar.
+Eis, então, o remédio divino para nossa doença mortal! Como a serpente foi levantada no deserto, assim foi levantado o Filho do Homem. Olhamos para a cruz e vemos nosso pecado julgado, nossa dívida paga, nossa condenação absorvida na Pessoa do Amado. Aquele que desceu do céu é o único que pode nos levar para o céu. A fé é simplesmente o olhar da alma agonizante para o Salvador crucificado. É ali, no madeiro maldito, que a luz do amor de Deus irrompe nas trevas do nosso egoísmo, nos atrai, nos fere de amor e nos vivifica. Não é por subirmos ao céu, mas por crermos n’Aquele que desceu; não é por nosso esforço, mas por Seu dom imerecido.
 
-Por isso, clamamos. Clamamos não apenas por nós, mas por uma geração que perece amando mais as trevas do que a luz. Derrama, ó Deus, um avivamento que comece no esconderijo dos corações. Que seja um mover silencioso e poderoso, como o parto de um novo nascimento, que transforma publicanos em discípulos e fariseus em proclamadores humildes da Tua graça. Que nossa vida se torne uma confissão viva, como a de João Batista: “É necessário que Ele cresça e que eu diminua”. Diminua em nós o ego, a vaidade, o amor ao mundo. Cresça em nós a Cristo, a Sua imagem, o Seu caráter, o Seu amor sacrificial.
+Portanto, ó Deus, que este novo nascimento não seja um mero sentimento, mas uma revolução. Que ele nos tire definitivamente do reino das trevas e nos transporte para o reino do Teu Filho amado. Que nossa vida, uma vez oculta nas sombras do orgulho, seja agora uma luz que brilha, manifestando que nossas obras são feitas em Ti. E que, de corações regenerados, possamos proclamar ao mundo que perece: Olhem! Contemplem o Cordeiro! Creiam e vivam! Para que o nome de Jesus, aquele nome que é sobre todo nome, seja glorificado em nós, hoje e para sempre. Amém.
 
-Nós nos rendemos, Senhor. Não temos mais argumentos. A verdade da cruz nos desnuda e nos veste ao mesmo tempo. Aceitamos o veredito: sem o novo nascimento, não podemos ver o Teu reino. E, na quietude deste momento, pedimos o milagre. O milagre da regeneração. O milagre da fé que olha para o Crucificado e vive. Faz de nós filhos da luz, para que nossas obras sejam manifestas, feitas em Deus. Em nome d’Aquele que foi levantado para que todo o que n’Ele crê não pereça, mas tenha a vida eterna. Em nome de Jesus, o Cordeiro de Deus que tira o pecado do mundo.
-
-Amém.
+## Amém

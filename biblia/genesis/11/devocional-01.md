@@ -17,14 +17,18 @@ tags: ["medo", "frustracao", "mudanca", "duvida", "esperanca"]
 
 <br>
 
+
 # Gênesis 11
 
 <br>
+
 <br>
+
 
 ## ***O Perigo de Construir Nossa Própria Torre***
 
 <br>
+
 
 ### Introdução
 

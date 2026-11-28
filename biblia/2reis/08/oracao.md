@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Reis 8  Ó Deus dos Caminhos Inescrutáveis e das Janelas Abertas  Senhor, Deus de Elias e de Eliseu, Deus que caminha à frente do exército sírio e que sussurra nos ouvidos..."
 tags: ["esperanca", "fe"]
 ---
-
 # ORAÇÃO
-# 2Reis 8
+<br>
+
+# 2reis 8
+<br>
+
+<br>
+
 ## ***Ó Deus dos Caminhos Inescrutáveis e das Janelas Abertas***
+<br>
 
-Senhor, Deus de Elias e de Eliseu, Deus que caminha à frente do exército sírio e que sussurra nos ouvidos dos reis, nós viemos hoje diante de Ti com o coração aberto pelo capítulo oitavo de Segundo Reis. Vimos a sombra da morte pairar sobre a casa do rei, e a promessa de vida brotar no deserto de sete anos. Vimos a mulher sunamita retornar à sua terra, e o profeta ungir a espada de Jeú para um juízo terrível. Ó Senhor, diante deste tecido divino onde misericórdia e juízo se entrelaçam com fios que nossos olhos não conseguem desatar, nós nos prostramos. Não em busca de explicações, mas em busca de Ti. Aviva-nos, ó Deus. Rasga os céus e desce. Faz-nos ver, como Eliseu via, o carro de fogo e os cavalos de fogo ao nosso redor, pois estamos cercados de uma geração que definha.
+Ó Deus Altíssimo, cujos caminhos são mais altos que os nossos caminhos e cujos pensamentos transcendem os nossos pensamentos, nós nos curvamos diante de Ti. Tu és o Senhor que ordena os passos dos reis e o retorno das viúvas, que escreves a história com a pena da providência e a tinta da soberana graça. Diante do tecido misterioso deste capítulo, onde a fome e a restauração, a unção e o juízo se entrelaçam, nós só podemos exclamar que Tu és Deus, e que não há outro. Teus desígnios são inescrutáveis, e Tu trabalhas tanto na tempestade quanto na bonança para o bem daqueles que amam a Ti.
 
-Nós clamamos, Pai, pelas sunamitas de nossa era. Por aqueles que, por obediência à Tua palavra, deixaram suas casas e enfrentaram a fome, e que agora, ao retornar, encontram apenas ruínas e a burocracia fria dos palácios. Restaura, Senhor! Faze justiça! Levanta para o teu povo um Geazi que testemunhe os milagres passados diante da autoridade presente. Abre as janelas do favor real, não por mérito nosso, mas por causa da história que Tu mesmo escreveste com Tuas mãos poderosas. Aviva em nós a memória sagrada. Que não nos esqueçamos de um único dia de provisão no deserto, de uma única lágrima enxugada por Tua promessa. Essa memória é o combustível da nossa fé presente.
+Senhor, nós clamamos hoje pelas almas em exílio, pelos corações que obedeceram e agora contemplam apenas os escombros do que um dia foi seu. Levanta para eles um advogado diante do trono, um testemunho de tua fidelidade passada que force as portas do favor presente. Restaura, ó Deus, não por mérito, mas por causa do teu nome. E para nós, cercados por um mundo que definha em sua própria razão, abre os nossos olhos espirituais. Faze-nos ver, como o teu servo via, os carros e cavalos de fogo da tua proteção. Não nos deixes confiar na aparente escassez, mas na tua provisão infalível que brota no deserto mais árido.
 
-E diante dos Hazaeles que se levantam, dos instrumentos de juízo que Tu mesmo preparas, nós trememos. Porque vemos a Ben-Hadade, o opressor, deitado em seu leito de doença, e o assassino escondido sob um manto de presentes. Tu disseste, através do teu profeta, que Hazael faria atrocidades. E ele o fez. Senhor, isso nos aterra. Pois revela que Tu és soberano até sobre a maldade humana, canalizando-a para os Teus desígnios profundos e insondáveis. Não nos deixes, em nossa geração, sermos instrumentos de juízo cegos e cruéis. Antes, aviva-nos com um temor tão profundo da Tua santidade, que preferiríamos mil vezes ser vasos de misericórdia, ainda que quebrados, do que espadas afiadas de correção. Converte-nos de tal maneira que nossa própria existência seja um antídoto contra o juízo que paira sobre os povos.
+Ah, Pai, e diante da figura sombria de Hazael, nós trememos. Tu revelaste o mal que ele faria, e ele o cumpriu com mãos cruéis. Isso nos aterra, pois mostra que Tu és soberano até sobre a maldade humana, usando-a como um instrumento afiado em tua mão para cumprir teus juízos secretos. Guarda-nos, nós te suplicamos, de sermos jamais instrumentos de tal ira. Antes, quebranta-nos com temor e tremor. Faz de nós vasos de misericórdia, canais de graça, intercessores que choram ante o mal que veem, ainda que não possam detê-lo.
 
-Por isso, clamamos por milagres. Não pelos espetaculares, necessariamente, mas pelos milagres da conversão. O milagre de um coração de rei que se quebranta. O milagre de uma mulher que recupera não apenas suas terras, mas sua fé intacta após anos de exílio. O milagre de um profeta que chora ante o mal que virá, mas que obedece e unge. Esse é o avivamento que suplicamos: um mover que começa com lágrimas santas, prossegue com obediência custosa e culmina numa rendição incondicional aos Teus caminhos, ainda que sejam caminhos de dor.
+Portanto, o milagre que buscamos, ó Espírito de avivamento, não é primeiro de espetáculo, mas de transformação. O milagre de um coração de pedra que se torna carne. O milagre de uma memória espiritual que se torna combustível para a fé presente. O milagre de uma obediência que segue adiante mesmo quando os olhos do profeta estão cheios de lágrimas. Este é o avivamento: ver a tua mão em tudo, confiar no teu coração em meio a tudo, e render-nos aos teus caminhos acima de tudo. Sopra sobre nós, e sê glorificado.
 
-Nós nos rendemos, Espírito Santo. Sopra sobre a sequidão dos nossos ossos. Traz vida onde há apenas o vale da decisão. Faz-nos ver, como Eliseu viu, o fim desde o princípio. E que essa visão, longe de nos paralisar, nos lance em intercessão ardente e em ação compassiva. Porque o Deus que abre janelas para as sunamitas e que segura o cetro sobre os Hazaeles, é o mesmo que caminha conosco hoje. Aviva-nos, Senhor. Para Tua glória. Para o bem da Tua igreja. Para a salvação dos perdidos.
-
-Em nome de Jesus, o Profeta maior que Eliseu, o Rei maior que Davi, e o Sacrifício definitivo que absorve em Si mesmo todo o juízo, oramos.
-
-## Amém.
+## Amém

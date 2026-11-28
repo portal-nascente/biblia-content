@@ -12,23 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Josué 2  O Sinal Escarlate e a Graça que Antecipa o Jordão  Senhor, Deus dos Exércitos, Deus da Aliança, nós nos prostramos diante de Ti não como um exército vitorioso, ma..."
 tags: ["amor", "batalha", "futuro", "medo"]
 ---
-
 # ORAÇÃO
-# Josué 2
+<br>
+
+# Josue 2
+<br>
+
+<br>
+
 ## ***O Sinal Escarlate e a Graça que Antecipa o Jordão***
+<br>
 
-Senhor, Deus dos Exércitos, Deus da Aliança, nós nos prostramos diante de Ti não como um exército vitorioso, mas como espias temerosos em terra estranha. Nossos olhos viram os muros de Jericó, altivos e impenetráveis, símbolos de tudo o que se ergue contra o Teu reino em nossas vidas e em nosso mundo. E, no meio daquela cidade condenada, Tu nos mostraste uma casa, uma janela, um fio de escarlate. Ah, Senhor! Essa graça que antecede a batalha, que encontra a fé onde só deveria haver idolatria, que traça um caminho de salvação antes do som da trombeta do juízo, é essa graça que hoje nos arrebata e nos humilha.
+Ó Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos curvamos diante da Tua majestade, reconhecendo que os Teus caminhos são mais altos que os nossos caminhos e os Teus pensamentos mais profundos que os nossos pensamentos. Nós Te adoramos, não pelo que nossos olhos podem ver, mas pelo que a nossa fé, fraca como é, consegue apenas entrever da Tua glória. Tu és o Deus que comanda os exércitos do céu, mas que também inclina o ouvido ao sussurro de um coração quebrantado em uma cidade pagã. A Ti seja toda honra, pois a Tua misericórdia se estende além dos limites do arraial, alcançando até os confins mais sombrios e desesperançados.
 
-Nós Te louvamos, ó Deus, porque Tu não és o Deus apenas dos santos dentro do arraial, mas o Deus que perscruta os corações nas vielas mais tortuosas de toda Jericó. Em Raabe, uma estrangeira, uma mulher de vida despedaçada, Tu acendeste a chama da fé. Ela ouviu os relatos do Mar Vermelho e do deserto, e seu coração se rendeu ao *Yahweh* do céu acima e da terra abaixo. Ela creu, Senhor, antes mesmo de ver. Ela pactuou, antes mesmo da conquista. Essa fé, nascida do rumor do Teu poder, é um milagre mais assombroso que a queda de qualquer muro. Nós Te pedimos: realiza esse mesmo milagre em nós. Tira de nossos corações a fé domesticada, a que só crê após a vitória. Dá-nos a fé de Raabe, a que crê no rumor da Tua promessa e se agarra ao sinal da Tua aliança, ainda que tudo ao redor grite por nossa destruição.
+E nós, Senhor, somos como aqueles dois homens, enviados a um lugar de perigo iminente, tremendo diante de muros que parecem inexpugnáveis. Confessamos que nossos corações são muitas vezes covardes, e nossa fé, vacilante. Nós Te suplicamos: dá-nos os olhos de Raabe! Concede-nos uma fé que escuta o rumor das Tuas grandes obras e crê, mesmo quando a evidência visível grita o contrário. Que nós também possamos fazer um pacto contigo, amarrando em nossas janelas o sinal da Tua promessa, antes mesmo que a batalha comece. Salva-nos, ó Deus, não por nossa força ou retidão, mas unicamente pela Tua graça antecipatória que corre ao encontro do pecador.
 
-E aquele cordão de fio escarlate, Senhor! Colocado na janela, sinal de um pacto de vida em meio à sentença de morte. Nossas lágrimas se misturam à gratidão, pois vemos nele a sombra de um sangue muito mais precioso. É a antecipação do Cordeiro que tira o pecado do mundo, cujo sangue, marcando os umbrais de nossa alma, garante que o anjo destruidor passe adiante. Nós nos agarramos a esse sinal, ó Cristo. Nossa esperança não está na solidez de nossos muros, na reputação de nossa linhagem ou na pureza de nosso passado. Nossa única esperança, nosso único pacto de paz, está no Teu sangue escarlate, derramado na cruz. Perdoa-nos, Senhor, pelas vezes que buscamos refúgio em qualquer outra coisa que não este sinal.
+Ah, maravilha das maravilhas! Aquele fio escarlate na janela de uma casa no muro! Ele é um prenúncio, uma sombra bendita do sangue precioso que um dia seria derramado fora dos portões. Nós vemos, Senhor, que a salvação nunca foi por mérito, mas sempre por marca. A marca do sangue do cordeiro no Egito, a marca deste cordão em Jericó, a marca do sangue do Cordeiro de Deus em nossos corações. A segurança não está na espessura da muralha, mas na fidelidade do Deus que honra o Seu sinal. Aquele pedaço de lã tingida falava de um refúgio, de um pacto, de uma vida preservada em meio a um juízo total.
 
-Assim como os espias disseram a Raabe: “Traz para casa, à janela, teus pais, teus irmãos, toda a família de teu pai”, nós Te clamamos, ó Deus de Abraão: traz para dentro deste sinal de graça toda a nossa casa, toda a nossa cidade, toda a nossa geração. Que nossa janela, marcada pela fé no Cordeiro, seja um portal de salvação para os que amamos, para os perdidos, para os que ainda habitam em terras condenadas. Faze de nossas vidas, de nossos lares, casas seguras no muro, onde o rumor do Teu evangelho seja contado e onde a fé salvadora possa nascer, mesmo nos lugares mais improváveis.
+Portanto, ó Deus da aliança, faze de nossas vidas como aquela casa. Que elas sejam marcadas, de forma visível e inconfundível, pelo sangue escarlate de Cristo. E que, a partir desta janela de segurança, nós possamos, com urgência e amor, buscar trazer para dentro todos os nossos pais, irmãos e toda a nossa casa. Que o rumor que sai de nossos lábios seja o rumor do Teu evangelho, para que outros, em suas próprias Jericós de pecado e desespero, possam crer e ser salvos. Concede-nos esta graça, para que quando os muros deste mundo ruírem, nós e os nossos estejamos seguros em Ti.
 
-Aviva-nos, Senhor! Com a intensidade dessa graça que busca, que salva, que antecipa. Arranca de nós a frieza calculista. Incendeia nossos corações com um amor lírico e arrebatador pelos que ainda estão do outro lado do Jordão, olhando para muros de medo, vício, solidão e desespero. Dá-nos a ousadia dos espias para entrar em território hostil, não com espada em punho, mas com a promessa do sinal escarlate nos lábios. Que nossa vida seja uma oração contínua, um clamor por conversões tão milagrosas quanto a de Raabe, por muros que caiam não pela força, mas pela fé no poder do Teu nome.
-
-Nós nos rendemos, Senhor. Não à circunstância, mas ao Teu caráter. Não ao desânimo, mas ao Teu plano de salvação que se estende a toda tribo, língua e nação. Colocamos, aqui e agora, o cordão de escarlate em nossa janela. Nossa vida é Tua. Nossa casa é Tua. Nosso futuro é Tua conquista. Que quando as trombetas do Teu juízo final soarem, e todos os muros deste mundo caírem em pó, nós, e todos os que trouxermos pela fé, estejamos seguros dentro do pacto eterno selado no Calvário.
-
-Em nome de Jesus, o nosso Cordeiro Pascal, o nosso Cordão Escarlate eterno, oramos e esperamos.
-
-## Amém.
+## Amém

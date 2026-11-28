@@ -12,23 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Levítico 13  Das Manchas da Alma ao Toque da Graça  Senhor, Deus Santo, que habitas em luz inacessível, nós, teus filhos, nos aproximamos deste capítulo denso e nos vemos..."
 tags: ["esperanca", "fe"]
 ---
-
 # ORAÇÃO
-# Levítico 13
+<br>
+
+# Levitico 13
+<br>
+
+<br>
+
 ## ***Das Manchas da Alma ao Toque da Graça***
+<br>
 
-Senhor, Deus Santo, que habitas em luz inacessível, nós, teus filhos, nos aproximamos deste capítulo denso e nos vemos refletidos em cada mancha, em cada praga, em cada inspeção minuciosa que ordenaste aos sacerdotes. Diante das leprosas paredes e das vestes contaminadas, nossos corações se enchem de um temor reverente e de uma saudade agonizante da pureza. Nós somos essa casa, Senhor. Nós somos essas vestes. E clamamos, das profundezas de nossa impureza constitucional, por um toque que seja mais do que diagnóstico — por um milagre que seja purificação.
+Ó Senhor, nosso Deus, cuja santidade é um fogo consumidor e cuja presença não pode tolerar a mais ínfima mancha, nós nos curvamos diante de Ti. Nós, que somos pó e cinza, ousamos contemplar a majestade da Tua Lei, aquela que expõe a verdadeira condição de tudo o que toca. Em Tuas ordenanças meticulosas, vemos o reflexo da Tua natureza imaculada, e em cada regra sobre praga, lepra e contaminação, vemos a radiografia da nossa própria alma. Tu és luz, e na Tua luz nós vemos a luz — e nela, vemos as sombras profundas que habitam em nós. Nós Te adoramos, ó Deus, porque Tu não escondes a verdade, mas a revelas, para que a nossa desesperança encontre o único Porto seguro.
 
-Oh, Deus do fogo consumidor, como nos assombra a meticulosidade da tua Lei! Sete dias de observação, depois mais sete, o isolamento fora do arraial, a declaração solene de “imundo! imundo!”. É a liturgia da nossa própria condição, a crônica da nossa separação. Nós nos vemos no isolado, banido da comunhão, vivendo com a morte visível na pele, gritando sua impureza para que ninguém se aproxime. Esta é a narrativa da Queda, escrita não em pergaminho, mas em carne humana. É a nossa história, Senhor. A mancha do pecado não é superficial; ela penetra, muda a textura, esvai a vida. Ela nos isola de Ti e dos irmãos. E, por mais que lavemos, por mais que raspemos a superfície, a praga persiste, e o veredito é implacável: *Imundo*.
+Ah, Senhor! Como este espelho da Lei nos mostra a nossa imagem real. Não somos apenas levemente sujos; estamos contaminados em nossa essência. A praga não está apenas na superfície; ela penetrou as paredes da nossa casa, tingiu as fibras das nossas vestes. O isolamento fora do arraial é mais do que uma sentença antiga; é a geografia da nossa existência separada de Ti. Nós vivemos gritando, em nossos atos e pensamentos, “Imundo! Imundo!”, e o abismo da nossa solidão espiritual confirma o veredito. Confessamos que nossos melhores esforços são como raspar a mancha — a raiz permanece, a corrupção persiste. Estamos indefesos, condenados pela própria consciência que Tu mesmo implantaste em nós. Tem misericórdia, ó Deus! A nossa justiça é como trapo da imundície.
 
-Mas, ó mistério da tua graça pré-anunciada! No meio deste código de contaminação, brilha, como um fio de ouro em pano de saco, a figura do sacerdote. Ele não é o portador da praga, mas o investigador da esperança. Ele se aproxima do imundo. Ele olha. Ele toca. Ele declara. Nele, vemos um vislumbre, uma sombra pálida e distante, d’Aquele que viria. Porque há um Sumo Sacerdote maior, Senhor Jesus, que não ficou à distância segura do arraial. Tu saíste. Tu te aproximaste dos nossos isolamentos. Tocaste no leproso, não para ser contaminado, mas para comunicar santidade. Tu foste declarado “imundo” na cruz, banido para fora da porta, carregando sobre Ti a nossa praga, para que nós, os verdadeiramente leprosos, pudéssemos ser declarados “limpos” e reintegrados à comunhão do Pai.
+Mas eis, ó mistério que enche o céu de assombro! Na própria Lei que nos condena, Tu plantaste a semente da esperança. O sacerdote que se aproxima, que examina, que declara — ele é a sombra passageira d’Aquele que viria. Graças Te damos, ó Pai, porque não nos deixaste na fria liturgia do diagnóstico. Enviaste Teu Filho, o verdadeiro Sacerdote e o próprio Cordeiro. Ele não Se conteve atrás dos muros da pureza cerimonial; Ele saiu ao nosso encontro no deserto do nosso isolamento. Jesus, o Santo, tocou no leproso. Ele, o Puro, foi contado entre os transgressores. Ele, o Habitante do arraial celestial, foi banido para fora da porta, carregando sobre Si a nossa praga mortal, para que a sentença sobre Ele fosse a nossa absolvição, e a Sua contaminação fosse a nossa purificação.
 
-Por isso, neste momento, não oferecemos a Ti rituais ou raspagens superficiais. Rasgamos o véu do nosso coração. Confessamos que a mancha é profunda, que a lepra do egoísmo, da amargura, da incredulidade e da idolatria corrói a nossa alma. Isolamo-nos em nossos orgulhos. Contaminamos tudo o que tocamos. E clamamos, não ao sacerdote arônico, mas a Ti, ó Cordeiro sem mácula, que foste imolado antes da fundação do mundo. Purifica-nos com o fogo do teu Espírito. Aplica-nos, não o sangue de touros e bodes, mas o teu próprio sangue, precioso e eficaz para lavar mais alvo do que a neve.
+Portanto, aqui estamos, não com ofertas de superficial remendo, mas com o coração desnudo e quebrantado. Nós clamamos pelo toque que não examina, mas cura; pelo sangue que não sinaliza, mas lava; pela palavra que não isola, mas restaura. Declara-nos limpos, ó Cristo, pela virtude do Teu sacrifício completo. Veste-nos com a Tua justiça, para que possamos, de uma vez por todas, deixar de gritar nossa imundície e começar a proclamar a Tua graça santificadora. Faz de nós, os outrora leprosos, mensageiros deste toque que integra, para que corramos ao encontro dos que ainda estão fora do arraial, levando a boa nova: o Examinador tornou-Se o Remédio, e o veredito final, para todo aquele que crê, é “Limpo! Santo! Aceito no Amado!”.
 
-Aviva-nos, Senhor! Que este capítulo de juízo se transforme, em nossos corações, em um hino de graça. Arranca de nós toda a vestimenta velha da nossa justiça própria, dessa religiosidade que cobre, mas não cura. Veste-nos com as vestes brancas da tua justiça. Faz de nossas casas, de nossos corpos, templos limpos, habitados pela Tua glória. Que saiamos deste lugar não com o grito de “imundo!”, mas com a proclamação jubilosa: “Purificado! Restaurado! Amado!”.
-
-Faz-nos instrumentos deste teu toque sanador. Que não afastemos o impuro, mas, na força da tua pureza conquistada para nós, nos aproximemos, levando o bálsamo do evangelho, a declaração de perdão, a reintegração na família de Deus. Arrebata esta geração, Senhor. Converte o coração de pedra em coração de carne. Realiza o milagre que nenhuma lei cerimonial poderia operar: cria em nós um coração puro e renova em nós um espírito inabalável.
-
-Nós nos rendemos. Não há argumento, não há barganha, não há auto-remédio. Há apenas lágrimas de arrependimento e os braços abertos da tua cruz. Toma-nos. Purifica-nos. Usa-nos. Para a glória do Teu Nome, que é Santo, Santo, Santo.
-
-Amém.
+## Amém

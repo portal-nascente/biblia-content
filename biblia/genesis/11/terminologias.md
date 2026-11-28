@@ -17,14 +17,18 @@ tags: [""]
 
 <br>
 
+
 # Gênesis 11
 
 <br>
+
 <br>
+
 
 ## Terminologias-Chave da Torre de Babel
 
 <br>
+
 
 Gênesis 11, a narrativa da Torre de Babel, concentra-se em um vocabulário teologicamente denso que descreve a ambição humana, o juízo divino e a reconfiguração da sociedade pós-diluviana. Cinco termos hebraicos fundamentais estruturam a mensagem do capítulo: *Babel* (בָּבֶל), cujo nome encapsula o jogo de palavras entre "porta de Deus" e "confusão", revelando a ironia divina; *safah* (שָׂפָה) ou *lashon* (לָשׁוֹן), que denotam a "língua" como símbolo de unidade rebelde e depois de juízo fragmentador; *shamayim* (שָׁמַיִם), os "céus" que o projeto humano tenta alcançar por esforço próprio; *shem* (שֵׁם), o "nome" que os construtores buscam para si em oposição ao nome divino; e *balal* (בָּלַל), o verbo "confundir" que descreve a ação judicial de Deus. Uma investigação etimológica e teológica destes termos revela como Gênesis 11 diagnostica a patologia da autossuficiência humana, apresenta o juízo divino como um ato de graça limitadora e, paradoxalmente, prepara o cenário para a reversão escatológica dessa confusão no evento de Pentecostes. Este capítulo não é meramente etiológico; é uma análise profunda da relação entre linguagem, poder e transcendência.
 

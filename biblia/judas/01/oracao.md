@@ -12,19 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Judas 1  Ó Fogo da Fé, Reacende-nos!  Senhor, Deus da glória, nós, teus filhos, nos prostramos diante de Ti com um clamor que nasce das cinzas de nossa tibieza. Lemos as p..."
 tags: ["amor", "batalha", "medo"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Judas 1
+<br>
+
+<br>
+
 ## ***Ó Fogo da Fé, Reacende-nos!***
+<br>
 
-Senhor, Deus da glória, nós, teus filhos, nos prostramos diante de Ti com um clamor que nasce das cinzas de nossa tibieza. Lemos as palavras solenes e terrivelmente belas de Teu servo Judas, e nosso espírito se contorce. Ele fala de uma fé que foi, uma vez, entregue aos santos. E nós, Senhor, onde a deixamos? Em que prateleira de conveniência a colocamos? Tornou-se, para muitos, uma herança emoldurada, um artefato de museu, e não o fogo vivo que consome a palha da mundanidade e açoita as trevas com labaredas de verdade. Ó Espírito Santo, sopra sobre estas brasas que mal fumegam! Faze-nos outra vez incendiários da graça, homens e mulheres que carregam não um brando conselho, mas o incêndio santo da Tua presença.
+Ó Deus eterno e imutável, cujo trono é cercado por legiões de fogo e cuja palavra é um forno consumidor, nós nos curvamos perante a majestade do Teu nome santo. Tu és o Deus que preservou os teus eleitos no Egito e que guarda, com zelo inextinguível, a herança da fé que uma vez foi entregue aos santos. Nós Te adoramos não apenas pelo que fazes, mas pelo que és: o Fogo que não se apaga, a Verdade que não se corrompe, o Amor que não se rende. A Ti pertencem a glória e a soberania, agora e por toda a eternidade.
 
-Judas, irmão do Senhor, escreve com urgência de sentinela, bradando por uma batalha que muitos de nós sequer enxergamos. Ele descreve homens que se infiltraram, que transformam a graça do nosso Deus em libertinagem e negam o nosso único Soberano e Senhor, Jesus Cristo. E nós, Senhor, temos sido vigilantes? Temos guardado o depósito? Ou, na busca por relevância, abrimos as portas da cidade para que estranhos ao pacto entrem e ensinem suas doutrinas de comodidade? Perdoa-nos, ó Deus. Perdoa nossa assimilação silenciosa. Perdoa nosso medo de ser chamados de radicais, quando a radicalidade do Calvário é a única verdade que possuímos. Clamamos por um milagre de discernimento, por uma unção que nos faça ver, com olhos lacrimosos, a diferença entre a ovelha e o lobo vestido de lã.
+Mas ai de nós, ó Senhor, pois nossas almas estão amortecidas! Lemos a solene advertência de Teu servo e nosso coração treme de vergonha. Falamos de fé com lábios mornos, enquanto homens ímpios transformam a Tua graça em libertinagem e negam o nosso único Soberano. Infiltram-se no rebanho, vestidos de luz, e nós, em nossa preguiça espiritual, mal conseguimos discernir a sua sombra. Temos medo do conflito, buscamos a paz com o erro e, em nosso silêncio cúmplice, deixamos que as portas da cidade santa sejam escancaradas. Reacende em nós, ó Espírito de chama, um ódio santo por toda doutrina falsa e uma paixão inextinguível pela pureza do Teu Evangelho. Faze-nos vigilantes, faze-nos valentes, faze-nos fiéis guardiões do depósito sagrado.
 
-A carta é um grito de guerra contra a apostasia, mas também um cântico de preservação. “Àquele que é poderoso para impedi-los de cair e para apresentá-los perante a sua glória sem mácula e com grande alegria”. Eis o milagre que suplicamos! Não o milagre espetacular que busca aplausos, mas o milagre silencioso e obstinado da perseverança. O milagre de permanecer. De amar a Deus quando o sentimento se esvai. De crer na Palavra quando a cultura a ridiculariza. De santificar-se em meio a uma geração que chama o mal de bem e o bem de intolerância. Apresenta-nos assim, Senhor: sem mácula, resgatados do naufrágio, agarrados à única âncora que é Cristo.
+E eis, então, o milagre que anela nossa alma desfalecida: que sejamos guardados de cair! Não pela força de nossa própria resolução, que é como fumo, mas pelo poder do Teu braço eterno. Tu és capaz de nos apresentar irrepreensíveis, com grande alegria, diante da Tua glória. Esta é a nossa única esperança no meio do combate. Que esta certeza não nos torne indolentes, mas sim incansáveis; que este amor não nos torne tolerantes com o mal, mas sim compassivos com os que estão a perecer, arrebatando-os do fogo. Concede-nos a graça de nos mantermos no Teu amor, edificando-nos na fé santíssima, orando no Espírito, aguardando a misericórdia de nosso Senhor Jesus Cristo para a vida eterna.
 
-Por isso, nesta hora, nos rendemos. Rasgamos nossos projetos de auto-engrandecimento. Silenciamos nossas justificativas sofisticadas. Como aqueles a quem Judas exorta, “mantenham-se no amor de Deus”, nós queremos apenas isso: manter-nos. Não avançar por nossa própria força, mas ser sustentados pelo Teu amor. Que este amor não seja um conceito, mas uma fornalha. Que ele queime em nós toda impureza, todo drible doutrinário, toda paixão pela controvérsia vazia. Que ele nos una no ódio santo ao pecado e na compaixão agonizante pelos que estão perecendo, daqueles de quem Judas diz que devemos “salvá-los, arrebatando-os do fogo”.
+Assim, ó Deus nosso Salvador, pela Tua infinita misericórdia, faze de nós uma igreja que brilhe como astro no meio de uma geração perversa. Que nossa vida seja um testemunho intransigente, não de nossa própria retidão, mas do Teu poder para guardar. E que, ao final de todos os dias, a Ti, e somente a Ti, seja a glória, a majestade, o domínio e o poder, antes de todos os séculos, agora e para todo o sempre. Amém.
 
-Senhor Jesus, Juiz e Salvador, por quem Judas nos diz que esperamos em misericórdia, eis-nos aqui. Acolhe este clamor desordenado e fervoroso. Converte-nos outra vez. Converte Tua Igreja. Faze da Tua Noiva uma comunidade de crentes que, edificando-se na santíssima fé, orando no Espírito Santo, guardando-se no amor de Cristo e aguardando a misericórdia eterna, seja um farol intransigente de luz em meio a esta noite escura. Faze-nos, pelo Teu poder que excede infinitamente tudo o que pedimos ou pensamos, capazes de permanecer de pé. Para que, ao fim de tudo, a Ti, único Deus, nosso Salvador, seja a glória, a majestade, o poder e a autoridade, desde todos os séculos, agora e para todo o sempre.
-
-Amém.
+## Amém

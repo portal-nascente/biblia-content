@@ -12,22 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  João 14   A Morada e o Caminho: Uma Oração pelo Desassossego Santo  Senhor, nós nos aproximamos de Ti nesta hora com um coração que é, ao mesmo tempo, um abrigo de sombras..."
 tags: ["amor", "ansiedade", "medo"]
 ---
-
 # ORAÇÃO
-# João 14
+<br>
+
+# Joao 14
+<br>
+
+<br>
 
 ## ***A Morada e o Caminho: Uma Oração pelo Desassossego Santo***
+<br>
 
-Senhor, nós nos aproximamos de Ti nesta hora com um coração que é, ao mesmo tempo, um abrigo de sombras e um campo ávido por luz. Vivemos em casas de alvenaria, mas nossas almas são peregrinas, errantes em corredores intermináveis de ansiedade. O mundo nos oferece mil moradas provisórias: a mansão do sucesso, o apartamento funcional da auto-suficiência, a cabana romântica das paixões efêmeras. E nós, tolos arquitetos, gastamos nossas vidas decorando estas celas, tentando esquecer que o teto tem goteiras e que as fundações rangem com o peso de cada amanhecer. Nossos corações estão inquietos, ó Deus, e esta inquietação é o primeiro sinal de vida, o gemido do exílio que reconhece sua pátria distante. Não nos deixes acomodar neste desterro.
+Ó Pai Eterno, cuja casa não é feita por mãos, mas é o próprio abraço da eternidade, nós Te adoramos. Tu és o Lar antes de toda fundação, a morada segura onde não há sombra de mudança. Nossos corações, feitos por Ti e para Ti, se agitam neste vale de peregrinação, ansiando pelo repouso que só a Tua presença pode conceder. Nós Te louvamos porque, na Tua infinita misericórdia, não nos deixaste vagar sem rumo, mas preparaste, desde antes da fundação do mundo, um lugar à Tua mesa. A Tua palavra é a coluna que nos guia, e a Tua promessa, o teto sob o qual nossa alma encontra abrigo.
 
-Tu disseste, com uma voz que atravessa os séculos como um rio subterrâneo: “Não se turbe o vosso coração”. Como pode ser, Senhor? Vemos a doença como um ladrão noturno, a morte como uma sentença em letras maiúsculas, a traição como uma faca deixada sobre a mesa. O coração se turba. Ele é especialista em perturbação. Mas Tu não ofereces um calmante barato, uma filosofia de resignação. Tu apontas para o peito aberto da eternidade: “Na casa de meu Pai há muitas moradas”. **Augustine**, em suas *Confissões* (397–400 d.C.), ecoou este anseio ao clamar que nos fizeste para Ti, e nosso coração está inquieto até que repouse em Ti. Esta é a promessa que rasga o véu do temporário: não um hotel de passagem, mas uma morada. Não um endereço, mas um pertencimento. O Pai não é um proprietário ausente; Ele é o Lar em Pessoa, e Tu vais preparar-nos lugar. Cada lágrima de despedida aqui é uma semente da alegria do reencontro ali.
+Senhor, nós confessamos nossa insensatez. Temos construído cabanas de palha nas margens deste deserto, chamando-as de lar. Temos nos inquietado com os ventos do amanhã, como se o teu cuidado tivesse fim. Nossos pés se cansaram de trilhar atalhos que prometiam descanso, mas só levavam a mais labirintos. Agora, clamamos a Ti desde a terra da sombra: nosso coração está turbado. A morte assusta, a perda esmaga, e a estrada à frente parece envolta em névoa. Nós carecemos, profundamente, do Teu shalom. Necessitamos ouvir, não a voz do mundo que oferece anestesia, mas a Tua voz que declara: "Não se turbe o vosso coração". Fala-nos, ó Cristo, e que as Tuas palavras sejam as cordas que atracam nossa alma no porto seguro da Tua fidelidade.
 
-E então vem a pergunta que define tudo: “Como saberemos o caminho?”. É o grito da humanidade perdida no bosque escuro da história. Oferecemos tantas respostas: o caminho da moralidade impecável, o atalho da experiência emocional, a estrada larga da tolerância indistinta. São mapas desenhados a lápis, que a chuva da realidade apaga. E Tu, com a simplicidade que desmonta todas as complexidades humanas, declaras: “Eu sou o caminho, a verdade e a vida”. Aqui está o milagre, Senhor! O milagre não é um desvio das leis físicas, mas a encarnação da própria Lei da Vida. Tu não nos *mostras* um caminho; Tu *és* o Caminho. Não nos *dás* uma verdade; Tu *és* a Verdade. Não nos *prometes* vida; Tu *és* a Vida. Cada passo de fé em Ti é, portanto, uma chegada. Cada rendição é um avanço. **Blaise Pascal**, no silêncio de sua noite memorável, compreendeu que o Deus de Abraão, Isaque e Jacó não era uma conclusão filosófica, mas uma Presença a ser encontrada. Tu és essa Presença-Caminho.
+Oh, glorioso mistério! Tu não nos deste apenas um mapa, nem um conjunto de instruções. Tu mesmo Te tornaste o Caminho. A Verdade não é uma proposição a ser debatida, mas uma Pessoa a ser seguida. A Vida não é um conceito a ser alcançado, mas um dom a ser recebido em cada passo de dependência. Seguir-Te, Senhor Jesus, não é uma jornada de incerteza, mas uma caminhada de chegada contínua. Cada ato de confiança, cada rendição da nossa vontade, é um avanço na estrada que é o Teu próprio ser. Tu és ao mesmo tempo a senda e o destino, a vereda e a pátria.
 
-Por isso, Senhor, clamamos por avivamento. Não por um festival de sensações, mas por um retorno devastador a esta simplicidade cristocêntrica. Aviva-nos com o fogo do Espírito da Verdade, aquele que Tu prometeste, que habita em nós e será em nós. Que Ele nos convença, dia após dia, de que fora de Ti só há becos sem saída e espelhos que refletem nosso próprio vazio. Que este avivamento comece como um rio de lágrimas – lágrimas de arrependimento por termos procurado moradas em vales de sombra, lágrimas de gratidão pelo Caminho que é uma Pessoa, lágrimas de anseio pela face do Pai.
+Portanto, que este santo desassossego nos consuma até que todo nosso repouso esteja em Ti. Aviva-nos com o Teu Espírito, para que nossas vidas, desalojadas dos ídolos efêmeros, se tornem sinais vivos que apontam para o único Caminho. Que o mundo, vendo nossa paz inabalável no meio da tormenta, seja compelido a perguntar pela fonte de tal âncora. E que nossa única resposta seja mostrar-Te, ó Cordeiro que é a Porta, ó Rei que é a Estrada. Caminha conosco, prepara-nos para a Morada, e que nossa peregrinação seja um hino de louvor até o dia em que a fé se torver em visão, e o caminho, em lar eterno.
 
-Faz de nós, assim, agentes deste milagre contínuo. Que nossas vidas, cheias do Teu Espírito, façam “as obras” que Tu fazias, e maiores ainda – não por nosso poder, mas porque Tu, para o Pai, vais. Que o mundo, ao ver nossa paz inabalável no meio da tribulação, nossa esperança diante da morte, nosso amor que vence o medo, seja constrangido a perguntar: “Qual é o caminho?”. E que nossa resposta não seja um tratado, mas um testemunho vivo, um dedo que aponta incessantemente para Ti: “Vem e vê. Ele é o Caminho”.
-
-Nós nos rendemos, agora. Desalojados das nossas seguranças frágeis, nós nos lançamos sobre esta Rocha que é Porta, este Caminho que é Meta, esta Verdade que é Amor. Prepara-nos, Senhor Jesus, para a Morada. Enquanto isso, caminha conosco. E que o nosso andar seja, ele mesmo, uma oração de louvor.
-
-## Amém.
+## Amém

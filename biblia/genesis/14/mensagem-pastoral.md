@@ -17,14 +17,18 @@ tags: ["batalha", "esperanca", "solidao"]
 
 <br>
 
+
 # Gênesis 14
 
 <br>
+
 <br>
+
 
 ## ***O Resgate Inesperado: Quando a Fé Age e Deus Abençoa***
 
 <br>
+
 
 ### Introdução
 

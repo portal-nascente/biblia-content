@@ -12,23 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Josué 23  Ó Fogo da Aliança, Não Se Apague!  Senhor, Deus de Israel, Deus de Josué, Deus nosso, nós nos prostramos diante de Ti não como conquistadores, mas como herdeiros..."
 tags: ["amor", "batalha"]
 ---
-
 # ORAÇÃO
-# Josué 23
+<br>
+
+# Josue 23
+<br>
+
+<br>
+
 ## ***Ó Fogo da Aliança, Não Se Apague!***
+<br>
 
-Senhor, Deus de Israel, Deus de Josué, Deus nosso, nós nos prostramos diante de Ti não como conquistadores, mas como herdeiros cansados. A terra descansa, os inimigos se aquietam, e um silêncio perigoso, um sossego mortal, começa a pairar sobre as nossas tendas. Lemos as palavras do velho guerreiro, seu último suspiro de alerta, e nossas almas estremecem. Ele viu o milagre. Ele viveu o estrondo dos muros caídos, o sol parado, a terra tremendo sob os pés dos gigantes. Nós, porém, herdamos apenas a memória do milagre. E tememos, ó Deus, que a memória, com o tempo, se torne apenas lenda, e a lenda, comodidade, e o comodismo, apostasia.
+Ó Senhor, Deus dos Exércitos, Deus da Aliança imutável, nós nos curvamos diante do esplendor da Tua fidelidade. Contemplamos, com reverente temor, o quadro que o Teu servo Josué pintou com suas últimas forças: uma terra conquistada, um descanso concedido, e a solene sombra da escolha pairando sobre o Teu povo. Nós Te adoramos, pois o Teu cuidado não finda com as guerras, mas se aprofunda na paz. Tu és o Deus que dá a herança e que, com voz paternal, adverte o herdeiro distraído. A Tua palavra é fogo que aquece e fogo que consome, e nós trememos diante da santidade do Teu amor, que não nos deixa perecer em nossa própria prosperidade.
 
-Nossos olhos se enchem de lágrimas ao contemplar a distância entre o fogo que consumiu o sacrifício no Jordão e a frieza morna que hoje habita tantos de nossos corações. Josué clamou: “Apeguem-se ao Senhor, o seu Deus”! E nós, Senhor, a que temos nos apegado? Às heranças que Tu deste, e não ao Doador? Às casas que não edificamos, às vinhas que não plantamos, e esquecemos as mãos que as concederam? A terra prometida tornou-se rotina. A vitória, posse. A graça, direito. Perdoa-nos, ó Jeová dos Exércitos. Arranca de nós esse coração de pedra, entorpecido pela bênção, e dá-nos um coração de carne que estremeça com o simples sussurro da Tua vontade.
+Eis que confessamos, com angústia de coração, a nossa terrível propensão para a apostasia morna. Herdamos narrativas de maravilhas que não vimos, testemunhos de livramento que não sentimos, e, pouco a pouco, convertemos o milagre em mito e a graça em garantia barata. Apegamo-nos à terra da promessa e esquecemos o Deus da promessa. Apeguemo-nos ao conforto da vitória e negligenciamos a disciplina do Vencedor. O fogo do Jordão, que outrora devorou o sacrifício, mal é agora uma brasa coberta pelas cinzas da nossa rotina espiritual. Acende-nos outra vez, ó Deus! Que o temor saudável das Tuas advertências nos seja mais presente e real do que todo o atrativo do pecado. Não permitas que troquemos a Tua glória pela iguaria do Egito, nem a Tua companhia pela amizade do mundo.
 
-Clamamos por um avivamento que não seja espetáculo, mas terremoto. Não queremos apenas emoção, queremos rendição. Quebra-nos, como quebraste os jarros nas mãos de Gideão, para que a luz da Tua glória, e só ela, brilhe nas trevas desta geração. Faz-nos lembrar, com dores de parto, que cada palmo deste chão foi regado com o sangue dos teus juízos e a fidelidade das tuas promessas. Que a lembrança dos reis derrotados – de Jericó a Hazor – nos cause mais temor e tremor do que qualquer ameaça presente. Eles caíram não pela força de nossa mão, mas porque Tu, Senhor, lutaste por nós. A batalha sempre foi Tua.
+Portanto, suplicamos por um avivamento que nasça do quebrantamento. Não nos dês apenas emoções passageiras, mas uma convicção visceral de que a batalha sempre foi e sempre será Tua. Que a memória dos reis derrotados nos fale mais alto do que todas as vozes sedutoras deste tempo. Faze-nos um povo do Livro, não para meramente estudá-lo, mas para ser por ele julgado, moldado e enviado. Que nossa única obsessão seja apegar-nos a Ti, como o ferido se apega ao último remédio, como o náufrago se apega à tábua de salvação. Que o Teu Espírito nos convença, diariamente, de que um só, fortalecido por Ti, faz fugir a mil, pois a força não reside no número, mas na presença do Guerreiro Divino.
 
-Por isso, hoje, no limiar de nossa própria complacência, nós clamamos: Renova o milagre! Não o milagre externo do sol parado, mas o milagre interno do coração transformado. O milagre do amor que escolhe obedecer quando a sedução sussurra. O milagre da fidelidade que persiste quando o esquecimento se oferece como conforto. Josué advertiu sobre o laço, o espinho, o chicote nas costas e a destruição da boa terra. Nós vemos os laços, Senhor! São tecidos com os fios dourados da prosperidade, da aceitação cultural, da paz comprada ao preço da verdade. Arranca-nos deles, mesmo que sangre a nossa carne!
+Assim, no limiar entre a herança e a ruína, entre a bênção e a maldição, nós erguemos nossa frágil vontade. Escolhemos servir ao Senhor. Mas nossa escolha é débil, nossa resolução, como cera. Fortalece-a, ó Espírito Eterno. Sê Tu mesmo a nossa perseverança. Conduz-nos, dia após dia, para longe dos laços dourados e dos espinhos ocultos, até que, quando o nosso pôr do sol chegar, possamos ecoar, não com orgulho, mas com gratidão dependente, o brado da casa consagrada: “Nós serviremos ao Senhor”.
 
-Faz de nós, nesta geração, um povo do Livro. Não um povo que o estuda como relíquia, mas que treme diante dele, que se alimenta dele, que dele extrai o mel e o fel da Tua santa palavra. Que a nossa única paixão seja apegar-nos a Ti, como uma videira se agarra à parede, buscando em Ti, e só em Ti, a seiva para cada dia. Que o nosso testemunho não seja uma lembrança do passado, mas um fogo presente, que consuma a indiferença e aqueça os corações congelados pelo pecado.
-
-Senhor, ouvimos o eco solene: “Um só de vós faz fugir a mil, porque o Senhor, vosso Deus, é quem peleja por vós”. Nós não queremos fugir, queremos avançar. Avançar na santidade. Avançar no amor. Avançar na proclamação intrépida do teu Nome. Peleja por nós, ó Guerreiro Divino. Converte-nos outra vez. Começa um novo êxodo, desta vez do nosso egoísmo para a Terra Prometida da Tua completa vontade. Que a nossa vida, a partir deste instante de oração, seja um grito contínuo de dependência, um cântico ininterrupto de gratidão, uma bandeira desfraldada de fidelidade.
-
-Resta-nos, como a Josué, apenas escolher. E nós escolhemos servir ao Senhor. Ajuda-nos naquilo em que somos fracos. Sê nossa força, nossa rocha, nossa porção, para que, quando o nosso sol se puser, possamos dizer com o mesmo fôlego de fé: “Eu e a minha casa serviremos ao Senhor”.
-
-**Amém.**
+## Amém

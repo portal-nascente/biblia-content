@@ -12,17 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Coríntios 1  Ó Fogo Que Não Se Apaga, Vem!  Senhor, Deus de toda sabedoria e fonte de toda graça, nós, Teu povo, clamamos a Ti desde o deserto de nossa própria competênci..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# 1Coríntios 1
+<br>
+
+# 1corintios 1
+<br>
+
+<br>
+
 ## ***Ó Fogo Que Não Se Apaga, Vem!***
+<br>
 
-Senhor, Deus de toda sabedoria e fonte de toda graça, nós, Teu povo, clamamos a Ti desde o deserto de nossa própria competência. Estamos aqui, diante do Teu trono, com as mãos vazias de glória e o coração pesado de tanta divisão. Como aquela igreja em Corinto, nós também nos perdemos nos labirintos de nossos próprios discursos, nos orgulhamos de nossos dons como se fossem conquistas, e erguemos altares a homens, esquecendo-nos de que só há um altar, e sobre ele está o Cordeiro imolado. Ah, Senhor! Rasga os céus e desce! Incendeia-nos outra vez com a simplicidade escandalosa da cruz. Derrama sobre nós um novo Pentecostes de humildade, para que toda jactância se dissolva em lágrimas de arrependimento e todo argumento se cale diante do silêncio eloquente do Teu Filho pendurado por amor.
+Ó Deus Eterno, Fonte da sabedoria que confunde os sábios e do poder que se aperfeiçoa na fraqueza, nós, Teus filhos, nos prostramos diante de Ti. Reconhecemos que o Teu trono está estabelecido acima de todas as disputas humanas e que a Tua mente insondável planejou uma salvação que reduz a pó toda a arrogância do intelecto humano. Nós Te adoramos, não por aquilo que conseguimos compreender, mas pelo mistério sublime da Tua graça, revelada não em filosofias elevadas, mas no madeiro desprezado do Calvário. A Ti pertencem a glória, a honra e o domínio, pois escolhestes as coisas loucas deste mundo para confundir as sábias.
 
-Nós confessamos, ó Pai, que trocamos a loucura salvífica da cruz pela sabedoria vã deste século. Buscamos sinais espetaculares que confirmem nosso poder e sabedoria retórica que valide nossa importância, enquanto desprezamos o sinal definitivo—o madeiro—e a sabedoria última—Cristo crucificado. **Anders Nygren**, em seu *Agape and Eros* (1953), lembra-nos que o amor divino, o *agape*, desce em graça absoluta, não sobe em busca de mérito. É este amor, Senhor, que imploramos. Um amor que nos encontre em nossa fraqueza mais profunda, não em nossa força mais impressionante. Um amor que transforme nossa vergonha em honra e nossa insensatez em sabedoria celestial. Faz de nós, outra vez, a comunidade dos chamados—não dos sábios, poderosos ou nobres segundo a carne, mas dos loucos, dos fracos, dos desprezados, para que nenhuma carne se glorie na Tua presença.
+Ah, Senhor! Nós confessamos que somos a igreja de Corinto em nossos corações. Nossos altares estão divididos, nossos corações estão partidos por lealdades a homens e a ideias. Buscamos eloquência que impressione e sinais que maravilhem, enquanto tropeçamos sobre a pedra angular que rejeitaste. Nossa comunhão é ferida por ciúmes e contendas, e nós chamamos a isso zelo pela verdade. Incendeia-nos, ó Fogo Santo! Consome a palha de nossa vanglória e derrete o gelo de nosso amor próprio. Faze-nos pobres em espírito outra vez, para que possamos ser ricos somente em Cristo. Que a única coisa que nos una e nos defina seja o sangue do Cordeiro, e não a fineza de nossos discursos ou a força de nossas personalidades.
 
-Por isso, clamamos por avivamento. Não um avivamento de shows e espetáculos, mas um avivamento de lágrimas silenciosas diante da santa Lei. Um avivamento de reconciliação entre irmãos divididos por preferências e partidarismos. Um avivamento que faça de nossa comunhão um vivo testemunho de que Cristo não está dividido. Converte-nos, Senhor! Converte o intelectual soberbo em uma criança que se assombra com o evangelho. Converte o emocionalista superficial em um adorador em espírito e em verdade. Converte o tradicionalista frio em um vaso transbordante da Tua graça nova a cada manhã. Realiza o milagre, Pai. O milagre de unir, no mesmo corpo e no mesmo Espírito, aqueles que a cultura, a política e o ego separaram. Que a única marca distintiva entre nós seja a marca dos cravos em Teu Filho.
+Eis, então, o milagre que somente Tu podes operar: que a nossa mais profunda vergonha—a cruz—seja transformada em nossa única glória. Que a nossa maior fraqueza—a dependência total da Tua graça—se torne o lugar do Teu poder mais manifesto. Tu nos chamas, não dos corredores do poder e da influência, mas das vielas da inadequação e do fracasso, para que a excelência do poder seja claramente de Ti e não de nós. Unifica-nos, não em torno de um líder ou de um método, mas em torno daquele que se fez maldição por nós. Que sejamos conhecidos, finalmente, não como seguidores de Paulo, ou de Apolo, ou de Cefas, mas como possessão de Cristo, que para nós foi feito por Deus sabedoria, e justiça, e santificação, e redenção.
 
-Nós nos rendemos, Espírito Santo. Sopra sobre os ossos secos de nossa ortodoxia sem paixão e de nosso fervor sem doutrina. Faze-nos um só povo, crucificado com Cristo, vivendo não mais nós, mas Ele vivendo em nós. Que a partir deste lugar de rendição total, o mundo olhe para a igreja e não veja mais coríntios, mas apenas Cristo, que é a sabedoria de Deus, a justiça, a santificação e a redenção. Até que Ele venha, mantém-nos no lugar da cruz. No lugar do milagre. No lugar do avivamento que começa no secreto da alma e transborda em santidade e unidade. Em nome de Jesus, o Crucificado e Ressurreto, oramos.
+Portanto, mantém-nos aqui, no lugar humilde aos pés da cruz. Que todo avivamento que buscamos comece com o quebrantamento de nosso orgulho e termine na exaltação do Teu nome. Que a nossa vida juntos seja um testemunho vivo e contínuo de que Cristo não está dividido, e que a Sua igreja, lavada em Seu sangue, é um só corpo, pelo mesmo Espírito, para a glória de Deus Pai. Até que Ele venha, guarda-nos nesta simplicidade e neste amor.
 
-## Amém.
+## Amém

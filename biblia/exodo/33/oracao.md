@@ -12,21 +12,21 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Êxodo 33  A Tenda do Encontro e o Fogo da Tua Presença  Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos achegamos a Ti neste momento com o coração desnudo, como Moisé..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Êxodo 33
+<br>
+
+# Exodo 33
+<br>
+
+<br>
+
 ## ***A Tenda do Encontro e o Fogo da Tua Presença***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos achegamos a Ti neste momento com o coração desnudo, como Moisés se achegava à tenda do encontro, fora do arraial. Vemos a coluna de nuvem descer e o povo, de dentro de suas tendas, se levantar e adorar. Mas, ó Deus, nosso clamor hoje é para que não nos contentemos em apenas observar de longe. Arranca-nos da comodidade de nossa religiosidade doméstica e arrasta-nos, como arrastavas a Moisés, para o lugar solitário da Tenda, onde a Terra é santa e a conversa é face a face.
+Ó Deus eterno, cuja glória enche os céus e diante de quem os serafins cobrem o rosto, nós nos prostramos diante de Ti. Como outrora a coluna de nuvem descia sobre a tenda fora do arraial, assim nosso espírito anela por aquele lugar santo do encontro. Nós Te adoramos, não pelo que Tu podes dar, mas pelo que Tu és: o Fogo consumidor que é também o Refúgio do pecador, o Deus que se esconde e que, no entanto, Se deixa buscar. Tua majestade nos humilha, e Tua bondade nos atrai; eis-nos aqui, fora do acampamento de nossa própria suficiência, buscando-Te.
 
-Nós confessamos, Pai, que temos nos acostumado com a promessa da Tua presença distante. Temos nos satisfeito com a bênção genérica, com o anjo que vai adiante de nós, mas temos tremido diante do custo de dizer: “Se a Tua presença não for conosco, não nos faças subir daqui”. Preferimos a terra que mana leite e mel à presença dAquele que é o manancial da vida. Perdoa-nos, Senhor. Perdoa nossa negociação barata, nossa teologia de conveniência, nosso coração que anseia pelo dom, mas evita o Doador. Rasga em nós, como rasgaste as vestes de Moisés, qualquer resquício de orgulho que nos faça crer que podemos seguir sem que o Teu rosto nos ilumine.
+Senhor, nós confessamos com vergonha que temos negociado Tua presença. Temos buscado a terra prometida enquanto evitamos o Deus da promessa; temos desejado o anjo que vai adiante, mas temos temido o custo de dizer: “Se a Tua presença não for, não nos faças partir daqui”. Arranca de nossos corações esta duplicidade covarde! Rasga qualquer véu de religião que nos separe de um encontro face a face. Como Moisés, clamamos do pó: Mostra-nos a Tua glória! Não a que destrói montanhas, mas a que passa pela fenda da rocha – a glória de Tua bondade, de Tua graça soberana, de Tua compaixão lenta em irar-Se. É essa visão que anelamos, ó Deus.
 
-E assim, com lágrimas de arrependimento que não são teatrais, mas brotam do poço fundo de nosso desespero, nós clamamos: Mostra-nos a Tua glória! Não a glória que desce em fogo consumidor no monte, que já nos aterroriza. Mostra-nos a glória que passa pela fenda da rocha, coberta pela Tua mão. A glória dos Teus atributos: a Tua bondade que precede a lei, a Tua graça que escolhe soberanamente ter misericórdia, a Tua compaixão que se dobra sobre um povo de dura cerviz. É essa glória que transforma. É esse vislumbre que faz o rosto de um homem brilhar com resplendores insustentáveis ao mundo. Faz isso conosco, ó Deus. Esconde-nos na fenda da Rocha que é Cristo, e deixa-nos ver, ainda que pelas costas, o rastro da Tua majestade bondosa. Que esse encontro nos marque de tal forma que carreguemos, daqui para frente, não um brilho superficial de emotividade, mas a marca indelével de quem esteve com o Deus vivo e não foi consumido, mas foi transformado.
+Portanto, esconde-nos na fenda da Rocha que é Cristo. Deixa-nos ver, ainda que apenas pelas costas, o rastro de Tua misericórdia. Que este encontro nos marque não com um brilho passageiro de emoção, mas com a transformação indelével de quem viu o Santo e, pela graça, não foi consumido. Pois Tu disseste: “Farei tudo o que você pediu”. A Tenda do Encontro agora é o coração lavado pelo sangue e habitado pelo Espírito. Não nos deixes partir iguais. Faz de nossas vidas tendas móveis de Tua presença, para que um mundo em trevas veja um rosto que brilha e saiba que esteve com Jesus. Nós não pedimos outra coisa senão Tua face; Tua presença ou nada. Fala conosco, amigo para amigo, e que a conversa nunca tenha fim.
 
-Senhor, este capítulo termina com uma promessa assombrosa: “Farei tudo o que você pediu”. Moisés pediu a presença. E Tu concedeste. Nós, hoje, herdamos essa promessa de modo mais profundo e permanente. O Verbo se fez carne e *tabernaculou* entre nós. A Tenda do Encontro agora é o coração renovado pelo Teu Espírito. Por isso, não nos deixes partir deste lugar de oração da mesma forma. Incendeia-nos. Faz de nossas vidas tendas móveis da Tua presença, que carregam a nuvem pelo deserto deste século. Que as pessoas, ao nos verem passar, não vejam a nós, mas se levantem e adorem, perguntando: “O que há com ele? Seu rosto brilha. Ele esteve com Jesus”.
-
-Nós Te pedimos um avivamento, Senhor. Mas não um avivamento de shows e emoções efêmeras. Suplicamos o avivamento do capítulo trinta e três de Êxodo: o avivamento da presença reivindicada, da glória suplicada, da face desejada acima de todas as heranças terrenas. Converte-nos outra vez. Converte nossa família, nossa igreja, nossa cidade. Realiza os milagres que só a Tua presença operante pode realizar: o milagre da dureza quebrada, do orgulho derretido, do amor que substitui a lei gravada em pedra pela lei gravada no coração. Nós nos rendemos. Não temos outra petição. A Tua presença ou nada. O Teu rosto ou o deserto. Fala conosco, como falavas com Moisés, amigo para amigo. E que a conversa nunca cesse.
-
-Em nome dAquele que é a imagem do Deus invisível, o primeiroborn de toda a criação, em quem habita corporalmente toda a plenitude da Divindade, Jesus Cristo, oramos.
-
-## Amém.
+## Amém

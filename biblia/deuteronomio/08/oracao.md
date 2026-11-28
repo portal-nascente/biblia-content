@@ -12,22 +12,21 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Deuteronômio 8   Das Lágrimas do Deserto ao Cântico da Terra Prometida  Senhor, Deus de nossos pais, Deus da Aliança, nós, hoje, nos prostramos diante de Ti não como um po..."
 tags: ["amor", "medo"]
 ---
-
 # ORAÇÃO
-# Deuteronômio 8
+<br>
+
+# Deuteronomio 8
+<br>
+
+<br>
 
 ## ***Das Lágrimas do Deserto ao Cântico da Terra Prometida***
+<br>
 
-Senhor, Deus de nossos pais, Deus da Aliança, nós, hoje, nos prostramos diante de Ti não como um povo que já possui, mas como filhos que ainda se perdem na memória do deserto. Nossas almas são terras áridas, ressequidas pela rotina da bênção, pela saciedade que adormece o espírito e pela prosperidade que nos faz esquecer o gosto do maná. Acordamos, ó Deus, em meio a cidades que construímos, a casas cheias, a vidas organizadas, e sentimos, no fundo do peito, uma saudade agonizante do tempo em que Tua nuvem era nosso único teto e Tua coluna de fogo, nossa única certeza. Nós nos esquecemos de Ti. Confessamos. Nosso coração, inchado de autonomia, tornou-se um ídolo mudo.
+Ó Deus Eterno, Jeová, nosso Guia e Provedor, nós nos curvamos diante de Ti, não com a arrogância daqueles que já alcançaram, mas com a humildade trêmula dos que ainda caminham. Tu és o Deus que fez o deserto e a terra que mana leite e mel, que ordenou tanto a fome quanto a provisão. Teu caráter é revelado na coluna de nuvem e na lei esculpida em pedra, e nós Te adoramos como o Senhor que nos disciplina porque nos ama, que nos humilha para nos levantar em Tua força, e não na nossa. Tu és o princípio e o fim de toda jornada.
 
-E Tu, em Tua misericórdia que disciplina, nos conduzes novamente ao texto santo, ao discurso solene de Moisés nas campinas de Moabe. Ele fala ao povo à beira do milagre, à porta da terra que mana leite e mel, e o alerta ecoa através dos séculos até este nosso momento: “*Lembra-te de todo o caminho pelo qual o Senhor, teu Deus, te guiou no deserto estes quarenta anos, para te humilhar e te provar, para saber o que estava no teu coração*”. Ah, Senhor! Esta é a palavra que fende nossa alma. O deserto não foi acidente. A fome, a sede, o cansaço – tudo foi Tua escola de dependência. Tu nos humilhaste para nos exaltar. Tu nos esvaziaste para nos encher de Ti. E nós, que clamamos por avivamento, temos medo da humilhação. Queremos o fogo do céu, mas fugimos do calor do deserto que forja a fé.
+Ah, Senhor! Nossas almas confessam sua pobreza. Nós temos temido mais o deserto do que a apostasia, e temos amado mais o conforto do que o Consolador. Nós nos esquecemos de Ti. Em meio aos celeiros cheios e às cidades que construímos, nosso coração, uma vez dependente do maná diário, tornou-se duro e autossuficiente. Prova-nos novamente, ó Deus! Leva-nos, se preciso for, ao lugar da necessidade, onde a única água brota da Rocha ferida, onde o único pão é a Tua Palavra viva. Quebranta nossa força. Derrama sobre nós as lágrimas santas de um arrependimento que chora não só pelo pecado, mas pela frieza em receber Tua graça.
 
-Por isso, hoje, clamamos. Clamamos pelas lágrimas do deserto. Derrama sobre nós, ó Espírito, um choro santo de arrependimento, não apenas pelo mal que praticamos, mas pela frieza com que recebemos o bem. Arranca de nós esta perigosa saciedade espiritual que nos faz dizer, no íntimo: “*A minha força e o vigor do meu braço me adquiriram estas riquezas*”. Quebra, Senhor, o nosso orgulho. Faze-nos voltar ao assombro. Faze-nos lembrar que não só de pão viverá o homem, mas de toda palavra que procede da Tua boca. Nós nos alimentamos de tantas coisas e morremos de inanição da alma. Fala-nos, Pai. Como ao profeta Elias na caverna, fala-nos na voz mansa e delicada, que corta mais que vento, fogo ou terremoto.
+Eis o milagre que suplicamos: um avivamento da memória. Que cada bênção em nossas mãos seja um eco do Teu maná no deserto, um lembrete gritante de que não só de pão vive o homem. Concede-nos um coração que tema o Teu nome glorioso, não com o medo que paralisa, mas com o tremor reverente de quem sabe que cada respiro é um empréstimo da Tua misericórdia. Ensina-nos que a verdadeira terra prometida não é a posse de coisas, mas o estado de uma alma completamente satisfeita em Ti, para que, ricos ou pobres, na escassez ou na abundância, nosso cântico seja sempre o mesmo: um hino de dependência gloriosa, de lembrança apaixonada e de rendição total ao nosso Deus, que nos sustenta em todo o caminho.
 
-Este capítulo oitavo é um espelho, Senhor, e nós não gostamos do que vemos. Vemos a advertência solene: “*Cuida-te que não te esqueças do Senhor, teu Deus*”. O esquecimento é o pecado silencioso dos abençoados. É a amnésia da graça. E dele nasce a idolatria mais sutil: a autoadoração. Por isso, suplicamos por um milagre de memória. Um avivamento que seja, antes de tudo, um retorno à consciência vibrante de que cada respiro, cada pão sobre a mesa, cada amanhecer é dom imerecido da Tua mão aberta. Como **John Piper**, em ** *A Pleasure for God’s Sake* (1991), brada: “O avivamento é o povo de Deus apaixonadamente satisfeito nEle, em meio a, e às vezes através de, perdas e sofrimentos”. Conduz-nos a esta satisfação, Senhor! Que nossa plenitude seja somente em Ti, para que as bênçãos da terra prometida não se tornem nossa maldição.
-
-Rasga os céus, ó Deus, e desce. Faz chover sobre a nossa dureza. Dá-nos um coração novo, um coração que tema o Teu nome glorioso. Que este temor não seja um pavor servil, mas um tremor de amor, uma reverência arrebatadora diante de Quem nos sustentou com maná desconhecido e faz brotar água da rocha mais dura – a rocha do nosso próprio coração. Nós nos rendemos. Não à força, mas ao Teu amor que nos persegue no deserto. Não queremos mais a liberdade escrava do Egito. Queremos a dependência gloriosa da Terra Prometida.
-
-Aviva-nos, Senhor. Começa em mim. Que o avivamento não seja um evento, mas um estado de alma: a alma lembrada, agradecida, dependente e rendida. Para que o nosso cântico, finalmente, não seja o cântico da autossuficiência, mas o cântico de Moisés e do Cordeiro: “*Grandes e admiráveis são as tuas obras, Senhor Deus Todo-Poderoso! Justos e verdadeiros são os teus caminhos, ó Rei das nações!*”
-
-Em nome de Jesus, o verdadeiro Pão que desceu do céu, o único que venceu toda a provação em nosso lugar. Amém.
+## Amém

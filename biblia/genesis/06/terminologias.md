@@ -3,7 +3,7 @@ slug: "genesis-06-terminologias-chave"
 titulo: "O Peso das Palavras — Uma Anatomia Lexical da Queda"
 tipo: "terminologias-chave"
 origem: "biblia"
-livro: "Gênesis"
+livro: "genesis"
 capitulo: "6"
 data: "2025-12-30"
 autor: "Capelão Nascente"
@@ -17,14 +17,18 @@ tags: [duvida, medo, perdao]
 
 <br>
 
+
 # Gênesis 6 
 
 <br>
+
 <br>
+
 
 ## ***O Peso das Palavras — Uma Anatomia Lexical da Queda***
 
 <br>
+
 
 
 

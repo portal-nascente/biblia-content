@@ -18,14 +18,18 @@ tags: []
 <br>
 
 
+
 # Gênesis 10 
 
 <br>
+
 <br>
+
 
 ## Terminologias-Chave da Tabela das Nações
 
 <br>
+
 
 
 

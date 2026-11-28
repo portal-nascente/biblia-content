@@ -17,14 +17,18 @@ tags: ["mudanca", "esperanca", "futuro", "medo", "duvida"]
 
 <br>
 
+
 # Gênesis 12
 
 <br>
+
 <br>
+
 
 ## ***O Ponto de Inflexão Cósmico: Chamado, Aliança e a Fé que Reconstrói o Mundo***
 
 <br>
+
 
 ## Texto-base: Gênesis 12:1-9
 ## Eixo Teológico: A iniciativa graciosa de Deus em chamar um indivíduo para uma aliança particular com propósito universal, estabelecendo o paradigma da fé obediente como resposta à revelação divina.

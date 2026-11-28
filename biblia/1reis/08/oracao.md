@@ -12,23 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Reis 8  Ó Templo do Espírito, Abre-Te!  Senhor, Deus de Israel, não há Deus como Tu, nem nos céus acima, nem na terra embaixo. Tu, que guardas a Tua aliança e a Tua miser..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# 1Reis 8
+<br>
+
+# 1reis 8
+<br>
+
+<br>
+
 ## ***Ó Templo do Espírito, Abre-Te!***
+<br>
 
-Senhor, Deus de Israel, não há Deus como Tu, nem nos céus acima, nem na terra embaixo. Tu, que guardas a Tua aliança e a Tua misericórdia para com os Teus servos que andam de todo o coração diante de Ti. Hoje, contemplamos, com lágrimas nos olhos e tremor na alma, a glória que encheu a casa. A nuvem da Tua presença, densa e opressiva de santidade, desceu até que os sacerdotes não puderam permanecer para ministrar. És Tu, então, que habitas nas trevas? Não, ó Deus! És Tu que habitas na luz inacessível, mas Te dignas a prometer que os Teus ouvidos estarão atentos à oração que se fizer neste lugar.
+Ó Deus eterno, Deus de Abraão, de Isaque e de Israel, nós nos curvamos diante do Teu trono de majestade inefável. Não há semelhança Tua nos céus nem na terra, pois Tu és singular em santidade, imenso em poder e infalível em Tua aliança. Nossos olhos da fé contemplam, como outrora Israel contemplou, a nuvem pesada da Tua glória enchendo o lugar santíssimo, uma presença tão tremenda que nenhuma mão humana podia servir, nenhum pé sacerdotal podia permanecer. Tu habitas na luz, mas Te inclinas para ouvir o clamor que se eleva do pó. Tu, cujo templo são os próprios céus, prometeste atender à súplica feita voltada para este lugar de misericórdia. Nossa alma treme diante de tal condescendência.
 
-E nós, Senhor, prostrados não diante de um templo de pedra, mas diante do Teu trono de graça, clamamos. O coração de Salomão se expandiu em súplica e nós, seus filhos espirituais, recolhemos o eco daquela intercessão. Ele Te pediu pelo arrependido, pelo estrangeiro, pelo aflito pela seca, pela praga, pela derrota. Ele sabia, e nós sabemos ainda mais profundamente, que os céus, mesmo os céus dos céus, não Te podem conter, quanto menos esta casa. Mas Tu prometeste. A Tua promessa é o nosso único cabedal, a nossa única esperança.
+E assim, com a mesma amplidão de coração do filho de Davi, nós derramamos nossa petição. Não temos templo de cedro e ouro, mas temos um coração que, pelo Teu Espírito, anseia ser Tua morada. Clamamos pelo arrependido cujo pecado o esmaga, pelo estrangeiro que busca Tua face, pelo aflito sob o céu de bronze da provação, pela praga do mal que assola, pela derrota que humilha. Sabemos, ó Senhor, que nem o céu nem o céu dos céus Te podem conter. Que somos nós, então, para reivindicar Tua atenção? Apenas pó e cinza. Mas temos Tua promessa gravada com o sangue da cruz. E sobre essa rocha da Tua fidelidade, batemos.
 
-Por isso, com a ousadia que só o sangue de Cristo concede, nós Te invocamos. Não por mérito nosso, pois não há um justo, nem um sequer. Invocamos-Te pelo nome que está acima de todo nome, pelo Filho em quem toda a plenitude habita corporalmente. Ele é o verdadeiro e maior Templo, rasgado pelo véu da Sua carne, para que nós, estrangeiros outrora, pudéssemos nos achegar. Neste momento, Senhor, rasga os céus e desce! Que os montes tremam diante da Tua face! Faz descer sobre nós, outra vez, a nuvem opressiva da Tua glória, não para nos expulsar, mas para nos atrair, para nos consumir em devoção pura.
+Portanto, invocamos Teu nome santo, não com base em qualquer justiça nossa, que é trapo imundo, mas com a ousadia que compraste para nós no Calvário. Por Jesus Cristo, o verdadeiro e perfeito Templo, rasgamos o véu. Por Ele, que é maior que Salomão, suplicamos: Faze descer a nuvem! Não a nuvem que expulsa, mas a nuvem que atrai. Não a glória que aniquila, mas a presença que santifica. Há um deserto em nossa alma, uma seca espiritual que resseca os ossos e estanca as fontes da alegria. Ouve do céu, perdoa o pecado de Teus servos, e envia a chuva copiosa do Teu Espírito. Não uma leve névoa de sentimento, mas um dilúvio de convicção, de quebrantamento e de poder avivalista.
 
-Há um deserto em nossas almas, ó Deus. Uma seca espiritual que racha a terra do nosso coração. As fontes se esgotaram, os rios de águas vivas parecem ter minguado. Nós Te pedimos, como Salomão pediu por Israel na seca: “Ouve nos céus, e perdoa o pecado dos Teus servos”. Envia a chuva serôdia do Teu Espírito. Não uma leve garoa de emoção, mas um dilúvio de convicção, de arrependimento, de poder transformador. Que esta oração não seja apenas palavras no ar, mas o gemido inexprimível do Espírito, clamando por avivamento.
+Olha, suplicamos, para a cidade seca, para os altares domésticos em ruínas, para a frieza que paralisa Tua igreja. Vê a praga do pecado, a derrota ante o inimigo. Converte-nos! Converte o coração de pedra em coração de carne. Sacode a nossa letargia. Realiza o milagre silencioso e glorioso de uma alma rendida. Nós nos rendemos agora: nossa religião árida, nosso serviço sem unção, nosso conhecimento sem amor. Seguramos a Tua promessa: Teus olhos e Teu coração estão aqui, perpetuamente. Então, age, ó Deus. Aviva Tua obra. No meio dos anos, faze-a conhecida. Na ira, lembra-Te da misericórdia. Que este clamor suba como incenso e a resposta desça como fogo—fogo que consuma nosso eu, para que somente Cristo, o Templo vivo, seja visto, amado e glorificado para sempre.
 
-Olha para a cidade, Senhor. Olha para as casas vazias de oração, para os altares domésticos desfeitos. Olha para a frieza que se instalou como geada no amanhecer da nossa fé. Vê a doença da alma, a praga do pecado que corrói, a derrota diante do inimigo que ruge. Nós, como o povo no exílio, levantamos as mãos para esta, a direção do Teu Santo Templo, e clamamos: Converte-nos! Converte o nosso coração de pedra em coração de carne. Converte o indiferente, sacode o acomodado, resgata o perdido. Faz milagres de graça, não espetáculos vazios, mas o milagre silencioso e avassalador de um pecador que se rende aos Teus pés.
-
-Nós nos rendemos, agora. Rendemos a nossa teologia árida, a nossa liturgia sem alma, o nosso ministério sem unção. Tomamos posse da promessa que fizeste a Salomão: “Os Meus olhos e o Meu coração estarão ali todos os dias”. Os Teus olhos estão aqui. Eles nos veem. O Teu coração está aqui. Ele nos ama. Então, faze-o, Senhor. Faze por Tua glória, pelo Teu nome, pela Tua compaixão que não tem fim. Aviva a Tua obra, ó Deus. No meio dos anos, faze-a conhecida. Na ira, lembra-Te da misericórdia.
-
-Que a oração de Salomão, ungida pelo Espírito e confirmada pelo Fogo que desceu do céu, seja a nossa oração hoje. Que este clamor suba como incenso ao Teu santuário celestial. E que a resposta desça não como fogo que consome o sacrifício, mas como fogo que consome o nosso eu, para que apenas Cristo seja visto, amado e glorificado. Em nome d’Aquele que é maior que Salomão, que é o próprio Templo e o Sacrifício, Jesus Cristo, o Senhor.
-
-## Amém.
+## Amém

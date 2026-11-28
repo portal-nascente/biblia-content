@@ -12,16 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Samuel 8   Das Vitórias Vazias ao Trono da Graça  Senhor, Deus dos Exércitos, nós Te contemplamos neste registro de conquistas, nesta crônica de fronteiras estendidas e n..."
 tags: ["amor", "batalha"]
 ---
-
 # ORAÇÃO
-# 2Samuel 8
+<br>
+
+# 2samuel 8
+<br>
+
+<br>
 
 ## ***Das Vitórias Vazias ao Trono da Graça***
+<br>
 
-Senhor, Deus dos Exércitos, nós Te contemplamos neste registro de conquistas, nesta crônica de fronteiras estendidas e nações subjugadas, e nosso coração se enche de um temor solene. Vemos Davi, Teu ungido, triunfando sobre os filisteus, sobre Moabe, sobre Síria, sobre Edom, e um silêncio pesado invade nossa alma. As coroas de ouro tomadas dos reis amonitas tilintam com um som oco, e os escudos de ouro de Hadadezer brilham com um fulgor que não aquece. Senhor, diante deste capítulo que fala de vitórias tão completas, de um reino tão consolidado, nós clamamos: aviva-nos! Porque percebemos que é possível conquistar o mundo e perder a alma; é possível estabelecer um império e, no íntimo, habitar um deserto.
+Ó Deus Eterno, Senhor dos Exércitos do Céu, nós nos curvamos diante do Teu trono, maravilhados e tremendo. Contemplamos a Tua mão poderosa estendendo fronteiras e derrubando reinos, estabelecendo o cetro de Teu ungido, e reconhecemos que toda autoridade e toda vitória vêm somente de Ti. Tu és o soberano da história, Aquele que dá a batalha e a quem pertence o triunfo, e diante de Teus feitos majestosos, nós somos pó e cinza, dependentes de cada sopro que nos concedes.
 
-Nós Te confessamos, ó Soberano, que temos corrido atrás dos nossos próprios Hadadezer, dos nossos próprios vales de Sal. Lutamos por territórios de influência, por reconhecimento, por segurança material, e chamamos a isso de “estabelecer o Teu reino”. Mas nosso espírito, em segredo, geme. As vitórias, quando não nascem de um coração prostrado diante do Teu cetro de justiça e misericórdia, são apenas pilhagens elegantes. O verso 15 nos acusa e nos atrai: “Davi reinou sobre todo o Israel, administrando o direito e a justiça a todo o seu povo.” Aqui está o milagre que almejamos, ó Deus! Não o milagre da espada que subjuga, mas o milagre do coração que governa com Teu temor. Não a conquista de terras distantes, mas a conquista de nossa própria ambição desmedida, para que nossa autoridade seja, antes de tudo, serviço; nosso governo, reflexo do Teu caráter.
+Mas ah, Senhor, nosso coração se angustia e nossa alma clama por discernimento! Confessamos que temos confundido o Teu favor com sucesso mundano, e a Tua bênção com a acumulação de troféus vazios. Temos lutado nossas próprias guerras em Teu nome, buscando coroas de ouro e escudos de fama, enquanto nossa vida interior definha em um deserto de vaidade. Vemos as conquistas de Davi e sentimos o vazio que pode residir no centro de um império, a frieza de uma vitória que não nasce da humildade. Aviva-nos, ó Deus! Rasga o véu de nossa autossuficiência e mostra-nos a pobreza de nosso espírito. Quebranta nossa ambição, para que anelemos não por territórios, mas por Ti; não por glória própria, mas pela doce administração da Tua justiça e misericórdia.
 
-Por isso, com lágrimas de arrependimento e os olhos fixos não nos troféus de Davi, mas na promessa do Filho de Davi, nós clamamos. Aviva Tua Igreja, Senhor! Converte-nos desta sede por reinos efêmeros. Faz-nos chorar mais por uma alma resgatada do que por um projeto bem-sucedido. Que nosso “nome se torne famoso”, como o de Davi, apenas e tão-somente porque voltamos “depois de ferir os sírios”, não no campo de batalha, mas no vale da decisão, onde a nossa vontade é ferida e a Tua é exaltada. Derrama sobre nós um espírito de rendição total, como aquele que fez de Davi, apesar de tudo, um homem segundo o Teu coração. Que cada pequena vitória em nossa vida nos leve de joelhos, grãos de poeira agraciados, depositando aos pés do Cordeiro toda honra, todo ouro e toda glória.
+Eis então a revelação que nos humilha e nos enche de esperança: o verdadeiro reino não é aquele que se expande pela espada, mas aquele que se edifica sobre um coração quebrantado e contrito. A maior conquista não é subjugar nações, mas submeter a própria vontade ao Teu governo gracioso. Por isso, suplicamos: converte nossas vitórias em adoração e nossos despojos em ofertas aos Teus pés. Faz de nossas vidas uma administração fiel do Teu amor, onde cada ato de governo seja um ato de serviço, e cada sucesso, um convite para nos prostrarmos mais profundamente.
 
-Faz de nós, hoje, não conquistadores orgulhosos, mas servos fiéis que administram, no escuro e no claro, a justiça e o direito do Teu amor. Que o avivamento comece neste instante, no silêncio quebrantado do meu espírito, no reconhecimento de que toda vitória verdadeira é obra das Tuas mãos furadas, e todo reino que permanece é aquele que se curva ao Teu eterno. Em nome Daquele que conquistou o mundo não com cavalos e carros, mas com uma cruz e um sepulcro vazio, oramos.
+Que este avivamento comece agora, no silêncio deste coração que reconhece: todo triunfo que não nos leva ao Trono da Graça é uma derrota disfarçada. E toda aparente derrota, quando recebida com fé, é o caminho para a única vitória que permanece—a da cruz, onde o verdadeiro Filho de Davi conquistou para nós um reino que não terá fim. A Ele seja a honra, para sempre. Amém.
+
+## Amém

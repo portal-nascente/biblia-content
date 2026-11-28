@@ -18,17 +18,21 @@ tags: [""]
 <br>
 
 
+
 # Gênesis 18
 
 
 <br>
+
 <br>
+
 
 
 ## ***Pó, Pão e Protesto: O Vocabulário da Visita que Promete e do Tribunal que Julga***
 
 
 <br>
+
 
 
 # AS PALAVRAS QUE FAZEM DA MESA UM ALTAR E DA ORAÇÃO UM ATO JURÍDICO: UMA DISSECÇÃO DOS TERMOS-CHAVE
@@ -45,7 +49,6 @@ Quando essas palavras são lidas com atenção, percebe-se que o texto não trat
 Esta análise explora seis termos fundamentais — **שְׁלֹשָׁה אֲנָשִׁים** (*sheloshah anashim*), **מַהֵר / רוּץ** (*maher / ruts*), **צָחַק** (*tsachaq*), **פָּלָא** (*pala*), **זַעֲקָה** (*za‘aqah*) e **שָׁפַט / מִשְׁפָּט** (*shafat / mishpat*) — entendendo-os como pilares de uma teologia onde a promessa nasce do impossível e a justiça não se divorcia da misericórdia.  
 Ao final, veremos como essas palavras, em sinergia, formam uma estrutura: Deus visita, confronta, investiga e permite que a fé interceda.
 
-***
 
 
 ## I. **שְׁלֹשָׁה אֲנָשִׁים (SHELOSHAH ANASHIM): O PLURAL QUE ABRIGA O MISTÉRIO**
@@ -64,7 +67,6 @@ Não é apenas o Deus que chama de longe, mas o Deus que chega perto o suficient
 O plural “três homens” impede que a fé se torne superstição: não há espetáculo.  
 E o singular “o SENHOR” impede que a fé se torne mero humanismo: não é só visita social.
 
-***
 
 
 ## II. **מַהֵר / רוּץ (MAHER / RUTS): A PRESSA DA HOSPITALIDADE COMO LITURGIA**
@@ -92,7 +94,6 @@ A tenda vira um lugar de culto sem altar: o altar é a mesa.
 A oferta é o cuidado.  
 E a liturgia é a prontidão em fazer espaço.
 
-***
 
 
 ## III. **צָחַק (TSACHAQ): O RISO COMO DIAGNÓSTICO ESPIRITUAL**
@@ -115,7 +116,6 @@ Ele o chama à luz.
 E, ao chamar, Deus não está humilhando Sara; está tratando o coração.  
 O riso é confrontado para ser transformado — não para ser apenas censurado.
 
-***
 
 
 ## IV. **פָּלָא (PALA): O “IMPOSSÍVEL” COMO CATEGORIA TEOLÓGICA**
@@ -138,7 +138,6 @@ Esse termo cria, ainda, uma ponte entre as duas metades do capítulo.
 Se Deus pode gerar vida onde o ventre não pode, então Deus também pode exercer justiça onde tribunais humanos falham.  
 A mesma onipotência que sustenta a promessa sustenta o juízo.
 
-***
 
 
 ## V. **זַעֲקָה (ZA‘AQAH): O CLAMOR COMO PROVA E ACUSAÇÃO**
@@ -161,7 +160,6 @@ Em Manre, há “pressa para servir”.
 Em Sodoma, há “clamor por socorro”.  
 A tenda torna-se o protótipo de uma comunidade do pacto, enquanto a cidade torna-se o protótipo de uma sociedade onde o pacto humano básico (proteger o fraco) foi rompido.
 
-***
 
 
 ## VI. **שָׁפַט / מִשְׁפָּט (SHAFAT / MISHPAT): JULGAR, GOVERNAR, FAZER JUSTIÇA**
@@ -183,7 +181,6 @@ Essa linguagem inaugura um tema bíblico decisivo: a intercessão como ato étic
 Orar não é apenas pedir benefícios privados; é buscar que o governo de Deus se manifeste na história de forma justa.  
 Quando Abraão fala, ele se posiciona como parceiro responsável da aliança, alguém que aprende a desejar aquilo que é digno do próprio Deus.
 
-***
 
 
 ## VII. A SINERGIA DOS TERMOS: DA TERRA DA TENDA AO DIREITO DO CÉU
