@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  João 19  À Sombra da Cruz, o Milagre da Graça  Senhor, nós viemos até este lugar, este Gólgota de João dezenove, e nossos olhos se enchem de lágrimas ao contemplar o quadr..."
 tags: ["amor", "luto", "medo", "sonho"]
 ---
-
 # ORAÇÃO
-# João 19
+<br>
+
+# Joao 19
+<br>
+
+<br>
+
 ## ***À Sombra da Cruz, o Milagre da Graça***
+<br>
 
-Senhor, nós viemos até este lugar, este Gólgota de João dezenove, e nossos olhos se enchem de lágrimas ao contemplar o quadro. Não é apenas um homem pregado em madeiro; é o Cordeiro de Deus, imolado desde a fundação do mundo, agora suspenso entre o céu e a terra, entre o teu juízo e a tua misericórdia. Aquele que falou mundos à existência, cuja voz acalmou tempestades e despertou mortos, agora tem a boca ressequida, e a única inscrição que O coroa é uma acusação irônica: “Jesus de Nazaré, o Rei dos Judeus”. Oh, mistério insondável! A realeza eterna vestida com o manto escarlate do escárnio e coroada com espinhos que perfuram não apenas a fronte, mas o próprio coração da criação decaída.
+Ó Pai eterno, cujo coração foi trespassado no Calvário para que o nosso pudesse ser curado, nós nos curvamos diante do mistério sublime da cruz. Aqui, no monte da caveira, contemplamos a majestade do teu amor vestida de humilhação, a força infinita da tua graça manifesta em fraqueza voluntária. Aquele que sustenta os mundos pelos termos de seu poder agora sustenta o peso do pecado do mundo sobre seus ombros feridos. A inscrição posta sobre sua cabeça, embora escrita em escárnio, proclama uma verdade eterna: este é o Rei, coroado não com ouro, mas com espinhos, entronizado não em mármore, mas em madeiro, governando para sempre a partir do lugar da maldição que Ele próprio redimiu.
 
-Nós nos vemos naquelas figuras, Senhor. Somos Pilatos, lavando as mãos numa vã tentativa de nos absolvermos de uma culpa que só o sangue pode limpar. Somos os soldados, dividindo as vestes e lançando sortes, cegos para o valor infinito que está diante de nós, preocupados apenas com o espólio imediato. Somos a multidão que grita, movida por paixões efêmeras, incapaz de reconhecer o Rei da Glória. E, em nossos melhores momentos, somos como João e as mulheres aos pés da cruz: paralisados pela dor, testemunhas impotentes do maior ato de amor, agarrando-nos apenas à promessa silenciosa que emana d’Aquele que está sendo consumado.
+Ah, Senhor! Nossas almas tremem ao nos reconhecermos nesta cena solene. Somos Pilatos, buscando conveniência onde só há convicção; somos os soldados, distraídos pela ganha mesquinha enquanto o tesouro dos séculos se oferece; somos a multidão inconstante, cujos lábios louvam hoje e amaldiçoam amanhã. E até mesmo quando, como João, permanecemos ao pé da cruz, nosso coração se parte em saber que foi nossa iniquidade que O feriu, foi nossa transgressão que O esmagou. Nós trazemos a ti nosso luto, nosso medo, nossos sonhos despedaçados, e os depositamos no chão encharcado pelo sangue que purifica de todo pecado. Não temos outro refúgio senão estas feridas abertas, outra esperança senão este clamor consumado.
 
-Mas é no teu grito, “Está consumado!”, que nossas almas encontram o abalo e o milagre. **Gerhardus Vos**, em *The Pauline Eschatology* (1930), nos lembra que aquele verbo grego, *tetélestai*, ecoa não como um suspiro de derrota, mas como o rugido triunfal de um dever perfeitamente cumprido. A obra que nos salva, que reconcilia a criação conturbada, está completa, acabada, selada. O véu do templo se rasga de alto a baixo, e o acesso ao Santo dos Santos, outrora restrito e temeroso, é aberto para todo aquele que, com fé, olha para a serpente levantada no deserto. Este é o milagre que clamamos: que nossos corações de pedra sejam quebrados por essa verdade, que nossos olhos espirituais sejam abertos para ver, naquele homem ferido, o Deus que nos esmagou com o seu amor.
+E é neste brado — “Está consumado!” — que o céu se abre e o inferno treme. Pois ali, na plenitude do tempo, a obra mais gloriosa foi perfeita e eternamente finalizada. O preço está pago na íntegra, a dívida é cancelada, a justiça está plenamente satisfeita e a misericórdia triunfante flui livremente. O véu do templo, rasgado de alto a baixo, declara que o caminho ao teu santo seio está desobstruído para todo o pecador contrito que olha e vive. Esta é a sombra que nos abriga: a sombra da cruz, onde a ira que merecíamos caiu sobre o Cordeiro, e a graça que não merecíamos nos é oferecida como dom gratuito.
 
-Por isso, Senhor, nós nos rendemos. Arranca de nós toda pretensão de justiça própria, toda tentativa de construir um reino que não seja o teu. Que os espinhos que feriram o teu Filho perfurem nossa letargia espiritual. Que o sangue e a água que fluíram do teu lado trespassado nos lavem, nos regenerem, nos deem vida verdadeira. Clamamos por um avivamento que não comece com barulho exterior, mas com um silêncio quebrantado aos pés da cruz. Um avivamento de conversão genuína, onde orgulhos são crucificados, vícios são abandonados ao pé daquele madeiro, e sonhos egoístas são redimidos para a glória do teu nome.
+Portanto, toma-nos, ó Deus, e faze de nós testemunhas deste milagre. Que a nossa vida seja como um novo jardim, onde o corpo de nosso Senhor — a verdade do evangelho — seja honradamente depositado e guardado. Que a coragem secreta de José e Nicodemos nos inspire a reivindicar publicamente este Cristo, mesmo quando o mundo O rejeita. E que a lembrança do sepulcro vazio nos encha de um gozo indizível, transformando nosso luto em dança, nosso medo em ousadia santa e nossos sonhos em anseios pela glória da sua vinda. Habita em nós, para que da nossa fraqueza jorre a força do Calvário, e do nosso quebrantamento, o perfume do teu amor consumado.
 
-Faze-nos como José de Arimateia e Nicodemos, Senhor. Que a nossa fé secreta e temerosa se transforme em coragem pública. Que nós, movidos por este amor que não se poupou, ousemos reivindicar o teu corpo, mesmo sob o olhar hostil do mundo. Que nós O envolvamos com os linho limpos de uma vida santificada e O coloquemos no jardim novo de nossas comunidades, na esperança certa e ardente da ressurreição. Porque a cruz vazia e o túmulo selado não são o fim da história; são o clamor do milagre que se espalha: Ele não está aqui, ressuscitou! E nessa ressurreição, encontra-se a força para cada luto, a esperança para cada frustração, a vitória sobre cada medo.
-
-Senhor, neste momento, toca-nos. Converte-nos. Arrebata-nos. Que a sombra da cruz se projete sobre cada área de nossa existência, não como uma sombra de condenação, mas como o refrigério e o abrigo definitivo da tua graça. Consumado está. Aleluia. Nós nos entregamos a Ti.
-
-## Amém.
+## Amém

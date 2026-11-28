@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Reis 17  O Deus do Ribeiro Seco e da Panela que Não Esvazia  Senhor, Deus de Elias, Deus do impossível, nós Te invocamos neste momento de sequidão. Nossos ribeiros estão..."
 tags: ["amor", "medo", "sonho"]
 ---
-
 # ORAÇÃO
-# 1Reis 17
+<br>
+
+# 1reis 17
+<br>
+
+<br>
+
 ## ***O Deus do Ribeiro Seco e da Panela que Não Esvazia***
+<br>
 
-Senhor, Deus de Elias, Deus do impossível, nós Te invocamos neste momento de sequidão. Nossos ribeiros estão secos, como o de Querite. Nossos corações, muitas vezes, são como aquela terra rachada, esperando uma gota de chuva que não vem. Olhamos para os nossos recursos, para as nossas panelas de farinha e azeite, e vemos o fundo. Vemos a escassez, a conta que não fecha, a esperança que se esvai. E clamamos a Ti, como a viúva de Sarepta clamou em seu desespero silencioso: “Não tenho nada guardado, a não ser um punhado de farinha numa vasilha e um pouco de azeite numa botija”. É a confissão da nossa bancarrota espiritual, emocional, e às vezes, até material.
+Ó Deus eterno, Jeová-Jireh, nosso Provedor em meio ao deserto, nós Te adoramos, pois Tu és o Senhor que comanda as correntes dos ribeiros e sussurra ordens aos corvos. A Ti pertencem todos os celeiros do céu e todas as fontes da terra. Nós Te louvamos, não porque nossos recursos sejam muitos, mas porque o Teu caráter é imutável: Tu és fiel, e a Tua palavra, uma vez proferida, não volta vazia. Diante da Tua majestade, que transforma lugares secos em canais de graça, nossos corações se curvam em reverência.
 
-Ó Deus, que ordenaste aos corvos que sustentassem Teu profeta no esconderijo, ordena milagres em nossos desertos. Nós não queremos mais viver da lógica do mundo, que diz para estocar, para acumular, para confiar na próxima colheita. Queremos viver da lógica sobrenatural de Querite e de Sarepta. A lógica do Teu sustento diário, milagroso, que não permite que a farinha acabe nem o azeite falte, enquanto a fome assola a terra ao redor. Aviva-nos com essa fé! Arranca de nós a incredulidade que olha para a botija e só vê o pouco, e não vê Aquele que é o Dono de todos os celeiros.
+Senhor, nós confessamos que nossos olhos estão fixos no fundo da panela. Vemos a farinha que se esgota e o azeite que não se renova. Vivemos sob a tirania do "último punhado", do cálculo humano que só sabe subtrair. Nossas almas estão ressequidas, nossas esperanças definham, e em nosso íntimo, preparamos a última refeição antes da rendição. Como a viúva à beira do fim, nós clamamos: não temos nada, senão este quase-nada. Mas hoje, ó Deus do impossível, clamamos por Querite! Clamamos por Sarepta! Ordena, por Tua palavra poderosa, que a lógica do Teu reino invada nossa escassez. Ensina-nos a obediência tola de dar o último bocado ao Teu profeta, confiando que a Tua mão nunca se retrai.
 
-Senhor, assim como destes a palavra a Elias: “Vá para Sarepta”, dá-nos a obediência de ir para onde a provisão é escassa, para onde o milagre é a única opção. Porque é no lugar da necessidade extrema que a Tua glória se revela completa. A viúva estava preparando a sua última refeição para morrer, e ali, na fronteira da morte, Tu lhe destes a vida. Quantos de nós estamos preparando a nossa “última refeição”? A última tentativa, o último suspiro de esperança, antes de nos rendermos ao desespero? Vem, ó Deus, e intercepta-nos no momento exato da nossa rendição. Faze-nos ouvir a palavra do profeta: “Não tenha medo”.
+Ah, bendito seja o Teu nome! Pois Tu não nos chamas para a abundância para, então, revelar o Teu poder. Tu nos conduzes intencionalmente ao ribeiro seco, à panela vazia, ao filho sem vida nos braços. É no vale da sombra da morte que a Tua ressurreição brilha com mais força. O milagre não é a botija cheia; o milagre é a fé que descansa na mão que a sustenta, dia após dia, até que a chuva venha. Tu nos mostras que a provisão mais profunda nasce no lugar da entrega mais completa.
 
-Nós Te suplicamos, Pai: enche as nossas panelas vazias. A panela da nossa alegria, que está seca. A botija da nossa esperança, que está no fim. O punhado de farinha da nossa fé, que mal dá para um bolo pequeno. Faze como fizeste com a criança sem vida nos braços daquela mãe. Elias se estendeu sobre o menino três vezes e clamou a Ti: “Ó Senhor, meu Deus, faze voltar a vida a este menino”. É o nosso clamor hoje! Estende-Te, ó Espírito Santo, sobre tudo o que morreu em nós. Sobre os sonhos que perderam o fôlego, sobre os relacionamentos que já não têm pulso, sobre a paixão por Cristo que se esfriou e jaz inerte. Clamamos: “Ó Senhor, meu Deus, faze voltar a vida!”. Traz avivamento. Traz ressurreição. Que a nossa casa, como a da viúva, possa declarar: “Agora sei que tu és um homem de Deus e que a palavra do Senhor, vinda da tua boca, é a verdade”.
+Portanto, nós nos estendemos sobre tudo o que morreu. Sobre os sonhos sem fôlego, sobre o amor que esfriou, sobre a visão que pereceu. Ó Espírito do Deus vivo, sopra sobre estes ossos secos! Que nossa casa, nossa vida, se torne um testemunho vivo: "Agora sei". Que sejamos um povo marcado não pela ausência de desertos, mas pela presença constante do Deus de Elias, que transforma o fim em começo, a morte em vida, e a fé pequena como um grão de mostarda em um cântico de vitória. Em nome de Jesus, o Pão que nunca acaba, oramos. Amém.
 
-Nós nos rendemos, Senhor. Como Elias se rendeu à Tua direção, à Tua provisão incomum, ao Teu timing perfeito. Como a viúva se rendeu à ordem absurda de alimentar primeiro o profeta, antes de si mesma e de seu filho. Nós nos rendemos à Tua lógica do Reino, que inverte todas as nossas prioridades. Ensina-nos a dar o pouco que temos, confiando que Tu o multiplicarás. Ensina-nos a obedecer, mesmo quando a ordem parece levar à morte, porque Tu és o Deus da ressurreição.
-
-Por fim, Senhor, que esta história não seja apenas um conto antigo, mas o retrato da nossa realidade. Que sejamos uma geração que conhece o Deus de Elias. O Deus que fecha os céus e os abre. O Deus que manda corvos e sustenta viúvas. O Deus que ressuscita mortos. Derrama sobre nós um espírito de oração como o de Elias, fervoroso e eficaz. Que nossas lágrimas, como as dele, sejam a água que rega a terra seca, até que a chuva torrencial do Teu avivamento venha, e todos digam: “O Senhor é Deus! O Senhor é Deus!”
-
-Nós Te pedimos, em nome Daquele que é maior que Elias, Jesus Cristo, o Pão da Vida que nunca se acaba, o Único em quem há ressurreição e vida. Amém.
+## Amém

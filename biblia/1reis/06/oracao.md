@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Reis 6  Ó Templo do Espírito, Sê Reerguido em Nós  Senhor, Deus de Salomão e Pai de Nosso Senhor Jesus Cristo, nós viemos diante de Ti com as páginas deste capítulo sagra..."
 tags: ["amor", "ansiedade"]
 ---
-
 # ORAÇÃO
-# 1Reis 6
+<br>
+
+# 1reis 6
+<br>
+
+<br>
+
 ## ***Ó Templo do Espírito, Sê Reerguido em Nós***
+<br>
 
-Senhor, Deus de Salomão e Pai de Nosso Senhor Jesus Cristo, nós viemos diante de Ti com as páginas deste capítulo sagrado abertas em nosso coração. Lemos sobre pedras lavradas em silêncio, sobre cedros do Líbano entalhados com querubins e flores abertas, sobre o ouro que revestia tudo por dentro. E nosso espírito se contorce em uma saudade dilacerante. Nós temos a planta, temos as medidas, temos a descrição gloriosa do Templo… mas onde está a Tua Glória? Onde está o fogo do teu favor? Onde está o som do martelo que construía, não para a vaidade humana, mas para a habitação do Teu Nome? Nós erguemos tantos edifícios, Senhor, e nos esquecemos de que o único santuário que desejas habitar é o coração contrito e quebrantado. Por isso, clamamos: aviva-nos! Começa de novo a obra silenciosa e perfeita dentro de nós.
+Ó Pai Eterno, Deus de Abraão, de Isaque e de Jacó, nós nos curvamos diante de Ti, cuja glória não pode ser contida em templos feitos por mãos humanas. Contemplamos a descrição daquele santuário suntuoso, com suas pedras lavradas e madeiras entalhadas, e reconhecemos que tudo aquilo era apenas uma sombra, um sussurro daquela habitação perfeita que Tu desejas. O verdadeiro templo, o lugar da Tua morada, é o coração redimido pelo sangue do Cordeiro. Nós Te adoramos, pois Tu não habitas em santuários de pedra, mas no espírito contrito e humilde daqueles que tremem diante da Tua Palavra.
 
-Ó Deus, que ordenaste que não se ouvissem martelos no lugar santo, pois tudo era preparado longe, na pedreira, fala ao nosso barulho interior. Silencia a algazarra das nossas ansiedades, o ruído metálico dos nossos projetos egoístas, o bate-bate incessante das nossas culpas não resolvidas. Nós somos a pedreira. Trabalha em nós longe dos olhares, na solidão da nossa devoção secreta, onde ninguém vê o cinzel da Tua disciplina e o polimento da Tua graça. Lava-nos, corta-nos, dá-nos a forma exata para que, quando formos trazidos à comunhão dos santos, nos encaixemos em silêncio perfeito, sem atrito, sem o som áspero do nosso orgulho sendo forçado. Queremos ser pedras vivas, silenciosamente preparadas, para a construção do teu verdadeiro templo espiritual.
+Ah, Senhor! Nossas almas estão em ruínas, e o barulho do nosso pecado abafa o silêncio sagrado da Tua obra. Assim como as pedras do templo eram preparadas longe, na pedreira, para que no monte santo não se ouvisse o som de ferramenta, assim também nós Te suplicamos: opera em nós na solidão da convicção. Cinzela a dureza do nosso coração longe da vista dos homens. Remove o entulho do nosso orgulho e a escória da nossa autossuficiência. Prepara-nos em segredo, para que, quando formos colocados juntos como pedras vivas, seja sem o ruído do atrito e do ego, mas em perfeita união, silenciosa e santa, edificados sobre a principal pedra de esquina, que é Cristo Jesus.
 
-E quanto ao ouro, Senhor? O texto insiste: *tudo era revestido de ouro por dentro*. Por fora, a pedra comum; por dentro, a glória. Ah, Pai, quantos de nós invertemos esta ordem! Cuidamos da aparência, do exterior religioso, da fachada de piedade, enquanto por dentro há madeira, feno e palha. Reveste-nos por dentro com o ouro puro da Tua justiça, da Tua santidade, da Tua própria natureza, através do sangue de Cristo. Que nossa vida interior, secreta, seja um Santo dos Santos laminado de devoção genuína. E coloca ali, no lugar mais secreto, a arca da Tua aliança – a certeza do teu perdão, a lei do teu amor escrita no coração, o maná da Tua Palavra que nos sustenta cada dia. Que nosso interior não seja um aposento vazio, decorado, mas frio. Sê Tu, Espírito Santo, a Shekinah que enche o lugar.
+E eis o mistério mais profundo: tudo era revestido de ouro por dentro. A glória estava no interior, oculta aos olhos do mundo. Nós, porém, nos preocupamos tanto com a fachada, com a aparência de piedade, enquanto nossos santuários internos estão vazios e frios. Reveste-nos, ó Espírito, por dentro! Cobre cada pensamento, cada afeto, cada motivação secreta, com o ouro puro da Tua graça santificadora. Que a Tua presença gloriosa lamina o santuário do nosso ser, de modo que o nosso interior seja um lugar digno de habitares. Coloca dentro de nós a arca da Tua aliança — a certeza do Teu perdão, a lei do Teu amor escrita não em tábuas de pedra, mas nas tábuas de um coração de carne.
 
-Mas olhamos para os querubins de oliveira, de dez côvados de altura, com as asas tocando as paredes. Eles olhavam para o lugar da expiação. Eles guardavam, com reverência assombrada, o mistério do sangue que cobriria a lei. Senhor, dá-nos esta postura de assombro! Dá-nos asas largas de adoração que toquem os limites da nossa existência, que preencham todo o espaço da nossa vida com um único olhar: fixo na cruz, no propiciatório, onde a justiça e a misericórdia se beijaram. Ensina-nos a guardar o mistério, não com curiosidade profana, mas com o temor tremendo de quem sabe que está em terra santa.
+Portanto, que a nossa vida não seja uma construção vazia, bela por fora, mas destituída da Tua glória. Que a promessa feita a Salomão ecoe em nossos ouvidos como um chamado solene: a beleza da casa nada vale sem a obediência do coração. Concede-nos, então, andar nos Teus estatutos. Faz de nós, não apenas admiradores de um templo antigo, mas o próprio templo, vivo e santo, reerguido pela Tua mão poderosa, cheio da Tua presença consumidora, para que o mundo veja e saiba que o Senhor Deus Onipotente ainda habita entre os homens.
 
-Por fim, Senhor, lembra-nos da promessa. Disseste a Salomão: *“Quanto a esta casa que estás edificando, se andares nos meus estatutos…, então, cumprirei para contigo a minha palavra”*. A casa mais bela, sem a obediência do coração, é uma casca vazia. Nós clamamos, então, por um avivamento de obediência amorosa. Não um legalismo frio, mas o andar diário, passo a passo, nos teus caminhos. Converte-nos dos nossos ídolos escondidos nos recessos dos nossos aposentos interiores. Realiza o milagre de nos fazer andar contigo. Só então a Tua Glória virá. Só então o fogo descerá. Só então este lugar, e nossas vidas, serão verdadeiramente chamados de “Casa do Senhor”.
-
-Vem, Espírito Santo. Constrói. Reveste. Enche. Incendeia. Começa em mim. Começa hoje. Para a glória do Teu Nome.
-
-## Amém.
+## Amém

@@ -12,19 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Samuel 9   O Banquete da Graça Inesperada  Senhor, Deus de Davi e Deus nosso, nós nos prostramos diante de Ti, não como reis em seus tronos, mas como Mefibosetes em Lo-De..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# 2Samuel 9
+<br>
+
+# 2samuel 9
+<br>
+
+<br>
 
 ## ***O Banquete da Graça Inesperada***
+<br>
 
-Senhor, Deus de Davi e Deus nosso, nós nos prostramos diante de Ti, não como reis em seus tronos, mas como Mefibosetes em Lo-Debar, escondidos em nossa própria aridez, coxos em nossa alma, convencidos de que nosso lugar é o pó e o esquecimento. Contemplamos, com lágrimas que não sabemos conter, este milagre registrado: um rei que busca, um príncipe aleijado que é achado, uma mesa posta para sempre. E nosso coração clama: aviva-nos com esta verdade! Arranca-nos da terra seca da nossa auto-suficiência ou da nossa desesperança!
+Ó Deus eterno, cuja misericórdia é mais antiga que as montanhas e cuja fidelidade alcança as gerações, nós nos curvamos diante do Teu trono. Não ousamos aproximar-nos com a dignidade de quem tem algo a oferecer, mas rastejamos para Ti como o aleijado, escondidos no deserto da nossa própria alma, em um lugar de nenhuma pastagem e de nenhuma esperança. Tu, que ordenaste a um rei terreno a buscar um descendente esquecido por amor de uma aliança, revelas a nós o esplendor do Teu próprio coração. Nós Te adoramos, pois o Teu amor não é uma resposta ao nosso valor, mas a causa dele; o Teu favor não é conquistado por nossos passos, mas concedido à nossa queda.
 
-Nós confessamos, ó Pai, que tantas vezes habitamos em Lo-Debar. É o lugar da “não-pastagem”, da esterilidade espiritual, onde nos acostumamos com a escassez da Tua presença. Vivemos de migalhas de devoção, mancamos pelas feridas não curadas, e aceitamos, com uma resignação amarga, que o banquete do Rei não é para nós. Pensamos que a nossa linhagem de fracassos, os nossos pecados herdados e adquiridos, a nossa inabilidade fundamental, nos desqualificam para sempre da Tua mesa. E então, Senhor, ouvimos o eco da Tua pergunta santa, a mesma que moveu Davi: “Será que ainda há alguém da família de Saul, a quem eu possa mostrar lealdade por amor de Jônatas?”. Esta pergunta atravessa os séculos e fende a porta do nosso esconderijo. É a pergunta da graça que precede qualquer mérito, da aliança que honra um nome, do amor que se lembra de uma promessa. É sobre Jesus, o verdadeiro Jônatas, que derramou o sangue da aliança eterna! Por amor a Ele, Tu nos buscas.
+Senhor, nós confessamos que temos vivido em Lo-Debar. Temos nos alimentado da poeira da nossa autossuficiência ou da nossa desesperança, aceitando como nosso legítimo lugar o chão duro da alienação de Ti. Nossas almas são coxas, feridas pela queda, incapazes de caminhar até o Teu palácio santo. E, no entanto, eis o mistério que nos despedaça: antes mesmo de balbuciarmos uma súplica, a Tua pergunta de graça já ressoa nos céus: “Há ainda alguém a quem eu possa mostrar bondade, por amor de meu Filho?”. Esta é a busca do Rei, movida por uma aliança de sangue que nós não firmamos, por um amor que nós não merecemos. Nós clamamos, portanto, pelo transporte da Tua graça. Ó Espírito, vem e busca este mendigo aleijado; carrega sobre os Teus ombros esta alma que não pode andar e coloca-a, tremendo, diante da face do Rei dos reis.
 
-Por isso, neste momento de rendição, clamamos pelo milagre do transporte. Mefibosete não caminhou até o palácio; foi trazido. Assim, traz-nos, ó Espírito Santo! Carrega nossa alma coxa, nossa fé débil, nossa esperança fraturada, e coloca-nos diante da face do Rei. Que o terror inicial – “Eis aqui teu servo!” – se dissolva no assombro da proclamação: “Não temas… tu comerás sempre à minha mesa”. Aviva-nos com o choque desta adoção! Não somos convidados ocasionais; somos filhos, sentados à mesa, com o nosso lugar marcado pela eternidade. A mesa do Rei não é prêmio para os ágeis, é refúgio para os aleijados redimidos.
+E então, naquele instante de terror e assombro, ouvimos a sentença que transforma a condenação em consagração: “Não temas… comerás sempre à minha mesa”. Aviva-nos com o choque desta adoção! A mesa não é para os sãos, mas para os sarados; não é o prêmio dos corredores, mas o refúgio dos carregados. Nossa identidade já não é a do fugitivo em terra seca, mas a do filho à mesa do Pai, todos os dias de nossa vida. Que esta verdade nos arranque para sempre do banquete miserável da nossa autopiedade e nos fixe no banquete eterno da Tua comunhão.
 
-Senhor, que esta visão nos converta da nossa pequenez. Que paremos de nos alimentar do pó de Lo-Debar, da crítica, da autocomiseração, da religiosidade seca. Arrebata-nos para a comunhão constante, para o sustento diário do Teu pão, para a dignidade esmagadora de chamar-Te de “Pai”. E que, da mesma forma, nossos olhos se abram para os Mefibosetes ao nosso redor – os esquecidos, os feridos, os que julgamos indignos do banquete da igreja. Que sejamos as mãos que os tragam à Tua presença, por amor do Teu Filho.
+Finalmente, ó Deus, que esta graça inesperada nos una a Ti de tal modo que nossos olhos se abram para os outros aleijados ainda escondidos. Que não vejamos mais ninguém a partir da linhagem de seus fracassos, mas a partir do amor do Teu Filho, Jônatas, nosso Senhor Jesus. Faze de nós instrumentos da Tua busca, para que possamos levar muitos da terra seca para a mesa farta, para que a casa do Rei esteja cheia de convidados que, como nós, nada tinham a oferecer senão a sua necessidade. Assim, sentados, servidos e salvos, viveremos e morreremos declarando que tudo o que o nosso Rei ordenar, o Seu servo fará, por amor Daquele que nos buscou e nos trouxe para o Seu banquete eterno.
 
-Faz de nós, hoje, um povo marcado pela graça inesperada. Um povo que não manca de vergonha, mas que, sentado à mesa, proclama com cada fibra do ser: “Tudo o que meu senhor, o rei, ordenar ao seu servo, ele o fará”. Eis-nos aqui, rendidos, assombrados, e famintos apenas de Ti. Enche-nos. Aviva-nos. Para a glória do Nome que é acima de todo nome, o nosso Rei Jesus.
-## Amém.
+## Amém

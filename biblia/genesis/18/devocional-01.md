@@ -20,17 +20,21 @@ tags: ["esperanca", "duvida", "futuro", "mudanca"]
 <br>
 
 
+
 # Gênesis 18
 
 
 <br>
+
 <br>
+
 
 
 ## ***O Deus que Senta à Mesa: Quando o Céu Visita a Tenda***
 
 
 <br>
+
 
 
 ### Introdução

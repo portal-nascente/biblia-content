@@ -12,18 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Gálatas 3   Ó Fé Que Rasga o Véu  Senhor, nós, filhos da promessa, filhos da fé, nos prostramos diante de Ti não com a arrogância de quem cumpriu a lei, mas com o pranto d..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Gálatas 3
+<br>
+
+# Galatas 3
+<br>
+
+<br>
 
 ## ***Ó Fé Que Rasga o Véu***
+<br>
 
-Senhor, nós, filhos da promessa, filhos da fé, nos prostramos diante de Ti não com a arrogância de quem cumpriu a lei, mas com o pranto de quem foi alcançado pela graça. Nossas mãos estão vazias. Nossos méritos, cinzas. Nossos esforços, um eco vão no silêncio do Sinai. E é neste deserto da nossa própria justiça que o Teu Espírito sopra, como um vento impetuoso, sobre as brasas mortas do nosso legalismo, e nos sussurra, através das lágrimas, a palavra que nos liberta: *fé*. Apenas fé. Abraão creu, e isso lhe foi imputado por justiça. E nós, ó Deus, clamamos por um avivamento desta mesma fé, uma fé que não seja mera concordância intelectual, mas um tremor da alma, um milagre de rendição que nos torne filhos, e não escravos.
+Ó Deus eterno e imutável, nós nos curvamos diante do Teu trono de graça, não trazendo em nossas mãos os fragmentos quebrados da lei que tentamos guardar, mas trazendo apenas o clamor de filhos que reconhecem sua completa dependência. Tu, que antes da fundação do mundo, traçaste o plano da redenção na aliança da Tua livre misericórdia, és o Deus que justifica o ímpio. Nós Te adoramos, pois a Tua obra não é um remendo sobre o nosso esforço, mas uma nova criação, uma promessa firmada em Teu próprio juramento. A Ti seja a glória, somente a Ti, pelo dom inefável do Teu Filho, a semente bendita em quem todas as famílias da terra são abençoadas.
 
-Ah, Senhor! Quantos de nós ainda vivem sob a maldição da letra, tentando, com dedos ensanguentados, completar o que só o Cordeiro poderia consumar? A lei foi nosso aio, nosso pedagogo severo, para nos conduzir a Cristo. Mas agora, chegada a fé, já não estamos mais debaixo desse tutor. Por que, então, teimamos em voltar aos rudimentos fracos e pobres? Por que trocamos a liberdade gloriosa dos filhos pela opressão dos que buscam um rosto no espelho embaçado das ordenanças? Derrama sobre nós, Pai, um espírito de arrependimento. Rasga de nossos corações este véu de auto-suficiência. Faz-nos chorar não pelas regras quebradas, mas pela incredulidade que nos impede de receber, de braços abertos e coração quebrantado, o dom gratuito da Tua justiça.
+Ah, Senhor! Nossas almas estão enfermas de um mal antigo: o amor à escravidão. Em nossa loucura, preferimos o pesado jugo das ordenanças que podemos aparentar cumprir, à leveza esmagadora de uma justiça que nos é dada gratuitamente. Nós, que fomos libertos pelo sangue, inspecionamos nossas correntes e as achamos confortáveis, e anelamos pelo cativeiro do Egito. Rasga este véu, ó Espírito do Deus vivo! Arranca de nossos corações a raiz venenosa da autoconfiança. Conduz-nos, mais uma vez, ao pé da cruz, não como reformadores de nós mesmos, mas como condenados que não têm esperança senão no madeiro maldito que Cristo tomou por nós. Faz-nos crer. Faz-nos descansar. Faz-nos receber. Pois nossa fé é Tua obra em nós, e sem ela estamos perdidos para sempre.
 
-Porque em Cristo Jesus, ó mistério insondável, nós somos todos um. Não há judeu nem grego, não há escravo nem livre, não há homem nem mulher. A cruz, esse madeiro maldito que se tornou árvore da vida, desfez em seu sangue as barreiras que erguemos. O milagre que suplicamos, Espírito Santo, é este: que a unidade do Espírito, selada pela fé, seja uma realidade visível, palpável, comovente. Que nossa comunhão não seja de semblantes tristes ou de disputas doutrinárias áridas, mas de corações aquecidos pela mesma chama do amor crucificado. Converte-nos, outra vez, ao evangelho simples e puro. Converte o estrangeiro, o desviado, o cético que vê em nossa religião apenas mais um fardo. Faz brotar, no solo árido deste século, uma geração que conhece sua identidade: não por circuncisão, mas por um coração circuncidado; não por tradição, mas por adoção; não por obras, mas por herança.
+Eis, então, o mistério glorioso e o fruto desta fé que é dom Teu: ela nos despe de nós mesmos para nos revestir de Cristo. Já não somos nós que vivemos, mas Cristo vive em nós. A vida que agora vivemos na carne, vivemo-la pela fé do Filho de Deus. Aqui está a nossa paz, a nossa identidade, a nossa herança inabalável. Não somos mais estrangeiros, mas filhos; não mais escravos, mas herdeiros de Deus por Cristo Jesus. A maldição da lei, que pesava sobre nós como uma sentença de morte, foi absorvida pelo Cordeiro, e em Seu lugar flui sobre nós a torrente da bênção de Abraão—o Espírito da adoção, que clama em nossos corações: “Aba, Pai”.
 
-Nós, que fomos batizados em Cristo, nos revestimos de Cristo. Esta é a nossa vestimenta nupcial, imaculada, dada não pelo alfaiate da nossa obediência, mas pelo Sangue do Cordeiro. Seguramos, com mãos trêmulas, a herança prometida. Mantém-nos fiéis, Senhor. Mantém-nos na fé. Até que a promessa se cumpra por completo, e vejamos, face a face, Aquele que, sendo a semente prometida, carregou sobre Si a maldição que era nossa, para que em Ti recebêssemos a bênção de Abraão. E o Espírito, em nossos corações, clama: *Abba, Pai*.
+Portanto, mantém-nos nesta graça, ó Pai fiel. Que jamais nos afastemos deste evangelho simples e sublime. Que nossa comunhão uns com os outros seja o selo visível desta unidade no Espírito, um testemunho vivo de que as barreiras do mundo foram desfeitas no sangue de Cristo. E conduze-nos, pela fé, até o fim, até que a promessa se consuma e nós, a grande família da fé, de toda tribo e língua e povo e nação, estejamos para sempre contigo, herdeiros da eterna glória, por Jesus Cristo, nosso Senhor. Amém.
 
-Assim seja. Amém.
+## Amém

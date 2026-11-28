@@ -12,19 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Samuel 23   O Último Cântico e a Fonte da Fidelidade  Senhor, Deus das Alianças, nós nos prostramos diante de Ti, não como os valentes que perfuram fileiras de bronze, ma..."
 tags: ["amor", "batalha", "sonho"]
 ---
-
 # ORAÇÃO
-# 2Samuel 23
+<br>
+
+# 2samuel 23
+<br>
+
+<br>
 
 ## ***O Último Cântico e a Fonte da Fidelidade***
+<br>
 
-Senhor, Deus das Alianças, nós nos prostramos diante de Ti, não como os valentes que perfuram fileiras de bronze, mas como mendigos do espírito, sedentos por um vislumbre da Tua fidelidade. Nossos ouvidos ecoam ainda as últimas palavras de Davi, o doce salmista de Israel, aquele que, no crepúsculo de sua vida, ainda sussurra a verdade mais alta: quem governa os homens com justiça, no temor de Deus, é como a luz da manhã ao nascer do sol, como manhã sem nuvens. É este brilho, ó Pai, que se apagou em nós. A nossa manhã está carregada de névoas da autossuficiência, e o sol da Tua justiça parece uma lenda distante, contada por gerações que ainda criam em milagres.
+Ó Senhor, Deus de Israel, Rocha Eterna e fundamento de todas as coisas fiéis, nós vimos até Ti neste lugar solene. Nossas almas ouvem o eco do último cântico de Teu servo, um murmúrio sagrado que atravessa os séculos para nos falar de alianças perpétuas e de um governo firme como a luz da manhã. Nós nos curvamos diante de Ti, ó Soberano, cuja fidelidade é a única coluna que sustenta o universo, cuja palavra ordenada é a única lei que não pode ser abalada. Em nosso íntimo, sabemos que toda justiça verdadeira, todo governo reto, nasce do temor do Teu nome, e nós confessamos que temos vivido como se Tu não reinasses, preferindo a névoa de nossa própria vontade ao sol claro da Tua autoridade.
 
-Nós Te vemos, através da lente embaçada deste capítulo, como a Rocha eterna, o fundamento inabalável de toda ordem verdadeira. Tu fizeste aliança perpétua com o Teu ungido, ordenada e garantida em tudo. Enquanto isso, nossa casa está desordenada, nossa fidelidade é sazonal como a erva do campo. Nós clamamos, não pelos feitos dos trinta e sete – por Abisai, que brandiu a lança contra trezentos; por Benaia, que enfrentou o leão na cova em dia de neve. Clamamos pelo milagre silencioso e devastador que precede todo heroísmo: o milagre da conversão do coração. Transforma a nossa cova de inércia, Senhor, em campo de batalha pela Tua glória. Que a neve do nosso desânimo seja o cenário onde a fé, contra toda esperança, mata o leão da incredulidade.
+E assim, com corações desnudos, nós clamamos. Não temos a força de Abisai, nem a coragem de Benaia em seu dia de neve; nossas mãos não seguraram a espada até que se colassem de fadiga. Nossos campos de batalha são interiores, e nós temos fugido deles. Nossos inimigos são a complacência, a mediocridade e um coração que se contenta com sombras de devoção. Oh, fere-nos com o anseio santo dos Teus valentes! Converte nossa cova de auto-piedade em um terreno consagrado, onde a fé, contra toda esperança, se levante e lute. Derrama sobre nós o espírito de poder que transforma covardes em defensores do campo, que faz da obediência um deleite e da fidelidade um respiro.
 
-Olhamos para esses nomes, essa galeria de fiéis, e vemos apenas o nosso vazio. Onde estão os nossos Joshebé-Bassabeate, os nossos Eleazares, os nossos Samas, que se firmaram no meio do campo e o defenderam até que a espada se lhe colasse à mão? Nossas mãos estão soltas, nossas espadas embotadas pela conveniência. Nós nos contentamos com pequenas lealdades e evitamos o campo de batalha da santidade. Arranca-nos desta letargia, ó Espírito de poder! Faz brotar em nosso peito um amor tão intenso por Ti, que a obediência se torne não um fardo, mas o próprio ar que respiramos. Que a nossa vida, como a deles, não seja lembrada por conquistas terrenas, mas por um único epitáfio: *este se agarrou ao Senhor, e não o largou*.
+Vemos, então, a fonte de tudo. A fidelidade não é um feito humano, mas um rio que flui do Teu trono. Aqueles homens não foram heróis por si mesmos; eles foram vasos que se colocaram sob a cascata da Tua graça. E nós, tão secos, tão vazios, suplicamos por esse mesmo derramamento. Não queremos apenas imitar seus atos; almejamos beber de sua fonte. Que o Teu Espírito nos inunde, não para glória nossa, mas para que nossa vida, comum e frágil, possa ecoar, em seu último suspiro, a melodia da Tua aliança imutável.
 
-Senhor, o cântico de Davi termina, mas a melodia da Tua graça não cessa. A fonte daquela fidelidade toda ainda jorra. É o Teu Espírito. É o Teu Filho, o verdadeiro Rei justo, a Luz da Manhã definitiva. Derrama-O sobre nós agora. Inunda nossa aridez. Que esta não seja mais uma oração eloquente, mas o primeiro gemido de um avivamento que começa no secreto da alma. Nós não pedimos por espetáculo. Pedimos por lágrimas de arrependimento. Pedimos pelo fogo que consome a palha da mediocridade e deixa apenas o ouro puro do amor por Cristo. Rendemo-nos. Não aos nossos sonhos, mas ao Teu sonho para nós. Faze-nos fiéis. Não por um dia de neve, mas por todos os dias que nos restam. Até que a última gota de nossa força se esgote, e encontremos, não o esquecimento, mas o abraço daquele que é a nossa Rocha, nossa Aliança Eterna, nossa Paz.
+Portanto, nós nos rendemos. Não à força de nossa vontade, mas à soberania do Teu amor. Faz de nós, simples e quebrados como somos, testemunhas de que a luz da manhã ainda brilha, de que a Rocha ainda está firme. Que nossa existência seja um cântico, mesmo que rouco, da fidelidade que encontramos não em nós, mas nAquele que é o Rei verdadeiro, o Valente por excelência, Cristo Jesus, nosso Senhor.
 
-Em nome dAquele que é mais valente que os Trinta, Jesus Cristo, oramos.
-## Amém.
+## Amém

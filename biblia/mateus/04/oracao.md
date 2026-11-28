@@ -12,19 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Mateus 4  Das Tentações Estéreis ao Deserto que Floresce  Senhor, nós, teus filhos, nos prostramos diante de Ti, não do deserto árido, mas do deserto que Tu santificaste c..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Mateus 4
+<br>
+
+<br>
+
 ## ***Das Tentações Estéreis ao Deserto que Floresce***
+<br>
 
-Senhor, nós, teus filhos, nos prostramos diante de Ti, não do deserto árido, mas do deserto que Tu santificaste com a Tua presença. Vemos o Filho, conduzido pelo Espírito à solidão da prova, e nosso coração se contorce em reconhecimento. Quantas vezes temos buscado o pão que perece, a aprovação que murcha, o atalho que desvia! Em nosso deserto particular, clamamos não por pedras transformadas em pão, mas por um milagre maior: que a nossa alma, árida e ressequida, seja irrigada por toda palavra que procede da Tua boca. Rende-nos, ó Deus, à autoridade soberana das Escrituras, até que a nossa fome mais profunda seja saciada apenas por Ti.
+Ó Senhor Deus Todo-Poderoso, nós nos curvamos diante de Ti, reconhecendo que o deserto não é um acidente do teu caminho, mas um santuário de tua soberana vontade. Vemos o teu Filho amado, conduzido pelo teu próprio Espírito àquele lugar de isolamento e necessidade, e ali compreendemos que Tu ordenas até mesmo os vales áridos para a manifestação da tua glória. Tu não estás ausente na provação; Tu estás meticulosamente presente, escrevendo com a pena da aflição uma história de graça que nossas almas míopes mal conseguem ler. Nós Te adoramos, ó Pai, pois o teu propósito é mais profundo que o nosso conforto, e o teu amor mais firme que qualquer tentação.
 
-Ah, Pai de misericórdia! O diabo O levou ao pináculo do templo, tentando-O a forçar a Tua mão, a transformar a fé em espetáculo. E quantos de nós, Senhor, temos exigido sinais, provas, demonstrações de poder, como se o teu amor silencioso e fiel não fosse suficiente? Perdoa a nossa presunção infantil. Quebranta em nós este espírito de barganha, esta necessidade do sensacional. Ensina-nos a confiança quieta e obediente do Filho, que não tentou o Senhor seu Deus. Faze-nos descer do pináculo da nossa autossuficiência espiritual e pousar, de joelhos, no chão humilde da dependência.
+Eis-nos aqui, ó Deus, confessando que temos buscado converter pedras em pão com a força de nossa própria astúcia. Temos faminto pelo que perece, enquanto a Palavra que procede da tua boca, o verdadeiro sustento, jaz esquecida em nossa mesa. Temos nos postado nos pináculos de nossa própria justiça, exigindo que Tu proves o teu cuidado com sinais espetaculares, desprezando a fé quieta que descansa na tua promessa simples. Pior ainda, temos cobiçado os reinos deste mundo e sua glória passageira, curvando o joelho diante de ídolos de sucesso e influência, negociando a nossa adoração por um prato de lentilhas. Temos pecado, ó Santo. Em pensamento, em desejo, em ação, temos seguido o conselho do maligno e tropeçado onde o nosso Senhor permaneceu firme. Tem misericórdia de nós, segundo a tua muita graça.
 
-E então, a visão mais arrebatadora de todas: todos os reinos do mundo e a sua glória, oferecidos pelo preço de um único gesto de idolatria. Nosso espírito treme, Senhor, porque conhecemos esta tentação íntima. É o culto ao sucesso, ao reconhecimento, ao poder mundano, disfarçado de oportunidade. O Filho, porém, com uma clareza que corta como espada, declara a quem pertence a adoração exclusiva. É a Ti! É só a Ti! Derrama sobre nós, igreja tua, um dilúvio de lágrimas santas de arrependimento. Arranca de nossos altares secretos os ídolos do prestígio, da comodidade, do reino construído por nossas mãos. Queremos ver Jesus, apenas Jesus, e segui-Lo no caminho da cruz, que é o único caminho da verdadeira coroa.
+Ah, mas aqui está o milagre que faz o coração cantar: aquele que foi tentado em todas as coisas, à nossa semelhança, saiu vitorioso! Ele esmagou a cabeça da serpente com a espada do “Está escrito”, e agora vive para sempre como nosso Sumo Sacerdote compassivo. A sua obediência perfeita é o nosso manto, a sua vitória no deserto é a nossa herança. Portanto, não oramos para sermos poupados do deserto, mas para que nele sejamos encontrados em Cristo. Concede-nos, ó Espírito Santo, uma fome insaciável pela Escritura, para que cada seta do tentador encontre nosso peito guardado pela couraça da tua verdade. Ensina-nos a adorar somente ao Senhor nosso Deus, a servi-Lo somente, para que, quando as tentações da vida e do ministério se apresentarem, nossa resposta seja um eco fiel da resposta do Salvador.
 
-Por isso clamamos, ó Deus de Abraão, Isaque e Jacó: aviva-nos! Começa o teu milagre aqui, no deserto do nosso coração. Assim como Jesus saiu da tentação no poder do Espírito, e a luz irrompeu sobre a Galileia dos gentios, pedimos que a tua graça invasora ilumine as trevas de nossa indiferença. Que a pregação arrependida de João ecoe em nossos lábios: “Arrependei-vos, porque é chegado o reino dos céus”. Converte-nos outra vez. Converte os que estão longe. Faz dos pescadores de peixes, pescadores de homens, com redes rasgadas pela abundância do teu milagre.
+E assim, ó Pai, faz do nosso lugar de prova um lugar de florescimento. Que a mesma unção que repousou sobre Jesus, ao sair do deserto no poder do Espírito, venha sobre a tua igreja. Que sejamos conduzidos das tentações estéreis para os campos maduros da colheita, onde, obedientes ao teu chamado, deixaremos nossas redes para seguir-Te. Que a nossa vida, regada pela Palavra e sustentada pela adoração pura, se torne um oásis no deserto deste mundo, apontando os sedentos para a fonte de água viva, que é Cristo Jesus, nosso Senhor. Em seu nome precioso oramos.
 
-Nós nos rendemos, Senhor. Não às tentações sutis do inimigo, mas ao teu chamado irresistível: “Vinde após mim”. Seguiremos. Custe o que custar. Porque só Tu tens as palavras da vida eterna, e só a Ti adoraremos e serviremos. Faze do nosso deserto um lugar de encontro contigo, até que as águas do avivamento, brotando do lado ferido do Cordeiro, inundem esta terra seca e façam florescer o jardim do teu reino. Em nome daquele que venceu a tentação por nós, Jesus Cristo, o Cordeiro e o Leão, oramos.
-
-## Amém.
+## Amém

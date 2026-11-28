@@ -12,17 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Números 22  A Mula, o Profeta e o Coração Endurecido  Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti, não como Balaão, de olhos abertos para..."
 tags: ["amor", "medo"]
 ---
-
 # ORAÇÃO
-# Números 22
+<br>
+
+# Numeros 22
+<br>
+
+<br>
+
 ## ***A Mula, o Profeta e o Coração Endurecido***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti, não como Balaão, de olhos abertos para a recompensa, mas como a mula, cega para tudo, exceto para o Anjo que bloqueia o caminho da desobediência. Nossa oração hoje é um grito nascido da perplexidade diante deste capítulo estranho e solene. Vemos um rei aterrorizado, Balaque, cujo medo o leva a tentar comprar uma maldição. Vemos um profeta ambivalente, Balaão, cujo coração já se inclinava para o lucro antes mesmo da embaixada chegar. E vemos, ó maravilha da Tua soberania paciente, uma jumenta falante, mais sensível à Tua presença do que o vidente contratado. É sobre este contraste que choramos, Senhor. Choramos porque nos reconhecemos mais em Balaão do que queremos admitir.
+Ó Senhor, Deus vivo, que nos deste este espelho estranho e inquietante nas páginas sagradas, nós nos curvamos diante de Ti. Vemos Tua mão soberana, segurando até as rédeas de um profeta corrupto e fazendo a própria criação irracional clamar contra a insensatez do homem. Nós nos maravilhamos diante de Tua paciência, que não aniquila o teimoso de imediato, mas se coloca no caminho, vezes sem conta, com a espada da verdade desembainhada. Tu és o Deus que fala, que bloqueia, que confronta, e diante desta majestade santa, nossos corações tremem em adoração.
 
-Nós Te buscamos, como ele buscou, com palavras certas e rituais precisos: “Falarei somente a palavra que Deus puser na minha boca”. Mas, no fundo do coração, há um Balaque nos sussurrando promessas de honra e um caminho já traçado pela nossa própria cobiça. Quantas vezes, Pai, consultamos a Ti apenas para buscar uma confirmação da nossa vontade, e não uma submissão à Tua? Quantas vezes tratamos Teus claros “não” como meros convites para uma segunda opinião, insistindo na jornada até que a jumenta, a circunstância banal, se recuse a andar e nos esmague contra a parede? Ah, Senhor! Abre nossos ouvidos como abriste os da jumenta! Faze-nos ver o que ela viu: o Anjo do SENHOR no caminho, com a espada desembainhada. A espada da Tua Palavra, viva, eficaz e mais cortante do que qualquer espada de dois gumes, que julga os pensamentos e intenções do coração.
+Eis-nos aqui, confessando com lágrimas amargas que somos da mesma estirpe deste Balaão. Nossos lábios pronunciam belas palavras de consagração, enquanto nossos pés, em secreto, já se dirigem para os campos de Balaque, atraídos pelo brilho do prêmio. Consultamos Teus oráculos não para conhecer Tua vontade, mas para santificar a nossa. Senhor, quantos de Teus "não" temos tratado como meros obstáculos negociáveis? Quantas vezes avançamos teimosamente, até que a jumenta da circunstância, da consciência ou da Tua disciplina nos esmague contra a parede? Abre nossos olhos, ó Anjo do SENHOR! Mostra-nos Tua espada flamejante no caminho do nosso pecado. Faze-nos ver que a senda da desobediência é um precipício, e que Tua graça nos cerca com muros de advertência.
 
-Neste momento de oração lírica e arrebatada, clamamos por um milagre, ó Deus. Não o milagre de uma jumenta falar, mas o milagre infinitamente maior de um coração de pedra começar a sentir. O milagre da conversão que não negociamos. Arranca de nós, pelo Teu Espírito, a duplicidade de Balaão, que amava o salário da injustiça. Derrete, no fogo do Teu amor soberano, a resistência que nos faz avançar, mesmo quando Tu já disseste “não”. Nós nos rendemos. Não a Balaque, não ao medo, não à ganância. Nós nos rendemos a Ti, ó Anjo do SENHOR que bloqueia nosso caminho de autoengano. Fala, Senhor, que o Teu servo, agora verdadeiramente Teu servo, ouve. E que a única palavra em nossa boca seja a Tua bênção irrevogável sobre o Teu povo, a Tua igreja, comprada não por ouro ou prata, mas pelo precioso sangue do Cordeiro imaculado, Jesus Cristo.
+Ó Deus de milagres, não suplicamos por uma jumenta que fale, mas por um coração mudo que aprenda a ouvir. Realiza em nós o prodígio maior: transforma este coração de pedra, endurecido pela ganância e pela autojustiça, em um coração de carne, sensível ao mais leve sussurro de Teu Espírito. Arranca de nós o amor ao salário da iniquidade, aquele desejo sutil que nos corrompe por dentro enquanto mantemos a aparência de piedade. Derrete nossa resistência no calor do Teu amor redentor. Que nosso clamor não seja por abertura onde Tu fechaste a porta, mas por submissão cega e completa ao Teu bloqueio gracioso.
 
-Faze de nós, hoje, não profetas mercenários, mas vasos de bênção. Não jumentos teimosos, mas adoradores sensíveis à Tua santa presença em cada encruzilhada de nossa vida. Em nome Daquele que é o verdadeiro Profeta, Sacerdote e Rei, a quem toda boca confessará, Jesus Cristo, oramos.
+E assim, Senhor, após o confronto, após a abertura dos olhos e o temor salutar, conduze-nos ao verdadeiro fim desta história: a bênção. Pois Tu, em Tua soberania inescrutável, podes fazer até a boca de um profeta mercenário proferir oráculos de beleza sobre Teu povo. Ensina-nos que a mais pura adoração nasce de um coração quebrado e realinhado. Faze de nós, não instrumentos de maldição para o mundo, mas canais de Tua bênção irrevogável, bênção esta que flui apenas do Calvário, do sangue do imaculado Cordeiro, Jesus Cristo, em cujo nome oramos e nos rendemos.
 
-## Amém.
+## Amém

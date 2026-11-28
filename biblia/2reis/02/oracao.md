@@ -12,20 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Reis 2   Ó Jordão da Graça, Rende‑te!  Senhor, Deus de Elias, Deus de Eliseu, Deus dos impossíveis, nós nos prostramos diante de Ti, não no alto do Carmelo, mas às margen..."
 tags: ["amor", "duvida", "medo"]
 ---
-
 # ORAÇÃO
-# 2Reis 2
+<br>
+
+# 2reis 2
+<br>
+
+<br>
 
 ## ***Ó Jordão da Graça, Rende‑te!***
+<br>
 
-Senhor, Deus de Elias, Deus de Eliseu, Deus dos impossíveis, nós nos prostramos diante de Ti, não no alto do Carmelo, mas às margens lamacentas de nossos próprios rios secos. Vemos o profeta ancião, envolto no turbilhão do teu carro de fogo, e nosso coração grita em silêncio: “Onde está o Senhor, o Deus de Elias?”. O manto caiu, Senhor. Ele está aqui, sobre a terra árida de nossa geração, sobre os ombros de uma igreja que muitas vezes caminha, mas que teme molhar os pés no Jordão da separação. Nós clamamos, não por um espetáculo celestial, mas por um avivamento que comece no leito do rio, no exato lugar onde a morte parece triunfar e a travessia parece loucura.
+Ó Deus eterno, Jeová dos exércitos, nós nos curvamos diante de Ti, como homens que contemplam um carro de fogo desaparecendo nos céus. Nós vimos a glória do teu profeta arrebatado e ficamos parados à beira do rio, com o manto da promessa aos nossos pés e as águas intransponíveis à nossa frente. Tu és o Deus que divide rios e arrebata homens, cujo poder não se aposentou com os antigos. Nós Te adoramos, não pelo que já fizeste, mas pelo que és: o mesmo, ontem, hoje e eternamente, cujo braço não está encolhido para salvar.
 
-Nós Te pedimos, ó Espírito Santo, que rasgues os céus sobre nosso Jordão. Que o manto da dupla porção caia sobre nós, não como um ornamento, mas como um fardo glorioso e insuportável de paixão pelas almas. Fere as águas da nossa rotina, da nossa ortodoxia sem lágrimas, da nossa doutrina sem unção. Que possamos golpear as águas e gritar: “Onde está o Senhor, o Deus de Elias?”. E que, no mesmo instante, o rio se abra, não para nossa fama, mas para uma travessia coletiva rumo a uma terra de milagres. Queremos ver os Jordões de nossa cidade, de nossa família, de nosso próprio coração, se abrirem em duas metades, criando um caminho seco no meio do caos, para que saibamos que há um Deus profético em Israel.
+E agora, Senhor, nós Te suplicamos com a angústia de Eliseu: Onde está o Senhor, o Deus de Elias? As águas do nosso Jordão são profundas e frias — são as correntes da dúvida, as enchentes do medo, o lodo grosso da descrença que ameaça engolir a tua igreja. Nós clamamos pelo teu Espírito, pela dupla porção que não é para honra, mas para serviço; não para fama, mas para fardo. Rasga estas águas, ó Senhor! Golpeia com teu cajado a maré alta da nossa rotina espiritual, a correnteza da indiferença que nos arrasta. Que possamos levantar o manto da oração e ferir este rio, gritando com uma fé que espera o impossível: que o caminho se abra no lugar mesmo da maior impossibilidade!
 
-Ah, Senhor! Que o espírito de Elias repouse sobre esta geração de Eliseus! Não nos deixes apenas contemplar a partida. Dá‑nos a ousadia de apanhar o manto que caiu. Ensina‑nos a golpear as águas com a autoridade que vem apenas do pranto, da rendição e da insistência em seguir Teu profeta até além do Jordão. Clamamos pelos milagres de Jericó: cura para as águas amargas de nossa cultura, transformação do terreno estéril em fonte de vida. Clamamos pelo milagre dos jovens de Betel: juízo sobre o escárnio do mundanismo, sobre a zombaria que ridiculariza o sobrenatural. E, com temor, clamamos pelo milagre do urso: uma santa intolerância contra tudo o que profana o caminho do teu ungido, contra a falsa piedade que ataca a herança profética.
+Ah, Tu nos ensinas que a travessia só começa após o pranto. O avivamento nasce no gemido de "meu pai, meu pai". Portanto, concede-nos estas lágrimas santas, esta santa intolerância contra tudo o que é mundano e morto. Que o nosso clamor seja o primeiro golpe nas águas. E quando atravessarmos, que não procuremos os carros e cavalos de Elias, mas o próprio Espírito que o conduzia. Que a nossa geração seja marcada, não pela visão do arrebatamento, mas pela ousadia de apanhar o manto e golpear o rio, sabendo que o Deus do profeta partido é o Deus do profeta que fica.
 
-Faz‑nos chorar, como Eliseu chorou. Que nossa oração não seja um pedido formal, mas um pranto que rasga o véu. “Meu pai, meu pai! Carros de Israel, e seus cavaleiros!”. Este é o nosso grito. Vemos os carros do humanismo, do secularismo, do pecado institucionalizado cercando a cidade de Deus, e sabemos que nossa força não está em cavalos nem em carros, mas no Espírito do Deus que arrebata. Arrebata‑nos, Senhor. Arrebata nossa complacência. Arrebata nosso medo. Arrebata nosso amor pelo deserto de uma vida espiritual morna. Leva‑nos no redemoinho do Teu poder, para que, quando descermos, desçamos com o rosto ungido, com o coração em chamas e com a autoridade para declarar: “Assim diz o Senhor”.
+E assim, ó Deus dos impossíveis, que esta oração não seja um eco no deserto, mas o próprio golpe que inicia a separação das águas. Nós ferimos o Jordão da nossa incredulidade agora, em nome do teu Cristo. Concede que, ao sairmos daqui, já enxerguemos o leito seco formando-se à nossa frente — um caminho através da morte, rumo a uma terra onde as águas amargas são curadas e o espírito de zombaria é desfeito. Faze-nos atravessar, para que o mundo saiba que há um Deus profético em Israel, e que o seu nome será glorificado nas margens do rio que se rendeu. Amém.
 
-Nós Te pedimos, Pai, pelos que ainda estão do outro lado do Jordão, olhando de longe. Pelos cincuenta filhos dos profetas, céticos, que duvidam do arrebatamento. Converte‑os! Toca seus olhos para que vejam além do rio, para que creiam no Deus que transcende a morte e a lógica. Que esta oração não seja um lamento estéril, mas o primeiro golpe no rio. Nós a golpeamos agora, em fé, clamando pelo avivamento que começa com a rendição, prossegue com a travessia e se consuma na dupla porção do Teu Espírito. Faze‑nos uma geração que para as águas, que cura fontes, que enfrenta zombarias e que, acima de tudo, sabe que o Deus de Elias é, hoje e para sempre, o nosso Deus.
-
-Em nome daquele que é maior que Elias e Eliseu, que rasgou o véu do templo e abriu o caminho definitivo até o Pai, Jesus Cristo, o Senhor do Avivamento. Amém.
+## Amém

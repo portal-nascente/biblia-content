@@ -12,23 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1 Crônicas 28  Ó Fogo da Tua Presença, Consome-nos!  Senhor, Deus de Abraão, de Isaque, de Israel, nossos pais, nós nos prostramos diante de Ti, não em um templo de ouro e..."
 tags: ["esperanca", "fe"]
 ---
-
 # ORAÇÃO
-# 1 Crônicas 28
+<br>
+
+# 1cronicas 28
+<br>
+
+<br>
+
 ## ***Ó Fogo da Tua Presença, Consome-nos!***
+<br>
 
-Senhor, Deus de Abraão, de Isaque, de Israel, nossos pais, nós nos prostramos diante de Ti, não em um templo de ouro e pedra, mas no templo desnudo de nossas almas. Vemos Davi, velho e cansado, de pé diante de toda a assembleia, entregando a seu filho Salomão os planos do Espírito para a Casa que há de honrar o Teu Nome. E nosso coração se parte, porque vemos a glória do projeto e sentimos a miséria de nossa própria construção. Nós temos levantado altares ao nosso próprio nome, templos à nossa própria sabedoria, e chamamos isso de ministério. Nós temos corrido com projetos humanos, movidos por ambição e não por revelação, e chamamos isso de obra Tua. Ó Deus, vemos a solenidade daquele momento: “Sabe, pois, agora, que o SENHOR te escolheu para edificares uma casa para santuário; sê forte, e faze a obra”. E nós, Senhor, temos sido fracos. Temos fugido da obra. Temos preferido o conforto da tenda ao custo do templo.
+Ó Senhor, Deus de nossos pais, nós nos curvamos diante do esplendor da Tua santidade. Tu és o arquiteto eterno, o soberano que entrega os planos escritos pelo próprio dedo do Teu Espírito. Nós contemplamos, com temor, a solenidade com que Davi transmitiu o modelo do santuário, e vemos refletida nele a Tua mente imutável e o Teu propósito glorioso. Tu não habitas em templos feitos por mãos humanas, mas Te revelas àqueles que buscam edificar, não para si, mas para a honra do Teu nome majestoso. Nossa alma se prostra, reconhecendo que toda boa dádiva e todo plano perfeito vêm do alto, descendo do Pai das luzes.
 
-Nossos olhos se enchem de lágrimas ao ouvir, de novo, a advertência solene que atravessa os séculos e fere nossa complacência: “Se o buscardes, ele se deixará achar por ti; se, porém, o deixares, ele te rejeitará para sempre”. Ah, Senhor! Quantas vezes temos Te deixado? Quantas vezes temos buscado os recursos do Egito, a estética da Babilônia, a eficiência da Grécia, e chamado isso de igreja? Nós Te trocamos por ídolos de relevância, por bezerros de ouro do crescimento numérico, por Baalins da aprovação cultural. Rejeitamos a Tua aliança e buscamos acordos com este mundo que passa. E agora, diante do plano perfeito, do “desenho de tudo o que lhe veio por revelação”, nós nos vemos com as mãos vazias, com o espírito pobre, com um coração que, em seus recônditos, ainda não é totalmente Teu.
+Eis que a nossa condição nos confronta, ó Fogo consumidor. Nós temos corrido com projetos nascidos da carne, temos erguido monumentos à nossa própria fama e chamado isso de Tua obra. Nossos motivos são impuros, nossos corações, divididos. Ouvimos o eco solene da Tua palavra: "se o buscardes, ele se deixará achar; porém, se o deixares, ele te rejeitará". Ah, Senhor! Quantas vezes Te deixamos por ídolos mais convenientes? Quantas vezes preferimos a palha do sucesso mundano ao ouro puro da Tua presença? Nossas mãos estão vazias do verdadeiro material celestial, e nosso espírito clama por uma pureza que não possuímos. Consome, portanto, ó chama divina, toda a mentira em nós. Derrete a escória de nossa religião teatral e revela o ouro contrito de um coração quebrantado.
 
-Por isso, clamamos. Não por um avivamento de emoções efêmeras, mas pelo fogo consumidor da Tua Presença que queime toda a palha de nossos motivos impuros. Não por um milagre espetaculoso, mas pelo milagre silencioso e tremendo de corações quebrantados e contritos, que Tu não desprezas. Arranca de nós, ó Espírito Santo, todo orgulho que nos faz acreditar que podemos construir algo para Ti com as forças de nosso braço carnal. Derruba as torres de Babel que temos erguido em Teu nome. Rasga os céus de bronze de nossa rotina e desce, como fogo no Carmelo, para responder com Tua glória a miséria de nossa idolatria.
+Portanto, não suplicamos por bênçãos superficiais, mas pelo batismo desse fogo que não se apaga. Dá-nos, como a Salomão, um coração perfeito e inteiro, não para que sejamos grandes, mas para que guardemos os Teus mandamentos. Concede-nos a coragem santa de "fazer a obra", não na força do braço, mas na fraqueza que se agarra à Tua promessa: "Não te deixará, nem te desamparará". Que toda a nossa edificação seja espiritual, feita de almas vivas, lavadas e remidas. Que busquemos, acima de tudo, o Teu rosto, certos da fidelidade da Tua aliança: Tu Te deixarás encontrar.
 
-Converte-nos, Senhor. Converte o pastor que planeja sem orar. Converte o obreiro que serve para ser visto. Converte o crente que frequenta sem se entregar. Dá-nos, como a Salomão, um coração inteiro, um “coração perfeito”, para guardarmos os Teus mandamentos e os Teus testemunhos. Que a visão da Tua grandeza, da Tua fidelidade à aliança com Davi, nos faça tremer e, ao mesmo tempo, nos encha de uma coragem sobrenatural. “Sê forte e corajoso, e faze a obra; não temas, nem te desanimes, porque o SENHOR Deus, meu Deus, é contigo; não te deixará, nem te desamparará”.
+E assim, ó Deus, que o templo que almejamos construir não seja de pedra e ornamento, mas o templo vivo do Teu Espírito, a comunhão dos santos, unida em Cristo, a pedra angular rejeitada. Que a obra seja sempre Tua, executada através de instrumentos fracos, para que a glória seja somente Tua. No nome dAquele que é o verdadeiro e perfeito templo, Jesus Cristo, oramos. Amém.
 
-Nós Te entregamos os nossos planos, Senhor. Rasga-os se forem nascidos da carne. Nós Te entregamos as nossas ferramentas, nosso ouro, nossa prata, nosso bronze, nossa habilidade. Toma tudo. Consagra tudo. Que nada, absolutamente nada em nossa vida e em nossa comunhão, seja para nossa glória. Que tudo seja para a glória do Teu Nome, para a edificação de um santuário espiritual de pedras vivas, lavadas no sangue do Cordeiro, unidas pela Tua graça.
-
-Faz de nós, nesta geração, construtores do verdadeiro templo. Não com as mãos, mas com o coração. Não com barulho, mas com fidelidade. Dá-nos a graça de buscar-Te, de todo o nosso coração, sabendo que a promessa é certa: Tu Te deixarás achar. E sendo achado por nós, Tu mesmo, pelo Teu Espírito, farás a obra. Em nós. Através de nós. Apesar de nós.
-
-No Nome daquele que é o verdadeiro Templo, demolido e reconstruído em três dias, Jesus Cristo, o Filho de Davi, a quem pertencem o reino, o poder e a glória, para sempre.
-
-## Amém.
+## Amém

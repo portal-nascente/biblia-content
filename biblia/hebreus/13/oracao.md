@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Hebreus 13  Derrama, Ó Fogo, Tua Chama Inextinguível  Senhor, Deus de Abraão, Isaque e Jacó, Deus e Pai de nosso Senhor Jesus Cristo, nós, teus filhos errantes e de coraçã..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Hebreus 13
+<br>
+
+<br>
+
 ## ***Derrama, Ó Fogo, Tua Chama Inextinguível***
+<br>
 
-Senhor, Deus de Abraão, Isaque e Jacó, Deus e Pai de nosso Senhor Jesus Cristo, nós, teus filhos errantes e de coração muitas vezes frio, vimos a Ti nesta hora. Vimos com as páginas de Hebreus abertas diante de nossas almas, e seus versos finais nos perfuram como uma espada de dois gumes. Falam-nos de amor fraternal que não conhece os limites do conforto, de hospitalidade que não calcula riscos, de corpos presos e aflitos que são nossos próprios membros. E nós, Senhor, contemplamos nossa mesquinhez, nosso círculo íntimo e seguro, nosso amor condicional e calculado. Confessamos que temos entesourado anjos sem o saber, porque temos fechado a porta ao estrangeiro, ao diferente, ao que nos custa. Derrama sobre nós, ó Fonte de todo amor, esse amor ágape que não busca seu próprio interesse, que se esquece de si mesmo nas prisões alheias e nas aflições dos outros. Faze-nos ver Teu rosto no rosto do necessitado, e ouvir Teu gemido no lamento do esquecido.
+Ó Senhor, Deus vivo e verdadeiro, cujo trono está fundado sobre a justiça e o juízo, nós nos curvamos diante de Ti, o Autor e Consumador de nossa fé. Nós Te contemplamos, a Ti que és um fogo consumidor, e reconhecemos que toda a nossa história, desde os patriarcas até este momento, é sustentada pelo poder de Tua palavra imutável. Tu és o mesmo, e diante da Tua eterna constância, nossas almas se prostram em reverente temor e adoração, pois só em Ti há fundamento que não pode ser abalado.
 
-Ó Cristo, Sumo Sacerdote eterno, que carregaste Teu sangue para além do véu, nós Te invocamos com lágrimas de arrependimento. O capítulo nos grita: “Jesus Cristo é o mesmo, ontem, hoje e para sempre”. E nós, Senhor, temos vivido como se Tu tivesses mudado. Temos nos conformado com doutrinas estranhas e variadas, temos buscado refúgio em novidades efêmeras, temos deixado que o coração se afeiçoe a um evangelho de barganha e não de graça. Nossa alma anseia pelo milagre da fidelidade! O milagre de um coração que, como o Teu, permanece. Arranca de nós, Espírito Santo, toda raiz de instabilidade doutrinária, todo gosto pelo exótico que nos desvia do simples e sublime Cristo crucificado e ressuscitado. Queremos o milagre da firmeza. Queremos, como os santos de outrora, ter aqui nenhuma cidade permanente, mas buscar a futura. Mas nossas mãos estão cheias de tijolos para Babel, e nossos pés, pesados no lodo deste mundo. Faz-nos peregrinos de verdade. Faz-nos estrangeiros que anseiam pela pátria.
+Ah, Senhor! Nós confessamos com gemidos inexprimíveis a fria indiferença de nossos corações. Lemos o mandamento do amor fraternal, da hospitalidade, da lembrança dos presos, e vemos em nós um espírito calculista e um amor que busca comodidade. Nossas mãos estão vazias, e nossos altares, sem fogo. Derrama sobre nós, ó Espírito do Deus Altíssimo, essa chama inextinguível de amor que não conhece limites, que se sacrifica e que vê Teu rosto no rosto do mais pequeno dos Teus. Quebranta nossa mesquinhez, invade nosso conforto e nos conduz, com passos de fé, para fora das portas do arraial, para carregar o vitupério do Teu Filho.
 
-Senhor da Aliança, que estabeleces conosco um pacto eterno no sangue do Cordeiro, o texto nos ordena: “Não se deixem levar pelos diversos ensinos estranhos”. E nós clamamos por um avivamento de verdade, não por um espetáculo de emoções. Clamamos pelo milagre do discernimento, pelo dom celestial de separar o precioso do vil, a verdade do erro. Nosso tempo está intoxicado de vozes, de ventos de doutrina, de promessas de prosperidade que nada têm do cheiro de Teu sacrifício. Aviva-nos com a Tua verdade! Aviva-nos com a solidez da doutrina dos apóstolos, com a profundidade insondável da Tua graça soberana. Que nossas lágrimas sejam lágrimas de convicção de pecado, não de auto-comiseração. Que nosso quebrantamento seja porta para a obediência, não para o lamento estéril.
+Eis o milagre que suplicamos: não um espetáculo para os olhos, mas uma revolução nas profundezas do ser. O milagre da fidelidade, que nos faz apegar-nos a Jesus Cristo, o mesmo em todos os tempos, rejeitando os ventos variáveis de doutrina. O milagre do contentamento, que nos faz dizer com verdade: "O Senhor é o meu auxílio". O milagre do caráter transformado, onde Tu operas em nós tanto o querer como o efetuar, para que nossa vida seja um sacrifício de louvor contínuo, o fruto de lábios que confessam o Teu nome.
 
-Grande Pastor das ovelhas, que pelo sangue da aliança eterna nos trouxeste de volta aos currais da salvação, o autor sagrado ora para que Tu nos aperfeiçoe “em todo o bem, para fazerdes a vossa vontade, operando em vós o que é agradável diante de vós”. Eis o cerne do nosso clamor, ó Deus! O milagre que suplicamos não é de fenômenos, mas de caráter. Não é de fogo que consome apenas o altar, mas fogo que consome o nosso ego, nossa rebeldia, nossa vontade própria. Opera em nós o querer e o realizar, segundo a Tua boa vontade. Toma nossa vida insípida e faz dela um sacrifício de louvor, o fruto de lábios que confessam o Teu nome. Que nossa rendição seja total. Que não guardemos reservas, nem cantos escuros onde o Teu cetro não governe.
+Portanto, Grande Pastor das ovelhas, trazido de volta pelo sangue da aliança eterna, nós nos entregamos a Ti. Aperfeiçoa-nos em todo o bem. Toma esta oração como o princípio de nossa total rendição. Que a exortação sagrada encontre terra boa em nossos corações, e que partamos deste lugar marcados pelo fogo do Teu amor, peregrinos firmes, estrangeiros fiéis, até que, na cidade que tem fundamentos, vejamos a face d'Aquele que é o mesmo, ontem, hoje e para sempre.
 
-Neste momento, Senhor, diante da exortação final – “Irmãos, rogo-lhes que suportem a minha palavra de exortação” – nós nos rendemos. Aceitamos a exortação. Aceitamos a correção. Aceitamos o chamado ao amor custoso, à fidelidade doutrinária, à vida de peregrinação e ao sacrifício de louvor. Não nos deixes partir desta oração os mesmos. Realiza o milagre da conversão contínua, da santificação profunda, do avivamento que começa no secreto da alma e transborda em amor visível ao mundo. Faze-nos ardentes. Faze-nos Teus.
-
-Em nome de Jesus Cristo, o mesmo ontem, hoje e eternamente,
-
-Amém.
+## Amém

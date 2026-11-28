@@ -10,22 +10,25 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  1 Timóteo 6   Ó Fonte da Vida, Sacode-nos do Sono  Senhor, Deus de toda graça e Pai das luzes, nós, Teus filhos, viemos diante de Ti com o coração exposto, como a terra re..."
-tags: ["amor"]
+tags: ["amor", "insonia"]
 ---
-
 # ORAÇÃO
-# 1 Timóteo 6
+<br>
+
+# 1timoteo 6
+<br>
+
+<br>
 
 ## ***Ó Fonte da Vida, Sacode-nos do Sono***
+<br>
 
-Senhor, Deus de toda graça e Pai das luzes, nós, Teus filhos, viemos diante de Ti com o coração exposto, como a terra ressequida que clama por chuva. O capítulo que hoje meditamos, estas palavras finais de um pai na fé a um filho amado, ecoam em nossos ouvidos não como mera instrução, mas como um diagnóstico severo e amoroso de nossa alma coletiva. Nós lemos sobre a piedade como grande fonte de lucro, e confessamos, com lágrimas de vergonha, que muitas vezes a temos trocado por lucro de outra ordem, mesquinho e perecível. Falamos de contentamento, enquanto nossos olhos cobiçam, nossas mãos se apertam, e nossos corações se inquietam na corrida insana por mais, sempre mais. Tu nos advertes, pela pena de Paulo, que o amor ao dinheiro é raiz de todos os males, e nós, ó Senhor, vemos essa raiz venenosa entrelaçada em nossos jardins secretos, sufocando a boa semente da Tua Palavra. Acende em nós, ó Espírito Santo, um santo descontentamento com este estado de coisas. Sacode-nos! Arranca-nos desta letargia espiritual que nos faz nomear o Teu Nome enquanto vivemos para os nossos próprios reinos.
+Ó Deus Eterno, Fonte de todo o bem e Luz imutável, diante de quem os séculos são como um dia, nós, Teus filhos errantes, prostramos nossos corações. Nós viemos das sombras de nossa própria fabricação, da poeira de nossas ambições terrenas, para o limiar do Teu santuário. Tu nos falas através da carta de um apóstolo ancião a um filho na fé, e cada palavra é um martelo a golpear a rocha de nosso autoengano. Tu declara que a piedade com contentamento é grande ganho, e nós confessamos que temos buscado ganho sem piedade e contentamento sem Ti. Nossas almas estão entorpecidas pelo sono da indiferença, embaladas pelos cantos de sereia deste mundo passageiro. Acorda-nos, ó Senhor! Sacode-nos deste torpor, pois em nosso sono estamos perdendo a glória de Tua presença e o vigor de Tua causa.
 
-Ah, Senhor Jesus, Tu que foste rico e Te fizeste pobre por nós, vemos o contraste gritante. Enquanto o mundo grita “riqueza, sucesso, reconhecimento”, Tu sussurras, na quietude da alma que se rende: “contentamento, piedade, fidelidade”. Nós nos perdemos no ruído do mundo. Nossa fé, que deveria ser um combate nobre, uma boa luta, tornou-se muitas vezes um acordo cômodo, uma trégua com os valores deste século. Clamamos por um avivamento, mas tememos o que ele possa exigir. Um avivamento verdadeiro começa com o fogo do arrependimento, que queima a palha da nossa duplicidade. Queremos ver milagres, ó Deus, mas o maior milagre que almejamos hoje é a conversão do nosso próprio coração – de um coração que ama o mundo e usa a Ti, para um coração que Te ama e usa o mundo para a Tua glória. Quebra nossa dureza. Faze-nos chorar não por bênçãos perdidas, mas pela beleza da Tua santidade, que temos desprezado.
+Senhor, nós vemos o abismo entre a riqueza que és Tu e a pobreza que escolhemos. Tu, que em Cristo esvaziastes a Ti mesmo, encontrastes nossa plenitude na mais profunda humilhação. E nós? Nós, que professamos Teu Nome, corremos atrás de migalhas douradas, chamando de tesouro o que a ferrugem consome e os ladrões roubam. O amor ao dinheiro, essa raiz amarga, cresceu em nossos corações e deu seu fruto venenoso: a inquietação, a desconfiança, a disputa mesquinha. Nós temos lutado a boa luta? Temos guardado a fé? Ou temos apenas preservado nossa comodidade, negociando a verdade por um assento à mesa dos poderosos? Incendeia em nós, ó Espírito de fogo, um desejo santo que consuma essa palha. Que nós fujamos destas coisas, não com um passo calculado, mas com o terror de um homem que foge de uma casa em chamas.
 
-Por isso, hoje, nos agarramos à exortação final, como um náufrago à tábua de salvação: “Ó Timóteo, guarda o depósito que te foi confiado.” Este depósito, esta preciosa fé, este evangelho imaculado – é a nossa única riqueza. Nós a guardaremos? Com unhas e dentes, com lágrimas e vigílias, com a coragem dos mártires e a ternura dos pastores? Senhor, não nos deixes desviar “das palavras da fé e da boa doutrina”. Em um mundo de ventos de doutrina, sê Tu a nossa âncora. Em uma era de ganância disfarçada de prosperidade, sê Tu o nosso tesouro. Em um tempo de conflitos e contendas vãs, sê Tu a nossa paz.
+Eis então a maravilha, o remédio divino para nossa doença mortal: guardar o depósito. Tu não nos mandas conquistar novos reinos, mas guardar o tesouro já confiado. A fé uma vez por todas entregue aos santos. O evangelho puro e imaculado. Este é o nosso chamado supremo: não inovar, mas custodiar; não diluir, mas defender. Em um mundo obcecado pelo novo e pelo mais, Tu nos chamas à fidelidade ao antigo e ao único. Oh, que paradoxo glorioso! A verdadeira riqueza não está em adquirir, mas em guardar; não em expandir nosso império, mas em conservar intacto o Teu testemunho. Esta é a luta nobre: manter o mandamento sem mácula, até a aparição de nosso Senhor Jesus Cristo.
 
-Concede-nos, Pai, a graça de fugir das paixões juvenis e injustas – a cobiça, a vaidade, a disputa por primazia. Coroa-nos com a coroa da justiça, não porque a mereçamos, mas porque a perseguimos, amamos a Tua vinda, e mantemos o mandamento imaculado até à Tua manifestação. Que nossa vida seja um hino de louvor Àquele que é o único soberano, o Rei dos reis e Senhor dos senhores, a quem pertencem honra e poder eterno.
+Portanto, ó único Soberano, Rei dos reis, a Ti nos voltamos. Tira nossos olhos dos tronos efêmeros e fixa-os no Teu trono eterno. Que nós, despertos e alertas, vivamos para a Tua vinda, amando-a, ansiando por ela. Que esta oração não seja um suspiro esquecido, mas o primeiro tremor do terremoto de graça que arrasa nossos ídolos e nos deixa de pé, só e seguro, sobre a Rocha que é Cristo. Faze-nos pobres em espírito para que sejamos ricos em Ti. Faze-nos descontentes com tudo, para que encontremos completo contentamento somente em Ti. Para a honra Daquele que, diante de Pôncio Pilatos, fez a boa confissão, e que vive e reina contigo. Amém.
 
-Aviva-nos, ó Deus. Começa comigo. Começa agora. Que esta não seja apenas mais uma oração, mas o gemido do parto de um novo compromisso. Em nome Daquele que, diante de Pôncio Pilatos, fez a boa confissão, Jesus Cristo, nosso Senhor e única esperança.
-
-Amém.
+## Amém

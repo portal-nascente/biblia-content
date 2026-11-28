@@ -12,19 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Coríntios 12   Ó Espírito, Une-nos em Lágrimas e Milagres  Senhor, nós, que nos chamamos pelo Teu nome, viemos a Ti hoje como um corpo despedaçado. Viemos com nossos dons..."
 tags: ["amor", "sonho"]
 ---
-
 # ORAÇÃO
-# 1Coríntios 12
+<br>
+
+# 1corintios 12
+<br>
+
+<br>
 
 ## ***Ó Espírito, Une-nos em Lágrimas e Milagres***
+<br>
 
-Senhor, nós, que nos chamamos pelo Teu nome, viemos a Ti hoje como um corpo despedaçado. Viemos com nossos dons que transformamos em troféus, com nossos ministérios que usamos como escadas, e com nossas diferenças que erguemos como muros. Olhamos para a Tua Igreja, ó Deus, e tantas vezes vemos não um corpo, mas uma coleção de membros orgulhosos, cada um clamando por sua própria importância, cada um sussurrando que seu dom é mais necessário, seu serviço mais vital. E em nosso íntimo, sabemos que este não é o Teu sonho. Este não é o milagre que o Teu Espírito veio realizar. Por isso, nós choramos. Nós nos arrependemos. E nós clamamos, como crianças perdidas, pelo sopro unificador do Teu Espírito Santo.
+Ó Espírito Eterno, Deus de toda graça e Pai de nosso Senhor Jesus Cristo, nós nos curvamos diante de Ti, reconhecendo que só Tu és o arquiteto da comunhão e o sopro que dá vida ao corpo. Nós Te adoramos, pois em Tua sabedoria infinita, não escolhestes construir um exército de soldados idênticos, mas moldaste um corpo santo, diverso e interligado, onde cada junta e cada tendão encontra seu propósito na submissão amorosa à Cabeça, que é Cristo. A Ti pertence o plano glorioso, e a Ti rendemos toda honra por este mistério sublime: muitos membros, mas um só Corpo.
 
-Nós lemos, com lágrimas nos olhos, as palavras que o apóstolo Paulo, sob Tua inspiração, gravou para nós: *“Ora, vocês são o corpo de Cristo, e cada um de vocês, individualmente, é membro desse corpo.”* Ah, Senhor! Que verdade tão gloriosa e tão brutalmente negligenciada! Nós confessamos que temos tratado o dom de profecia como um palco, o dom de servir como uma insignificância, o dom de ensinar como um trono. Temos olhado para o que brilha nos holofotes e menosprezado o que suporta o peso nos bastidores. Temos invejado a língua que fala e desprezado a mão que segura. Perdoa-nos, Pai. Perdoa esta nossa cegueira sectária, esta nossa infantilidade espiritual que fragmenta o Teu corpo e entristece o Teu Espírito. Nós precisamos de um milagre. Não um milagre de fogo no céu, mas um milagre de humildade no coração. Não um milagre de línguas estranhas, mas um milagre de amor compreensível. Um milagre que nos faça ver, de uma vez por todas, que o membro mais fraco é indispensável, e que o que parece menos honroso, nós o tratamos com honra ainda maior.
+Ah, Senhor! Com que facilidade profanamos Tua obra sagrada! Confessamos que temos tratado Teus dons santos como moeda para nosso próprio prestígio, e temos visto nossos irmãos, membros do mesmo corpo, como rivais a serem superados. Nossos olhos, cegos pela vaidade, enxergam hierarquia onde Tu estabeleceste harmonia, e veem fraqueza onde Tu declaraste honra indispensável. Nossas assembleias, que deveriam ser um retrato da unidade celestial, tantas vezes ecoam com o som surdo de egos se fragmentando. Perdoa-nos, ó Deus! Nós clamamos por um batismo de genuína humildade, por um derramamento de Tua graça que nos faça chorar não por nossos direitos, mas pela dor de um membro sequer do corpo. Une-nos, Espírito Santo, não em torno de causas passageiras, mas no choro compartilhado e no milagre comum de proclamar que Jesus é Senhor.
 
-Espírito Santo, Espírito distribuidor de dons, Espírito que sopra onde quer, nós Te suplicamos: realiza em nós o Teu avivamento. Não um avivamento de emoção vazia, mas o avivamento descrito por Paulo. Um avivamento que nos una na mesma confissão: “Jesus é Senhor!” Um avivamento onde nenhum dom seja para auto-promoção, mas todos para a edificação comum. Um avivamento onde a dor de um seja a dor de todos, e a honra de um seja a alegria de todos. Sopra sobre nossa comunidade, Espírito de unidade. Converte nosso individualismo em comunhão, nosso ciúme em celebração, nossa competição em cooperação. Faz de nós, realmente, um corpo. Um corpo que sente, que chora, que se alegra, que serve em perfeita sincronia sob a cabeça que é Cristo.
+E eis o milagre que almejamos: que nossa mais profunda necessidade se torne o palco de Tua mais gloriosa demonstração de poder. Pois quando este corpo, composto de olhos que anseiam por ser mãos, e de pés que almejam ser ouvidos, finalmente se submeter à Cabeça, então o mundo contemplará um espetáculo divino. Verão que a força da Igreja não está na uniformidade monótona, mas na diversidade harmoniosa; não no brilho solitário de um dom, mas na beleza sincronizada de todos os dons, operando em amor. A unidade em meio à diversidade será nosso testemunho mais eloquente, e a nossa fraqueza coletiva, dependente de Ti, se tornará o vaso que contém Tua força perfeita.
 
-Nós nos rendemos, Senhor. Rendemos nossa agenda em favor da Tua. Rendemos nosso brilho em favor do brilho do corpo todo. Rendemos nosso reino particular em favor do Teu Reino eterno. Derrama sobre nós um espírito de serviço alegre, de dependência mútua, de amor que cobre uma multidão de diferenças. Que as pessoas olhem para a Tua Igreja e não vejam talentos individuais, mas vejam um milagre coletivo: o milagre de muitos sendo um. O milagre do Teu amor visível em nossa unidade. Aviva-nos, ó Deus. Começa este milagre em mim.
+Portanto, faze-nos um, ó Espírito. Que nossas lágrimas, derramadas pela desunião, sejam regadas por Tua compaixão e deem fruto no milagre visível de um amor que o mundo não pode explicar. Que cada serviço humilde, cada dom exercido em fé, cada suporte silencioso, proclame ao universo que aqui reside um povo lavado pelo mesmo sangue, habitado pelo mesmo Espírito, e unido em adoração ao mesmo Senhor. Começa esta obra soberana em cada coração, para que o Corpo todo cresça em amor, edificando a si mesmo, até que cheguemos à unidade da fé e ao conhecimento do Filho de Deus.
 
-Em nome de Jesus, o cabeça da Igreja, oramos e esperamos.
-## Amém.
+## Amém

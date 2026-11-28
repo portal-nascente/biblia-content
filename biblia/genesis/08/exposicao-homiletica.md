@@ -18,14 +18,18 @@ tags: ["amor", "esperanca", "futuro", "gratidao", "perdao"]
 <br>
 
 
+
 # Gênesis 8 
 
 <br>
+
 <br>
+
 
 ## ***Do Dilúvio ao Altar: A Lembrança Divina e o Aroma da Nova Criação***
 
 <br>
+
 
 
 

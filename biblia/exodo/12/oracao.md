@@ -12,18 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Êxodo 12  O Sangue na Verga e o Fogo no Céu  Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti, não como um povo que marcha para a liberdade, ma..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Êxodo 12
+<br>
+
+# Exodo 12
+<br>
+
+<br>
+
 ## ***O Sangue na Verga e o Fogo no Céu***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti, não como um povo que marcha para a liberdade, mas como escravos ainda acorrentados aos nossos próprios Egitos. Nossas casas, ó Deus, não têm verga nem umbral; nossas portas são abertas a todos os ventos do mundo, e o anjo da morte, aquele juízo silencioso que é a nossa própria condição decaída, vagueia por nossos corredores sem encontrar o sinal que o detenha. Nós clamamos por um avivamento que seja, antes de tudo, uma Páscoa. Um milagre de sangue aplicado, não apenas celebrado. Derrama sobre nós, outra vez, o espanto solene daquela noite de vigília.
+Ó Deus Eterno, Jeová dos Exércitos, cujo braço forte e mão estendida resgataram um povo para a Tua glória, nós nos curvamos diante do esplendor da Tua justiça e do mistério da Tua graça. Contemplamos, com temor e tremor, o grande drama da redenção traçado nas sombras daquela noite no Egito, e vemos nele o glorioso evangelho de nosso Senhor Jesus Cristo. Tu és o mesmo, ontem, hoje e eternamente: o Deus que julga todo pecado e que, em amor infinito, proveu um Cordeiro.
 
-Nós Te pedimos, ó Jeová-Rafá, o Deus que sara, que nos ensines a matar o cordeiro. Rasga os nossos corações com a faca afiada do Teu Espírito, para que possamos ver, com lágrimas de arrependimento, o inocente morrendo no nosso lugar. Que cada família da Tua igreja, cada coração solitário, se reúna ao redor de um altar doméstico e confesse: este sangue é por mim. Este preço, inimaginável, foi pago pela minha libertação. **Gerhard von Rad**, em *Teologia do Antigo Testamento* (1962), lembra-nos que o sacrifício pascal não era um ritual mágico, mas um ato de obediência confiante que colocava o destino da casa sob o sinal da graça substitutiva. Aviva-nos com essa obediência, Senhor! Tira de nós a religião superficial e nos dá a fé que se agacha, que esfrega o hissopo no sangue e, com mão trêmula, marca a fronte da nossa existência.
+Aqui estamos, Senhor, um povo cujas casas carecem do sinal. Vivemos em uma terra de morte, e nossas portas estão desprotegidas. O juízo ronda, e nós, insensatos, brincamos nas trevas. Oh, ensina-nos a matar o cordeiro! Aplique ao nosso coração a faca afiada da convicção, para que vejamos o custo terrível e bendito da nossa liberdade. Que cada alma aqui se reúna, não em torno de um ritual vazio, mas de um altar pessoal, e confesse com lágrimas: este sangue é por mim. Faze-nos obedientes, Senhor. Dá-nos a fé que pega no hissopo, que se abaixa e marca, com deliberação solene, cada entrada de nossa vida com o sinal sagrado do sacrifício substituto.
 
-Faz-nos comer às pressas, com os lombos cingidos, sandálias nos pés e cajado na mão. Arranca-nos da comodidade deste mundo, desta terra de panelas de carne que nos mantêm satisfeitos na servidão. Que o pão da aflição, ázimo da sinceridade e da verdade, nos seja amargo e doce ao mesmo tempo: amargo pelo que custa deixar para trás, doce pelo destino que nos chama. Que o fogo do Teu zelo consuma em nós todo fermento da hipocrisia, do velho homem, da vida dupla. Que estejamos prontos para partir ao primeiro sinal da Tua nuvem.
+E então, ó Deus, ordena-nos que comamos às pressas. Cinge os nossos lombos com a verdade, calça os nossos pés com a prontidão do evangelho, e põe em nossa mão o cajado de peregrinos. Arranca-nos da comodidade deste Egito espiritual, onde as panelas de carne do pecado nos mantêm satisfeitos em nossa escravidão. Que o pão da aflição, sem o fermento da malícia e da hipocrisia, seja nosso alimento. Que seu sabor nos fale da pressa da hora, da urgência da partida, da doçura amarga de deixar tudo para seguir a Tua coluna de fogo.
 
-E quando o clamor se levantar em nossa geração, o clamor de um mundo sob juízo, que nossas casas sejam silêncio e paz. Que os anjos da destruição, as ideologias vazias, as epidemias de desespero, as mortes espirituais, passem por sobre nossas portas e não nos toquem. Porque o sangue do Cordeiro, o teu Filho, nosso Cristo, aspergido sobre a madeira da cruz, é nossa única e eterna proteção. Nós clamamos por um milagre de conversão, Senhor! Um êxodo em massa dos territórios do pecado. Que famílias inteiras, como naquela noite, sejam salvas pela fé no sangue. Que o Faraó do nosso orgulho seja humilhado e nos liberte para Te adorar no deserto.
+Portanto, quando o grande clamor se levantar, quando o anjo exterminador da condenação final passar, que sobre nossas almas haja um silêncio profundo e uma paz inabalável. Não por mérito de nossas mãos, mas porque a verga de nossa habitação, a madeira transversal da nossa esperança, está escarlate com o sangue precioso do Cordeiro imaculado de Deus. Que este sinal seja visto em nossa fronte, em nosso falar, em nosso viver. E que uma multidão, famílias inteiras, olhem para este sinal e creiam, partindo em um êxodo em massa das terras da servidão para a liberdade gloriosa dos filhos de Deus. Faze isto, Senhor, para a honra do Teu nome. Amém.
 
-Nós nos rendemos, Pai. Não temos outro argumento, senão o sangue de Jesus. Não temos outra esperança, senão a Tua promessa de passar por cima. Batiza a Tua igreja no fogo do Espírito que consumiu a coluna de nuvem, para que sejamos luz na escuridão e guia para os perdidos, apontando sempre, sempre, para o Cordeiro que foi morto. Que a nossa Páscoa, celebrada com lágrimas e fé, seja o prelúdio de um avivamento que varra a terra, trazendo libertação, temor e uma canção nova de louvor aos lábios dos redimidos. Nós Te esperamos, ó Deus da Passagem. Vem, e faz em nós o Teu milagre.
-## Amém.
+## Amém

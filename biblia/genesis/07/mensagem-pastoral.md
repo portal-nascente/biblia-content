@@ -17,14 +17,18 @@ tags: ["medo", "ansiedade", "luto", "mudanca", "esperanca", "futuro", "duvida"]
 
 <br>
 
+
 # Gênesis 7 
 
 <br>
+
 <br>
+
 
 ## ***Quando Deus Fecha a Porta e Ainda Assim é Graça***
 
 <br>
+
 
 
 

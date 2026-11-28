@@ -12,18 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Samuel 16   Das Cinzas do Olhar Humano ao Fogo da Tua Unção  Senhor, Deus que vês o coração, nós nos prostramos diante de Ti neste momento, não com a altivez de Eliabe, n..."
 tags: ["esperanca", "fe"]
 ---
-
 # ORAÇÃO
-# 1Samuel 16
+<br>
+
+# 1samuel 16
+<br>
+
+<br>
 
 ## ***Das Cinzas do Olhar Humano ao Fogo da Tua Unção***
+<br>
 
-Senhor, Deus que vês o coração, nós nos prostramos diante de Ti neste momento, não com a altivez de Eliabe, nem com a estatura impressionante dos filhos mais velhos de Jessé, mas com o tremor de Davi, escondido no campo, esquecido pelos homens, mas conhecido e chamado por Ti. Nós viemos das cinzas de nossos próprios julgamentos, da aridez de uma fé que, por vezes, avalia pelo exterior, que se impressiona com os vasos de aparência, mas que se esquece do óleo que só Tu podes derramar. Ah, Senhor! Rasga os céus e desce! Como precisamos que o teu Espírito, que se apoderou de Davi naquele dia em Belém, venha sobre nós com poder irresistível e transformador!
+Ó Deus Altíssimo, que habitas na luz inacessível e cujos olhos percorrem toda a terra, nós nos humilhamos diante do esplendor da tua santidade. Tu és o Oleiro, e nós somos o barro; Tu és o Pastor, e nós somos as ovelhas do teu pasto. Nós Te louvamos porque o teu trono está estabelecido sobre a justiça e o juízo, e porque a tua visão penetra as aparências mais imponentes e alcança o secreto do coração. Diante de Ti, toda a glória do homem não passa de erva que seca e flor que murcha, e só o que é forjado na fornalha do teu amor permanece para sempre.
 
-Nós confessamos, ó Deus, que temos sido como Samuel, embriagados pela lógica do mundo, procurando reis onde só há soldados, buscando força onde só há fragilidade mascarada. Nossos olhos se deslumbraram com o brilho vazio, e nosso coração se acostumou a uma religião de formas, sem o fogo da tua presença. E o espírito mau, aquele que atormentou Saul, também nos assedia com a melancolia da desobediência, com o vazio de uma vida não consagrada. Mas hoje, clamamos pelo milagre da tua eleição soberana! Ergue, do campo esquecido das nossas vidas, um coração segundo o teu coração. Unge-nos, não com o óleo que os homens veem, mas com o teu Espírito Santo, que nos capacita, nos guia e nos consola, mesmo quando as harpas precisam acalmar os tormentos que nos cercam.
+Ah, Senhor! Nós confessamos com vergonha que temos sido cegos e surdos, impressionados com a estatura e a formosura, enquanto desprezamos o contrito e o quebrantado de coração. Temos procurado vasos de ouro para a tua unção, quando Tu sempre escolhestes os vasos de barro, para que a excelência do poder seja tua e não nossa. Nosso espírito tem sido atormentado, como o de Saul, pela desobediência e pela busca de aprovação humana, e temos conhecido a secura e o deserto de uma vida que não é governada pelo teu Espírito. Unge-nos, ó Deus! Derrama sobre nós o azeite da tua graça, não para ostentação, mas para serviço; não para glória própria, mas para a honra do teu nome santo.
 
-Faz-nos ver, Pai, que o teu avivamento não começa nas multidões, mas no secreto da casa de Jessé. Não começa no trono, mas no aprisco. Começa quando paramos de olhar para as faces e nos ajoelhamos para escutar o sussurro que diz: “Levanta-te, unge-o, porque é este mesmo”. Derrama sobre esta geração, Senhor, uma unção que não se mede por dons, mas por dependência; não por eloquência, mas por intimidade contigo. Que sejamos homens e mulheres dos quais o Espírito mau fuja, não pela nossa força, mas pela doce e poderosa melodia de um coração que Te ama e Te obedece.
+Eis que reconhecemos, com temor e tremor, que o teu fogo sempre começa nas cinzas. O teu Rei é coroado no campo, entre os rejeitados, e não nos salões dos aplausos. O teu avivamento nasce no silêncio do coração quebrantado, não no clamor das multidões. Portanto, faze em nós esta obra profunda. Toma este coração, tão propenso a julgar pelas aparências, e cria em mim um coração puro, um espírito reto, renovado pelo teu Santo Espírito. Que a nossa única paixão seja ser segundo o teu coração, para que, onde quer que andemos, o espírito de angústia e de mal fuja, não diante da nossa força, mas diante da suave e poderosa presença de Cristo em nós.
 
-Nós nos rendemos. Aqui estão nossos cetros quebrados, nossas coroas de espinhos, nossa força que se esvai. Toma-nos, como tomaste aquele pastor de ovelhas, e faz de nós guerreiros do teu reino, poetas do teu louvor, adoradores em espírito e em verdade. Que a nossa vida não seja mais governada pelo olhar dos homens, mas pelo sopro constante do teu Espírito. Aviva-nos, ó Deus! Começa em mim. Começa hoje. No nome daquele que é o verdadeiro Filho de Davi, o Rei dos reis, Jesus Cristo.
+E assim, ó Senhor, rendemo-nos. Aceita estes fragmentos, estas cinzas do nosso olhar humano. Sopra sobre elas com o fogo da tua unção. Faze-nos, do mais humilde ao mais exaltado, instrumentos nas tuas mãos, para que a melodia da nossa vida seja um cântico de dependência total e de adoração incessante ao Cordeiro que foi morto e que vive para sempre. Que sejamos encontrados, não nas fileiras dos altivos, mas entre os humildes, aos quais Tu chamas pelo nome, unges com óleo e envias com poder. Para a glória do Pai, do Filho e do Espírito Santo. Amém.
 
-## Amém.
+## Amém

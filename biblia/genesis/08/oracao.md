@@ -12,64 +12,23 @@ imageUrl: ""
 tema_principal: "A Memória Divina, o Repouso da Arca e a Promessa Cósmica que Sustenta a Criação"
 tags: ["esperanca","medo","ansiedade","gratidao"]
 ---
-
 # ORAÇÃO
-
 <br>
 
-
-# Gênesis 8 
-
+# Genesis 08
 <br>
+
 <br>
 
 ## ***Oração das Águas que Cessaram e da Promessa que Permanece***
-
 <br>
 
+Ó Deus Eterno, cuja memória é o fundamento do universo e cuja lembrança é a âncora de toda esperança, nós Te adoramos. Tu és o Senhor que, enquanto as águas do juízo cobriam a face da terra, não esqueceu o Seu pacto. Teu coração voltou-Se para a arca que flutuava sobre o abismo, e o Teu propósito de graça não foi submerso pelo dilúvio da Tua própria ira. Nós nos curvamos diante de Ti, ó Soberano que comanda os ventos para secar os poços do grande abismo e que fecha as janelas do céu. A Tua fidelidade é a montanha sobre a qual a arca finalmente repousa, e o Teu repouso é a nossa única e verdadeira segurança.
 
-Deus que Te lembras quando o mundo inteiro afunda em dilúvio,  
-**lembra-Te de nós** hoje, Senhor dos ventos que secam abismos.  
-Como Noé sentiu o casco ranger sob o peso das águas furiosas,  
-assim sentimos nós o coração balançar em nossas próprias arcas cerradas,  
-onde o silêncio Teu pesa mais que as ondas e a dúvida sussurra sem cessar.
+Aqui estamos, Senhor, em nossas próprias arcas de angústia e espera. Confessamos que nossos corações são mais inquietos do que o corvo que voa sem descanso sobre as águas. Perdoa nossa ansiedade pecaminosa, nossa pressa em forçar as portas que a Tua mão ainda mantém fechadas, e nossa descrença que despreza o pequeno ramo de oliveira, enviado como prova da terra que renasce, por ansiar por uma libertação espetacular e imediata. Vivemos como se o casco que nos sustenta fosse obra do acaso, e não a maravilha da Tua preservação. Tem misericórdia de nós. Sussurra ao nosso espírito, no silêncio opressivo da espera, a verdade solene de que Tu ainda Te lembras.
 
-Perdoa-nos, ó Pai eterno, a pressa imprudente de forçar portas seladas por Tua mão soberana,  
-o desespero de soltar corvos ansiosos que voltam com as asas vazias de repouso,  
-a impaciência de desprezar ramos verdes por parecerem pequenos demais diante da vastidão das águas.  
-Confessamos diante de Ti corações inclinados ao mal desde a meninice,  
-que duvidam da Tua fidelidade mesmo quando sustentas o casco invisível sob o temporal.
+Bendito sejas pelo sopro do Teu Espírito que seca nossos dilúvios particulares. Gratidão pelo repouso concedido sobre os montes de Ararate de nossas vidas, pelos picos de esperança que emergem quando tudo parecia perdido. E quando, pela Tua graça, nossas arcas se abrirem e nossos pés pisarem em terra nova e seca, que nosso primeiro ato não seja construir um reino, mas edificar um altar. Que ofereçamos a Ti, como holocausto de gratidão, os melhores de nossos afetos, as primícias de nossa liberdade renovada, o aroma suave de uma vida que reconhece: fomos poupados não por nosso mérito, mas porque **Tu Te lembraste**.
 
-Bendito sejas pelo *rûaḥ* que sopra agora sobre nossas vidas submersas,  
-fechando as fontes do abismo que jorraram juízo,  
-selando as janelas dos céus que derramaram ira.  
-Gratidão pelo repouso silencioso sobre os montes de Ararate,  
-pelos picos que emergem no décimo mês como prova de que a terra ainda respira,  
-pelo primeiro altar erguido não para construir casa ou plantar campo,  
-mas para enviar ao céu o suave aroma da gratidão que precede todo recomeço.
+E assim, ó Deus da Aliança, firmados nesta promessa cósmica de que as estações da Tua misericórdia nunca cessarão, caminhamos para frente. Não mais temerosos das águas, mas seguros no juramento que liga o céu e a terra. Enquanto houver dia e noite, enquanto o ciclo da sementeira e da sega persistir, sabemos que a Tua fidelidade, mais firme que os montes, é o arco-íris permanente sobre a alma. A Tua memória é o nosso refúgio, e o Teu repouso, a nossa herança eterna.
 
-Sopra, Senhor, sobre nossas arcas pessoais que ainda rangem sob o peso das águas:  
-seca o dilúvio do diagnóstico que não explica, do casamento que ameaça romper,  
-da fé que balança como folha no vento da incerteza.  
-Envie a pomba com seu ramo discreto de oliveira —  
-a palavra amiga que chega na hora exata, a porta que se abre após sete dias de espera paciente,  
-a paz que pousa no coração como prova de que a terra seca já respira sob as ondas.
-
-Quando finalmente pisarmos em terra firme e as portas da arca se abrirem,  
-que nosso primeiro movimento não seja correr para projetos ansiosos ou seguranças frágeis,  
-mas curvar-nos em holocausto vivo, oferecendo-Te os melhores animais limpos de nossas reservas escassas,  
-o aroma da entrega total que sobe como incenso perante o Teu trono de misericórdia.  
-Consagramo-nos inteiramente ao suave cheiro que agradas,  
-vivos não por nossa força, mas porque **Tu Te lembras**.
-
-E quando novas águas ameaçarem subir ao nosso redor,  
-recorda-nos a Tua promessa solene que ecoa através dos séculos:  
-**"Enquanto durar a terra, sementeira e sega, frio e calor, verão e inverno, dia e noite, não cessarão."**  
-Tu que ordenas às estações obedecerem e aos ciclos cumprirem Teu propósito,  
-sustenta-nos na certeza de que nem o caos mais profundo escapa ao Teu governo soberano.
-
-> **"Então Deus lembrou-se de Noé, e toda a besta, e todo o gado que estava com ele na arca."**  
-> (Gênesis 8:1)
-
-
-*Amém.*
+## Amém

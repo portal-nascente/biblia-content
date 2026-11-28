@@ -12,25 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Números 35  Das Cidades de Refúgio ao Único Abrigo  Senhor, Deus de Israel, Deus da justiça e da misericórdia, nós nos prostramos diante de Ti, não como um povo que encont..."
 tags: ["amor", "medo"]
 ---
-
 # ORAÇÃO
-# Números 35
+<br>
+
+# Numeros 35
+<br>
+
+<br>
+
 ## ***Das Cidades de Refúgio ao Único Abrigo***
+<br>
 
-Senhor, Deus de Israel, Deus da justiça e da misericórdia, nós nos prostramos diante de Ti, não como um povo que encontrou a terra prometida, mas como pereginos ainda errantes, cujas almas clamam por um abrigo que o mundo não pode dar. Nós lemos sobre as cidades de refúgio, esses pontos de graça no mapa da Tua Lei severa, e nossos corações se partem. Pois vemos ali, em sombras e tipos, o esboço da Tua resposta definitiva para o sangue derramado, para a culpa incurável, para o fugitivo que corre sem destino.
+Ó Deus Eterno, Deus de Abraão, Isaque e Jacó, nós nos curvamos diante de Tua santidade inacessível. Tu, que ordenaste os confins da terra e estabeleceste leis imutáveis, também, em Tua sabedoria profunda, traçaste cidades de misericórdia no deserto da justiça. Nós Te contemplamos, Senhor, como o Juiz de toda a terra, Aquele que não inocenta o culpado, e também como o Pai compassivo que, desde os tempos antigos, preparou um escape para o fugitivo. Tua glória se revela tanto no relâmpago da Lei quanto no raio de esperança que aponta para um lugar seguro.
 
-Ah, Senhor! Quantos de nós somos como aquele homicida involuntário, correndo desesperado, com o som dos passos do vingador ecoando em nossos ouvidos, sentindo o fôlego da condenação em nossos pescoços. Nossas mãos estão manchadas não pelo sangue do próximo, mas pela traição aos Teus mandamentos, pela negligência do amor, pela idolatria sutil do coração. Corremos. Corremos para os braços vazios do sucesso, para a distração barulhenta do entretenimento, para as filosofias ocas que prometem paz e só entregam mais deserto. E em todas essas cidades falsas, o vingador nos alcança. A culpa nos assombra. A sentença paira.
+Agora, nossas almas clamam a Ti como aqueles que, involuntária e voluntariamente, derramaram sangue. A culpa é nossa herança, e ouvimos os passos do Vingador em nossos próprios corações. Corremos, ó Senhor, para abrigos falsos e cidades que desmoronam; buscamos justificação em nossos próprios feitos, refúgio em filosofias ocas, e encontramos apenas deserto e desespero. O sangue do nosso pecado clama da terra contra nós, e não temos para onde ir. Nossas mãos estão manchadas, nossas consciências acusam, e a sentença da Tua santa Lei nos persegue até os confins do nosso ser. Somos homicidas do amor, assassinos da paz, e o clamor por justiça nos cerca.
 
-Mas Tu, ó Deus, em Tua sabedoria insondável, já delineavas o plano perfeito. **Christopher J.H. Wright**, em *Numbers* (2021), nos lembra que essas cidades eram um "testemunho poderoso do valor que Deus atribui à vida humana e da provisão de misericórdia mesmo dentro dos parâmetros da justiça". Tu estabeleceste um caminho de fuga. Um lugar onde o fugitivo, agarrando-se às pontas do altar, poderia viver. E hoje, nós clamamos: onde está esse lugar para a nossa alma? Nós sabemos a resposta, e é esse conhecimento que nos arrebata em lágrimas de gratidão e terror santo.
+Mas eis o Teu mistério glorioso! As cidades de refúgio eram sombras fracas do Teu Filho amado, o Senhor Jesus Cristo. Ele é a verdadeira Cidade, o Abrigo eterno, cujos limites são Suas feridas abertas. Ao fugirmos para Ele, cruzando pela fé os portais de Seu lado traspassado, o Vingador deve parar. A justiça é satisfeita, pois o Sumo Sacerdote morreu, e vive para sempre. Aqui, na Pessoa do Crucificado, a misericórdia triunfa sobre o juízo. Oh, doce e soberano abrigo! Não somos mais fugitivos errantes, mas residentes seguros na fortaleza inexpugnável da graça.
 
-Jesus. O Teu Filho. A nossa Cidade de Refúgio verdadeira, eterna, inabalável. Não um mero território na montanha de Efraim, mas uma Pessoa. O Sumo Sacerdote que não morre, assegurando que o nosso refúgio é perpétuo. Nós, homicidas do amor, assassinos da inocência, culpados de alta traição contra o céu, corremos para Ele. E ao cruzarmos os limites da Sua graça, simbolizados pelo Seu corpo partido e sangue derramado, o vingador — a Lei, a acusação, a morte — deve parar. Ele não pode entrar. Aqui, estamos seguros. Aqui, a justiça foi satisfeita no próprio Substituto. Aqui, a misericórdia reina.
+Portanto, desperta, ó Senhor, um avivamento de fuga neste mundo adormecido. Que milhares, sentindo o hálito da condenação, larguem seus fardos e corram, desesperados, para o único Refúgio. E a nós, que já encontramos segurança, concede um temor santo, para que nunca ousemos vagar além dos limites de Tua graça, recordando que nossa segurança repousa não em nossa posse, mas na vida perpétua do nosso Sumo Sacerdote. Até que, naquele dia, entremos na pátria celestial, onde o pecado e o vingador não existem mais, e nosso refúgio se funda na visão eterna do Teu rosto.
 
-Por isso, Senhor, nós não oramos por um avivamento de emoções vazias. Clamamos por um avivamento da fuga! Um despertar coletivo de almas que, finalmente percebendo a sentença de morte sobre suas vidas, largam tudo e correm, desesperadas, em direção ao Calvário. Que Tua Igreja não seja um clube de discussão, mas uma placa de sinalização, apontando com dedos trêmulos e vozes embargadas para a única Cidade de Refúgio: "Corra para Cristo! Ele é o caminho! Ele é o abrigo! O Vingador do sangue está às suas costas, mas há graça na colina do Gólgota!"
-
-Faze-nos ver, com clareza cortante, o sangue em nossas mãos. Tira de nós a ilusão tola de que somos inocentes. Quebranta nosso orgulho que prefere morrer fugindo no deserto do pecado a se render ao abrigo da cruz. E então, quando estivermos seguros em Cristo, livra-nos da presunção. Pois o texto é claro: o refugiado que saísse dos limites antes da morte do sumo sacerdote seria entregue ao vingador. Oh, que lição solene! A segurança não está em nosso péssimo desempenho, mas na obra consumada do nosso Eterno Sumo Sacerdote. Nós permanecemos seguros porque Ele vive para sempre. Nossa liberdade final só virá quando formos para a pátria celestial, a Nova Jerusalém, onde não haverá mais necessidade de refúgio, porque o Pecado, o grande homicida, estará para sempre banido.
-
-Senhor, derrama este milagre. O milagre da convicção de pecado. O milagre da fuga para Jesus. O milagre da segurança que santifica. Que nossas vidas, salvas da condenação, se tornem santuários de Tua justiça e misericórdia, mostrando ao mundo onde está o verdadeiro Abrigo. Nós nos rendemos. Não à culpa, mas ao Refúgio. Não ao medo, mas ao Sumo Sacerdote. Não a nós mesmos, mas a Ti.
-
-Em nome de Jesus, a nossa Cidade de Refúgio, oramos.
-
-## Amém.
+## Amém

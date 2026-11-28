@@ -12,20 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  João 13  Às Margens da Bacia e da Cruz  Senhor, nós, que nos chamamos pelo Teu nome, viemos hoje à beira deste texto sagrado como mendigos de milagre. Nossas almas estão s..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# João 13
+<br>
+
+# Joao 13
+<br>
+
+<br>
+
 ## ***Às Margens da Bacia e da Cruz***
+<br>
 
-Senhor, nós, que nos chamamos pelo Teu nome, viemos hoje à beira deste texto sagrado como mendigos de milagre. Nossas almas estão secas, nossos joelhos, duros; nossos corações, acostumados ao trono, não à toalha. E aqui, no silêncio solene do cenáculo, Tu Te levantas. O Verbo eterno, que vestiu a glória inacessível, despe-se dela. O Rei do universo, diante de quem serafins cobrem o rosto, cinge-Se com um linho grosseiro e Se ajoelha no pó de nossa estrada. É um escândalo de amor, Senhor, um tremor nos alicerces do mundo. E nós, Senhor, nós que discutimos sobre primazia e grandeza, ficamos paralisados, olhos arregalados, diante da divina inversão de todos os nossos valores.
+Ó Deus Altíssimo, cujo trono é nos céus e cujo domínio é sobre toda a terra, nós nos prostramos diante de Ti com reverência e assombro. Contemplamos o mistério insondável de Tua glória, que, em Cristo, vestiu-se de humildade. O Senhor da glória, diante de quem os exércitos celestiais tremem, ajoelha-Se no pó do cenáculo, cingido com um linho de servo. Em Tua sabedoria infinita, escolheste revelar o poder da realeza na forma de um escravo, e a grandeza da divindade no ato de lavar pés empoeirados. Teu amor é um abismo que desafia toda a nossa lógica, e nós só podemos nos maravilhar e adorar.
 
-Oh, Deus de humildade insondável! Tu, que conheces todas as coisas, conheces também a sujeira que carregamos nos pés. A poeira do egoísmo, a lama da ambição secreta, o lodo ressequido de mágoas não perdoadas. E em vez de nos apontar o dedo, Te inclinas. Em vez de pronunciar sentença, pegas a bacia. A água clara, Senhor, a água que Tu mesmo derramas, não é apenas para os pés, mas para a alma. É o milagre da purificação que não vem de nossos esforços, mas de Tua graça que Se abaixa. Lava-nos, Senhor! Lava-nos completamente! Não apenas os pés, mas as mãos e a cabeça. Mergulha-nos neste Teu amor que nos precede, que nos surpreende, que nos desarma. Que esta água seja para nós um batismo de lágrimas, um dilúvio de arrependimento que arraste toda a nossa altivez.
+Eis-nos aqui, Senhor, com os pés sujos. A poeira do caminho deste mundo, a lama de nossa própria vaidade e o lodo de nossos pecados mais secretos aderem a nós. Nós, que tão frequentemente buscamos os lugares mais elevados, fomos encontrados por Ti nos cantos mais baixos. Tu, que conheces perfeitamente a nossa imundície, não nos apontas com dedo de acusação, mas Te inclinas com a bacia e a toalha. Oh, lava-nos! Lava-nos completamente! Derrama sobre nossas almas a água pura da Tua graça, que flui do Teu lado ferido. Quebra nosso orgulho com o espetáculo do Rei ajoelhado. Purifica-nos com este amor que não se envergonha de nossa vileza, mas que a toca e a santifica.
 
-Tu disseste: “Se Eu, sendo o Senhor e o Mestre, vos lavei os pés, também vós deveis lavar os pés uns dos outros.” Aqui está o modelo, Senhor. O milagre não é apenas receber Tua lavagem, mas tornar-nos, nós mesmos, bacias ambulantes. Converter nossa força em serviço, nosso conhecimento em colo, nosso discurso em silêncio que se ajoelha. Arranca de nós, Pai, esta doença da comparação, este veneno da competição disfarçada de zelo. Faze-nos ver no rosto do mais frágil, do mais difícil, do mais distante, os próprios pés empoeirados que Tu, com ternura infinita, lavaste. Dá-nos a coragem da toalha e a alegria da bacia.
+Eis então o mandamento que segue o milagre. Tu não nos deixas apenas como beneficiários pasmos, mas nos chamas a ser canais deste mesmo amor humilde. Ordenas-nos que, tendo recebido a lavagem do Mestre, nos tornemos servos uns dos outros. Este é o sinal do verdadeiro discípulo: não a primazia, mas a toalha; não a coroa, mas a bacia. Concede-nos, ó Espírito Santo, a mente de Cristo, para que encontremos nossa verdadeira grandeza em nos rebaixarmos, nossa verdadeira honra em honrar o menor dos nossos irmãos. Que vejamos em cada rosto cansado e em cada pé empoeirado uma oportunidade sagrada de refletir o amor que primeiro nos lavou.
 
-E depois, Senhor, depois da toalha e da água, vem o pão partido. “Em verdade, em verdade vos digo que um de vós me trairá.” No mesmo ambiente do amor mais sublime, a sombra da traição se alonga. E Tu, que conhecias o coração de Judas, lhe deste o pão molhado, o último gesto de amizade íntima. Até ao fim amaste. Até ao fim serviste. Até ao fim Te entregaste. É este o amor que pedes de nós? Um amor que serve mesmo sabendo-se traído? Que se inclina mesmo ante a ingratidão certa? É humanamente impossível, Senhor. Por isso clamamos: derrama sobre nós o Teu Espírito! Faz-nos participantes desta Tua natureza divina. Que nosso amor não seja uma reação, mas uma irradiação. Um milagre contínuo de graça que flui de Tua comunhão para nós.
+Portanto, ó Pai, faze de Tua igreja um cenáculo contínuo, um lugar onde o milagre da humildade divina seja repetido em atos de serviço comum. Que nosso amor não seja um mero sentimento, mas o amor ativo e sacrificial que até mesmo se inclina para o traidor com um último gesto de graça. Até que Ele venha, e toda a servidão ceda lugar à glória, e toda a lágrima seja enxugada, mantém-nos ajoelhados junto à bacia, lavando e sendo lavados, no poder do nome de Jesus, nosso Senhor que é Servo de todos. Amém.
 
-“Um novo mandamento vos dou: que vos ameis uns aos outros; assim como Eu vos amei, que também vos ameis uns aos outros.” Este é o sinal, a bandeira, a evidência do avivamento que suplicamos. Não em êxtase vazio, mas em joelhos lavadores; não em discurso inflamado, mas em silêncio servil; não em conquista de espaços, mas em entrega de direitos. Aviva-nos, Senhor! Começa em mim. Quebre minha resistência, dissolve meu orgulho, incendeia meu coração com este fogo de amor humilde. Faz da Tua Igreja, não um monumento, mas uma bacia. Uma comunidade de pecadores lavados, que lavam. Até que Ele venha. Até que o milagre do cenáculo se consuma no banquete da eternidade.
-
-Nós Te pedimos, ó Trino Deus, na autoridade do Nome que está acima de todo nome, Jesus Cristo, nosso Senhor e Mestre que Se fez Servo.
-## Amém.
+## Amém

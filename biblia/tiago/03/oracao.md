@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Tiago 3  Ó Fogo do Céu, Domina Esta Língua  Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti neste instante, não como mestres, mas como discípu..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Tiago 3
+<br>
+
+<br>
+
 ## ***Ó Fogo do Céu, Domina Esta Língua***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti neste instante, não como mestres, mas como discípulos quebrados. O capítulo que temos diante de nós, este Tiago 3, é um espelho implacável. E ao olharmos, não vemos teólogos, não vemos oradores eloquentes; vemos apenas a selvageria indomada de um pequeno membro, este mundo de iniqüidade que é a nossa língua. Vem, Espírito Santo. Sopra sobre este vale de ossos secos de nossa comunicação. Traz avivamento. Começa um milagre aqui, dentro de nós.
+Ó Pai Eterno, Deus de toda graça e verdade, diante de Ti nos humilhamos, reconhecendo que Tu és santo em todas as Tuas palavras e perfeito em todos os Teus caminhos. Tu ordenaste os mundos com uma palavra e sustentas todas as coisas pelo poder da Tua vontade. A nossa boca, porém, este instrumento que deveria proclamar Tua glória, tornou-se uma fonte de contradição, um pequeno membro que se rebela contra o Teu governo. Nós nos curvamos, ó Soberano, suplicando que o Teu olhar de fogo purificador repouse sobre este nosso profundo pecado, pois só a Tua majestade pode trazer ordem a este caos.
 
-Nós confessamos, ó Pai, que tratamos com leveza este freio. Colocamos bits na boca de cavalos poderosos e nos gabamos de guiá-los, mas nossa própria língua, este leme minúsculo, dirige o curso de toda a nossa vida para o abismo. Quantos navios, Senhor, quantas relações, quantos ministérios naufragaram pelo fogo devastador que saiu desta pequena chama? Nós incendeiamos florestas inteiras de reputações com um comentário. Poluímos fontes de amor com o veneno do sarcasmo e da murmuração. Falamos de doutrina pura com lábios que, momentos antes, bendizíamos a Ti, ó Senhor e Pai, e amaldiçoávamos os homens, feitos à Tua semelhança. Isto não deve ser assim, ó Deus. Isto não pode ser assim. Rasga o céu e desce. Faz em nós o que não podemos fazer: domar o indomável.
+Confessamos com angústia que esta língua, que deveria bendizer o nosso Senhor, tornou-se um mundo de iniquidade, incendiando o curso da nossa vida. Ela é um freio que não controlamos, um leme minúsculo que nos conduz para os rochedos da discórdia e da morte. Quantas vezes, ó Deus, as nossas palavras, doces como mel no momento, revelaram-se veneno amargo, destruindo a paz e manchando a Tua imagem nos nossos irmãos. Proclamamos a sabedoria com lábios que, no mesmo instante, abrigam a mentira e o ciúme amargo. Tem misericórdia de nós! Este duplo ânimo expõe a pobreza da nossa alma. Nós não podemos domá-la. Só Tu, ó Espírito Santo, podes submeter esta força selvagem e acender nela um fogo diferente, o fogo do amor puro que desce do alto.
 
-Ah, Senhor! Tiago nos grita que a sabedoria que desce do alto é, antes de tudo, pura. Pura. E nós, cheios de ciúme amargo e espírito faccioso, chamamos de “zelo pela verdade” ao que é, no fundo, vaidade disputando um trono. Nós nos gloriamos em nossa astúcia, em nosso debate afiado, e chamamos isso de sabedoria. Mas é terrena, animal e demoníaca. É demoníaca, Senhor! E produz confusão e toda obra má. Nós estamos cansados desta colheita de discórdia. Estamos exaustos do sabor amargo de palavras que não nasceram da cruz.
+Eis a maravilha do Teu evangelho, ó Deus: Tu não nos mandas uma simples correção, mas enviaste Aquele que é a própria Palavra encarnada. Jesus, o Cordeiro mudo diante dos seus tosquiadores, cuja língua só proferiu graça e verdade. Nele, a sabedoria celestial se fez carne—pura, depois pacífica, tratável, cheia de misericórdia. A cruz é o juízo final sobre a nossa fala orgulhosa e o início de uma nova criação. Quando nos rendemos, confessando nossa total incompetência, é para que sejamos enchidos dEle. Então, nossas palavras podem tornar-se sementes de justiça, plantadas em paz por aqueles que promovem a paz.
 
-Por isso, hoje, clamamos por um milagre. Não um milagre espetacular lá fora, mas um milagre silencioso e catastrófico aqui dentro. Nós nos rendemos. Tomamos este freio, este bit, este leme, e os depositamos aos pés do Cordeiro que foi morto. Aquele que, sendo a própria Palavra, em silêncio foi levado ao matadouro. Aquele cuja língua não proferiu engano nem retaliação. Jesus, Mestre e Senhor, nós não temos sabedoria para governar este membro. Nós nos declaramos incompetentes. Insanos. Em necessidade desesperadora.
+Portanto, faz desta nossa confissão desesperada o princípio de um avivamento íntimo. Que cada sílaba seja passada pelo crivo da cruz. Transforma esta fonte de água salobra em um manancial de bênção, para que a nossa comunicação, finalmente domada pela graça, não traga glória a nós, mas sirva como um cântico claro e puro de louvor à Tua bondade. Faz-nos instrumentos de paz, começando pela ponta da nossa língua, até que toda a nossa vida seja um hino à sabedoria que vem do alto. Em nome de Jesus, o Verbo vivo, oramos.
 
-Derrama sobre nós a sabedoria que do alto vem. Faz-nos misericordiosos. Faz-nos pacíficos. Treatáveis. Cheios de misericórdia e de bons frutos. Imparciais. Sinceros. Que nossa fala seja um rio de justiça semeada em paz, para aqueles que promovem a paz. Que cada sílaba seja filtrada pela pureza de Cristo. Que antes de falar, perguntemos: isto é puro? Isto é pacífico? Isto é benigno? Isto edifica? Isto reflete o caráter do meu Rei?
-
-Faz desta oração o início de um avivamento da língua. Um mover do Teu Espírito que comece no púlpito, desça aos bancos, invada os lares e transforme as conversas nos corredores. Converte-nos, Senhor. Converte nossa comunicação. Faz de nós, que fomos fontes de água salgada e amarga, fontes de água doce. Faz este milagre. Nós cremos. Ajuda a nossa incredulidade. Nós esperamos, em lágrimas e rendição, pelo fogo do céu que santifica, e não pelo fogo do inferno que destrói. Em nome de Jesus, o Verbo feito carne, oramos.
-
-## Amém.
+## Amém

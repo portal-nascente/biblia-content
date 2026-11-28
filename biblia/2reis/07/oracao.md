@@ -12,18 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Reis 7   Ó Portas da Graça, Abri-vos!  Senhor, Deus dos exércitos, Deus da provisão inesperada, nós nos prostramos diante de Ti como aqueles leprosos à porta de Samaria s..."
 tags: ["medo"]
 ---
-
 # ORAÇÃO
-# 2Reis 7
+<br>
+
+# 2reis 7
+<br>
+
+<br>
 
 ## ***Ó Portas da Graça, Abri-vos!***
+<br>
 
-Senhor, Deus dos exércitos, Deus da provisão inesperada, nós nos prostramos diante de Ti como aqueles leprosos à porta de Samaria sitiada. Nossa alma é uma cidade cercada pela fome do espírito, pelos exércitos da dúvida, pelo silêncio ensurdecedor da aparente ausência. Vivemos dentro de muros altos de racionalismo e autossuficiência, ouvindo, talvez, a promessa de Tua palavra, mas olhando para a escassez de nossos celeiros e a palidez de nossa fé. Ah, Senhor! Rodeia-nos o som de nossos próprios gemidos, e já nos acostumamos ao sussurro da morte. Rendemo-nos à lógica do desespero.
+Ó Deus eterno, Jeová-Jireh, nosso Provedor nos montes do desespero, nós nos achegamos a Ti com a alma sitiada. Os muros de nossa própria razão erguem-se altivos contra a luz da Tua promessa, e a fome do coração nos faz ouvir apenas o eco de nossa própria fraqueza. Vivemos como prisioneiros dentro dos bastiões do temor, contemplando a escassez de nossa fé, enquanto o fantasma da necessidade sussurra palavras de rendição aos nossos ouvidos. Ah, Senhor! Nossos portões estão fechados com as trancas do "como será possível?", e nossa visão não ultrapassa a muralha da circunstância presente. Estamos encurralados, não por arame farpado, mas pela lógica cruel da impossibilidade humana.
 
-Mas Tu, ó Deus, cujo ouvido não está pesado para ouvir, cujo braço não está encolhido para salvar, rompeste o cerco com o rumor de Tuas carruagens invisíveis. Fizeste tremer a terra com o peso de Tua glória, e o inimigo, aturdido pelo terror do Santo, fugiu deixando para trás não migalhas, mas banquetes; não promessas, mas realidade. As portas da cidade, antes barradas pelo medo, tornaram-se limiares de um milagre. Os primeiros a crer, a dar um passo na direção do rumor da graça, foram os mais desprezados, os leprosos. Eles tocaram a abundância com suas mãos contaminadas, e sua descoberta não foi para si só, mas para toda uma cidade que morria de fome à sombra da salvação.
+Mas Tu, ó Soberano dos exércitos invisíveis, não Te agradas do cerco da alma que Tu amas. Tu fazes tremer a terra com o rumor dos pés da Tua salvação. Fazes fugir, pelo terror do Teu nome, legiões inteiras de desespero e dúvida que acampavam contra nós, deixando para trás não um mero alívio, mas riquezas imerecidas, provisões que não semeamos, banquetes preparados para os famintos. As portas da graça, que julgávamos ferrolhadas, estão escancaradas diante do passo vacilante daquele que crê no rumor do Teu poder. Os primeiros a adentrar os campos da abundância foram os mais indignos, os excluídos, os que nada tinham a perder senão a sua própria morte. Eles tocaram a realidade do Teu milagre e, saciados, correram não para esconder, mas para proclamar a boa nova aos que ainda pereciam dentro dos muros.
 
-Senhor, clamo por esse rumor! Faz tremer outra vez os arraiais da nossa alma acomodada. Que o som de Tuas carruagens de graça disperse os exércitos do ceticismo que nos sitiam. Arranca-nos da letargia espiritual desses portões! Impulsiona-nos, como aqueles homens, a dar o primeiro passo rumo ao rumor da Tua promessa, ainda que tudo à nossa vista grite escassez e impossibilidade. Não permitas que nos contentemos em morrer dentro dos muros, quando a Tua provisão, rica, imerecida e completa, está espalhada no vale, apenas a um passo de obediência.
+Portanto, clamamos a Ti, ó Deus do rumor sobrenatural! Faze tremer novamente os arraiais da nossa incredulidade. Dissipa, com o vento do Teu Espírito, os exércitos do medo que nos cercam. Arranca-nos da paralisia deste portão, onde apenas contemplamos nossa ruína. Impulsiona-nos a dar aquele passo tolo de fé, a caminhar em direção ao som das Tuas carruagens de misericórdia, ainda que nossos olhos vejam apenas o deserto. Não nos deixes perecer de inanição espiritual, quando a apenas uma distância de obediência está espalhado o banquete da Tua fidelidade.
 
-Aviva-nos, ó Espírito Santo! Converte nosso ouvido interior para ouvir, acima do barulho do mundo e do sussurro do desespero, o estrondo sobrenatural da Tua salvação em marcha. Que sejamos os primeiros a correr em direção a ela, e que, tendo provado da Tua bondade, não possamos calar. Que nossa descoberta se torne anúncio, nosso alívio se torne testemunho, e nossa cidade espiritual, faminta e descrente, seja saciada pelo banquete da Tua graça revelada. Faze-nos arautos do milagre, portadores da boa nova: o cerco foi quebrado, o inimigo fugiu, e há pão em abundância às portas, para todo aquele que crer e se lançar.
+E quando, pela graça, dermos esse passo e tocarmos a Tua provisão, transforma nossa alma saciada em voz que clama nas ruas da nossa própria Jerusalém interior. Que não possamos conter a notícia de que o inimigo fugiu, que o cerco foi rompido, e que há vida e abundância para todos os que estão prestes a morrer. Faz de nós, os indignos que primeiro ousaram crer, arautos do Teu livramento. Para que a cidade inteira da nossa vida seja salva, e o Teu nome seja glorificado, não pelo nosso mérito, mas pelo estrondo irresistível da Tua graça em marcha. Amém.
 
-Nós nos rendemos, Senhor. Não à fome, mas ao milagre. Não ao rumor do medo, mas ao rumor da Tua graça. Arrebata-nos. Amém.
+## Amém

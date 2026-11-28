@@ -12,22 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Samuel 2   Ó Deus das Transições e dos Tronos Inquietos  Senhor, Deus de Abraão, de Isaque e de Jacó, Deus do nosso pai Davi, nós nos prostramos diante de Ti neste moment..."
 tags: ["batalha"]
 ---
-
 # ORAÇÃO
-# 2Samuel 2
+<br>
+
+# 2samuel 2
+<br>
+
+<br>
 
 ## ***Ó Deus das Transições e dos Tronos Inquietos***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Jacó, Deus do nosso pai Davi, nós nos prostramos diante de Ti neste momento de memória sagrada. Lemos, com o coração apertado, o capítulo que narra o início de um reino dividido, a dolorosa transição em que a unidade de Israel se racha como um vaso de barro ao sol. Em Hebrom, um homem segundo o Teu coração é ungido rei sobre Judá, enquanto em Maanaim, sobre as águas turvas da política e da lealdade mal dirigida, um filho desventurado é levantado sobre Israel. Ó Jeová, vemos aqui o retrato da nossa própria condição: almas divididas entre a Tua soberana vocação e os tronos que, em nossa rebeldia, insistimos em construir.
+Ó Deus Eterno, Jeová dos Exércitos, cujo trono está fixado acima de todas as transições da terra, nós Te adoramos. Tu és o Rei dos reis, o único que estabelece autoridades e as remove, que ordena os passos dos homens e os limites das nações. Diante de Ti, as coroas deste mundo são folhas murchas ao vento, e os palácios, castelos de areia à beira-mar. Nós contemplamos, com reverente temor, a Tua soberania absoluta, que governa até mesmo os conflitos dos homens, extraindo dos conselhos humanos o cumprimento dos Teus propósitos imutáveis. A Ti pertencem o reino, o poder e a glória, para sempre.
 
-Nós clamamos por avivamento, Pai, porque estamos cansados de reinar sobre os nossos pequenos Maanaims. Estamos exaustos de governar os territórios estreitos do nosso orgulho, da nossa mágoa cultivada, da nossa justiça própria. Como Abner, que moveu exércitos por uma causa morta, nós gastamos nossas forças em batalhas que não honram o Teu Ungido. A cena em Gibeom, onde doze jovens de Benjamim e doze de Judá se matam mutuamente, é a imagem lírica e trágica da nossa guerra interior, da luta fratricida que traímos dentro das muralhas da nossa alma. Derrama, Senhor, o milagre da unidade que só vem do Teu Espírito! Quebra as lanças da nossa resistência e faze de nossos corações um só Hebrom, onde apenas Cristo seja entronizado.
+Ah, Senhor! Nossas almas são reinos divididos, tronos inquietos erguidos em oposição ao Teu governo suave. Confessamos que temos governado em Maanaim, no território da ambição egoísta e da lealdade mal empregada. Temos gastado nossas forças, como aqueles jovens em Gibeom, em conflitos fratricidas que só produzem morte e separação. Nossas guerras são inúteis, nossas conquistas, vazias. Estamos cansados, ó Deus, de reinar sobre estas cinzas. Derrama sobre nós o Teu Espírito de unidade e submissão! Quebra o cetro da nossa rebeldia e unge o nosso interior para que reconheçamos apenas a Cristo como nosso legítimo e amado Soberano.
 
-Em lágrimas, confessamos que temos sido como os homens de Abner, perseguindo um passado que Tu já julgaste, ou como os de Joabe, movidos por uma lealdade mais à família e à vingança do que ao Teu reino eterno. Nossas estradas são as estradas de Giaom, manchadas pelo conflito inútil. Nossas fontes são a fonte de Sira, onde nos debruçamos mais para o combate do que para o refrigério. Ah, Senhor! Precisamos do milagre da rendição. Precisamos que o Teu fogo consuma o altar da nossa ambição e que a Tua voz, mais doce que o som de muitas águas, declare sobre nós: “Vós sois o meu povo, e eu sou o vosso Deus.”
+Faze-nos ver que toda perseguição a sombras do passado, como a de Abner, e toda vingança ardente, como a de Joabe, são estradas que terminam à beira do ribeiro de Besor, na exaustão e na derrota. Converte-nos de nossos caminhos. Que nossa consulta não seja mais com os mortos ou com nossa própria astúcia, mas com o Urim e Tumim do Teu Santo Espírito. Que cada passo nosso seja dado sob o Teu "sim" soberano.
 
-Por isso, clamamos. Clamamos por conversão não apenas do ímpio, mas da Igreja adormecida. Clamamos por milagres que não sejam espetáculos para os olhos, mas terremotos que nivelam os montes da nossa autossuficiência e elevam os vales da nossa humildade. Que assim como Davi, em meio à complexidade sangrenta daqueles dias, consultava a Ti a cada passo, nós também sejamos um povo de oração, um povo que não avança sem o “sim” do Urim e Tumim do Teu Espírito Santo.
+Portanto, rendemo-nos. Rasga os céus e governa, ó Deus de Davi. Que a Tua vontade, perfeita e unificadora, seja feita no campo de batalha dos nossos corações. Faze de nossa história um cântico de adoração ao único Rei, para que, em nós, o Teu nome seja glorificado, o Teu reino avance e a Tua vontade celestial se manifeste nesta terra de transições. Nós esperamos somente em Ti.
 
-Rasga os céus, ó Deus, e desce! Que as colinas da nossa indiferença se derretam diante de Ti. Faze-nos um povo de Judá, que reconhece o seu verdadeiro Rei, e não de Israel, que segue uma sombra de reino. Entrega-nos, completamente, à Tua soberana e boa vontade. Que a nossa história não seja mais escrita nas margens do ribeiro de Besor, com os cansados e amargurados, mas nos salmos de adoração da cidade do grande Rei.
-
-Nós nos rendemos. Nós clamamos. Nós esperamos. Faz em nós, para além de toda a nossa compreensão, aquilo que é agradável aos Teus olhos. Para que o Teu Nome seja glorificado, e o Teu reino venha, e a Tua vontade seja feita na terra dividida dos nossos corações, assim como é no céu da Tua perfeita unidade.
-
-## Amém.
+## Amém

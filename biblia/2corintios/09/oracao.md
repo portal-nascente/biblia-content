@@ -12,18 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Corintios 9   Das Mãos Vazias ao Celeiro da Graça  Senhor, Deus da semente e da colheita, nós nos apresentamos diante de Ti com as mãos abertas, mas muitas vezes vazias d..."
 tags: ["amor", "ansiedade", "medo"]
 ---
-
 # ORAÇÃO
-# 2Corintios 9
+<br>
+
+# 2corintios 9
+<br>
+
+<br>
 
 ## ***Das Mãos Vazias ao Celeiro da Graça***
+<br>
 
-Senhor, Deus da semente e da colheita, nós nos apresentamos diante de Ti com as mãos abertas, mas muitas vezes vazias de verdadeira generosidade. Nosso coração é um campo árido, onde a ansiedade pelo amanhã semeia o espinhal do egoísmo, e a desconfiança na Tua provisão seca os brotos da alegria em dar. Como a igreja em Corinto, ouvimos o apelo, concordamos com a necessidade, mas nossa alma titubeia, presa ao cálculo humano e ao temor da escassez. Nós Te clamamos por um milagre, ó Deus: o milagre de um coração transformado, que não dá por obrigação ou ostentação, mas que transborda da fonte inesgotável do Teu amor derramado em nós.
+Ó Deus, Pai de toda misericórdia e Fonte de todo bem, nós nos curvamos diante de Ti, o Senhor da seara. Tu ordenas as estações, governas a chuva e o sol, e fazes brotar da terra o pão para o faminto. Nossas vidas, nossas posses, até mesmo o fôlego em nossos pulmões, são empréstimos da Tua mão generosa. Tu és o doador por excelência, Aquele que não retém o Seu próprio Filho, mas O entrega livremente por nós. Reconhecemos que diante da Tua abundância infinita, nossa maior riqueza é a pobreza de espírito que clama pela Tua graça.
 
-Tu disseste, através do apóstolo Paulo, que “Deus ama a quem dá com alegria”. Esta palavra nos confronta e nos convida. Não é sobre a quantia, Senhor, mas sobre a qualidade da alma que a oferece. Arranca de nós, Pai, esta lógica mundana de reter, de guardar, de acumular como se a vida consistisse na abundância dos bens. Quebra em nós o ídolo da segurança terrena. Nós Te pedimos um avivamento da graça do dar – um mover do Teu Espírito que comece no silêncio do nosso quarto, no segredo da nossa contabilidade, e se estenda até as ofertas públicas e os atos secretos de misericórdia. Que a nossa mão direita não saiba o que faz a esquerda, e que ambas se movam por um impulso único: gratidão.
+E é com essa pobreza que nós vimos, Senhor. Confessamos que nossas mãos, embora abertas em gesto, estão muitas vezes fechadas em coração. A ansiedade pelo amanhã estrangula a alegria do dar. O cálculo mesquinho substitui a confiança ousada. Tememos a escassez mais do que cremos na Tua fidelidade, e semeamos com mesquinhez, esperando, contraditoriamente, uma colheita abundante. Arranca de nós, ó Espírito Santo, esta raiz venenosa de desconfiança! Quebra o jugo do eu que nos prende, e faze de nossos corações solo fértil, onde a Tua Palavra sobre a alegria de dar brote em atos espontâneos e livres.
 
-Faz-nos compreender, com lágrimas de arrependimento e de alegria, a Tua promessa gloriosa e desafiadora: “Aquele que supre a semente ao que semeia e o pão para alimento, também suprirá e multiplicará a sementeira de vocês e aumentará os frutos da sua justiça”. Nós confiamos nesta palavra, não como uma fórmula para o enriquecimento, mas como a certeza de que ao nos esvaziarmos por amor, Tu nos encherás de Ti mesmo. Que a nossa generosidade, fruto deste avivamento, não apenas supra necessidades, mas transborde em muitas ações de graças a Ti. Que cada recurso compartilhado seja uma semente de louvor lançada ao coração do necessitado, para que ele, também, levante os olhos ao céu e Te bendiga.
+Oh, a gloriosa e temível economia do Teu reino! Tu prometes que aquele que semeia com fartura, com fartura colherá. Esta não é uma barganha para avarentos, mas um chamado celestial para corações transformados. Tu não multiplicas nosso estoque para nosso conforto egoísta, Tu multiplicas nossa sementeira para expandir os campos da Tua justiça. Ao nos esvaziarmos por amor ao irmão, não ficamos destituídos, mas preenchidos com a própria substância do Céu. Cada grão que cai da nossa mão, movido por gratidão, torna-se no solo da necessidade alheia uma planta de louvor a Ti. Assim, nossa dádiva torna-se dupla: pão para o corpo e um hino para a alma.
 
-Nós nos rendemos, Espírito Santo. Converte nossa avareza em liberalidade, nosso medo em fé ousada, nossa relutância em prontidão alegre. Que a imagem do nosso Salvador, que, sendo rico, se fez pobre por nossa causa, esteja tão gravada em nossos olhos que toda nossa vida se torne um ato contínuo de entrega. Faze de nós, tua Igreja, um celeiro de bênçãos, um rio de graça visível para um mundo sedento. Começa em mim. Começa agora.
+Portanto, faze-nos como o nosso Bendito Redentor, que, sendo incalculavelmente rico, despiu-Se de tudo para nos vestir com a riqueza eterna. Que a visão dEle, esvaziando-Se na cruz, seja o fogo que consome nossa avareza e o vento que impulsiona nossa mão. Transforma-nos, Senhor, de guardiões temerosos em semeadores alegres. Que nossa vida não seja um celeiro trancado, mas um alpendre aberto, um rio de bênçãos fluindo da Tua fonte inesgotável para um mundo árido. Começa esta obra santa em mim. Que eu possa, hoje, com a alegria que só Tu podes dar, lançar a minha semente.
 
-## Amém.
+## Amém

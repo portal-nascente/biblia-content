@@ -21,17 +21,21 @@ tags: ["medo", "separacao", "esperanca", "futuro"]
 <br>
 
 
+
 # Gênesis 19
 
 
 <br>
+
 <br>
+
 
 
 ## ***Quando a Salvação Vem com Urgência: A Misericórdia que Tira Pela Mão***
 
 
 <br>
+
 
 
 ### Introdução

@@ -10,20 +10,25 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  2Corintios 3   Ó Glória que Transfigura!  Senhor, nós nos prostramos diante de Ti, não com a confiança de quem traz cartas de recomendação gravadas em pedra, mas com a vul..."
-tags: ["amor", "medo"]
+tags: ["amor", "medo", "dividas"]
 ---
-
 # ORAÇÃO
-# 2Corintios 3
+<br>
+
+# 2corintios 3
+<br>
+
+<br>
 
 ## ***Ó Glória que Transfigura!***
+<br>
 
-Senhor, nós nos prostramos diante de Ti, não com a confiança de quem traz cartas de recomendação gravadas em pedra, mas com a vulnerabilidade de corações de carne, ainda tremendo, ainda aprendendo a pulsar sob o Teu toque. Vivemos em um mundo de véus, ó Deus. Véus sobre os rostos, sobre as mentes, sobre os corações. Véus de autossuficiência que nos fazem crer que podemos esculpir nossa própria justiça em tábuas frias de desempenho. Véus de medo que nos impedem de encarar, de frente, o brilho fulgurante da Tua santidade, preferindo a penumbra confortável de uma religião de regras. E o véu mais espesso, Senhor, aquele que Moisés colocou sobre o rosto para que o povo não visse o desvanecer de uma glória passageira – esse véu permanece sobre a leitura da antiga aliança, um pacto de condenação que aponta para o dedo acusador da Lei, mas não nos dá força para erguer-nos.
+Ó Senhor Deus, nós nos aproximamos de Ti com corações desnudos e consciências desveladas, reconhecendo que toda a nossa justiça própria não passa de trapo imundo, e toda a nossa confiança na carne, um véu que nos cega. Tu és o Deus da glória inacessível, que habitas em luz inabordável, e ainda assim, na Tua misericórdia insondável, decidiste revelar-Te. Nós Te adoramos, não por qualquer mérito em nossas mãos, mas porque, em Tua graça eterna, quiseste que a luz do conhecimento da Tua glória brilhasse em nossos corações, através da face de Jesus Cristo. Tu és o autor de uma nova e viva aliança, não da letra, mas do Espírito, e a Ti pertencem todo o louvor e a adoração.
 
-Mas hoje, clamamos pelo milagre do rasgar. Clamamos não por um ajuste, não por um remendo, mas por um evento tectônico no espírito. Como chorou o profeta diante do véu rasgado do templo, nós choramos por véus rasgados nas almas. Porque Tu disseste, através do apóstolo, que onde está o Espírito do Senhor, aí há liberdade. E nós, Senhor, ainda vivemos como escravos acorrentados a velhas condenações, a padrões impossíveis, a uma letra que mata. Sopra, ó Vento impetuoso do Pentecostes! Sopra sobre esta geração e sobre esta tua Igreja. Arrebata os véus da hipocrisia, da rotina espiritual, da adoração sem espanto. Rasga, com a força do Teu amor crucificado, o véu que nos separa da Tua glória plena.
+Ah, Senhor! Como somos propensos a viver sob o antigo pacto de servidão, a ler as Tuas promessas com um véu sobre o coração! Confessamos que muitas vezes buscamos uma recomendação que venha dos homens, esculpimos nossa própria piedade em tábuas de pedra fria, e trememos diante do monte fumegante da Lei, em vez de correr para o Monte Sião, para a cidade do Deus vivo. Rasga, ó Deus, este véu! Rompe com a espada do Teu Espírito toda a nossa autossuficiência. Não nos deixes contentar com a glória que se desvanece, com uma religião de formas e aparências. Clamamos pelo Teu Espírito vivificante, pois onde está o Espírito do Senhor, aí há liberdade. Liberta-nos da escravidão do medo, da condenação e da letra que mata. Escreve Tu mesmo, ó Deus, as Tuas leis em nossas mentes e em nossos corações, faze-nos cartas de Cristo, conhecidas e lidas por todos.
 
-Nós nos apegamos à promessa sublime: *“E todos nós, com o rosto desvendado, contemplando, como por espelho, a glória do Senhor, somos transformados, de glória em glória, na sua própria imagem, como pelo Senhor, o Espírito.”* Este é o milagre que suplicamos. Não um mero avivamento de emoção, mas a transfiguração constante, lenta, gloriosa e inexorável. Transforma-nos, Espírito Santo! Não de fora para dentro, com exigências que esmagam, mas de dentro para fora, a partir do íntimo, onde Tu escreves com o dedo de Deus a lei do amor, do gozo, da paz. Faz de cada um de nós uma carta de Cristo, conhecida e lida por todos os homens, não escrita com tinta, mas com o Espírito do Deus vivo. Não em tábuas de pedra, mas em tábuas de carne, que são os nossos corações.
+Eis, então, o mistério sublime e o efeito glorioso da Tua graça: que nós, com o rosto descoberto, contemplando como em espelho a glória do Senhor, sejamos transformados de glória em glória, na mesma imagem. Esta é a obra do Teu Espírito, Senhor! Não por força, nem por violência, mas pelo Teu suave e poderoso sopro. Tu não nos chamas para um esforço carnal, para um polir a nossa própria face, mas para um olhar fixo, constante e adorador para Aquele que é a imagem do Deus invisível. Na contemplação de Cristo, somos mudados. A cada vislumbre de Sua beleza, uma mancha de nosso pecado se desfaz; a cada instante em Sua presença, um traço de Seu caráter se imprime em nossa alma.
 
-Que a nossa suficiência, tão proclamada pelo mundo, seja reduzida a pó. Quebranta-nos, para que descubramos, nas frágeis vasilhas de barro que somos, o tesouro surpassing de que fala o apóstolo: a Tua própria glória, em face de Cristo. Que não nos contentemos com a glória desvanecente do sucesso humano, da aprovação religiosa, da piedade superficial. Arrasta-nos para a luz. Mesmo que doa aos olhos acostumados às trevas. Mesmo que exija o morrer para o eu. Queremos contemplar. Queremos ser transformados. De glória em glória. Até que a imagem do Homem Celestial, o Único que removeu o véu com seu próprio corpo na cruz, seja plenamente formada em nós.
+Portanto, toma-nos, ó Espírito do Deus vivo, e opera em nós este milagre contínuo. Não permitas que nossos olhos se desviem para os espelhos enganosos deste mundo. Mantém-nos fitos em Jesus. Transforma-nos, de dentro para fora, até que a vida de Jesus se manifeste em nosso corpo mortal. Que nossa suficiência venha sempre e somente de Ti, até que, naquele grande dia, a transformação seja completa, e vejamos face a face, e sejamos semelhantes a Ele, porque O veremos como Ele é. Esta é a nossa esperança e a nossa oração, em nome d'Aquele que removeu o véu com o Seu próprio corpo na cruz, Jesus Cristo, nosso Senhor. Amém.
 
-Faz desta oração não apenas palavras no ar, mas o grito não articulado do espírito que anseia por sua plena estatura. Em nome d’Aquele que é a imagem do Deus invisível, o Cristo, em cujo rosto resplandece a glória de Deus. Amém.
+## Amém

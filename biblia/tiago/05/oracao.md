@@ -12,24 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Tiago 5   Das Cinzas do Ego, o Fogo do Teu Espírito  Senhor, nós, que nos chamamos pelo Teu nome, viemos diante de Ti com as mãos vazias e o coração pesado de palavras não..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Tiago 5
+<br>
+
+<br>
 
 ## ***Das Cinzas do Ego, o Fogo do Teu Espírito***
+<br>
 
-Senhor, nós, que nos chamamos pelo Teu nome, viemos diante de Ti com as mãos vazias e o coração pesado de palavras não ditas e de fé não vivida. Nossas vidas, tantas vezes, são como os campos ressequidos que Tiago descreve, aguardando em vão a chuva tardia, enquanto nosso ouro e nossa prata enferrujam em cofres de egoísmo, e os gritos dos ceifeiros que injustiçamos sobem aos Teus ouvidos como um clamor contínuo. Nós, que acumulamos tesouros para os últimos dias, descobrimos que são traças que corroem a própria alma. Senhor, temos vivido na periferia do Teu reino, negociando com a graça, quando o capítulo que temos diante dos olhos é um chamado ao fogo santo, à paciência militante dos profetas e à oração que move montanhas.
+Ó, Senhor, Deus Todo-Poderoso, nós nos prostramos diante de Tua soberana majestade, reconhecendo que Tu és o fogo consumidor e a fonte de toda água viva. Tu vês os campos ressequidos de nossas almas e os altares que, em nossa presunção, molhamos com as águas da autoconfiança e do mundano cuidado. Nós Te adoramos, ó Deus de Elias, pois só Tu podes mandar fogo do céu e só Tu podes, com uma palavra, fechar e abrir os céus. Diante de Ti, nossas riquezas são traça e ferrugem, e nossa justiça própria não passa de cinza fria e sem vida. A Ti pertencem o juízo e a misericórdia.
 
-Ah, Pai! Rasga os céus e desce! Como precisamos que o fogo do Carmelo desça sobre este altar molhado pela nossa indiferença! Tiago nos fala de juros extorquidos, de luxo regalado em dias de matança, de julgamentos precipitados à porta. E nós, em nossos corações, reconhecemos o eco desses pecados: a crítica que assassina, a indiferença que é um roubo silencioso, a impaciência que é uma sentença de morte para a esperança do irmão. Nós nos tornamos ricos em autossuficiência e pobres em espírito. Nós, que deveríamos ser os pacificadores, alimentamos guerras em nossos desejos. Converte-nos, ó Deus das misericórdias! Faz de nossas lágrimas de arrependimento a primeira chuva que amolece a terra endurecida dos nossos corações.
+Ah, Pai das luzes, em angústia clamamos a Ti! Confessamos que temos acumulado tesouros para os últimos dias, enquanto nosso próximo perece de fome. Temos julgado com dureza à porta, alimentando guerras em nossos desejos. Nossa oração tem sido um som vazio, pois oramos com mãos cheias de rapina e corações divididos pela incredulidade. Estamos doentes, Senhor, doentes da enfermidade mortal do ego, que se veste de sofisticação e se aninha em nosso íntimo. Quebra-nos! Humilha-nos! Converte-nos, ó Deus das misericórdias! Deixa que o açoite santo da Tua Palavra nos flagel e que as lágrimas do verdadeiro arrependimento sejam a primeira chuva sobre este solo árido e infrutífero.
 
-Nós clamamos, como Tiago ordena, pelos anciãos da igreja. Mas clamamos primeiro por Ti, ó Grande Médico e Sumo Sacerdote. Unges-nos com o óleo do Teu Espírito Santo, não apenas para a cura do corpo, que é temporária, mas para a cura da alma, que é eterna. A enfermidade do nosso tempo é a incredulidade disfarçada de sofisticação; é a dúvida vestida de intelectualidade. Cura-nos desta paralisia da fé! Levanta-nos do leito da letargia espiritual, como o paralítico levantado, para que andemos, saliemos e glorifiquemos o Teu nome. Que a oração da fé, mencionada por Teu servo, não seja uma fórmula mágica, mas o grito confiante de filhos que conhecem o coração do Pai.
+Eis, então, o glorioso remédio que Tu mesmo propões: a oração da fé. Tu nos ordenas a clamar pelos anciãos, mas nosso primeiro e último clamor é por Ti, ó Grande Médico. Unges-nos, não com óleo terreno, mas com o azeite do Teu Espírito Santo, para uma cura que vai além da carne, uma salvação que atinge as profundezas da alma. Ensina-nos a orar! Faze-nos homens e mulheres sujeitos às mesmas paixões, mas cheios de um poder diferente. Que nossa oração seja específica, audaciosa e perseverante, dobrando os joelhos até que a nuvem da Tua promessa apareça no horizonte de nossa desesperança.
 
-E nós Te suplicamos, ó Deus de Elias: restaura a oração que é poderosa e eficaz! Elias era homem sujeito às mesmas paixões que nós, e orou para que não chovesse, e não choveu. Nós, tantas vezes, oramos e parece que nossas palavras não ultrapassam o teto. Ensina-nos a orar com a justiça de um profeta e a fé de um homem comum cheio do Teu Espírito. Que nossa intercessão seja específica como a dele, audaciosa como a dele, fundamentada na Tua aliança como a dele. Dá-nos a graça de, na seca, enxergar a nuvem do tamanho da mão de um homem. Dá-nos perseverança para dobrar os joelhos sete vezes, setenta vezes sete, até que a chuva da Tua visitação inunde esta terra árida.
+Portanto, ó Deus, incendeia-nos! Que das cinzas do nosso ego queimado pelo arrependimento, ascenda o fogo puro e santo do Teu Espírito. Que sejamos convertidos, para então converter. Que sejamos curados, para então sarar. Faz de nossas vidas uma oração eficaz, um argumento vivo de que Tu ouves, Tu respondes e Tu transformas. E que todo este processo, desde a quebra até o avivamento, nos una à cruz de Teu Filho, onde a paciência de Jó e a fé de Elias encontram seu perfeito cumprimento. Em nome de Jesus Cristo, o intercessor fiel, oramos. Amém.
 
-Senhor, olhamos para a promessa final: aquele que converte o pecador do erro do seu caminho salvará a sua alma da morte. Esta é a urgência que nos consome! Não nos permitas ficar apenas na denúncia confortável do erro. Incendeia-nos com um amor santo que busca, que persegue, que cobre multidão de pecados. Que nossa vida seja um argumento vivo e convincente para a verdade do Evangelho. Que sejamos, nós mesmos, o milagre que pregamos – almas salvas da morte, vidas transformadas, esperanças restauradas.
-
-Faz de nós, Senhor, nesta geração, os Elías que clamam pelo fogo, os profetas que anunciam a justiça, os irmãos que oram uns pelos outros até a cura, e os instrumentos ardentes de um avivamento que não começa em reuniões lotadas, mas nos cantos secretos de corações quebrantados, onde a paciência de Jó e a fé de Elias se encontram na cruz do Teu Filho, Jesus Cristo, nosso único Senhor e Salvador.
-
-Em nome d’Aquele que é fiel e justo para nos perdoar e nos purificar, oramos.
-
-## Amém.
+## Amém

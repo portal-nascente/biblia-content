@@ -10,21 +10,25 @@ autor: "Capelão Nascente"
 readTime: "5 min de leitura"
 imageUrl: ""
 tema_principal: "ORAÇÃO  Ester 6  O Insone da Glória  Senhor, Deus dos céus, que não dorme nem tosqueneja, nós Te invocamos nesta hora de vigília. Diante do relato silencioso do rei Assuero, inson..."
-tags: ["ansiedade"]
+tags: ["ansiedade", "insonia"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Ester 6
+<br>
+
+<br>
+
 ## ***O Insone da Glória***
+<br>
 
-Senhor, Deus dos céus, que não dorme nem tosqueneja, nós Te invocamos nesta hora de vigília. Diante do relato silencioso do rei Assuero, insone em seu palácio de mármore, nossos próprios corações se agitam em vigília espiritual. Ele, em sua cama de púrpura, buscava alívio para o tédio da noite; nós, em nossos leitos de inquietação, clamamos por alívio para a alma. A crônica real que lhe foi lida, Senhor, era um registro seco de fatos; mas nós Te suplicamos: lê em nosso íntimo. Escreve Tu mesmo, com Teu dedo de fogo, a memória de nossas pequenas fidelidades esquecidas, dos momentos em que, como Mordecai à porta, permanecemos firmes, ainda que ninguém visse, ainda que nenhuma honra viesse. Revela-nos, ó Deus, os Teus Mordecais anônimos, os Teus servos fiéis nos corredores obscuros da história, cujos nomes só Tu conheces, mas cuja lealdade sustenta os pilares invisíveis do Teu reino.
+Ó Deus Eterno, Guardião de Israel que não dormita, nós nos achegamos a Ti nesta vigília solene, com o coração palpitante diante do mistério da Tua providência. O relato de um rei insone, virando páginas sob a luz lamacenta, revela que Tu, Senhor, és o verdadeiro Autor da história, cuja mão invisível vira os rolos dos tempos. Enquanto os homens se agitam em seus palácios de ansiedade, buscando sono ou significado, Teu olhar penetra a escuridão, registrando cada ato de fidelidade esquecido, cada Mordecai anônimo que permanece à porta. Nós Te adoramos, ó Soberano das horas e dos instantes, cuja insônia é vigilância amorosa sobre Teus filhos, cuja aparente demora é a precisão perfeita do Teu plano redentor.
 
-Ah, Senhor! O coração se parte diante da ironia sublime deste capítulo. Hamã, na aurora de sua arrogância, construía uma forca para o homem que o rei, na solidão da noite, decidira honrar. Nós nos prostramos, Senhor, diante do Teu senso de humor divino, diante da Tua justiça que se move com a precisão de um relógio celestial, marcando a hora exata do juízo e da exaltação. Nós choramos, não por Hamã, mas por nós mesmos. Quantas forcas de orgulho, de vingança secreta, de ambição desmedida, temos construído em nossos pensamentos insones, enquanto Tu, na Tua insônia eterna, preparavas coroas de honra para outros, ou talvez, em Tua misericórdia insondável, para nós mesmos, arrependidos? Derriba, ó Espírito Santo, as forcas do nosso ego. Despedaça os cavalos e as vestes reais da nossa vanglória. Veste-nos, humildemente, com o linho fino da justiça de Cristo, e conduze-nos pela cidade em triunfo, não para nossa glória, mas para proclamar que Aquele a quem o Pai honrou é digno.
+Confessamos, com lágrimas amargas, que nossas noites são frequentemente povoadas pelos hamãs de nossa própria alma. Enquanto Tu, na Tua vigília santa, preparas coroas de honra para os humildes, nós, na insônia de nosso orgulho, tecemos cordas de vingança e erguemos forcas para nossos irmãos. Nossos pensamentos, em vez de serem rolos de Tua graça, tornam-se crônicas de nossa própria importância. Derrama sobre nós, ó Espírito de contrição, o bálsamo do arrependimento. Arranca de nossos corações a forca do ressentimento e o manto pesado da ambição. Veste-nos, nós suplicamos, apenas com a justiça de Cristo, para que sejamos conduzidos, não em triunfo vão, mas na procissão humilde daqueles que conhecem o preço do próprio resgate.
 
-E assim, Pai de luzes, em cujas mãos estão os corações dos reis e os rolos da história, nós Te suplicamos um avivamento que comece na insônia. Um despertar que não seja do sono do corpo, mas da letargia da alma. Arranca-nos do torpor da rotina religiosa, da leitura mecânica das Tuas crônicas. Incendeia nossa noite com o fogo do Teu Espírito, para que, como Assuero, busquemos a Palavra e nela encontremos o registro do Teu servo fiel, Jesus Cristo, cujo nome estava escrito no Livro da Vida antes da fundação do mundo. Ele é o verdadeiro Mordecai, que se assentou à porta, que se fez servo para salvar o Seu povo, e a quem Tu, Pai, glorificaste sobremaneira, fazendo-O assentar-se à Tua direita nas alturas.
+Eis a maravilha que nos faz prostrar: a mesma noite que trouxe inquietação a um rei pagão foi o cenário silencioso em que Tu operaste a salvação do Teu povo. A insônia de Assuero foi o instrumento casual nas mãos do Teu propósito eterno. Oh, faze-nos ver, Senhor, que nossas próprias noites agitadas, nossas ansiedades que nos roubam o sono, podem ser o solo sagrado onde Tu plants a semente da Tua intervenção. Não são acasos, mas capítulos secretos do grande épico da Tua glória. Aquele que vela por nós não é um monarca distante, mas o Rei Jesus, que suou gotas de sangue em Sua vigília no Getsêmani, para que nossa insônia pudesse ser redimida em oração.
 
-Faz de nós, Senhor, uma geração de insones pela Tua glória. Que nossa vigília seja de oração, não de ansiedade; de intercessão, não de insônia vã. Que percebamos, com lágrimas de rendição, que os Teus propósitos se cumprem nos detalhes mais ínfimos: uma noite sem sono, um rolo aberto ao acaso, uma memória que ressurge no momento exato. Nós nos rendemos ao Teu timing perfeito. Nós clamamos por milagres, não espetaculares como os dos livros, mas silenciosos como o virar de uma página no escuro. O milagre de uma consciência despertada para o pecado. O milagre de um coração quebrantado que se rende. O milagre de uma vida que, esquecida pelos homens, é celebrada por Ti.
+Portanto, transforma nossa vigília, ó Deus. Que nossas horas escuras não sejam de tormento estéril, mas de busca fervorosa pela Tua Palavra. Que encontremos, não o registro de nossos próprios méritos, mas o nome glorioso de Cristo, o Servo Fiel, escrito em cada página. Ensina-nos a descansar não na ausência de problemas, mas na certeza de que Aquele que não dorme está ordenando, com infalível sabedoria, cada detalhe para o bem daqueles que O amam. Que amanheçamos não com a face envergonhada do arrogante, mas com a serenidade daquele que, tendo estado à porta, sabe que o verdadeiro Rei já o honrou para sempre.
 
-Converte-nos, Senhor, outra vez. Converte nossa insônia em vigília, nosso orgulho em humildade, nossa vingança em perdão, nosso planejar arrogante em confiança serena. Que a manhã nos encontre, não como Hamã, envergonhado e precipitado para a destruição, mas como Mordecai, voltando ao nosso posto com a cabeça erguida, não pela honra dos homens, mas pela certeza de que servimos ao Rei dos reis, Aquele que vela por nós e nunca se esquece daqueles que são Seus. Em nome de Jesus, o Fiel e Verdadeiro, oramos.
-
-## Amém.
+## Amém

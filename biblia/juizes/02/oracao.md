@@ -12,19 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Juízes 2  Ó Deus dos Ciclos Quebrados, Tem Misericórdia de Nós  Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti nesta hora, com as páginas de..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Juízes 2
+<br>
+
+# Juizes 2
+<br>
+
+<br>
+
 ## ***Ó Deus dos Ciclos Quebrados, Tem Misericórdia de Nós***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti nesta hora, com as páginas de Juízes abertas como um espelho que nos devolve a nossa própria imagem, e o que vemos nos envergonha. Vemos um povo que chorou às margens do Jordão, mas que logo esqueceu o som das águas que se abriram. Vemos uma geração que bebeu do maná, mas cuja boca ansiou pelo alho do Egito. E vemos, ó Deus, o ciclo terrível e previsível: o pecado, a servidão, o clamor, o livramento… e novamente o esquecimento. Nós somos esse povo. Nossos altares estão erguidos, mas nossos corações estão longe. Nossos lábios Te louvam, mas nossos joelhos se dobram diante dos baalins desta era. Tem misericórdia de nós.
+Ó Deus Eterno, cujo trono é estabelecido sobre os ciclos da história e cujo olhar penetra as repetições fúteis do coração humano, nós nos curvamos diante de Ti. Reconhecemos que Tu és o mesmo, ontem, hoje e eternamente, enquanto nós somos como a névoa que se dissipa. Vemos em Tuas santas páginas o reflexo de nossa própria alma errante, um povo que conhece o caminho da liberdade mas insiste em forjar novas correntes. Tu és o Deus que livra, mas também o fogo que consome a idolatria; nós nos aproximamos com temor e tremor, clamando por Tua misericórdia imerecida.
 
-Nós Te confessamos, Pai, que temos feito alianças com o que Tu abominas. Temos nos acomodado aos altares dos cananeus que não expulsamos. Chamamos de ‘progresso’ o que é apostasia, de ‘tolerância’ o que é traição, de ‘liberdade’ o que é escravidão disfarçada. Como Israel, ouvimos a Tua voz através dos Teus servos, nos comovemos por um momento, mas depois nos levantamos e seguimos nosso caminho, intactos em nossa rebeldia. O choro de Josué e dos anciãos ecoa agora em nossos ouvidos, mas será que ecoa em nossas almas? Nós Te vimos agir, ó Deus dos milagres! Vimos montanhas serem removidas, mares se abrirem, muralhas caírem. E ainda assim, nossa fé é uma vela que se apaga ao primeiro sopro do vento contrário. Nossos milagres são lembrados como histórias, não como alicerce. Quebranta-nos.
+Confessamos, ó Senhor, que somos herdeiros diretos dessa apostasia. Nossos altares estão frios, nossas festas são rituais vazios e nossos corações se inclinam, com uma facilidade vergonhosa, para todo deus estranho que este mundo oferece. Nós Te servimos quando a bênção é visível, mas nos escondemos quando o custo se apresenta. Geramos filhos em um deserto de esquecimento, falhando em lhes contar as Tuas grandes obras, e assim o ciclo se perpetua em nossa própria casa. A servidão nos parece mais confortável do que a luta pela Terra Prometida. Tem piedade, ó Deus! Quebra este jugo de ferro que nós mesmos colocamos sobre nosso pescoço.
 
-E assim, Senhor, nós clamamos. Clamamos não por um livramento temporário, mas por uma conversão permanente. Não por um juiz que nos salve da opressão de fora, mas pelo Espírito Santo que nos liberte da opressão de dentro. Arranca de nós este coração de pedra, este coração que Te esquece. Dá-nos um coração de carne, que sangre compaixão, que palpite com Tua Palavra, que se quebrante diante do Teu altar. Nós não queremos mais girar neste ciclo de morte. Queremos rompê-lo pela força do Teu braço, pelo poder do sangue do Cordeiro. Queremos que a nossa geração seja a geração que quebra a corrente, que olha para os ídolos e os derruba, que olha para a Terra Prometida e, pela fé, a conquista.
+Eis, então, o clamor que surge das profundezas: não nos dês apenas alívio, mas transformação. Não mandes um salvador temporário para limpar as feridas superficiais; envia Tua graça cirúrgica para extirpar o tumor da infidelidade que habita em nós. O maior milagre que podemos suplicar não é a derrota de um exército filisteu, mas a morte do nosso próprio coração adúltero. Que o Espírito Santo, teu fogo consumidor, incinere em nós a memória do Egito e nos faça odiar o próprio cheiro do pecado. Que a nossa única nostalgia seja pela plenitude de Tua presença.
 
-Faz em nós, ó Deus, um milagre que seja maior do que a abertura do Mar Vermelho: transforma a nossa memória. Faz com que não esqueçamos. Faz com que o Teu livramento seja sempre fresco, a Tua bondade sempre nova, a Tua lei sempre gravada nos umbrais de nossa casa e no centro de nosso ser. Levanta-nos, não como juízes isolados, mas como uma igreja confessante, um povo covenantal que, de pais a filhos, declare: ‘O SENHOR é o nosso Deus, o SENHOR somente’. Nós nos rendemos. Nós nos arrependemos. Nós clamamos. Aviva-nos, ó Deus, segundo a Tua misericórdia, e não segundo os nossos méritos, pois não temos nenhum. Aviva-nos, ou perecemos no deserto da nossa própria infidelidade.
+Portanto, ó Deus dos ciclos quebrados, realiza em nós o impossível. Faz da nossa vida uma linha reta que aponta para Ti, rompendo a espiral decadente da desobediência. Que nossa história não seja mais marcada por pecado, castigo, clamor e livramento, mas por graça, santificação, adoração e glória. Concede-nos o dom precioso do arrependimento contínuo e da memória fiel, para que cada nova geração comece mais perto do Teu coração do que a anterior. E que tudo isso seja para a demonstração de que o poder salvador não está em nossa força volúvel, mas no braço eterno do nosso Senhor Jesus, o Juiz que Se fez servo, o Libertador que Se fez sacrifício. Nele, e somente nele, depositamos nossa esperança.
 
-Em nome daquele que é o Juiz definitivo e o Libertador eterno, Jesus Cristo, oramos e suplicamos.
-
-## Amém.
+## Amém

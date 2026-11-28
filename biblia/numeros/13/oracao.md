@@ -12,19 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Números 13  Das Fronteiras do Medo aos Limiares da Promessa  Senhor, Deus dos Exércitos, Deus da Aliança, nós nos prostramos diante de Ti não do alto de montanhas conquist..."
 tags: ["amor", "duvida", "medo"]
 ---
-
 # ORAÇÃO
-# Números 13
+<br>
+
+# Numeros 13
+<br>
+
+<br>
+
 ## ***Das Fronteiras do Medo aos Limiares da Promessa***
+<br>
 
-Senhor, Deus dos Exércitos, Deus da Aliança, nós nos prostramos diante de Ti não do alto de montanhas conquistadas, mas do vale estreito de nossa própria incredulidade. Assim como Israel, às portas de Canaã, nós também paramos. Paramos diante dos gigantes que nossos olhos veem e nos esquecemos do gigante da Tua fidelidade, que nossos corações deveriam conhecer. Nossos espias, Senhor, não são doze homens enviados a uma terra; são as dúvidas que enviamos a sondar o território do Teu chamado. E eles voltam com um cacho de uvas tão grande que precisa ser carregado entre dois, mas também com relatos de cidades fortificadas e de anaquins cuja estatura nos faz sentir como gafanhotos. Nós trazemos a evidência da Tua bondade, mas carregamos, prioritariamente, o peso do nosso pavor.
+Ó Deus eterno, Jeová dos Exércitos, cujo ouvido está atento ao clamor dos teus servos, nós nos achegamos a ti com espírito contrito. Nossas almas se encontram na encruzilhada entre a promessa que brilha no horizonte e o medo que nos paralisa no vale. Nós contemplamos a terra da tua herança, o lugar do teu descanso para o teu povo, e ainda assim nossos pés pesam como chumbo e nossos corações se encolhem diante das muralhas que erguemos em nossa própria imaginação. Reconhecemos, ó Soberano, que o maior gigante não está na terra que devemos possuir, mas na desconfiança que possuímos contra a tua palavra.
 
-Ah, Pai! Quantas Canaãs nos são apresentadas, e nós, ao invés de calcular a força do Teu braço, calculamos a nossa própria fraqueza! Ao invés de contemplar a terra que mana leite e mel, fixamos os olhos nos muros que parecem tocar os céus. Nossas orações se tornam relatórios da maioria: “Não poderemos…”, “É terra que devora os seus habitantes…”, “Éramos aos nossos próprios olhos como gafanhotos…” (Números 13:31-33). Perdoa-nos, ó Deus. Perdoa esta oração que é mais diagnóstico de medo do que declaração de fé. Nós trocamos a promessa pela percepção, a aliança pela análise humana, e nos condenamos a vaguear no deserto de um cristianismo sem conquista, de uma fé sem fronteiras a transpor.
+Senhor, confessamos com vergonha que temos sido espias da nossa própria incredulidade. Nós enviamos nossos pensamentos em missões de reconhecimento, e eles retornam carregados com o fruto da tua provisão, sim, mas também com relatórios detalhados de nossa impotência. Nossos olhos se fixam na altura dos obstáculos e não na altura do teu trono. Nossos lábios murmuram as dimensões das cidades fortificadas, mas calam a grandeza do teu juramento. Perdoa-nos, ó Pai, por este pecado que nos rouba a herança. Perdoa-nos por avaliarmos os desafios pela medida de nossa força e não pela imensidão da tua fidelidade. Nós nos vimos como gafanhotos, e assim nos tornamos.
 
-Mas hoje, Senhor, clamamos por um avivamento que comece nos olhos. Um milagre de visão. Como Josué e Calebe, que viram os mesmos gigantes, mas declararam: “*O Senhor é conosco; não os temais*” (Números 14:9). Arranca de nós as lentes do natural e venda os nossos olhos com a certeza do sobrenatural. Não queremos mais ser uma geração que sonda a terra e traz um relatório dividido. Queremos ser um povo que, vendo os mesmos obstáculos, vê primeiro e acima de tudo o Teu trono. Derrama sobre nós um espírito de rendição não ao medo, mas à Tua onipotência. Que nossas lágrimas não sejam mais de desânimo, mas de arrependimento por termos duvidado do Deus que partiu o Mar Vermelho e fez manar água da rocha.
+Mas, ó Espírito do Deus vivo, sopra sobre estas cinzas de nossa covardia. Concede-nos aquele espírito diferente que possuíam Josué e Calebe. Eles viram os mesmos gigantes, pisaram a mesma terra, mas seus corações estavam ocupados com uma visão maior: a visão do Senhor. Eles lembravam-se do Egito, do Mar Vermelho, do maná. Eles traziam um relatório de fé porque seus olhos estavam fitos na tua história. Faz isso conosco, nós te imploramos. Arranca de nós a cegueira da circunstância presente e abre as janelas de nossa alma para a luz das tuas obras passadas. Que nossa memória seja inundada com os teus feitos poderosos, para que nosso presente seja transformado por uma coragem sobrenatural.
 
-Faz em nós, ó Espírito Santo, o milagre da memória sagrada. Lembra-nos, em meio às fortalezas que nos assombram, dos carros do Faraó afogados, do maná diário, da coluna de fogo. Converte nossa avaliação em adoração, nosso cálculo em clamor, nossa hesitação em marcha. Nós nos rendemos, Senhor. Não à magnitude do problema, mas à magnitude do Teu caráter. Nós nos comprometemos, a partir deste lugar de oração, a sermos os Josués e as Calebes de nossa geração. Os que, minoritários na opinião, são majoritários na fé. Os que creem que o Deus que prometeu é fiel para cumprir, e que os gigantes que hoje nos aterrorizam serão, amanhã, o testemunho de como o Teu poder se aperfeiçoa na nossa fraqueza.
+Portanto, aqui nos rendemos, não ao desânimo, mas à tua onipotência. Nós aceitamos o teu chamado para cruzar o Jordão, não porque somos fortes, mas porque tu és forte. Não porque os gigantes são pequenos, mas porque o teu caráter é imutável. Que esta geração, que vagueou tanto no deserto de dúvidas, possa finalmente levantar-se e marchar. Que sejamos conhecidos não como um povo que calcula riscos, mas como um povo que confia no seu Deus. E que cada muralha que cair, cada fortaleza que for vencida, não seja um monumento à nossa bravura, mas um altar eterno que testemunha: o Senhor é conosco; não os temais. Ele cumprirá a sua boa palavra.
 
-Aviva-nos, Senhor. Do deserto da dúvida, conduz-nos aos limiares da promessa. Dá-nos coragem para cruzar o Jordão das nossas inseguranças e pisar, com os pés da fé, a terra da Tua vontade perfeita. Nós cremos. Ajuda a nossa incredulidade. Em nome daquele que é o Sim e o Amém de todas as promessas, Jesus Cristo, oramos.
-
-## Amém.
+## Amém

@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Deuteronômio 10  Ó Deus, Quebra-nos e Reúne-nos  Senhor, Deus de nossos pais, Deus da Aliança, nós nos prostramos diante de Ti não com discursos prontos, mas com o silênci..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Deuteronômio 10
+<br>
+
+# Deuteronomio 10
+<br>
+
+<br>
+
 ## ***Ó Deus, Quebra-nos e Reúne-nos***
+<br>
 
-Senhor, Deus de nossos pais, Deus da Aliança, nós nos prostramos diante de Ti não com discursos prontos, mas com o silêncio quebrado de quem leu, outra vez, as palavras solenes do décimo capítulo de Deuteronômio. Lemos sobre as tábuas refeitas, a arca de madeira, a escolha da tribo, e nosso coração, tão acostumado à graça barata, se enche de um temor sacro e de uma saudade lancinante. Saudade de um tempo em que Te conhecíamos como o Deus grande, poderoso e temível, que não faz acepção de pessoas, mas que ama o peregrino. Hoje, Senhor, somos uma geração de peregrinos que esqueceu para onde caminha. Aviva-nos. Arranca-nos deste torpor.
+Ó Deus Altíssimo, Deus de Abraão, Isaque e Jacó, nós nos achegamos a Ti com a alma desnuda, trazendo não os méritos de nossos antepassados, mas a nossa própria e gritante necessidade. Contemplamos nas palavras solenes de Tua lei o reflexo de Tua santidade inabalável, e vemos, por contraste, a instabilidade de nossos próprios corações. Tu és o Deus que esculpe tábuas com o dedo e as quebra diante da idolatria; Tu és o Senhor que escolhe um povo não por sua grandeza, mas por Teu amor soberano. Diante desta verdade, nossas almas se prostram, reconhecendo que sem Tua misericórdia refazendo o que destruímos, estamos perdidos para sempre.
 
-Nós Te clamamos, ó Jeová, com as lágrimas dos que viram o bezerro de ouro ser reduzido a pó, mas que agora veem ídolos mais sutis serem entronizados em nossos altares interiores. Aviva-nos com o fogo que queimou na montanha, com a voz que fez tremer o acampamento. Nossos cultos estão ordenados, nossas doutrinas são ortodoxas, mas onde está o tremor? Onde está o assombro diante do Teu caráter imutável? Tu, que guardas a aliança e a misericórdia para com os que Te amam e guardam os Teus mandamentos. Nós temos guardado preceitos, mas temos nos esquecido de amar. Temos discutido a Tua lei, mas temos falhado em caminhar nos Teus caminhos. Derrama sobre nós um espírito de quebrantamento, para que, como Moisés, nosso único argumento seja o Teu próprio nome e a Tua própria glória.
+E assim, com urgência, clamamos: quebra-nos, ó Senhor! Quebra a nossa teimosa autossuficiência, a nossa religião de aparência que discute mandamentos mas foge do caminho. Circuncida o prepúcio deste coração endurecido, incapaz de amar-Te com inteireza e de estender Tua compaixão ao estrangeiro e ao necessitado. Nossos altares interiores estão cheios de bezerros de ouro modernos — o ídolo do conforto, a vaidade do conhecimento, a soberba espiritual. Arranca-os com Tua mão poderosa! Derrama sobre nós o espírito de quebrantamento que precede todo verdadeiro avivamento, para que nosso único argumento, como o de Moisés, seja o Teu próprio Nome e a glória de Tua aliança fiel.
 
-Faze-nos ver, ó Deus, o milagre da Tua paciência. As tábuas quebradas por causa do nosso pecado foram refeitas pela Tua mão. A arca que carregava a lei foi construída com madeira comum, revestida de ouro, símbolo da Tua glória habitando no meio de um povo falível. Este é o milagre que suplicamos: habita no meio de nós, não porque sejamos dignos, mas porque és misericordioso. Circuncida, hoje, o prepúcio dos nossos corações. Remove a camada endurecida de cinismo, de autossuficiência, de amor ao mundo. Torna-nos sensíveis ao Teu toque, obedientes ao Teu sussurro, amorosos com o estrangeiro, o órfão e a viúva, pois esta é a religião pura e imaculada que o capítulo grita em silêncio.
+Pois eis o mistério e a maravilha que nos atrai: Tu ordenas a construção de uma arca de madeira comum, revestida de ouro puro, para habitar no meio de um povo falível. Esta é a sublime verdade que a nossa quebra revela: nossa fragilidade é o vaso escolhido para Tua força; nosso quebrantamento, o solo onde Tua glória cresce. Não nos reúnas em torno da nossa própria correção ou pureza, mas em torno do Teu caráter imutável — o Deus grande, poderoso e temível, que, no entanto, guarda aliança e misericórdia. Reúne-nos como povo peculiar, Teu tesouro, não por qualquer valor intrínseco, mas para que o mundo veja o milagre da Tua graça habitando em vasos de barro.
 
-Senhor, olhamos para o relato da escolha dos levitas e gememos. Eles foram separados para carregar a arca, para estar diante de Ti, para servir e abençoar em Teu nome. Nós, a Tua igreja, fomos chamados para este mesmo sacerdócio real. No entanto, tantos de nós carregam a arca com mãos profanas, servem a Ti enquanto seus corações buscam a própria honra. Aviva a Tua igreja, Senhor! Converte-nos de verdade. Que nosso serviço nasça de um amor fervoroso, não de uma obrigação religiosa. Que nosso ministério seja marcado pela humildade de quem apenas carrega um tesouro que não fabricou.
+E assim, esta oração encontra seu "Amém" não em nós, mas em Cristo. Ele é a Tábua da Aliança perfeitamente cumprida, o Sumo Sacerdote que carrega a arca da nossa redenção, o verdadeiro Israel que amou ao Pai de todo o coração, alma e força. Ao quebrar-nos, Tu nos conduzes a Ele; ao reunir-nos, Tu nos congregas sob Sua cabeça. Portanto, aviva-nos, converte-nos, reúne-nos — faz tudo isso para que sejamos, finalmente, um povo que reflete não a nossa religiosidade, mas o Seu amor sacrificial. Para que em tudo, e acima de tudo, o Teu santo Nome seja glorificado.
 
-Por fim, ó Deus grande, poderoso e temível, clamamos pelo milagre do amor. “Amarás, pois, o SENHOR, teu Deus, de todo o teu coração, de toda a tua alma e de toda a tua força.” Esta ordem, que encerra o capítulo, ecoa em nossos ouvidos como um diagnóstico e uma promessa. É diagnóstico porque revela nossa incapacidade total. É promessa porque aponta para Aquele que a cumpriu perfeitamente. Aviva-nos, Senhor, mostrando-nos, com intensidade renovada, a Cristo. Ele é o verdadeiro Israel que amou o Pai de todo o coração. Ele é o Sumo Sacerdote que intercede por nós. Ele é a Palavra final da Aliança. Faze-nos contemplá-Lo até que nosso coração de pedra se desfaça em adoração, em rendição, em compromisso inabalável.
-
-Nós Te pedimos, não por nosso bem, mas pelo Teu nome. Para que a terra veja e saiba que Tu és Deus. Aviva-nos, converte-nos, reúne-nos dos confins da nossa indiferença. Faz de nós um povo peculiar, Teu tesouro pessoal, não por nosso mérito, mas por Tua graça insondável. Em nome daquele que selou a Nova Aliança com Seu próprio sangue, Jesus Cristo, oramos.
-
-## Amém.
+## Amém

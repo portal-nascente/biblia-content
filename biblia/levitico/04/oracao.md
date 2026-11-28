@@ -12,24 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Levítico 4   O Sangue que Sussurra ao Coração de Pedra  Senhor, Deus Santo, que habitas em luz inacessível, diante de quem os serafins cobrem o rosto e clamam a santidade..."
 tags: ["amor", "medo"]
 ---
-
 # ORAÇÃO
-# Levítico 4
+<br>
+
+# Levitico 4
+<br>
+
+<br>
 
 ## ***O Sangue que Sussurra ao Coração de Pedra***
+<br>
 
-Senhor, Deus Santo, que habitas em luz inacessível, diante de quem os serafins cobrem o rosto e clamam a santidade que consome… aqui estamos. Aqui estamos nós, filhos de Adão, cujas mãos, mesmo nas melhores intenções, mancham-se de culpa. O capítulo que nos colocas diante dos olhos, este Levítico quatro, é um espelho quebrado refletindo nossa condição: o pecado cometido por ignorância, o erro que se insinua nas sombras da inconsciência, a ofensa que mancha mesmo quando não a vemos. E o ritual se desenrola, meticuloso, solene — o novilho trazido, as mãos sobre a cabeça, a faca, o sangue, o altar. Tudo fala. Tudo grita uma verdade que nossos ouvidos, entupidos pelo ruído do eu, teimam em não ouvir: a santidade exige expiação. A vida exige sangue. A comunhão exige um substituto.
+Ó Deus Altíssimo, cuja santidade é um fogo consumidor, diante do qual os céus não são puros, e cuja lei é um espelho perfeito que mostra toda a nossa deformidade. Nós nos curvamos diante da revelação solene do Teu caráter, tão vividamente retratada nas ordenanças do santuário. Aquele novilho trazido, o sangue derramado, o altar manchado — tudo proclama, em linguagem terrível e bela, que o pecado não pode ser ignorado, e que a Tua justiça exige uma satisfação completa. Nossas almas tremem ao contemplar a necessidade absoluta da expiação, pois vemos que sem derramamento de sangue não há remissão.
 
-Ah, Senhor! Nossos corações são altares frios. Acendemos fogo estranho de realizações pessoais, de moralidade auto-proclamada, de religiosidade de fachada. Pecamos “por ignorância” — ignorância da Tua majestade, ignorância da profundidade de nossa queda, ignorância do custo da reconciliação. Como o sumo sacerdote que pecava, arrastando consigo todo o povo para a culpa coletiva, assim nossas falhas secretas, nossos ódios não confessados, nossa indiferença morna, contaminam o ar que respiramos e envenenam os poços da comunhão. E o texto sussurra, numa liturgia de sangue e fogo: não há perdão sem derramamento. Não há aproximação sem morte.
+Ah, Senhor! Nossas transgressões são diante de nós, e os nossos pecados secretos estão na luz do Teu rosto. Pecamos por ignorância, pecamos em presunção; nossos melhores dias estão manchados, e nossos corações mais devotos são altares profanados. Nós, que deveríamos ser um reino de sacerdotes, arrastamos contaminação para o Teu santo lugar. A consciência da culpa nos oprime, pois sabemos que o pecado do sacerdote traz culpa sobre todo o povo. Confessamos que somos impuros, nascidos em iniquidade, e que até os nossos arrependimentos precisam ser lavados no sangue de um Sacrifício maior. Nós nos lançamos sobre a face, clamando: Tem misericórdia, ó Deus, segundo a Tua benignidade!
 
-Mas, ó Deus de Abraão, Isaque e Jacó, nós clamamos por mais do que um ritual! Clamamos pelo milagre que o ritual apenas apontava. O sangue de novilhos e bodes, Senhor — como poderia tirar pecados? Era sombra, era sussurro, era promessa gravada em escarlate. Nós te suplicamos: rasga o véu de nossa ignorância! Faze-nos ver, com lágrimas de arrependimento que lavam a vista da alma, o Cordeiro verdadeiro. Aquele que, não por ignorância, mas em plena consciência e amor eterno, foi conduzido fora do arraial. Sobre sua cabeça foram postas as mãos do juízo divino; seu sangue, não aspergido no altar de bronze, mas derramado na cruz do madeiro maldito. Ele, o Sumo Sacerdote santo, inocente, imaculado, fez-se oferta pelo pecado. O novilho da expiação geral era sua sombra pálida. Ele é a Substância.
+Mas eis o sublime mistério que transforma nosso temor em adoração! Aquele ritual era uma sombra, um sussurro sagrado apontando para o Verbo eterno. O sangue de touros e bodes nunca poderia tirar pecados; ele apenas clamava, de geração em geração, por um Cordeiro perfeito. E Tu ouviste o clamor! Providenciaste o Teu próprio Filho, o Sumo Sacerdote santo, que não por ignorância, mas com pleno conhecimento e infinito amor, colocou sobre Si a culpa do povo. Sua cabeça foi carregada com nossos pecados; Seu sangue, não aspergido sobre um altar de pedra, mas oferecido uma vez por todas no madeiro. Ele foi conduzido fora do arraial, tornando-Se maldição por nós. Oh, gloriosa substituição! A lei do sacrifício cumpriu-se nEle, e o sussurro do sangue antigo tornou-se um brado triunfante de perdão consumado.
 
-Senhor, aviva-nos! Que este antigo manual de sacrifícios se torne, para nós, um evangelho ardente. Que cada gota de sangue descrita nos desperte para o preço do nosso resgate. Não nos deixes ler com a frieza do estudioso, mas com o tremor do condenado que vê a porta da cela se abrir. Converte nossa piedade teórica em rendição prática. O fogo do altar consumia a oferta; que o fogo do Teu Espírito consuma em nós todo o orgulho, toda a justiça própria, toda a resistência. Queremos ser um povo limpo. Um povo que, compreendendo o custo, vive em gratidão temerosa. Um povo que, tocado pelo sangue que fala melhor coisas que o de Abel, aproxima-se do Teu trono com ousadia santa e corações lavados.
+Portanto, aproximamo-nos agora. Não com o sangue de um animal, mas com o precioso sangue de Cristo, como de um cordeiro imaculado e incontaminado. Que este sangue, que fala melhor coisas que o de Abel, sussurre paz aos nossos corações de pedra. Que ele derreta nossa dureza, lave nossa culpa e nos una a Ti numa aliança eterna. Concede-nos viver como um povo remido, cuja ignorância foi dissipada pela luz da cruz, e cuja vida é um contínuo sacrifício de louvor Àquele que Se ofereceu por nós. Em nome de Jesus, o Cordeiro que foi morto, oramos. Amém.
 
-Faz milagres entre nós, ó Deus. O milagre da conversão que transforma pedras em filhos de Abraão. O milagre do quebrantamento que dissolve as fortalezas do ego. O milagre do avivamento que não é barulho vazio, mas silêncio profundo diante da cruz, seguido de um clamor irresistível por santidade. Derrama sobre nós lágrimas de verdadeiro arrependimento — não pelo medo do castigo, mas pela dor de havermos desprezado tanto amor.
-
-Nós nos rendemos. Aqui, diante do altar da tua graça, sob a aspersão do sangue eterno do Cordeiro, nós nos rendemos. Toma nossas vidas, Senhor. Seja o nosso pecado, conhecido ou ignorado, lançado nas profundezas do Teu esquecimento, coberto pela justiça d’Aquele que se fez pecado por nós. E que, a partir deste lugar de perdão, vivamos não mais para nós mesmos, mas para Aquele que por nós morreu e ressuscitou.
-
-Em nome de Jesus, o Cordeiro de Deus que tira o pecado do mundo, oramos e esperamos.
-
-## Amém.
+## Amém

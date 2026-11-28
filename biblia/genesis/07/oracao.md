@@ -13,50 +13,23 @@ tema_principal: "Ó Deus Todo-Poderoso, Senhor das Comportas Celestes e do Grand
 tags: ["esperanca", "medo", "futuro", "batalha", "ansiedade"]
 
 ---
-
 # ORAÇÃO
-
 <br>
 
-# Gênesis 7 
-
+# Genesis 07
 <br>
+
 <br>
 
 ## ***Quando a Justiça Eterna Rompe os Diques***
-
 <br>
 
+Ó Deus Todo-Poderoso, Senhor das Comportas Celestes e do Grande Abismo, prostramo-nos em silêncio diante da Tua santidade intransigente. Reconhecemos que Tu és o Juiz de toda a terra, e que a Tua justiça não é como a nossa, vacilante e parcial. Ela é um oceano profundo e terrível, contido apenas pela barreira da Tua longanimidade. Vemos naquelas águas antigas, rompendo as fontes do abismo, não a fúria de um tirano, mas a solene e necessária vindicação da Tua lei santa, manchada pela violência que encheu a terra. Ainda hoje, ó Senhor, a criação geme sob o peso da corrupção, e nossos próprios corações testemunham a mesma corrente de maldade. Tu és o mesmo, e a Tua santidade permanece inabalável.
 
-Prostramo-nos diante de Ti, reconhecendo que houve um tempo em que as águas obedeciam silenciosas aos limites, mas que Tua santidade, ferida pela violência humana, rompeu os diques da paciência. Reconhecemos que não foi capricho, nem fúria descontrolada, mas a manifestação solene dAquele que "por muito tempo retém a Sua ira, mas não terá por inocente o culpado".
+E assim, clamamos a Ti do fundo de nossa própria condenação. Senhor, olha para a nossa geração! Olha para este mundo que constrói seus palácios na planície, zombando da nuvem no horizonte e do som do martelo na colina. Dá-nos, nós Te suplicamos, a graça de ser como aquele homem que, movido pelo temor, construía um refúgio sob o riso de seus vizinhos. Concede-nos a fé que obedece ao mandato celestial, ainda que ele pareça absurdo aos olhos da sabedoria humana. Faze-nos entrar, com toda a nossa casa, na arca da Tua provisão. Arranca-nos da fascinação pelo mundo que perece e ensina-nos a temer apenas a Ti, pois o teu juízo é certo e a tua palavra é verdade.
 
-Confessamos, Senhor, que a violência ainda fermenta na massa humana e que, se olhasses apenas para o mérito de nossas mãos, seríamos tragados como a geração antiga. Mas Te louvamos, ó Deus de Graça Soberana, porque em meio ao decreto de "toda carne" perecer, Teus olhos ainda buscam, com benevolência, vasos de misericórdia.
+Oh, mistério sublime e tremendo! Tu mesmo fechaste a porta. Aquele que decretou o juízo é o mesmo que assegura o refúgio. A porta fechada pela Tua mão é a garantia de que a ira não pode penetrar para destruir os teus, e de que a incredulidade não pode entrar para contaminar o teu santuário. Nós Te louvamos por este selo de soberania! A nossa segurança não repousa na força das tábuas ou na espessura do betume, mas no decreto imutável da Tua graça. Aquele que está dentro está salvo pela eleição do teu amor; aquele que está fora está perdido por sua própria rebelião. Esta verdade enche-nos de um temor reverente e de um consolo indizível.
 
-**Senhor, olha para a nossa geração.**
-Assim como ordenaste a Noé que entrasse na arca com toda a sua casa, não por méritos próprios, mas por eleição de graça, nós Te pedimos: esconde-nos no Teu refúgio. Em um mundo que zomba da justiça e ignora os sinais do céu, dá-nos a fé que martela madeira sob o escárnio, a fé que constrói altares de obediência enquanto o mundo se diverte.
+Portanto, ó Deus que sustentas a arca sobre as águas do caos, sustenta as nossas almas. Ensina-nos a viver dentro dos limites da tua salvação, onde o leão e o cordeiro descansam juntos sob a tua paz imposta. E faze-nos ver, através das águas do dilúvio, a sombra da Cruz. A verdadeira arca é Cristo Jesus, e a porta fechada é o seu lado ferido, do qual flui perdão e vida. A ira que deveria submergir-nos já se esgotou sobre Ele. Assim, não olhamos para o futuro com terror, mas com esperança solene, sabendo que a mão que julgou o mundo antigo é a mesma mão que guiará o seu barco até a montanha da Nova Criação, onde a justiça e a paz se beijarão para sempre.
 
-**Te adoramos pelo mistério da Porta Fechada.**
-Tu mesmo fechaste a porta, ó Pai. E neste gesto vemos o terror e o consolo de Tua soberania.
-Obrigado porque, quando Tu fechas, ninguém pode abrir para nos acusar.
-Obrigado porque Tu nos selaste, não com betume perecível, mas em Cristo Jesus, com o Espírito Santo da promessa.
-Sabemos que a porta da graça, que exclui o juízo lá fora, é a mesma que nos protege aqui dentro. Que este mistério nos console quando as águas do desespero subirem ao nosso redor.
-
-**Ó Deus que sustenta a Arca sobre o Caos,**
-Quando contemplamos os quarenta dias de provação e o silêncio da morte sobre as águas, lembramos que o Teu juízo é cirúrgico e Tua salvação é precisa.
-Ensina-nos a viver dentro da Arca — este espaço onde leão e cordeiro convivem pela Tua paz imposta.
-Que a nossa vida, preservada em meio ao naufrágio deste século, seja um monumento à Tua fidelidade.
-
-E, Senhor, sabemos que o dilúvio antigo aponta para uma realidade maior.
-Não confiamos na madeira de gofer, mas na Cruz do Calvário.
-Não tememos as águas da ira, pois elas já caíram sobre o Cordeiro.
-Faze-nos lembrar que, assim como houve uma arca para os que creram na palavra profética, hoje há refúgio seguro em Cristo para quantos se abrigam sob Sua obra expiatória.
-
-Que vigiemos, ó Pai!
-Pois se há uma porta, há uma fechadura. E se há uma fechadura, há urgência.
-Guarda-nos até o dia em que pisaremos na terra seca da Nova Criação, não por nossa força, mas porque a Tua mão nos segurou sobre o abismo.
-
-Em nome de Jesus Cristo, a Arca Eterna da nossa Salvação.
-
-
-**Amém.**
-
+## Amém

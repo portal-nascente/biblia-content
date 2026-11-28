@@ -16,14 +16,18 @@ tags: [""]
 # TERMINOLOGIAS CHAVES
 <br>
 
+
 # Gênesis 14
 
 <br>
+
 <br>
+
 
 ## ***A Anatomia da Guerra e da Bênção: Termos-Chave que Revelam a Intervenção Divina e a Integridade do Peregrino em Gênesis 14***
 
 <br>
+
 
 # AS PALAVRAS QUE REVELAM O PEREGRINO ARMADO E O SACERDÓCIO ETERNO: UMA DISSECÇÃO DOS TERMOS-CHAVE DE GÊNESIS 14
 

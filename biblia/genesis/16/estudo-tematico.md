@@ -17,14 +17,18 @@ tags: [""]
 
 <br>
 
+
 # Gênesis 16
 
 <br>
+
 <br>
+
 
 ## ***Promessa, Desespero e O Deus que Vê: A Crise da Aliança e a Graça no Deserto em Gênesis 16***
 
 <br>
+
 
 ---
 

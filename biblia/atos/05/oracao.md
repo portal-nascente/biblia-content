@@ -12,18 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Atos 5  Derrama, Ó Fogo, Tua Chama  Senhor, nós, que nos chamamos pelo Teu Nome, viemos diante de Ti com as almas descalças e o coração exposto. Contemplamos, no silêncio..."
 tags: ["medo"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Atos 5
+<br>
+
+<br>
+
 ## ***Derrama, Ó Fogo, Tua Chama***
+<br>
 
-Senhor, nós, que nos chamamos pelo Teu Nome, viemos diante de Ti com as almas descalças e o coração exposto. Contemplamos, no silêncio atordoado de nossa era, o capítulo quinto dos Atos, e vemos um rio de fogo correndo pelas ruas de Jerusalém. Vemos Pedro, não como um monumento de mármore, mas como um vaso de barro, cheio de um Espírito tão ousado que a mentira de Ananias e Safira não pôde suportar o peso da Tua glória habitando na Tua Igreja. E nós, ó Deus, trememos. Porque desejamos o milagre, mas tememos o fogo que o precede. Anelamos pelo poder, mas recuamos da santidade que o demanda. Clamamos por avivamento, mas negociamos, em segredo, parcelas de nosso coração, como aquele casal que reteve parte do preço do campo.
+Ó Deus Altíssimo, Pai de nosso Senhor Jesus Cristo, nós nos prostramos diante do Teu trono de graça, não com mérito em nossas mãos, mas com uma necessidade que grita em nossas almas. Contemplamos, no espelho de Tua santa Palavra, a Igreja primitiva banhada na luz do Teu Espírito, e vemos a nossa própria imagem pálida e fraca refletida em contraste. Nós Te adoramos, porque Tu és o mesmo Deus que, com um sopro de Tua boca, dispersa as pretensões humanas e estabelece o temor no meio do Teu povo. A Tua glória é um fogo consumidor, e a Tua santidade é o fundamento do Teu trono. Nós nos maravilhamos diante de Ti, pois és tremendo em Teus feitos e imutável em Teus propósitos para a Tua Noiva.
 
-Por isso, Senhor, nossa primeira palavra é de confissão. Confessamos que temos amado mais a aprovação dos homens do que a Tua. Que temos cultivado uma piedade de aparência, onde o exterior do sepulcro é caiado, mas por dentro há ossos de vaidade e de morte. Temos cantado “Espírito, enche-me”, enquanto mantínhamos as portas trancadas e as janelas cerradas, com medo do vendaval da Tua presença. Perdoa-nos, Pai. Perdoa nossa duplicidade, nosso cálculo, nosso temor mais profundo de que, se Tu realmente vieres com poder, teremos de perder o controle, teremos de morrer para o conforto de nossa religião domesticada. Rasga o véu de nossa hipocrisia, como rasgaste o de Ananias, e que nossa queda seja diante da Tua graça, não do Teu juízo.
+Senhor, nós confessamos que temos amado as bênçãos mais do que o Abençoador, e temos buscado o conforto do teu rebanho mais do que a cruz do teu chamado. Temos nos contentado com uma religião de formas, enquanto nosso coração, como o campo de Ananias, foi negociado em segredo. Temos desejado o poder do teu Espírito, mas temido o preço da verdadeira consagração que ele exige. Derrama, portanto, ó Fogo purificador, a Tua chama sobre nós! Queime em nós toda palha de hipocrisia, toda mentira conveniente, todo amor pelo elogio dos homens. Enche-nos com aquele mesmo Espírito de ousadia santa, para que, como Pedro, possamos preferir a obediência a Ti acima de toda autoridade terrena, e contar como alegria sermos considerados dignos de sofrer vergonha pelo Nome.
 
-E agora, ó Deus do impossível, nós clamamos. Clamamos não por espetáculo, mas por santidade. Não por sensação, mas por verdade. Derrama sobre nós o mesmo Espírito que encheu os apóstolos, não para que sejamos famosos, mas para que sejamos *cheios*. Cheios de uma coragem tão sobrenatural que, como Pedro, possamos dizer aos poderes deste século: “Antes, importa obedecer a Deus do que aos homens”. Faze de nossas casas, de nossos pequenos grupos, de nossa comunhão, um lugar onde a Tua presença seja tão tangível que ninguém ouse fingir. Que o temor do Senhor, aquele santo e saudável pavor de profanar o que é santo, caia sobre a Tua casa outra vez.
+E faze isto, ó Deus, não para nossa exaltação, mas para que a Tua Igreja se torne novamente um lugar de temor e de maravilhas. Que nossa comunhão seja tão saturada de Tua presença genuína, que a falsidade não possa respirar em nosso meio. Que nossa pregação seja acompanhada por Tua autoridade, e nossas vidas, por Tua sombra de graça sobre os quebrantados. Concede-nos a alegria indizível dos apóstolos, que mesmo açoitados, saíram regozijando-se, porque seus nomes estavam inscritos no céu. Transforma nossa fraqueza em palco para a Tua força, e nossa perseguição em plataforma para o Teu evangelho.
 
-Faz-nos testemunhas, Senhor. Como os apóstolos, que mesmo açoitados saíram do Sinédrio regozijando-se por terem sido considerados dignos de sofrer afronta por causa do Nome. Converte nosso sofrimento em cântico, nossa perseguição em plataforma, nossa fraqueza em palco para a Tua força. Que nossas vidas, unidas, sejam o milagre contínuo que atrai os enfermos, como atraíam para as ruas, para que ao menos a sombra de Pedro os cobrisse. Não temos sombra que cure, Senhor, mas temos o Teu Nome. Temos o Cristo vivo, a quem Pedro pregava. E por Ele, e somente por Ele, nós nos lançamos.
+Assim, com corações quebrantados e limpos, nós nos lançamos sobre Tua misericórdia, clamando para que avives a Tua obra. Que o mundo olhe para a Tua Igreja e não veja uma instituição, mas um milagre contínuo; não ouça filosofias, mas o poder de Cristo crucificado. Vem, Espírito Santo. Sopra sobre estes ossos secos. Incendeia-nos com zelo celestial. E que tudo seja para a glória do Cordeiro que foi morto, e que vive e reina para todo o sempre.
 
-Vem, Espírito Consolador. Vem como fogo. Vem como vento impetuoso. Arranca de nós toda a falsidade, toda a preguiça espiritual, toda a paixão morna. Incendeia nossa pregação com a autoridade que vem da unção, não da retórica. Transforma nossa oração em um lugar de encontro com o sobrenatural, onde correntes são quebradas e portas de ferro se abrem. Faz da Igreja, novamente, o lugar onde os perdidos tremam e os buscadores encontrem vida. Nós nos rendemos. Nós nos esvaziamos. Nós clamamos: para a Tua glória, e para a salvação de milhares, **aviva a Tua obra, ó Senhor, no meio dos anos**.
-## Amém.
+## Amém

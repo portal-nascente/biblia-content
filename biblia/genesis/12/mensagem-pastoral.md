@@ -17,14 +17,18 @@ tags: ["mudanca", "esperanca", "futuro", "medo", "duvida"]
 
 <br>
 
+
 # Gênesis 12
 
 <br>
+
 <br>
+
 
 ## ***Quando Deus Interrompe Sua História com um Chamado***
 
 <br>
+
 
 ### Introdução
 

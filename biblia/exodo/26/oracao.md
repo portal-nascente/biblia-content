@@ -12,23 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Êxodo 26  Das Cortinas ao Coração: Um Clamor por Avivamento  Senhor, Deus de Israel, Arquitecto do Céu e da Terra, cujos dedos traçaram as dimensões do Santuário antes que..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Êxodo 26
+<br>
+
+# Exodo 26
+<br>
+
+<br>
+
 ## ***Das Cortinas ao Coração: Um Clamor por Avivamento***
+<br>
 
-Senhor, Deus de Israel, Arquitecto do Céu e da Terra, cujos dedos traçaram as dimensões do Santuário antes que a primeira tábua fosse lavrada no Sinai. Nós, hoje, erguemos os olhos para Ti, não a partir do pó do deserto, mas do deserto dos nossos próprios corações, áridos e errantes. Contemplamos, nas palavras solenes de Êxodo vinte e seis, não um mero manual de carpintaria sagrada, mas um espelho. Um espelho que reflete, com dolorosa clareza, a distância abissal entre a Tua glória, meticulosamente encerrada em cortinas de linho fino e azul, púrpura e carmesim, e a nudez grosseira das nossas almas.
+Ó Deus Altíssimo, eterno Arquiteto, cujos pensamentos são mistérios de beleza e cujos desígnios são santidade manifesta. Nós nos prostramos diante de Ti, contemplando as sombras do Tabernáculo, maravilhados com a precisão divina que ordenou cada cortina, cada coluna, cada gancho de ouro. Tu não habitas em templos feitos por mãos humanas, e contudo, naquele santuário portátil do deserto, revelaste um padrão celestial, um modelo da Tua própria glória e da comunhão que desejas ter com o homem. Nossos espíritos se enchem de temor, pois vemos que cada detalhe falava de Ti, e nosso coração se envergonha, pois percebe quão grosseiramente temos negligenciado a Tua obra de arte espiritual.
 
-Ah, Senhor! As dez cortinas de linho torcido, com seus querubins habilmente bordados, falam-nos de uma beleza que é para Ti. Uma beleza oculta, vista apenas pelos olhos do sacerdote no Lugar Santo. Nós, porém, vivemos expostos, Senhor. Nossas vidas são mais semelhantes às cortinas de pêlos de cabra, ásperas e utilitárias, que cobriam a beleza interior. Vivemos para o exterior, para o funcional, para o que cobre e protege, mas perdemos a arte do bordado interior, a delicadeza do linho fino trabalhado para o Teu deleite exclusivo. Onde está, em nós, o azul do céu, a púrpura da realeza, o carmesim do sacrifício? Somos tendas de pêlo, Senhor, e choramos por sermos tabernáculos de glória.
+Senhor, nós confessamos com angústia que temos sido mais semelhantes às ásperas coberturas de peles de cabra do que às cortinas bordadas de linho fino, azul, púrpura e carmesim. Vivemos para o exterior, para o que é utilitário e que apenas cobre, enquanto o bordado interior, a beleza escondida e trabalhada para o Teu deleite, tem sido esquecido e desgastado. Nossas almas são desérticas, e nossas comunidades são como tábuas de acácia desconectadas, sem os ganchos de ouro da graça que as unem. Clamamos por avivamento, ó Deus! Não um mero reavivamento de atividades, mas um terremoto de Tua Presença que derrube as estruturas de aparência e restaure a unidade essencial do Teu Corpo. Rasga o véu que nós mesmos tecemos sobre nosso coração com os fios da indiferença e do pecado acariciado.
 
-Os ganchos de ouro, as argolas de ouro, as colunas de madeira de acácia revestidas de ouro… Tudo fala de conexão, de unidade, de uma estrutura que se sustenta porque cada parte se liga à outra no metal precioso da Tua graça. Mas nossas comunidades, Senhor, estão frágeis. São como tábuas desconexas, sem as argolas da comunhão genuína, sem os ganchos do amor que tudo suporta. Cada um busca o seu próprio suporte, e a tenda fica trôpega, incapaz de resistir ao vento feroz do mundo. Derrama sobre nós, ó Espírito, o ouro da caridade, para que sejamos verdadeiramente *unidos*, um santuário sólido no deserto deste século.
+Tu nos mostras, nas coberturas do Tabernáculo, uma verdade profunda e consoladora: a última cobertura era de peles de carneiro tingidas de vermelho. Sob a beleza, sob a utilidade, estava o sinal do sacrifício, a proteção final e a lembrança do sangue. Assim é, ó Pai, com o Teu avivamento. Ele não começa com esplendor, mas com o vermelho do Calvário. O verdadeiro reavivar é sermos conduzidos, mais uma vez, para debaixo do sangue que cobre toda a nossa feiura. É ali, na sombra da cruz, que o linho fino da justiça de Cristo nos é imputado, que as coluras desconexas são cimentadas pelo Seu amor, e que o véu do templo do nosso orgulho é rasgado para sempre.
 
-E o véu, Senhor! O véu terrível e maravilhoso, bordado com querubins, suspenso sobre quatro colunas. Ele separava. Separava a Luz inacessível da luz do candelabro. Separava a Presença consumidora da adoração permitida. Esse véu, rasgado de alto a baixo no corpo dilacerado do Teu Filho, nosso Cordeiro, foi removido. Mas, por uma ironia trágica, nós o tecemos novamente. Não com linho e púrpura, mas com a teia grossa da nossa indiferença, com o bordado sofisticado do nosso intelectualismo estéril, com a trama apertada dos nossos pecados não confessados. Erguemos um véu no nosso coração e chamamos-lhe privacidade. Erguemos um véu na Tua igreja e chamamos-lhe tradição. E assim, continuamos a adorar à distância, no Lugar Santo, contentes com o pão da proposição e a luz do candelabro, mas temerosos do estrondo do Shekinah no Santo dos Santos.
+Portanto, faze-nos habitar nessa verdade. Que este clamor não seja apenas por sensações, mas por uma submissão completa ao Teu padrão. Constrói-nos, individual e coletivamente, segundo o modelo mostrado no monte. Que sejamos, de fato, um santuário espiritual, não pela força de nossa mão, mas pelo ouro refinado da Tua graça, pelo bordado paciente do Teu Espírito e sob a cobertura eterna do sacrifício do Cordeiro. Aviva-nos, começando pela cruz, e terminando na Tua glória plena.
 
-Por isso, clamamos. Não por um avivamento de emoção efêmera, mas por um terremoto de presença. Arranca as cortinas de pêlo da nossa praticidade sem devoção! Reconecta as nossas tábuas com ganchos de ouro, para que a Tua Igreja seja uma só, santa e firme! Rasga, mais uma vez, ó Deus, o véu que nós mesmos costuramos sobre o nosso coração! Invade-nos. Não nos deixes morar confortavelmente no átrio, nem mesmo no Lugar Santo. Arrebata-nos, pelo sangue de Jesus, para além do véu, para o lugar onde só Tu és tudo em todos.
-
-Faz de nós, individual e coletivamente, um tabernáculo digno da Tua habitação. Que a beleza escondida do linho fino seja a verdade dos nossos motivos. Que a estrutura firme das tábuas e colunas seja a fidelidade dos nossos relacionamentos. Que a cobertura de peles de carneiro tingidas de vermelho, sobre tudo, nos lembre, sempre, que só estamos protegidos da ira merecida pelo sacrifício completo que nos cobre. Aviva-nos, Senhor. Começa este milagre em mim. Faz brotar lágrimas de arrependimento que sejam como azeite para as luminárias do Teu Espírito. E que, a partir deste lugar secreto de rendição, um novo dia de glória comece para a Tua Noiva.
-
-Em nome de Jesus, o Sumo Sacerdote do verdadeiro tabernáculo, que o Pai fundou, não o homem.
-
-## Amém.
+## Amém

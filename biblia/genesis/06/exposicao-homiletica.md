@@ -17,14 +17,18 @@ tags: ["medo", "perdao", "esperanca", "mudanca"]
 
 <br>
 
+
 # Gênesis 6 
 
 <br>
+
 <br>
+
 
 ## ***O Coração Divino Entre a Justiça e a Graça: Quando o Céu Chora e a Misericórdia Prevalece***
 
 <br>
+
 
 
 

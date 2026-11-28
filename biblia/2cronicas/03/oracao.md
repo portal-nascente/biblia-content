@@ -12,25 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Crônicas 3  Ó Templo do Espírito, Sê Reerguido em Nós  Senhor, Deus de Abraão, de Isaque e de Jacó, Deus de Salomão, que lhe concedeste sabedoria e lhe inflamaste o coraç..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# 2Crônicas 3
+<br>
+
+# 2cronicas 3
+<br>
+
+<br>
+
 ## ***Ó Templo do Espírito, Sê Reerguido em Nós***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Jacó, Deus de Salomão, que lhe concedeste sabedoria e lhe inflamaste o coração para edificar uma casa à Tua glória, nós, hoje, prostrados diante do relato silencioso dessas pedras medidas, desse ouro contado, desses querubins talhados, clamamos. Não por um templo de cedro e ouro, não por um santuário de dimensões humanas, mas pelo templo do Espírito, que é o nosso próprio ser, devastado pelo pecado, em ruínas pela indiferença, profanado por tantos ídolos que erguemos em seus átrios.
+Ó Deus Altíssimo, Senhor dos céus e da terra, cuja glória não pode ser contida por templos feitos por mãos, mas que, em insondável graça, prometeste habitar no coração contrito e humilde. Nós nos curvamos diante de Ti, como pereginos diante do relato de um santuário antigo, maravilhados não pela medida do ouro ou pela altura dos pilares, mas pela verdade imutável que ele proclama: Tu desejas um lugar de encontro com o Teu povo. Tu estabeleces fundamentos, Tu ordenas a beleza, Tu prescreves a santidade. E nosso espírito se prostra, reconhecendo que toda planta, toda medida, toda sombra do santuário terrestre aponta para o eterno propósito do Teu coração: fazer de nós, redimidos pelo sangue, morada do Teu Espírito.
 
-Nós lemos, ó Deus, sobre os fundamentos lançados no monte Moriá, no eira de Ornã, no lugar do juízo e da provisão. E nossas lágrimas caem, porque sabemos onde deveriam estar os nossos alicerces, mas preferimos a areia movediça da auto-suficiência. Vemos a descrição minuciosa do pórtico, do Lugar Santo, do Santíssimo, e nosso espírito geme, porque nossos corações, que deveriam ser santuários, tornaram-se praças públicas para toda sorte de vaidade. O ouro batido que revestia tudo, puro e reflexivo, nos acusa, pois permitimos que a ferrugem da murmuração e a patina da incredulidade cubram o ouro da fé que um dia nos foi confiado.
+Mas ai de nós, ó Santo de Israel! Pois ao contemplarmos a ordem, a precisão e a devoção exigidas naquela casa, vemos o caos, a negligência e a profanação na casa de nossa própria alma. Lançamos nossos alicerces sobre a areia da opinião humana e não sobre a rocha da Tua revelação. Erguemos colunas de vanglória onde deveriam estar os pilares da humildade. Permitimos que o ouro puro da Tua graça seja encoberto pela poeira da mundanidade e a ferrugem do pecado não confessado. Onde deveria haver um santuário reservado somente para Ti, há um mercado de desejos profanos; onde o incenso da intercessão deveria subir, há o silêncio frio da oração negligenciada. Confessamos que somos ruínas, um templo em escombros, e não temos força para reerguer uma única pedra.
 
-Os querubins, Senhor! Essas misteriosas criaturas de glória, com asas estendidas sobre o propiciatório, vigiando o espaço da Tua habitação inefável. Onde está, em nós, o temor reverente que eles representam? Onde está a vigilância santa? Substituímos a guarda celestial pela desatenção secular, e o ar da adoração pelo vento frio da rotina. O texto sagrado enumera colunas, correntes, romãs, flores de lírio… uma beleza ordenada para o Teu deleite. E nós oferecemos a Ti, em nosso culto íntimo, a desordem de nossos afetos, a cacofonia de nossas prioridades, a estética grosseira de uma devoção apressada.
+Portanto, clamamos a Ti, ó Deus que vês o coração, não por uma restauração superficial, mas por um derramamento de demolição e graça. Demole em nós, com o martelo da Tua lei, tudo o que não é de Cristo. Arranca os ídolos entalhados em nossos afetos mais profundos. Varre, com o vento impetuoso do Teu Espírito, os entulhos da nossa justiça própria. E então, ó Divino Construtor, começa a Tua obra santa. Lança os novos alicerces no monte do Calvário, onde o Cordeiro foi provido. Assenta cada pedra viva sobre o alicerce que é Teu Filho amado. Reveste cada parede interior com o ouro batido de uma fé que foi provada no fogo. Que a glória dos querubins — o temor reverente e a adoração ininterrupta — guarde o santuário renovado de nosso espírito.
 
-Por isso, clamamos, ó Jeová-Jiré! Assim como proveste o cordeiro no monte, provê agora o milagre que nenhuma mão humana pode realizar: o milagre da conversão profunda. Arranca de nossos corações, com Tua mão forte e misericordiosa, os altares a Baal que edificamos em segredo. Derriba as colunas do orgulho que dão suporte à nossa fachada religiosa. Varre, com o fogo do Teu Espírito, a poeira da mornidão que se acumulou sobre o altar de nossos primeiros amores.
+Faze isto, Senhor, para que não sejamos mais um monumento à nossa ruína, mas um templo vivo, reerguido pela Tua mão poderosa. Que a nuvem da Tua presença — não de fumaça, mas de consolo, convicção e poder — encha este lugar tão completamente que todo o nosso viver se torne um ato contínuo de adoração. Que sejamos, enfim, uma habitação digna do Teu Espírito, para louvor da glória da Tua graça, manifestada em nós, obra-prima da Tua misericórdia.
 
-Não pedimos por riquezas, nem por templos suntuosos. Pedimos pelo avivamento que começa no ossuário seco da nossa alma. Que o Teu sopro, como outrora no vale de Ezequiel, venha dos quatro ventos e una osso a osso, tendão a tendão. Que sobre este amontoado de cinzas que somos, Tu declares: “Vive!”. Faze-nos de novo, ó Oleiro, o vaso quebrado. Reconstrói, pedra sobre pedra, o caráter cristalino de Cristo em nós. Reveste-nos, não com o ouro de Ofir, mas com o caráter precioso de Teu Filho, crucificado e ressurreto.
-
-Senhor, rendemo-nos. Não há mais argumentos, não há mais forças. Eis-nos aqui, no eira de Ornã de nossa própria incapacidade. Compra-nos, como Davi comprou a eira. Toma posse deste terreno árido. Edifica sobre ele, não o que nós planejamos, mas o que apraz aos Teus olhos. Que a glória que outrora encheu o templo de Salomão, a nuvem espessa da Tua presença, desça agora e encha as câmaras mais secretas de nossa alma. Que ela seja tão intensa, tão real, tão transformadora, que não possamos mais nos conter. Que transborde em lágrimas de arrependimento verdadeiro, em júbilo transracional, em amor sacrificial pelos perdidos, em santidade que brilha nas trevas.
-
-Faz de nós, individualmente e como teu povo, um templo vivo, santo e agradável a Ti. Um lugar onde a oração não cessa, onde o incenso das intercessões sobe continuamente, onde o Teu nome é glorificado em espírito e em verdade. Aviva-nos, ó Senhor! Por Tua graça. Por Tua misericórdia. Por amor do Teu Nome.
-
-Em nome dAquele que é o verdadeiro Templo, destruído e reerguido em três dias, Jesus Cristo, nosso Senhor e único Mediador, oramos.
-
-## Amém.
+## Amém

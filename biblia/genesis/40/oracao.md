@@ -12,19 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Gênesis 40  Das Masmorras da Alma ao Palácio da Graça  Senhor, Deus dos sonhos e das interpretações, Deus que visita as masmorras mais profundas, nós Te invocamos nesta ho..."
 tags: ["sonho"]
 ---
-
 # ORAÇÃO
-# Gênesis 40
+<br>
+
+# Genesis 40
+<br>
+
+<br>
+
 ## ***Das Masmorras da Alma ao Palácio da Graça***
+<br>
 
-Senhor, Deus dos sonhos e das interpretações, Deus que visita as masmorras mais profundas, nós Te invocamos nesta hora. Nossas almas estão, tantas vezes, como aquela prisão do capitão da guarda: um lugar de esquecimento, onde as esperanças murcham e os dias se arrastam na monotonia do desespero. Vemos, como o copeiro e o padeiro de Faraó, imagens confusas passar diante dos olhos da nossa alma — sonhos de vindimas e de cestos, de restauração e de condenação — e permanecemos perplexos, sem quem nos declare o sentido. Ah, Senhor! Estamos cansados de viver na cela da nossa própria interpretação, na prisão do nosso entendimento limitado. Arromba as portas desta fortaleza interior! Sopra Teu Espírito, como sopraste sobre José, o intérprete esquecido, e dá-nos o dom de discernir os Teus desígnios mesmo nas sombras.
+Ó Deus Eterno, Soberano Senhor dos céus e da terra, cujo olhar penetra as profundezas mais escuras e cuja mão governa até os sonhos mais confusos dos homens, nós nos curvamos diante de Ti. Tu és o Deus que não Se envergonha de descer às masmorras, de visitar a cela do esquecido e de transformar o cárcere em câmara de revelação. Nós Te adoramos, porque a Tua luz não conhece barreira, e o Teu propósito não é frustrado por algemas de ferro ou por portas trancadas. A Ti pertencem a interpretação e o desfecho de todas as coisas.
 
-Nós Te confessamos, ó Deus, que temos sido como o copeiro restaurado: beneficiados pelo milagre da libertação, pelo cálice da salvação posto novamente em nossas mãos, e ainda assim, tão propensos ao esquecimento. Esquecemo-nos do Intercessor. Esquecemo-nos daquele que, na masmorra comum da humanidade, nos trouxe a palavra de vida e de sentido. Perdoa nossa ingratidão crônica, nossa memória seletiva que guarda o benefício e apaga o Benfeitor. Derrama sobre nós um rio de lágrimas de arrependimento, que lave a pedra fria do nosso coração e nos torne sensíveis à dor do próximo que ainda espera, na sua cela particular, por uma palavra de esperança.
+Eis-nos aqui, Senhor, confessando que nossas almas muitas vezes habitam em prisões de nossa própria construção. Vivemos perplexos diante dos sonhos que não compreendemos, das promessas que parecem adiadas e das esperanças que murcham no silêncio prolongado. Clamamos por sentido! Clamamos por uma palavra que rompa o cárcere da nossa alma e declare o Teu desígnio nestas sombras. E mais ainda, confessamos nossa culpa: quantas vezes, libertos por Tua graça, agimos como o copeiro restaurado, portando o cálice da bênção mas esquecendo completamente do Intercessor que, na masmorra comum do sofrimento, nos deu a chave da esperança. Tem misericórdia de nossa memória ingrata e de nosso coração propenso ao esquecimento.
 
-E clamamos por milagres, Senhor! Não por espetáculos vazios, mas pelo milagre supremo que vemos prefigurado neste cárcere: o milagre da elevação do humilde, da exaltação do fiel esquecido. José, injustamente acorrentado, era, na verdade, o homem mais livre daquela prisão, porque em sua alma habitava o Espírito do Deus Altíssimo. Faze isso conosco! Toma nossa frustração, nossa sensação de injustiça, nosso tempo de espera que parece estéril, e transforma-o em escola de humildade e em trono de revelação. Que nossas masmorras se tornem antecâmaras do palácio. Que nossa fidelidade no oculto seja o currículo para o serviço no visível.
+Ah, Senhor, ensina-nos a sublime verdade de que a verdadeira liberdade não é ausência de grades, mas a presença do Teu Espírito. José estava acorrentado, mas era livre, porque em sua alma habitava o Deus Altíssimo. Transforma, pois, nossa frustração em escola de humildade, nossa espera em trono de revelação. Que nossa fidelidade nas coisas pequenas e ocultas seja o currículo que Tu usas para um serviço maior. Não nos deixes buscar primeiro a mudança da circunstância, mas a rendição à Tua vontade soberana, que é sempre sábia e sempre boa.
 
-Rendemo-nos, aqui e agora, ao Teu governo soberano sobre cada detalhe. O padeiro foi executado, o copeiro foi restaurado, e José permaneceu esquecido — por mais dois longos anos. Tu, Senhor, és o Autor de ambos os desfechos. Ensina-nos a descansar não na certeza da libertação imediata, mas na certeza da Tua presença na prisão. Que nossa oração não seja um grito por mudança de circunstância, mas um canto de rendição à Tua vontade sábia e boa, mesmo quando ela tarda além da nossa compreensão.
+E assim, ó Deus, concluímos vendo que toda masmorra é antecâmara, e todo tempo de espera é parte do Teu grande desenho de exaltação. Tu preparas no oculto aqueles que irás usar no visível. O padeiro foi julgado e o copeiro foi poupado, segundo o Teu mistério insondável, e José permaneceu esquecido — até que o tempo determinado por Ti se cumpriu. Que nossa alma aprenda a descansar não na libertação imediata, mas na certeza da Tua companhia na prisão. Pois contemplamos Aquele que desceu à masmorra final da morte e, pela Tua glória, foi elevado à destra do verdadeiro Faraó, o soberano do universo. Cristo Jesus, o José maior, é nossa esperança e nossa interpretação final. Nele, até as grades cantam de glória.
 
-Aviva-nos, ó Espírito Santo! Converte nosso olhar da grade da janela para o rosto do Companheiro de cela, que é Cristo Jesus. Ele desceu à masmorra definitiva da morte e, pela glória do Pai, foi elevado à destra do soberano universo, não como intérprete apenas, mas como Salvador e Senhor. É a Ele que servimos em cada tarefa pequena, em cada sonho interpretado, em cada dia de espera. Que este capítulo de Gênesis, Senhor, não seja apenas uma história, mas um espelho onde vemos nossa condição e, gloriosamente, vislumbramos o Teu plano redentor. Faze de nós instrumentos de libertação para outros, começando pela proclamação fiel daquele que tira o homem da cova e o põe sobre a nação. Em nome de Jesus, o José maior, oramos.
-
-## Amém.
+## Amém

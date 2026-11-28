@@ -12,20 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Crônicas 25  Ó Deus dos Exércitos e das Lágrimas Escondidas  Senhor, Deus de Abraão, Isaque e Jacó, Deus de Amazias, nós nos prostramos diante de Ti, não como reis em seu..."
 tags: ["amor", "batalha", "medo"]
 ---
-
 # ORAÇÃO
-# 2Crônicas 25
+<br>
+
+# 2cronicas 25
+<br>
+
+<br>
+
 ## ***Ó Deus dos Exércitos e das Lágrimas Escondidas***
+<br>
 
-Senhor, Deus de Abraão, Isaque e Jacó, Deus de Amazias, nós nos prostramos diante de Ti, não como reis em seus tronos de ouro, mas como mendigos em um campo de batalha, cercados pelos escombros de nossas próprias escolhas. Nós viemos, como aquele rei de Judá, com um coração dividido, com uma obediência que começa bem, mas que se perde nos desvãos da autoconfiança. Nós começamos a buscar-Te, a remover os ídolos grosseiros, a ouvir a voz profética que nos adverte. Mas, ó Deus, quantas vezes a nossa história se repete! Executamos Teus mandamentos com uma mão, enquanto com a outra seguramos firmemente os nossos deuses de prata, os nossos exércitos mercenários de Efrain, as nossas alianças compradas com a moeda da desconfiança em Ti.
+Ó Deus dos Exércitos, nós nos curvamos diante da Tua majestade, tremendo como homens que viram a glória de um rei despedaçada por sua própria mão. Tu és o Senhor que dá vitória aos humildes e dispersa os poderosos em sua própria presunção. Tu sondas o coração dividido e pesas os motivos secretos, vendo a obediência que começa com fé e se perde no labirinto da autoconfiança. Nós Te adoramos, pois só diante de Ti a máscara cai, e ficamos nus, revelados não como heróis de nossa própria narrativa, mas como Amazias, segurando com uma mão o cetro da devoção e com a outra a bolsa de prata para comprar auxílio estrangeiro.
 
-Nós clamamos por um avivamento, Senhor, mas temos medo do seu preço. Amazias obedeceu ao homem de Deus e dispensou o exército de Israel, mas aquele ato de fé foi seguido pelo rugido da ofensa e pelo massacre que ele mesmo provocou. As nossas lágrimas de arrependimento são genuínas até que encontrem o primeiro obstáculo caro, a primeira relação que precisa ser cortada, o primeiro orgulho que precisa ser decapitado. Então, como ele, voltamos a adorar os deuses de Seir, os deuses daqueles que não puderam salvar nem a si mesmos. Nós trocamos o Deus vivo, que exige tudo, por ídolos mudos, que não exigem nada além da nossa própria destruição.
+Eis-nos aqui, Senhor, confessando que nossa história se repete. Clamamos por avivamento, mas recuamos ante o seu custo. Obedecemos até que a obediência fere nosso orgulho, até que a fé exige dispensar o exército de Efrain que contratamos com nossa desconfiança. Nossas lágrimas são sinceras até encontrarem o primeiro preço elevado, a primeira ofensa cara, o primeiro ídolo que se recusa a ser derrubado. Então, voltamos aos deuses de Seir, aos deuses daqueles que não puderam salvar a si mesmos, trocando o Deus vivo, que exige tudo, por ídolos mudos que sussurram promessas de segurança enquanto nos conduzem à beira do abismo.
 
-Ah, Senhor! Rasga os céus e desce! Faze-nos ouvir, não apenas com os ouvidos, mas com as entranhas, a pergunta lancinante do profeta: “Por que buscais os deuses de um povo que não pôde livrar o seu próprio povo das tuas mãos?”. Converte-nos desta loucura! Dá-nos um coração inteiro, um coração que Te tema acima da lógica humana, acima das alianças estratégicas, acima do conforto de uma fé barata e negociada. Queremos o milagre, ó Deus, mas não o milagre espetacular que apenas impressiona; queremos o milagre silencioso e tremendo de um coração quebrantado e contrito, que Tu não desprezas.
+Ah, Deus das lágrimas escondidas! Rasga o véu de nossa loucura e faz-nos ouvir, nas profundezas da alma, a pergunta do profeta que nos persegue: “Por que buscais os deuses de um povo que não pôde livrar o seu próprio povo das tuas mãos?”. Converte-nos desta insensatez! Não supliques por milagres espetaculares que apenas inflam o ego, mas pelo milagre silencioso e terrível de um coração quebrantado e contrito, que Tu não desprezas. Dá-nos um coração inteiro, que Te tema acima de toda lógica humana, acima de toda aliança estratégica, acima do conforto enganoso de uma fé negociada.
 
-Assim como Amazias foi derrotado não pelos muros de uma cidade, mas pelos muros de sua própria arrogância, nós nos rendemos. Rendemos nossos projetos, nossa autossuficiência disfarçada de piedade, nossa teologia que justifica nossas desobediências. Arranca de nós o coração de pedra e dá-nos um coração de carne, que sangre compaixão e que trema diante da Tua Palavra. Faze de nós, Tua Igreja, um povo cuja força não esteja na cavalaria ou nos carros, mas no nome do Senhor, nosso Deus, a quem invocamos com lágrimas e com fé, ainda que frágil.
+Assim, rendemos nossos projetos. Rendemos nossa autossuficiência vestida de piedade, nossa teologia que justifica nossas desobediências. Arranca de nós o coração de pedra, endurecido por tantas batalhas perdidas por orgulho, e implanta em seu lugar um coração de carne, que sangre compaixão e trema diante da Tua simples e pura Palavra. Faze de nós um povo cuja força não esteja em cavalos ou carros, mas no Nome do Senhor, nosso Deus. Que nossa história, daqui em diante, não seja a crônica de um rei que começou bem e terminou em ruína, mas o testemunho de pecadores salvos pela graça, que aprenderam a confiar não em si mesmos, mas no Deus que castiga com amor e, ao fim de todas as batalhas, ainda espera, de braços abertos, pelo retorno do filho pródigo.
 
-Aviva-nos, Pai. Não por nosso mérito, mas por Tua misericórdia imerecida. Não para nossa glória, mas para que o Teu nome seja temido desde Jerusalém até os confins da terra. Que a nossa história, a partir de hoje, não seja mais a crônica de um rei que começou bem e terminou em ruína, mas o testemunho de pecadores salvos pela graça, que aprenderam a confiar não em si mesmos, mas no Deus que livra, que castiga com amor e que, no fim de todas as batalhas, ainda espera pelo retorno do filho pródigo.
-
-Em nome de Jesus Cristo, o Rei verdadeiro e perfeito, a quem Amazias não conheceu, mas a quem nós, pela graça, podemos chamar de Senhor e Salvador.
-## Amém.
+## Amém

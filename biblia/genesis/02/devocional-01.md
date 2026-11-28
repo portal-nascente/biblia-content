@@ -17,10 +17,13 @@ tags: ["solidao", "frustracao", "sonho"]
 
 <br>
 
+
 # Gênesis 2
 
 <br>
+
 <br>
+
 
 ## ***O Artesão e o Sopro: Você Não é um Acidente da Natureza ou do Acaso***
 

@@ -12,22 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Coríntios 3   Ó Fogo, Consome Nossa Palha  Senhor, nós, que nos chamamos pelo Teu nome, viemos hoje diante do altar do texto santo, e o que vemos nos envergonha. Vemos di..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# 1Coríntios 3
+<br>
+
+# 1corintios 3
+<br>
+
+<br>
 
 ## ***Ó Fogo, Consome Nossa Palha***
+<br>
 
-Senhor, nós, que nos chamamos pelo Teu nome, viemos hoje diante do altar do texto santo, e o que vemos nos envergonha. Vemos divisões. Vemos ciúmes mesquinhos. Vemos homens erguendo seus próprios nomes em estandartes frágeis, dizendo “eu sou de Paulo” ou “eu sou de Apolo”, como se a seara fosse deles, e não Tua. Nós construímos, ó Deus, mas com que material? Ouro, prata, pedras preciosas? Ou com madeira, feno e palha, ansiosos pelo aplauso rápido, pela eficiência mundana, pelo crescimento que se mede em números e não em santidade? O dia o tornará manifesto, e o fogo o provará. E nós trememos. Porque sentimos o cheiro de fumaça em nossas obras. Porque sabemos, no silêncio da alma, quanto de nossa labuta é apenas palha seca, aguardando a labareda do Teu juízo.
+Ó Deus Eterno, cujo olhar penetra os alicerces de todas as coisas e cujo juízo é fogo consumidor, nós nos prostramos diante de Ti. Reconhecemos que Tu és o único Dono da seara, o único Construtor do Teu templo, e que toda glória e toda sabedoria pertencem somente a Ti. Nós, que fomos chamados para ser cooperadores na Tua obra, viemos com as mãos sujas de palha e o coração inchado de vaidade. Tu vês as divisões que criamos, os ídolos de personalidade que erguemos, e a obra frágil que, em nossa insensatez, oferecemos como se fosse ouro. Em Tua presença santa, toda nossa justiça se revela como trapo imundo, e toda nossa labuta como feno seco à espera da labareda.
 
-Ah, Pai de misericórdias! Derrama sobre nós as lágrimas de um verdadeiro arrependimento. Nós nos tornamos meramente humanos, andando segundo o homem. Brigamos como crianças, por brinquedos e cantinhos, esquecidos de que a herança é toda Tua, e nós, apenas despenseiros. Paulo planta, Apolo rega, mas é Tu quem dá o crescimento. E nós, em nossa arrogância, queremos ser o plantador, o regador e o dono da chuva. Perdoa-nos, ó Deus. Arranca de nossos corações essa sede doentia por importância, essa necessidade doentia de deixar nossa marca na obra que é, unicamente, a Tua marca em nós. Faz-nos lembrar, com dor e com clareza, que somos cooperadores Teus, e nada mais. Que a glória seja Tua, só Tua, para sempre.
+Portanto, clamamos a Ti, ó Espírito de graça e de fogo! Derrama sobre nós um espírito de quebrantamento e de verdadeiro arrependimento. Arranca de nossas almas essa paixão doentia por importância, essa contenda infantil por posição e reconhecimento. Perdoa-nos por termos andado segundo a carne, brigando como meros homens, esquecidos de que Paulo nada é, Apolo nada é, mas somente Tu, que dás o crescimento. Consome, nós Te suplicamos, com o fogo do Teu amor santo, toda a palha de nossa vanglória, toda a madeira de nossa discórdia e todo o feno de nossa sabedoria mundana. Que nossas obras sejam postas à prova agora, no altar da Tua misericórdia, para que no último dia não nos reste apenas a perda e a vergonha.
 
-Senhor, clamo por um milagre. O milagre da unidade que nasce da humildade. O milagre do olhar que se desvia dos servos e se fixa no Senhor. Incendeia nossa comunidade, ó Espírito Santo, mas com o fogo do Teu amor purificador, não com o fogo da discórdia que consome. Queima nossa palha, nossa vaidade, nosso partidarismo doentio. E o que restar, se é que algo restar, que seja ouro puro, fundido no crisol da Tua graça, para a glória do Teu nome.
+Ah, Senhor, concede-nos o milagre sublime de construir somente sobre o Teu alicerce inabalável, que é Cristo Jesus. Faz-nos lembrar, com santo temor, que somos Teu templo, e que profanamos Tua morada com nossas rixas mesquinhas. Concede-nos a graça de sermos sábios construtores, não com a astúcia passageira deste século, mas com a obediência simples que lança mão apenas daquilo que sobreviverá ao fogo. Que nossa única ambição seja a Tua glória; nossa única marca, a Tua cruz; nosso único material, o ouro puro da fé e da submissão.
 
-Nós somos Teu templo, diz a Palavra. Tu mesmo habitas em nós, coletivamente. Que temor sagrado esta verdade deveria incutir! Como podemos profanar, com disputas infantis, a morada do Deus vivo? Converte-nos, Senhor. Converte nosso coração de pedra em coração de carne, sensível à Tua honra. Converte nossa mente mundana em mente de Cristo, que esvaziou-se a si mesmo. Converte nossas mãos, para que construam apenas sobre o alicerce que já está posto, que é Jesus Cristo. Não nos permitas construir de qualquer jeito, com qualquer material. Dá-nos o temor e o tremor de quem edifica para a eternidade.
+E assim, quando o dia supremo vier e o fogo revelador passar, que pela Tua infinita clemência algo possa subsistir. Que não sejam as cinzas de nossa vaidade, mas um pequeno resíduo de obediência, um fragmento de amor genuíno, um grão de ouro que, refletindo a imagem do Teu Filho, seja para louvor da Tua graça magnífica. Rendemos tudo a Ti, ó Fogo Consumidor e Refinador. Consome a palha, e preserva, para Tua eterna habitação, o que é verdadeiramente Teu.
 
-Rendemo-nos. Neste momento, diante da luz cortante de 1Coríntios 3, nós nos rendemos. Não temos mais desculpas. Não temos mais justificativas. Só temos a necessidade gritante da Tua graça. Toma nossa obra. Toma nossa igreja. Toma nosso coração. Sê Tu o nosso único fundamento. E que tudo o mais seja consumido, até que apenas Cristo permaneça, em Sua beleza e soberania indizíveis.
-
-Faz-nos sábios, não conforme a sabedoria deste século, que passa, mas conforme a loucura da cruz, que é poder de Deus. Para que no último dia, quando o fogo do Teu juízo revelador passar, não fiquemos em cinzas e vergonha, mas possamos, pela Tua misericórdia infinita, ver algo que sobreviveu: uma pérola, um grão de ouro, um fragmento de obediência que, milagrosamente, reflete o Teu rosto. É por Jesus Cristo, o único alicerce seguro, que oramos e esperamos.
-
-## Amém.
+## Amém

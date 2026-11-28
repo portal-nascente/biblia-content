@@ -17,14 +17,18 @@ tags: [""]
 
 <br>
 
+
 # Gênesis 11
 
 <br>
+
 <br>
+
 
 ## ***A Torre de Babel: Linguagem, Poder e a Graça da Fragmentação***
 
 <br>
+
 
 ---
 

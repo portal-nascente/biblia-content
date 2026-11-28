@@ -17,14 +17,18 @@ tags: []
 
 <br>
 
+
 # Gênesis 6 
 
 <br>
+
 <br>
+
 
 ## ***O Colapso de um Mundo e a Geometria da Graça***
 
 <br>
+
 
 
 

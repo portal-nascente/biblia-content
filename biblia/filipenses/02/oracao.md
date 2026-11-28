@@ -12,20 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Filipenses 2   Derrama, Ó Espírito, Esta Mente Que Há em Cristo  Senhor, Deus da Aliança, Pai das misericórdias, nós nos prostramos diante de Ti não com palavras polidas,..."
 tags: ["amor", "ansiedade", "luto"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Filipenses 2
+<br>
+
+<br>
 
 ## ***Derrama, Ó Espírito, Esta Mente Que Há em Cristo***
+<br>
 
-Senhor, Deus da Aliança, Pai das misericórdias, nós nos prostramos diante de Ti não com palavras polidas, mas com o coração desnudo e sedento. Vivemos em dias de corações inchados — inchados de opinião, de direito, de um eu que se agiganta e reclama seu trono. E em meio a este deserto de amor próprio, abrimos a Tua Palavra e nos deparamos com um milagre: a narrativa do esvaziamento. A mente de Cristo. E, ó Pai, é desta mente, deste milagre de humildade, que carecemos como a terra ressequida carece da chuva. Clamamos, portanto, não por um avivamento de espetáculo, mas por um avivamento de kenosis. Por uma efusão do Teu Espírito que nos leve a esvaziar-nos, a descer, a servir.
+Ó Deus eterno, Pai de nosso Senhor Jesus Cristo, nós nos aproximamos de Teu trono de graça com um temor santo e uma admiração sem palavras. Contemplamos o mistério insondável de Tua natureza, o esplendor de Tua glória que enche os céus, e nos curvamos em silêncio. Tu, que ordenaste as estrelas e pesas as montanhas na balança, revelaste Teu caráter mais profundo não em um trovão, mas em um sussurro; não em uma afirmação de poder, mas em um ato de despojamento infinito. Nós Te adoramos, pois a majestade que poderia esmagar-nos inclinou-se para nos vestir de honra. A mente que concebeu os séculos concebeu um plano de humilhação, e nisso vemos a altura, a profundidade e o custo do Teu amor.
 
-Nosso clamor se funda naquele Verbo eterno, que, sendo em forma de Deus, não julgou como usurpação o ser igual a Ti, mas esvaziou-se a si mesmo. **Karl Barth**, em sua *Dogmática Eclesiástica* (IV/1, 1953), chamou este movimento de “o grande paradoxo da história da salvação”: a glória que se revela no seu oposto absoluto. É este o padrão, Senhor. E nós, Teu corpo, temos vivido pelo padrão inverso: buscamos a forma de Deus agarrando-nos à nossa própria glória. Perdoa-nos. Arranca de nós este instinto Adâmico de querer ser como deuses. Batiza-nos na realidade do Getsêmani, onde a vontade se rende; mergulha-nos na verdade do lavapés, onde a grandeza se ajoelha.
+E agora, Espírito Santo, Consolador, lançamos diante de Ti a miséria de nossa condição. Nossas almas são um campo de batalha onde o orgulho, traiçoeiro e sutil, ergue suas fortalezas. Lutamos por posição, guardamos ciúme de nossa reputação, e chamamos de direito o que é apenas ganância disfarçada. Clamamos por Tua cirurgia divina! Derrama sobre nós, como um rio impetuoso, aquela mesma mente que estava em Cristo Jesus. Quebra em nós a forma do servo, a vontade do Filho obediente. Não suplicamos por sentimentos passageiros, mas por uma transformação fundamental que torne o esvaziar-se mais natural do que o reivindicar, e o servir mais desejável do que o ser servido. Molda-nos pelo exemplo do Cordeiro, que sendo rico, fez-Se pobre por nossa causa.
 
-Senhor, faz-nos um povo do *hino de Filipenses 2*. Que nossa unidade não seja forjada em contratos ou interesses, mas nascida deste mesmo amor, desta mesma compaixão, desta mesma mente que houve em Cristo Jesus. Nossas igrejas estão cheias de talento, de doutrina, de programas, mas quantas vezes falta o aroma suave da humildade que considera os outros superiores a si mesmos? Falta o milagre do olhar que, antes de ver o próprio umbigo, vê as necessidades dos santos. Isto é obra do Teu Espírito, ou não será obra alguma. Derrama sobre nós este temor e tremor com que devemos operar a nossa salvação, não na ansiedade de quem conquista, mas na dependência de quem se deixa moldar por Ti, o único que opera em nós tanto o querer como o efetuar.
+Eis, então, a maravilha que nos confunde: o caminho para cima é para baixo. A rota para a exaltação é a via da humilhação voluntária. Tu, ó Deus, glorificas o que se nega a si mesmo e coroas com Teu próprio nome aquele que não buscou seu próprio nome. Portanto, opera em nós, com Teu poder que tudo vence, tanto o querer como o efetuar, segundo Tua boa vontade. Faz de nossas vidas uma oferta derramada, uma libação sobre o sacrifício da fé, para que, deixando de lado toda murmuração e discórdia, brilhemos como luzeiros, segurando firmemente a palavra da vida.
 
-Clamamos por conversão — não apenas a inicial, mas a conversão diária do ego. A conversão da ambição em serviço, da queixa em ação de graças, da disputa em deferência. Almejamos ver os milagres que brotam deste chão humilde: casamentos restaurados porque um cedeu; igrejas curadas porque líderes se lavaram os pés uns dos outros; testemunhos que brilham como astros no mundo, não pelo brilho próprio, mas por refletirem a luz do Cordeiro que foi morto. Que sejamos irrepreensíveis e sinceros, filhos de Deus inculpáveis no meio de uma geração perversa e corrupta. Segura-nos na mão, para que não murmuramos nem discutamos. Que nossa vida seja oferta derramada, libação sobre o sacrifício e serviço da fé.
+Assim, no dia de Cristo, não nos encontraremos vazios, mas transbordando da alegria de termos participado do Seu espírito. A glória que renunciamos será, afinal, a glória que receberemos, pois será totalmente Tua, refletida em vasos que aprenderam a não ter vontade própria. Para Ti, que operas o milagre de dar a mente do Cordeiro aos lobos, seja toda a honra, para sempre. Amém.
 
-Por fim, Senhor, diante da sublime confissão de que *Jesus Cristo é o Senhor*, para glória de Deus Pai, nós nos rendemos. Toma-nos. Esvazia-nos. Enche-nos de Ti. Que este não seja apenas um momento de emoção, mas o princípio de uma revolução silenciosa e profunda em nossos corações. Faze-nos um povo com a mente de Cristo. Para Tua glória somente.
-
-Amém.
+## Amém

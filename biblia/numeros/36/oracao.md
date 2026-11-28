@@ -12,15 +12,21 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Números 36  Ó Deus das Heranças e das Fronteiras  Senhor, Deus de nossos pais, Deus das promessas e das ordenanças, nós nos prostramos diante de Ti neste momento, não como..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Números 36
+<br>
+
+# Numeros 36
+<br>
+
+<br>
+
 ## ***Ó Deus das Heranças e das Fronteiras***
+<br>
 
-Senhor, Deus de nossos pais, Deus das promessas e das ordenanças, nós nos prostramos diante de Ti neste momento, não como juízes de um estatuto antigo, mas como filhos necessitados do mesmo milagre de fidelidade que ordenaste às tribos de Israel. Nós lemos sobre Zelofeade, sobre Maalá, Noa, Hogla, Milca e Tirza, e vemos muito mais do que uma regra de casamento; vemos o Teu coração zeloso guardando uma herança que não era delas, mas Tua. Nós, que tão facilmente dilapidamos a herança santa que nos foi confiada, clamamos por um avivamento da responsabilidade. Que nossas vidas não sejam uma sucessão de concessões que dissipam a herança da fé, mas um casamento santo com a Tua vontade, para que o Teu nome não seja apagado de nossa linhagem, e a Tua porção no mundo não diminua por nossa infidelidade.
+Ó Deus Eterno, Soberano Senhor das eras e Guardião fiel de todas as promessas, nós nos curvamos diante de Ti, reconhecendo que Tu és o Deus que designa heranças e estabelece fronteiras. Diante de Ti, o Senhor que ordena os limites das habitações dos povos e traça com linha certa a porção de cada família da fé, nossa alma se rende em adoração. Tu não és um Deus de confusão, mas de ordem; não és autor de dissipação, mas de preservação sábia. Nós contemplamos, com temor e tremor, a Tua providência meticulosa, que nos capítulos finais de um livro aparentemente árido, revela o zelo flamejante pelo Teu próprio nome e pela integridade da herança que Tu mesmo deste.
 
-Ah, Senhor! Quantas vezes trocamos a herança incorruptível por uma momentânea conveniência? Quantas vezes, por amor a alianças desiguais com este século, permitimos que os limites santos que traçaste fossem removidos? A herança se perdeu, o nome se confundiu, e a tribo de Teu povo na terra ficou mais pobre. Derrama sobre nós, ó Deus, um espírito de arrependimento que seja tão concreto quanto aquele decreto nas campinas de Moabe. Que nossas filhas da fé, nossos afetos mais caros, nossos dons mais preciosos, não se casem com os interesses de um reino estranho, mas permaneçam dentro dos limites da tribo dos santos, da família da fé. Queremos ver o milagre da preservação! Queremos ver gerações entregando intacta, às gerações seguintes, a herança do Teu evangelho, da Tua doutrina, da Tua adoração pura.
+Senhor, nossa condição é de profunda pobreza e confissão. Nós, que fomos feitos herdeiros de uma aliança eterna, temos sido negociadores infiéis do Teu tesouro. Quantas vezes, ó Deus, trocamos a herança incorruptível pelos pratos de lentilha deste mundo passageiro? Nossas afeições, essas filhas de nossa alma, têm se casado com os príncipes de tribos estranhas—com a vaidade, com a ganância, com o amor ao conforto que corrompe. Nós permitimos que os marcos santos fossem removidos, que as fronteiras da verdade fossem desvanecidas, e a herança espiritual de nossa geração foi dissipada, fragmentada, perdida. Clamamos a Ti, ó Deus das famílias: concede-nos um arrependimento tão específico e concreto quanto a Tua lei. Que nossas vidas sejam um casamento santo e exclusivo com a Tua vontade, para que o Teu nome não seja apagado de nossa linhagem.
 
-Senhor das nossas fronteiras, nós Te suplicamos: aviva-nos com o temor da Tua herança. Que não sejamos negligentes, pensando que a graça é licença. A Tua lei, neste capítulo, é um muro de proteção, não uma prisão. Abre nossos olhos! Faze-nos chorar sobre cada palmo de terreno espiritual que perdemos por não vigiar as fronteiras. Concede-nos a graça de uma santa obstinação, a determinação das tribos de José, que disseram: “Não passará a herança de tribo em tribo”. Que nossa paixão seja guardar, para Ti e para os que virão depois, a integridade do que nos confiaste. Faze deste coração, tão propenso a errar, um território guardado pela Tua mão, onde o Teu nome permaneça para sempre. Em lágrimas e esperança, nós Te pedimos: realiza este milagre de fidelidade geracional em nós. Em nome Daquele que é o Herdeiro de todas as coisas, Jesus Cristo, oramos.
+Eis então o milagre que Tu operas, ó Senhor das fronteiras: a Tua graça, que nos parece tão ampla e livre, revela-se também como o muro protetor em torno da vinha. A Tua ordenança, que a carne rebelde poderia chamar de restrição, é na verdade o abraço preservador de um Pai zeloso. Tu nos ensinas que a verdadeira liberdade não está em vaguear por toda a planície, mas em habitar, com gozo e segurança, nos limites abençoados que Tu mesmo traçaste. Portanto, aviva em nós, não o espírito de exploradores curiosos, mas o coração de guardiães fiéis. Dá-nos a santa obstinação da fé, que se recusa a ver a herança—o evangelho puro, a doutrina não contaminada, a adoração em espírito e em verdade—ser transferida para mãos alheias ou diluída em cada geração. Faze de nós, tão frágeis, muros de defesa para o Teu legado, para que o que recebemos dos pais na fé, nós o entreguemos intacto aos filhos, até que o Herdeiro de todas as coisas, Cristo Jesus, venha e reivindique para Si o Seu reino completo.
 
-## Amém.
+## Amém

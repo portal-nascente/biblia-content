@@ -12,23 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Gênesis 29  Ó Deus dos Poços e das Lágrimas  Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti, não como espectadores de uma história antiga, ma..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Gênesis 29
+<br>
+
+# Genesis 29
+<br>
+
+<br>
+
 ## ***Ó Deus dos Poços e das Lágrimas***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti, não como espectadores de uma história antiga, mas como participantes do mesmo drama da graça. Diante deste poço de Harã, onde um homem exausto encontrou não apenas água para o gado, mas o rosto da promessa em Raquel, nossas almas clamam. Nós vemos, neste capítulo, a crueza da vida: o trabalho árduo, a decepção amarga do engano de Labão, os longos anos de serviço por um amor, a dor da substituição, a complexidade das relações humanas marcadas pela paixão, pela rivalidade e pela esperança. E, no meio de tudo isso, Senhor, vemos a Tua mão silenciosa, soberana, tecendo a história da redenção através de falhas, de lágrimas e de uma fidelidade que não se quebra.
+Ó Deus Eterno, Deus dos patriarcas e Deus nosso, nós nos curvamos diante do mistério da Tua providência. Vemos nos poços de Harã, nas lágrimas derramadas em segredo e nos longos anos de serviço, não o acaso de uma história humana, mas os fios dourados do Teu propósito soberano a tecer a tapeçaria da redenção. Tu és o Deus que encontra o exausto junto à fonte, que ouve o clamor do não amado e que escreve a Tua aliança nas páginas empoeiradas de vidas falhas. Nós Te adoramos, pois mesmo onde vemos apenas decepção e labuta, Tu estás silenciosamente cumprindo a Tua palavra infalível.
 
-Ah, Pai! Quantos de nós chegamos aos nossos próprios poços, carregando a promessa no coração e a poeira da jornada nos pés. Cansados. Esperando um milagre que pareça óbvio, imediato, espetacular. E Tu, em Tua sabedoria insondável, nos conduzes por desertos de espera, por anos que parecem vazios, por noites onde choramos em segredo, como Lia, sentindo-nos não amados. Jacó serviu catorze anos por Raquel, e eles lhe pareceram como poucos dias, pelo amor que lhe tinha. Ensina-nos, ó Deus, a amar-Te assim. A servir-Te não pelo prêmio rápido, mas pelo gozo da Tua própria presença. Que nossos anos de fidelidade nos vales obscuros nos sejam leves, porque o amor por Ti, o Noivo da Igreja, consome a penosidade do tempo.
+Ah, Senhor! Nossas almas se veem neste deserto. Chegamos aos nossos poços com sede de promessas rápidas e alívio imediato, e Tu nos chamas a servir por anos que parecem uma eternidade. Confessamos nossa impaciência, nossa alma mercenária que busca o prêmio e foge da penosidade. Como Jacó, aprendemos que o amor verdadeiro pesa os anos e os acha leves, mas nossa carne clama por atalhos. Derrama sobre nós, ó Espírito, um amor tão intenso por Ti, que transforme a espera em adoração e o serviço obscuro em deleite. Que possamos dizer, com corações quebrantados, que os anos mais árduos foram poucos dias, pelo amor que temos ao nosso Noivo celestial.
 
-Mas clamamos por avivamento, Senhor! Porque vemos que este capítulo também é um espelho da nossa condição. Labão habita em nós. A astúcia, o engano, a troca do genuíno pelo conveniente. Quantas vezes trocamos a comunhão contigo por ídolos baratos? Quantas vezes oferecemos ao mundo uma “Lia” de religiosidade vazia, quando prometemos a “Raquel” de um amor puro e fervoroso? Arranca de nós, Espírito Santo, este coração negociante! Este espírito que serve por interesse, que ama por reciprocidade, que crê por benefício. Aviva-nos com um amor gratuito, derramado em nossos corações pelo Teu Espírito. Um amor que serve catorze, vinte, trinta anos no anonimato, e ainda assim canta de madrugada, porque Te possui.
+Eis o maravilhoso insight da Tua graça: Tu não escolhes os caminhos fáceis para manifestar o Teu poder, mas os caminhos tortuosos para revelar a Tua fidelidade. Labão, o enganador, habita em cada coração, trocando o genuíno pelo conveniente, oferecendo Lia quando prometemos Raquel. Mas Tu, ó Deus, na Tua sabedoria infinita, usas até mesmo a astúcia humana para gerar tribos e nações. Das lágrimas de Lia, da beleza de Raquel, da perseverança de Jacó, Tu extrais a linhagem do Salvador. Ensina-nos que nossas maiores decepções e enganos não são obstáculos ao Teu plano, mas são a matéria-prima através da qual Tu, soberanamente, esculpes a imagem de Cristo em nós.
 
-Faz-nos chorar como Jacó chorou ao encontrar Raquel. Dá-nos lágrimas de arrependimento pelo nosso pecado. Lágrimas de compaixão por um mundo que vagueia sedento, ao redor de poços que não saciam. Lágrimas de saudade por uma igreja que perdeu o primeiro amor. Lágrimas de anseio pela Tua glória. Remove a pedra da dureza de nossos corações, como a pedra foi removida do poço, para que os rebanhos pudessem beber. Remove o cinismo, a frieza, a rotina espiritual. Deixa fluir, das profundezas do Teu Espírito, rios de água viva para este deserto.
+Portanto, aviva-nos, Senhor! Dá-nos lágrimas de verdadeiro arrependimento e de santa saudade. Remove a pedra da dureza de nosso coração, como a pedra do poço, para que as águas vivas do Teu Espírito fluam. Faze-nos ver que a história não é, em última instância, sobre nossos esforços ou fracassos, mas sobre Cristo, o Verdadeiro Jacó, que serviu a eternidade por amor à Sua Noiva. Que este amor imerecido nos arrebate, nos converta e nos una em um só clamor: Eis-nos aqui. Para Ti. Por Ti. Para sempre.
 
-Vemos as filhas de Labão: Lia, de olhos tenros, e Raquel, formosa de semblante. E vemos, profeticamente, a igreja que é amada, a noiva de Cristo, comprada a preço infinito. Não por nossa formosura, mas pela Sua graça. Não por nossos méritos, mas pelo Seu sangue. Aviva-nos com a consciência deste amor imerecido! Que caiamos de joelhos, não para negociar, mas para nos render. Para dizer: “Eis-me aqui. Servirei sete anos, catorze, a vida inteira. Por Ti. Porque Te amo.”
-
-Opera o milagre, Deus dos impossíveis. O milagre da conversão que transforma um suplantador em Israel. O milagre da fidelidade que persiste através das decepções. O milagre do amor que vence a rejeição. O milagre da Tua providência que, mesmo através dos erros e enganos humanos, cumpre infalivelmente o Teu pacto. Aviva Tua igreja. Faz-nos uma geração de buscadores do poço, não de construtores de torres. Uma geração que chora, que serve, que espera, e que, acima de tudo, conhece o mistério: que a história não é sobre Jacó, Lia ou Raquel. É sobre Cristo, o Verdadeiro Jacó, que serviu a eternidade por amor à Sua Noiva, a Igreja, e a apresentará a Si mesmo gloriosa, sem mácula, nem ruga, nem coisa semelhante.
-
-Senhor, vem. Inunda-nos. Arrebata-nos. Converte-nos. Usa-nos. Para a Tua glória, somente.
-
-## Amém.
+## Amém

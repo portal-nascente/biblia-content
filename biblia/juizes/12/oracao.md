@@ -12,24 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Juízes 12   Ó Deus dos Exércitos, Quebra a Nossa Espada  Senhor, Deus dos Exércitos, nós nos prostramos diante de Ti, não com a arrogância dos vitoriosos, mas com a vergon..."
 tags: ["amor", "batalha"]
 ---
-
 # ORAÇÃO
-# Juízes 12
+<br>
+
+# Juizes 12
+<br>
+
+<br>
 
 ## ***Ó Deus dos Exércitos, Quebra a Nossa Espada***
+<br>
 
-Senhor, Deus dos Exércitos, nós nos prostramos diante de Ti, não com a arrogância dos vitoriosos, mas com a vergonha dos que, mesmo vencendo, são derrotados. O capítulo que temos diante de nós é um eco amargo, um lamento que se arrasta pelos vales de Gileade. Falamos de batalhas, de senhas e de rios atravessados, mas o que verdadeiramente vemos, ó Deus, é um rio de sangue irmão, um massacre que não glorifica Teu nome, mas expõe a podridão de nossos corações fragmentados. Não foi o filisteu, não foi o amonita, foi a nossa própria língua, o nosso próprio orgulho tribal, que ceifou quarenta e duas mil vidas. Nós clamamos por avivamento, mas o que desejamos, muitas vezes, é apenas o fogo que consome o outro, e não o fogo que purifica a nós.
+Ó Deus dos Exércitos, eterno e tremendo, nós nos achegamos ao Teu trono de graça não com os troféus de nossas conquistas, mas com o pó amargo de nossa derrota. Contemplamos o relato sagrado e vemos, não a glória de um povo unido, mas a sombra hedionda de irmãos levantando a espada contra irmãos. Vemos um rio que deveria ser de vida tornar-se um lugar de separação e morte, onde a pronúncia de uma palavra se tornou sentença. E em nosso íntimo, confessamos que conhecemos demasiado bem estes vales de Gileade, estes campos onde o orgulho semeia e a discórdia colhe uma horrível messe. Nós nos prostramos, portanto, não como juízes, mas como réus, suplicando que Tua luz incida sobre nossa escuridão.
 
-Ah, Senhor! Quantas vezes temos sido os efraimitas da história? Irados, não porque Tua causa foi prejudicada, mas porque nosso nome não foi celebrado. “Por que não nos chamaste quando foste à guerra?”. Esta é a pergunta que nasce do ciúme mais mesquinho, do desejo doentio por protagonismo. E quantas vezes temos sido os gileaditas, rápidos em levantar a espada contra o irmão que pronuncia mal a senha, que não fala a nossa língua religiosa, que não se veste com as nossas tradições? Nós testamos a ortodoxia pelo sibilo de uma palavra, e condenamos à morte espiritual aqueles que não conseguem articular a fé exatamente como nós. Perdoa-nos, Pai. Perdoa esta nossa paixão fratricida, este zelo que não é segundo o conhecimento, mas segundo a carne.
+Ah, Senhor! Quebra a nossa espada! Despedaça esta arma que forjamos com as próprias mãos, temperada no fogo do ciúme e afiada na pedra do ressentimento. Pois temos sido, tantas vezes, esses efraimitas irados, cujo zelo arde não por Tua honra, mas por nossa própria fama. E temos sido, com igual ferocidade, esses gileaditas implacáveis, erigindo barreiras nos vaus da comunhão, exigindo senhas de ortodoxia e excluindo, com fria precisão, aqueles que não falam a nossa língua particular de piedade. Nossas batalhas mais acirradas, ó Deus, não são contra principados das trevas, mas contra a carne e o sangue daqueles que chamamos de irmãos. Perdoa-nos. Perdoa esta paixão fratricida que profana Teu nome e dilacera Teu corpo.
 
-Este capítulo, Senhor, é um monumento à insensatez de um povo que, mesmo tendo um inimigo comum, prefere dilacerar-se internamente. E nós, Tua Igreja hoje, não somos diferentes. Brigamos por territórios, por influência, por doutrinas secundárias, enquanto o mundo perece. Transformamos os vaus do Jordão – que deveriam ser passagens de graça – em postos de controle e exclusão. Clamamos por um milagre, mas nossas mãos estão ocupadas em apontar o dedo e empunhar a espada contra nosso próprio corpo.
+E assim, rendemo-nos. Rendemos nossa ânsia por supremacia. Rendemos nosso gosto amargo pela controvérsia que destrói. Rendemos este coração que, em segredo, se regozija com a queda de um rival. Inunda-nos com um rio de arrependimento verdadeiro, mais profundo que o Jordão, que afogue para sempre nosso "shibolethe" de divisão. Que a única senha que conheçamos seja o nome de Jesus, pronunciado por lábios trêmulos de pecadores perdoados. Que o único som que nos una seja o clamor uníssono: "Tem misericórdia de nós!"
 
-Por isso, hoje, não pedimos vitórias. Pedimos lágrimas. Pedimos o milagre do quebrantamento. Arranca de nós, Espírito Santo, este coração de pedra que se alegra com a desgraça alheia, mesmo que seja a desgraça de um irmão. Dá-nos um coração de carne, que sangre com a divisão, que se angustie com a discórdia. Que o avivamento que tanto almejamos não comece com manifestações espetaculares, mas com um silêncio profundo de arrependimento, com um choro incontido diante do espelho de Juízes 12.
+Portanto, faze o milagre que realmente precisamos. Não nos dês vitórias sobre homens, mas concede-nos a derrota gloriosa de nosso próprio ego. Não permitas que nosso avivamento seja marcado por estrondo, mas pelo silêncio solene de corações quebrantados que aprenderam a chorar juntos. Converte nossas espadas em arados, nossas trincheiras em jardins, e nosso passado de vergonha num monumento à Tua graça reconciliadora. E que a Igreja, lavada nestas lágrimas e renovada por Teu Espírito, levante-se finalmente como um só povo, para quem a única bandeira é a cruz, e a única guerra é a do amor. Em nome dAquele que, na cruz, desarmou toda a hostilidade, oramos. Amém.
 
-Senhor, rendemo-nos. Rendemos nossa necessidade de estar certos. Rendemos nosso direito de retaliar. Rendemos nossa língua afiada e nossos ouvidos prontos para a ofensa. Toma a nossa identidade tribal, nosso “shibolethe” particular, e afoga-o nas águas do Teu batismo. Que a única senha que nos una seja o sangue do Cordeiro, a única pronúncia que nos identifique seja o gemido do Espírito que clama “Aba, Pai”.
-
-Faz de nós, outra vez, um só povo. Um povo que, mesmo em meio a juízes falhos e ciclos de apostasia, ainda guarda no peito a memória fraca, mas real, de que Tu és o Senhor. Derrama sobre nós o Teu Espírito não como um vento de guerra, mas como um óleo de reconciliação. Que o milagre que buscamos seja o milagre do amor restaurado, da comunhão refeita, da espada transformada em relha de arado.
-
-Nós Te pedimos, não por nosso mérito, mas pela intercessão daquele que, na cruz, desarmou toda hostilidade, fazendo de judeus e gentios um só. Em nome de Jesus, o Príncipe da Paz, oramos.
-
-## Amém.
+## Amém

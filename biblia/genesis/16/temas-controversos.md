@@ -17,14 +17,18 @@ tags: [""]
 
 <br>
 
+
 # Gênesis 16
 
 <br>
+
 <br>
+
 
 ## ***Fé, Pressão e a Serva Rejeitada: As Controvérsias de Gênesis 16***
 
 <br>
+
 
 Gênesis 16 é um capítulo que corta o coração da narrativa patriarcal como uma faca. Após a promessa grandiosa de descendência inumerável (Gn 15:5), a realidade estéril de Sarai pesa sobre a tenda como uma lápide. Dez anos de espera em Canaã transformam a esperança em desespero, a fé em cálculo, e a aliança divina num problema humano a ser resolvido. Neste caldeirão de frustração, emerge uma solução antiga, dolorosa e profundamente controversa: a instituição da maternidade por substituição, através da serva egípcia Hagar. O que se desenrola é uma tragédia em miniatura — um triângulo de desejo, poder e desespero que expõe as frágeis humanidades de Sarai, Abrão e Hagar, longe da epopeia heróica. A controvérsia aqui não é sobre batalhas ou reis, mas sobre a anatomia íntima da fé em crise: até onde se pode ir para "ajudar" Deus a cumprir sua promessa? Como lemos a agência de Hagar, simultaneamente vítima e protagonista? O que o silêncio de Abrão e a voz de Sarai revelam sobre as dinâmicas de gênero na narrativa? E como interpretar a surpreendente teofania no deserto, onde Deus se revela não ao patriarca, mas à escrava fugitiva? Gênesis 16 é um espelho turvo onde se refletem questões perenes sobre poder, gênero, infertilidade, justiça social e a perturbadora graça de um Deus que vê os rejeitados.
 

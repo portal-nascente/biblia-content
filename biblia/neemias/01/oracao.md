@@ -12,26 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Neemias 1   Das Cinzas do Coração, Um Canto de Reconstrução  Senhor, Deus dos céus, Deus grande e temível, que guardas a aliança e a misericórdia para com aqueles que te a..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Neemias 1
+<br>
+
+<br>
 
 ## ***Das Cinzas do Coração, Um Canto de Reconstrução***
+<br>
 
-Senhor, Deus dos céus, Deus grande e temível, que guardas a aliança e a misericórdia para com aqueles que te amam e guardam os teus mandamentos… Aqui estamos. Não diante de um trono de ouro, mas diante das ruínas que levantamos com nossas próprias mãos. Nossas Jerusalém interiores estão com os muros fendidos e as portas queimadas a fogo. O inimigo ri, Senhor. Ri da nossa desordem, da nossa fragmentação, da nossa fé reduzida a escombros de ritual. E nós, como Neemias, ouvimos o relato da desgraça e nos assentamos, choramos, lamentamos por alguns dias, e jejuamos e oramos perante ti.
+Ó Deus dos céus, Deus grande e temível, que guardas o teu pacto de amor para com os que andam em tua presença, nós nos prostramos diante de ti. Não vimos a ti de um lugar de força, mas das cinzas de nossos próprios fracassos. Nossos muros estão derrubados, nossas portas consumidas pelo fogo da negligência e do pecado, e o inimigo de nossas almas zomba da ruína que contemplamos. Como Neemias, nós nos assentamos e choramos, porque vimos a desolação do lugar que deveria trazer o teu nome. Mas nós não olhamos para um muro de pedra longínquo; olhamos para os escombros de nossa própria devoção, para a santidade que permitimos ser violada. E assim, em pó e cinzas, clamamos ao único que pode fazer brotar vida do sepulcro.
 
-Mas não queremos apenas chorar sobre os escombros. Não nos permitas, ó Deus, o luxo amargo de uma tristeza estéril! As lágrimas de Neemias não eram águas paradas; eram o rio que lavava a vista para enxergar o milagre. Ele chorou, sim, mas com as mãos abertas e os joelhos no chão, na postura de quem espera receber não um consolo, mas uma comissão. É esta oração que te suplicamos: transforma nosso pranto em projeto. Nossas lágrimas em argamassa. Nosso lamento em alicerce.
+Senhor, nós confessamos. Nós temos agido de forma corrupta. Temos transgredido os teus mandamentos, os teus estatutos e as tuas ordenanças. Fizemos pouco caso da tua misericórdia, usando-a como licença para a frouxidão. Nós e nossos pais temos pecado. A tua palavra é verdadeira e justa: se transgredimos, seremos espalhados. E estamos espalhados, ó Deus. Espalhados em nossos pensamentos, divididos em nossos afetos, exilados de tua plena comunhão pela barreira de nossa própria desobediência. Reúne-nos, ó Pastor fiel! Traze-nos de volta do cativeiro que nós mesmos escolhemos, para o lugar onde o teu nome habita.
 
-Confessamos, Pai. Nós, tua igreja, temos agido corruptamente contra ti. Não guardamos os mandamentos, nem os estatutos, nem os juízos que ordenaste a teu servo Moisés. Fizemos de tua graça um travesseiro para nossa negligência. De tua paciência, licença para nossa tibieza. Lembra-te, hoje, da palavra que ordenaste ao teu servo Moisés, dizendo: ‘Se vós transgredirdes, eu vos espalharei entre os povos’. Eis que somos espalhados. Não apenas geograficamente, mas em nossa alma. Nossos afetos estão dispersos, nossa atenção, cativa, nossa devoção, diluída. Reúne-nos, ó Pastor de Israel. Traze-nos outra vez ao lugar que escolheste para fazer habitar o teu nome.
+Mas, ó Deus, não nos permitas que o pranto seja o fim. Que a confissão seja apenas o começo! Concede-nos, nós te imploramos, o favor perante o verdadeiro Rei. Não perante um monarca terreno, mas perante o trono da graça do Senhor Jesus Cristo. Dá-nos as cartas para a floresta, concede-nos a madeira para a reconstrução. Porque sabemos, ó Pai, que não há madeira para nossas portas, nem para nossos muros, senão a madeira áspera da cruz do Calvário. Toda reconstrução verdadeira nasce do sangue da Aliança. Toda muralha que protegerá, toda porta que se fechará ao mal, deve ser erguida sobre o alicerce do teu Filho amado.
 
-Porque somos teus servos e teu povo, que resgataste com teu grande poder e com tua mão forte. Inclina, Senhor, o teu ouvido e abre os teus olhos. Ouve a oração do teu servo que hoje faço perante ti, dia e noite, pelos filhos de Israel, teus servos. Nós confessamos os pecados dos filhos de Israel, que pecamos contra ti; também eu e a casa de meu pai pecamos. Agimos perversamente contra ti, e não guardamos os mandamentos, nem os estatutos, nem os juízos que ordenaste a teu servo Moisés.
+Portanto, incendeia nossos corações com um santo desassossego! Tira-nos da complacência do palácio babilônico deste mundo. Coloca em nossas mãos a ferramenta da oração e a espada da tua Palavra. Que este momento de quebrantamento seja o primeiro tijolo assentado com firmeza. Faze prosperar o teu servo, não para glória nossa, mas para que o teu nome seja santificado. Levanta-nos como operários em tua obra, para que, quando os muros da fé, da santidade e do amor fraternal forem reedificados, o mundo veja não uma ruína, mas uma cidade bem guardada, com o seu Deus como um muro de fogo ao redor, e no seu meio, a glória do Cordeiro.
 
-Mas hoje, Senhor, não clamamos apenas por perdão. Clamamos por fogo. Clamamos por um avivamento que não seja espetáculo, mas reconstrução. Dá-nos, como deste a Neemias, favor perante o rei. Mas o rei que suplicamos não é Artaxerxes; é o Rei dos reis, Cristo Jesus. Concede-nos favor em sua presença. Concede-nos cartas para os guardas das florestas, para que nos deem madeira para as vigas das portas, para a muralha e para a casa em que habitaremos. Dá-nos a madeira da Cruz, Senhor! Pois não há reconstrução possível sem a madeira do Calvário. Não há muralha que resista ao inimigo se não for erguida no sangue da Aliança Eterna.
-
-Coloca em nosso coração um santo desassossego. Uma santa indignação contra a ruína. Que não possamos mais jantar em paz no palácio da Babilônia cultural enquanto tua cidade, tua noiva, a igreja, está em desprezo. Levanta-nos, ó Deus, com as ferramentas numa mão e a espada na outra. Que nossa oração seja o primeiro tijolo assentado. Que nosso arrependimento seja a vala funda do alicerce. Que nossa rendição incondicional à tua Palavra seja a régua e o fio de prumo.
-
-Faze prosperar o teu servo hoje. Dá-lhe misericórdia perante este homem. Porque nós, teus servos, nos alegramos em temer o teu nome. E hoje, neste momento de lágrimas e esperança, nos consagramos não como espectadores de um milagre antigo, mas como operários de um milagre presente. Concede-nos os milagres silenciosos da disciplina restaurada, da oração perseverante, da unidade custosa, do amor que cobre multidão de pecados. Converte-nos outra vez, totalmente. E então, com os muros reconstruídos, que o mundo olhe para uma cidade que não está em ruínas, mas que tem o seu Deus como muro de fogo ao redor, e no meio dela, a glória.
-
-Em nome daquele que é o Reconstruidor supremo, o Arquiteto e Edificador, Jesus Cristo, oramos.
-
-## Amém.
+## Amém

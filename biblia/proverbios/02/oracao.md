@@ -12,20 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Provérbios 2   Ó Sabedoria, Derrama-te Como Chuva  Senhor, nós, filhos da terra seca, filhos de um tempo que se perdeu no ruído, clamamos a Ti. Nossas almas são ermos árid..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Provérbios 2
+<br>
+
+# Proverbios 2
+<br>
+
+<br>
 
 ## ***Ó Sabedoria, Derrama-te Como Chuva***
+<br>
 
-Senhor, nós, filhos da terra seca, filhos de um tempo que se perdeu no ruído, clamamos a Ti. Nossas almas são ermos áridos, onde a poeira do pragmatismo sufocou o broto da reverência. Nossos ouvidos, atrofiados pelo clamor incessante das vaidades, já quase não discernem o sussurro suave da Tua voz. E, assim, vagueamos. Corações errantes, navegando mares de opiniões, buscando direção em bússolas quebradas, enquanto a verdadeira Sabedoria, a que emana do Teu trono, permanece como um tesouro selado, um caminho oculto que nossos olhos cansados não conseguem enxergar. Nós nos perdemos na trivialidade, ó Deus, e anelamos pelo milagre da orientação.
+Ó Deus Eterno, cujo conhecimento é insondável e cuja sabedoria estabeleceu os fundamentos da terra, nós, criaturas de um dia, nos curvamos perante Ti. Nossas mentes são estreitas e nossos pensamentos, vapores que se dissipam; mas Tu, que pesas os montes em balança e contas os céus a palmos, possuis o conselho perfeito. Diante de Ti, a sabedoria dos sábios se torna loucura, e a inteligência dos prudentes, vaidade. Nós Te adoramos, ó Fonte de todo entendimento, pois em Ti estão escondidos todos os tesouros da sabedoria e da ciência. A Ti, só a Ti, pertence a glória pelo dom do verdadeiro saber.
 
-Por isso, nesta hora, com as lágrimas da nossa insensatez ainda úmidas no rosto, nós nos lançamos sobre as Tuas promessas no Livro dos Provérbios. Nós agarramos, com mãos trêmulas de necessidade, a Tua palavra no capítulo dois. Aqui, Tu nos falas de um *se* solene: *se* aceitarmos as Tuas palavras, *se* clamarmos por discernimento, *se* buscarmos como a prata e procurarmos como a tesouros escondidos. É um chamado à busca, um convite à fome. E nós confessamos, Senhor: nossa fome tem sido por tantas coisas vãs. Nossa busca, por tantos atalhos que terminam em penhascos. Nós nos contentamos com a sabedoria deste século, que é loucura diante de Ti, e negligenciamos o temor do Senhor, que é o princípio do verdadeiro saber.
+Senhor, nós confessamos nossa secura desesperadora. Nossas almas são como terra ressequida, fendida pela busca infrutífera, onde nenhum orvalho do céu parece cair. Clamamos por discernimento, mas nossas afeições estão dispersas; procuramos entendimento, mas nossos corações estão divididos. Ah, derrama sobre nós, como chuva copiosa, a Tua sabedoria celestial! Concede-nos um coração que trema diante da Tua Palavra, que a aceite como prata e a busque como tesouro escondido. Não nos deixes perecer na estrada larga da opinião humana, mas conduze-nos pela vereda estreita do Teu temor. Arranca nossos pés do caminho dos homens maus e livra-nos da sedução da linguagem estranha que afasta de Ti. Nós Te suplicamos: entra em nossos corações, ó Sabedoria divina, e sê Tu mesmo o nosso escudo.
 
-Então, clamamos pelo milagre. O milagre da conversão do intelecto e do afeto. Não queremos apenas informação, Senhor; queremos transformação. Não almejamos apenas conhecer os Teus preceitos, mas amá-los com paixão visceral. Como o autor sagrado insiste, fala-nos que a Sabedoria entra no coração. Ah, que verbo poderoso e íntimo! Não é um adorno para a mente, é uma ocupação da alma. Faz morada. E quando ela entra, Tu mesmo, ó Jeová, tornas-Te o nosso escudo, guardando as veredas do juízo e preservando o caminho dos Teus santos. Nós precisamos desesperadamente desse escudo. As veredas do nosso juízo estão tão tortuosas, tão influenciadas pelas sombras do coração. Preserva-nos, guarda-nos. Arranca-nos do caminho dos homens maus, daqueles que deixam as veredas retas para andarem em trilhas de trevas. Liberta-nos da mulher estranha, da sedução suave da infidelidade, seja à Tua aliança, seja à verdade, seja à simplicidade da devoção pura.
+Eis, então, o mistério sublime que nos confronta: a busca não começa em nossa capacidade, mas em nossa rendição. O temor do Senhor não é um ponto de chegada, mas o próprio princípio. Quando nos humilhamos, clamando do pó, Tu Te revelas como o Guardador fiel das veredas do juízo. Tu preservas o caminho dos Teus santos, não porque sejam sábios por si, mas porque foram achados por Ti. Que esta verdade nos abrace com santo alívio! Não precisamos fabricar luz; precisamos apenas abrir as janelas da alma para que a Luz do mundo entre. Que Cristo, a Sabedoria encarnada, seja tão precioso às nossas almas que todo o nosso viver seja uma longa obediência amorosa, um caminhar na justiça que, afinal, é o próprio descanso.
 
-Nós nos rendemos, Pai. Nos rendemos à evidência de nossa cegueira e à majestade da Tua oferta. Não temos nada a oferecer, exceto este clamor. Aceita nossas palavras, transforma este clamor no início da busca. Concede-nos, por pura graça, o dom de *temer-Te*. Faz brotar em nós aquele santo tremor, aquela reverência alegre que nos faz fugir do mal e nos apegar ao bem. Que a Sabedoria, que é Cristo, o poder e a sabedoria de Deus, seja tão preciosa para nós que todo o nosso ser se oriente por Ele. Que nossas escolhas, nossas palavras, nossos silêncios, nossos amores, sejam filtrados por este entendimento que vem do alto.
+Portanto, faze-nos buscadores. Não da sabedoria que exalta, mas daquela que humilha; não da que acumula, mas da que esvazia para ser cheia de Ti. Que esta geração árida veja em nós, não a exibição de conhecimento, mas o fruto tranquilo de um coração ensinado por Deus. Inunda nossa aridez até que brotem em nós os rios de água viva, para a Tua glória eterna. Em nome de Jesus, Amém.
 
-Faz de nós, nesta geração, achados fiéis. Homens e mulheres que não apenas ouviram falar do tesouro, mas que cavaram até as raízes, que gastaram a vida na busca, e que, tendo encontrado, caminham em retidão, habitam na terra, e permanecem nela. Aviva-nos, Senhor. Começa este milagre agora, no secreto deste lugar, no íntimo de cada coração que Te invoca. Derrama a Tua Sabedoria como chuva sobre a nossa aridez, até que brotem justiça, paz e gozo no Espírito Santo. Nós Te pedimos, não por mérito, mas pela eficácia do Nome que está acima de todo nome. Em nome de Jesus, a Sabedoria encarnada, oramos.
-
-## Amém.
+## Amém

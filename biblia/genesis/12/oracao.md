@@ -10,36 +10,25 @@ autor: "Capelão Nascente"
 readTime: "7 min de leitura"
 imageUrl: ""
 tema_principal: "Submissão ao chamado divino que exige partida e confiança na promessa que ainda não se vê."
-tags: ["mudanca", "esperanca", "futuro", "medo", "duvida"]
+tags: ["mudanca", "esperanca", "futuro", "medo", "duvida", "dividas"]
 ---
-
 # ORAÇÃO
-
 <br>
 
-# Gênesis 12
-
+# Genesis 12
 <br>
+
 <br>
 
 ## ***Oração do Chamado e da Partida***
-
 <br>
 
----
+Ó grande Jeová, Deus de nossos pais, que em eterna majestade chamas à existência as coisas que não são e ordenas os passos dos homens segundo o conselho de Tua própria vontade. A Ti, que habitas nas alturas inacessíveis e ainda assim Te inclinas para falar aos corações, dirigindo os destinos com uma palavra, a Ti venho em humilde adoração. Reconheço que Teus caminhos não são nossos caminhos, e que Tua voz, quando soa, tem o poder de desarraigar montanhas e de transplantar almas de um mundo conhecido para um deserto de promessa. Em Tua mão estão os mapas do universo e os contornos de cada vida, e é santo e justo confiar no Autor quando não podemos ler a história que Ele escreve.
 
-Deus de Abraão, Deus de promessas e jornadas, que chamas os que estão assentados e os fazes peregrinos, que falas a homens com histórias já escritas e lhes dás um novo capítulo que começa com um "sai". A Ti, que interrompes nossa segurança para nos dar Tua aventura, me aproximo hoje. Em silêncio, reconheço que és o Autor de todas as histórias, e que o fio da minha narrativa só faz sentido quando tecido no tear do Teu propósito eterno.
+Ah, Senhor meu Deus, confesso que meu coração é muitas vezes uma terra de Ur, um lugar de ídolos caseiros e de segurança construída por mãos humanas. Ouço Teu claro mandato — "Sai" — e minha alma treme, agarrando-se às sombras familiares da parentela e da casa de meu pai. Perdoa-me, ó Pai, por esta fé que mede e calcula, que insiste em ver o fim do caminho antes de dar o primeiro passo. Perdoa minha idolatria ao conhecido, meu amor pelo conforto que entorpece, e meu medo covarde do deserto que Tu chamas de Terra Prometida. Rasga em mim esse espírito de escravidão que prefere a certeza da miséria à aventura da fé. Concede-me a graça de uma obediência simples e resoluta, que, como Abrão, parta sem saber para onde vai, mas sabendo perfeitamente com Quem vai.
 
-Senhor, quando leio sobre Abrão saindo de Ur, não consigo evitar o tremor. Reconheço em mim o mesmo apego à minha "terra" — às minhas certezas, aos meus hábitos, aos cantos seguros da alma onde nada me surpreende. Vejo-me agarrado à minha "parentela" — às aprovações humanas, às identidades que herdei e construí, ao medo de desapontar. Sinto o peso da "casa de meu pai" — das expectativas alheias, dos legados que não ousei questionar, da segurança econômica e emocional que preferi à Tua voz. Confesso que, muitas vezes, tenho ouvido Teu "sai daí" e respondido com um "mas...". Perdoa-me, Pai. Perdoa minha fé calculista, que só se move quando vê o caminho todo iluminado.
+E eis, ó Espírito Santo, o mistério glorioso e tremendo que transforma todo o meu temor: Tu não chamas para um vácuo, mas para uma aliança. A ordem de partir está envolta numa promessa de sete bênçãos — farei, abençoarei, engrandecerei, e o ápice, a coroa de tudo: "Sê tu uma bênção!" Ó insondável amor! Não me chamas meramente para meu benefício, mas para que eu me torne um canal da Tua graça para os povos. A partida não é uma perda, mas a troca do efêmero pelo eterno, do pessoal pelo universal. O "sai" é a porta através da qual a bênção divina, contida em um vaso frágil, pode transbordar para um mundo sedento. Ensina-me a ansiar mais por ser uma bênção do que por recebê-la.
 
-Dá-me, ó Deus, a coragem simples de Abrão: "partiu, pois, Abrão, como lhe ordenara o Senhor". Concede-me uma obediência que não exige ver o destino, mas que se basta em confiar no Caráter dAquele que chama. Quando o medo do desconhecido apertar meu peito, lembra-me da Tua promessa de sete bênçãos. Não me deixes esquecer que, enquanto me chamas para deixar, me prometes fazer, abençoar, engrandecer, e, sobretudo, fazer de mim uma bênção. Transforma meu coração estreito e autocentrado. Que eu não busque apenas o Teu "fazer de mim uma grande nação", mas deseje ardentemente o Teu "sê tu uma bênção". Que minha vida, onde quer que a plantes, seja um canal de graça, e não um poço estagnado.
+Portanto, aqui estou, Senhor. Toma este coração apegado e faz dele um coração de peregrino. Toma estes pés temerosos e coloca-os no caminho, mesmo que seja um caminho que desce ao Egito da minha fraqueza. Pois eu sei que mesmo ali, no meu fracasso e medo, Tua mão se estenderá para me redimir e me trazer de volta ao lugar do Teu chamado. A Tua fidelidade é a âncora da minha alma vacilante. Ordena, então, a partida. Rompe os laços. Mostra a terra. E que, ao fim de tudo, minha vida não seja um monumento ao que acumulei, mas um testemunho silencioso e potente de que obedecer ao Teu "sai" é a única maneira de encontrar o verdadeiro lar, e de que confiar na Tua promessa é a única forma de se tornar, de fato, uma bênção para este mundo perdido. Em nome dAquele que é o Abençoador supremo, Jesus Cristo, amém.
 
-E, Senhor, diante das "fomes" que certamente virão na terra da promessa — as crises, as dúvidas, as provações que farão o Egito do mundo parecer tentadoramente seguro —, guarda-me. Sustenta-me. E quando, como Abrão, eu descer ao Egito do medo e da autopreservação, mentindo sobre quem sou e colocando em risco o que mais amo, não me abandones lá. Estende Tua mão, como estendeste sobre Faraó. Traze-me de volta ao caminho, humilhado, mas resgatado. Ensina-me que Tua fidelidade não depende da minha coragem constante, mas da Tua aliança imutável.
-
-Hoje, entrego a Ti meus mapas detalhados, meus planos de cinco anos, minha ânsia de controle. Rasga-os, Pai. Em seu lugar, coloca apenas o desejo santo de ouvir Tua voz e o pé disposto a se mover quando ela soar. Chama-me para onde quiseres. Mostra-me a terra que ainda não vejo. E que, no final de meus dias, eles possam dizer que eu vivi não pelo que acumulei ou construí, mas pela obediência a um chamado e pela confiança em uma promessa — a promessa de que em mim, pequeno e vacilante, todas as famílias da terra possam, de alguma forma, vislumbrar a bênção do Teu Filho, Jesus.
-
-Que assim seja.
-
-Amém.
-
-> "Ora, o Senhor disse a Abrão: Sai da tua terra, da tua parentela e da casa de teu pai e vai para a terra que te mostrarei; de ti farei uma grande nação, e te abençoarei, e te engrandecerei o nome. Sê tu uma bênção!" (Gênesis 12:1-2)
+## Amém

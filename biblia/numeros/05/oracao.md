@@ -12,28 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Números 5   Das Cinzas da Contaminação ao Fogo da Tua Santidade  Senhor, nós nos prostramos diante de Ti, não como um povo purificado, mas como aqueles que leem, com o cor..."
 tags: ["amor", "medo"]
 ---
-
 # ORAÇÃO
-# Números 5
+<br>
+
+# Numeros 5
+<br>
+
+<br>
 
 ## ***Das Cinzas da Contaminação ao Fogo da Tua Santidade***
+<br>
 
-Senhor, nós nos prostramos diante de Ti, não como um povo purificado, mas como aqueles que leem, com o coração em frangalhos, o capítulo severo de Números cinco. Lemos sobre o acampamento que deve ser santo, sobre a expulsão do impuro, sobre a restituição meticulosa daquilo que foi roubado, e sobre a prova das águas amargas para a mulher suspeita de adultério. E, ó Deus, nós trememos. Porque vemos ali um espelho levantado contra a nossa própria alma, contra a nossa geração, contra a tua Igreja que diz carregar o Teu nome.
+Ó Deus Eterno, cujo olhar é como fogo consumidor e cuja presença faz tremer os céus e a terra, nós nos achegamos a Ti com a consciência pesada pelo que contemplamos. Teus estatutos são santos, justos e bons, mas ao lermos o severo registro de Tua lei, nosso espírito se acovarda. Tu ordenaste a separação do impuro do meio do acampamento, exigiste a restituição integral com acréscimo, e estabeleceste a prova solene das águas amargas. Em tudo isso, vemos o reflexo inescapável de Tua santidade absoluta, um fogo que não pode tolerar a palha da impureza. Nós, que habitamos em corpos mortais e em um mundo manchado, trememos diante do Teu padrão, pois nossos próprios acampamentos estão cheios de contaminação que preferimos ignorar do que expulsar.
 
-Nós clamamos por avivamento, Senhor, mas temos medo do fogo que consome a palha. Falamos em milagres, mas evitamos o milagre primeiro e mais doloroso: a cirurgia divina que remove o tumor da impureza do meio do acampamento. Tu ordenaste que o leproso, o imundo por fluxo, e todo aquele que tocou em algum morto, fosse lançado fora. Hoje, Senhor, a nossa impureza não é mais física, mas moral e espiritual. Ela habita confortavelmente entre nós. A mentira que chamamos de estratégia, a cobiça que vestimos de ambição, a imoralidade que justificamos como liberdade, a maledicência que disfarçamos de oração de intercessão – tudo isso contamina o teu tabernáculo. E nós, ao invés de chorar por expulsão, negociamos com a contaminação. Temos medo da tua santidade, porque ela exige um preço que nossa carne reluta em pagar: o preço da exclusão do mundo, o preço da verdade nua e crua, o preço da inteira rendição.
+Senhor, nós confessamos que temos negociado com a lepra da nossa alma. Acariciamos pecados que Tu ordenaste expulsar; chamamos de necessidade mundana o que Tu chamas de cobiça, e de liberdade o que Tu chamas de impureza. Temos medo do verdadeiro avivamento, pois ele começa não com espetáculo, mas com exclusão—com a dolorosa cirurgia de remover do nosso meio tudo o que desonra Teu Nome. Assim como o transgressor devia confessar e restituir, nós trazemos a Ti nossa fraude: roubamos Teu tempo, Teus recursos, a pureza de nossos corpos que são Teu templo. Não nos contentamos com um mero pedido de perdão; suplicamos por uma graça que nos capacite a restituir com acréscimo, a devolver com juros de obediência tudo o que tomamos da Tua glória.
 
-Assim como aquele que havia defraudado o próximo devia confessar o pecado, restituir integralmente e acrescentar um quinto, revela-nos, Espírito de verdade, tudo o que temos roubado da Tua glória. Roubamos o dízimo e a oferta, roubamos o tempo que era para ser Teu em devoção, roubamos a pureza dos nossos corpos que são templo Teu. Confessamos, Senhor. E não queremos apenas devolver o principal. Queremos acrescentar o quinto, queremos a reparação generosa da graça. Queremos que a nossa restituição seja um culto, um aroma que suba até o Teu trono.
+E ah, essas águas amargas! Esse cálice da verdade que expõe a infidelidade do coração. Nós, Tua Igreja, Tua noiva, tantas vezes temos olhado com cobiça para os deuses deste século. Derrama sobre nós essa prova, ó Deus! Que a verdade, por mais amarga, nos seja dada a beber. Que os ventres da nossa duplicidade inchem de vergonha, e que os corações fiéis sejam vindicados e frutíferos. Não suportamos viver na sombra da suspeita; queremos a luz purificadora da Tua presença, mesmo que ela queime.
 
-Mas é no ritual da mulher suspeita que o nosso coração mais se parte. As águas amargas, a poeira do santuário, o juramento que traz maldição ou inocência à luz. Ó Deus, quanta suspeita, quanta infidelidade encoberta habita os leitos e os corações! A Igreja, tua noiva, muitas vezes olha para outros amores, para os ídolos deste século. E Tu, marido ciumento, vês. Tu ofereces este jarro amargo: a prova da verdade. Derrama sobre nós essas águas, Senhor! Que a verdade, por mais amarga que seja, seja revelada. Que os ventres infiéis inchem de consequência, e que os ventres fiéis sejam fecundos para a Tua glória. Não queremos viver na suspeita, na duplicidade. Queremos uma fé que resista à prova das águas amargas da tribulação, da perseguição, da tentação.
+Portanto, ó Senhor, nosso clamor não é por conforto, mas por consumação. O avivamento que pedimos é aquele que começa com o fogo da Tua santidade varrendo o nosso próprio arraial. Que ele nos encontre de joelhos, em quebrantamento verdadeiro, dispostos a perder tudo, contanto que ganhemos a Ti. Pois sabemos que Aquele que exige esta santidade é o mesmo que, em Cristo, bebeu até as fezes o cálice das águas amargas da ira por nós. Ele foi expulso do acampamento, feito maldição, para que nós, impuros e suspeitos, fossemos trazidos para dentro, lavados e declarados justos. Que este evangelho horrivelmente belo seja o fogo que nos purifica e a doce água que, afinal, sacia nossa alma.
 
-Por isso, clamamos por avivamento. Não um avivamento de emoções baratas e milagres espetaculares que não produzem santidade. Clamamos pelo avivamento de Números cinco: o avivamento que começa com a expulsão da impureza do acampamento. O avivamento que é precedido pelo choro do arrependimento e pela dor da restituição. O avivamento que é sustentado pelo temor da Tua santidade judicial, que prova os corações e os rins.
-
-Faz de nós um povo limpo, Senhor. Um povo santo. Um povo em quem Tu possas habitar sem que a Tua glória se retire. Rasga os céus e desce, mas comece o fogo pelo nosso próprio altar. Consome em nós tudo o que contamina. Dá-nos lágrimas de verdadeiro quebrantamento, não de auto-comiseração. Dá-nos a coragem de colocar para fora o que precisa sair, mesmo que seja caro, mesmo que doa, mesmo que seja parte de nós mesmos.
-
-Nós nos rendemos. Não à força do nosso propósito, mas à força esmagadora do Teu amor santo. Que este capítulo severo não nos afaste de Ti, mas nos atraia, na certeza de que Aquele que exige a santidade é o mesmo que, em Cristo, se tornou maldição por nós. Ele bebeu o cálice das águas amargas da ira divina, para que nós, suspeitos e culpados, fossemos declarados inocentes. Ele foi expulso do acampamento, contaminado com os nossos pecados, para que nós fôssemos trazidos para dentro, purificados.
-
-Aviva-nos, ó Deus, nesta verdade. Que o milagre que buscamos seja primeiro o milagre de corações limpos, de mãos limpas, de um povo separado para Ti. Então, e só então, a Tua glória encherá este lugar. E o mundo, vendo um povo verdadeiramente santo, cairá de joelhos e confessará que Tu, e só Tu, és Deus.
-
-Em nome de Jesus, o Cordeiro sem mácula que nos purifica, oramos e esperamos.
-
-## Amém.
+## Amém

@@ -12,20 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Corintios 6   Ó Tempo da Tua Graça  Senhor, nós nos prostramos diante de Ti, não como heróis de uma fé triunfante, mas como mendigos do Teu favor, como vasos de barro que..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# 2Corintios 6
+<br>
+
+# 2corintios 6
+<br>
+
+<br>
 
 ## ***Ó Tempo da Tua Graça***
+<br>
 
-Senhor, nós nos prostramos diante de Ti, não como heróis de uma fé triunfante, mas como mendigos do Teu favor, como vasos de barro que carregam o tesouro inefável da Tua presença. O apóstolo nos rasga o coração com suas palavras, e nós sentimos o peso solene deste “agora” que ele proclama: “Eis agora o tempo da graça, eis agora o dia da salvação”. Nossas almas tremem, pois sabemos quantas vezes trocamos este “agora” divino por um “depois” conveniente, quantas vezes negociamos a urgência do Teu chamado com a procrastinação de nossos corações adormecidos.
+Ó Pai Eterno, Deus de toda consagração e graça, nós nos achegamos ao Teu trono de misericórdia, não trazendo em nossas mãos qualquer mérito, mas apenas o desejo trêmulo de que o Teu tempo aceitável, o Teu dia de salvação, não tenha passado sobre as nossas almas em vão. Nós nos maravilhamos ante a Tua longanimidade, que em Cristo nos chama a uma reconciliação urgente e nos convida a não receber a Tua graça de modo vão. Diante da majestade do Teu "agora" solene, nossos corações se prostram, reconhecendo que Tu és o Senhor que ouve e que age no tempo por Ti determinado.
 
-Oh, Deus do impossível! Nós Te contemplamos no modelo de Teu servo Paulo, e vemos um retrato que nos humilha e nos atrai com igual força. Ele fala de paciência ilimitada em tribulações, necessidades, angústias, açoites, prisões, tumultos, trabalhos, vigílias, jejuns. Ele enumera a pureza, o conhecimento, a longanimidade, a bondade, o amor não fingido. E nós, Senhor? Nossas vidas, tão frequentemente, são um cântico de conforto, um hino à ausência de conflito. Nós temos fugido da marca dos verdadeiros ministros, daqueles que, em tudo, se recomendam como servos de Deus. Nossas armas de justiça são embotadas pelo amor próprio; nossa honra e desonra são medidas pela opinião dos homens, não pelo escândalo da cruz. Nós temos vivido como desconhecidos, sendo bem conhecidos; como tendo tudo, mas possuindo nada.
+Confessamos, ó Deus, a nossa terrível propensão para um jugo desigual. Temos buscado conciliação onde deveria haver separação, e temos temido o isolamento do mundo mais do que a alienação da Tua presença. Nossas almas têm coabitado com a incredulidade, e temos chamado de prudência ao que é, em verdade, compromisso pecaminoso. Em nossa fraqueza, temos negociado a pureza, temos buscado honra onde há desonra, e temos nos contentado com a aparência de piedade enquanto o coração se afasta. Rasga, nós Te suplicamos, qualquer conluio entre a luz e as trevas em nossos mais secretos pensamentos. Purifica-nos, ó Fogo consumidor!
 
-Rasga os céus, ó Pai, e desce! Derrama sobre nós o espírito de rendição que vemos neste capítulo. Que nós, Tua Igreja, possamos compreender, nas fibras mais profundas de nosso ser, o apelo lancinante: “Não vos ponhais em jugo desigual com os incrédulos”. Este jugo não é apenas uma associação externa, é uma simbiose da alma, um comprometimento da identidade. É o templo de Deus fazendo aliança com ídolos. É a luz tendo comunhão com as trevas. É Cristo tendo acordo com Belial. É o crente repartindo herança com o incréu. Nós clamamos por um milagre de separação santa, não a um monasticismo que foge do mundo, mas a uma consagração que invade o mundo sem se contaminar com ele. Faz-nos entender que somos templo do Deus vivo, que Tu mesmo disseste: “Habitarei e andarei entre eles; serei o seu Deus, e eles serão o meu povo”. Esta é a promessa que nos arranca do meio deles, que nos separa, que nos torna distintos, santos, Teus.
+Eis, então, a Tua promessa gloriosa e tremenda: que habitarias e andarias entre nós, que serias o nosso Deus e nós seríamos o Teu povo. Este é o laço que nos separa, o vínculo que nos santifica. Não nos arranques do mundo, Senhor, mas arranca o mundo de dentro de nós. Faz de nossos corpos e de nossa comunhão um templo santo, distinto e peculiar, não para nosso orgulho, mas para a Tua habitação. Que a nossa vida seja uma recomendação constante do Teu serviço, em pureza, em amor não fingido, na palavra da verdade e no poder de Deus.
 
-Por isso, com lágrimas de arrependimento e com a fome de um avivamento que não é apenas emoção, mas reforma, nós clamamos. Aviva-nos, Senhor! Começa em mim. Que eu saia do meio deles, que eu me separe, que eu toque coisas impuras não mais. Que este “sair” não seja geográfico, mas existencial—uma saída do compromisso, da tibieza, da dupla lealdade. Converte-nos de nossos ídolos modernos: o ídolo da aceitação, o ídolo do sucesso mensurável, o ídolo do conforto imperturbável. Faze de nós um povo peculiar, não por uma estética de superioridade, mas pela maravilha indizível de sermos Teus filhos e filhas. Nós Te abrimos as portas de nosso coração, individual e coletivamente. Alarga os lugares de nossa tenda, rompe as cordas que nos prendem à mediocridade, e faze de nós, outra vez, uma habitação justa para o Espírito Santo.
+Portanto, com este anseio, nós nos entregamos. Aceita-nos, ó Senhor. Sairmos do meio deles e separarmo-nos não é um ato nosso, mas a resposta inevitável ao Teu toque santo. Toma-nos, habita em nós, caminha conosco. Que este seja, de fato, o tempo aceitável, o dia da salvação, em que nos rendemos por completo à maravilha de sermos Teus. Em nome de Jesus Cristo, nosso Senhor, oramos.
 
-Nós clamamos por milagres, Senhor. Mas o maior milagre que pedimos é o milagre da obediência radical, do amor não fingido, da paciência sob o açoite da calúnia, da pureza em meio à corrupção geracional. O milagre de vivermos 2 Coríntios 6. O milagre de que este “agora” da graça não passe sobre nós em vão. Nós nos rendemos. Nós nos entregamos. Habita e anda entre nós. Sê nosso Deus. Nós seremos Teu povo. Em nome dAquele que, por nós, se fez pecado para que n’Ele fôssemos feitos justiça de Deus, Jesus Cristo, oramos.
-
-## Amém.
+## Amém

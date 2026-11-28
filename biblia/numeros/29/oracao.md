@@ -12,25 +12,21 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Números 29  Das Cinzas do Ritual ao Fogo do Avivamento  Senhor, Deus de nossos pais, Deus de Abraão, de Isaque e de Jacó, nós nos aproximamos de Ti neste momento com o cor..."
 tags: ["amor", "medo"]
 ---
-
 # ORAÇÃO
-# Números 29
+<br>
+
+# Numeros 29
+<br>
+
+<br>
+
 ## ***Das Cinzas do Ritual ao Fogo do Avivamento***
+<br>
 
-Senhor, Deus de nossos pais, Deus de Abraão, de Isaque e de Jacó, nós nos aproximamos de Ti neste momento com o coração aberto e os ouvidos atentos ao eco solene das trombetas. O capítulo que temos diante de nós, este Números 29, é um calendário sagrado, uma liturgia celestial gravada em pergaminho. Falam-nos de holocaustos, de ofertas de aroma agradável, de novilhos, de carneiros, de cordeiros, de cereais e de libações. É um ritual meticuloso, uma matemática divina da devoção. Mas, ó Espírito Santo, sopro do Deus vivo, nós não queremos hoje apenas decifrar um ritual; nós clamamos pelo coração por trás da cerimônia. Nós suplicamos pelo fogo que deveria consumir estas ofertas e que, em seu lugar, consuma a nossa frieza, a nossa rotina espiritual, a nossa religião sem lágrimas.
+Ó Senhor, Deus Altíssimo, cuja presença ordenou os tempos e as estações, cuja santidade prescreveu o aroma do sacrifício e o som da trombeta sagrada. Nós nos curvamos diante de Ti, reconhecendo que toda a lei, todo o ritual e cada minúcia do culto que ordenaste são a expressão do Teu caráter imutável. Tu és um Deus de ordem, de beleza e de uma graça meticulosa, que traçou caminhos para o pecador se achegar. Em reverência, contemplamos a solenidade do Teu calendário divino, onde cada festa era um sermão, cada oferta uma profecia, e cada trombeta um eco do Teu coração.
 
-Nós lemos sobre o primeiro dia do sétimo mês, a Festa das Trombetas. O som agudo rasgando o ar, um chamado ao despertar, à assembleia solene. Senhor, sopra a Tua trombeta em nossas almas adormecidas! Que este não seja apenas um texto histórico, mas o estrondo que abala os alicerces da nossa complacência. Acorda-nos, Senhor! Acorda a Tua Igreja do seu sono dogmático, da sua ortodoxia sem paixão, da sua doutrina sem devoção. Que o som não seja de festa vazia, mas de alarme santo, convocando-nos ao arrependimento, à rendição incondicional. Nós nos temos contentado com o murmúrio quando Tu nos chamas ao clamor.
+Mas, ah, Senhor! Nossas almas se angustiam, pois vemos a forma e perdemos o fogo; recitamos o ritual e extinguimos o arrependimento. Sopra, ó Espírito, a Tua trombeta em nossos ouvidos entorpecidos! Que o som não seja um mero estudo histórico, mas um clamor cortante que desperte nossas almas do sono da rotina. Convocamos-Te, não para uma assembleia exterior, mas para uma convulsão interior. Arranca-nos esta frieza que se veste de ortodoxia, esta morte que fala a linguagem da vida. No Dia da Expiação que este capítulo anuncia, nós confessamos nossa necessidade profunda: temos coberto nossa culpa com cerimônias, em vez de sermos cobertos pelo Teu sangue. Aflige nossas almas, ó Deus, até que a sombra do bode expiatório nos leve ao desespero e à doce realidade do Calvário.
 
-E depois, o décimo dia do mesmo mês, o Dia da Expiação. O dia mais solene, o único dia de aflição das almas. Um único novilho, um único carneiro, sete cordeiros. A contagem parece diminuir, mas o peso aumenta. É o dia do sangue derramado que cobre, que esconde, que purifica. Aqui, Senhor, nossas lágrimas se encontram com a Tua graça. Nós nos vemos naquele bode expiatório, carregando sobre si as iniquidades para um lugar deserto. Nós nos vemos no sangue aspergido no propiciatório. E é aqui, no ápice da sombra, que nosso coração grita por substância. Nós temos a sombra, Tu nos deste a realidade em Cristo! Mas, ó Pai, tem misericórdia de nós, pois muitas vezes tratamos a realidade com a frieza com que trataríamos uma sombra. Aviva-nos! Faze-nos sentir, de novo, o custo terrível e glorioso da expiação. Que a consciência do perdão não nos torne leves, mas profundamente graves e transbordantemente gratos.
+Eis o mistério e a glória que Tu nos revelas: que todo este sistema, com sua contagem regressiva de novilhos e sua matemática de devoção, apontava para um único e perfeito sacrifício. O fogo que consumia os holocaustos era uma promessa do fogo que consumiria a própria oferta em nosso lugar. Portanto, não oramos por um retorno aos sacrifícios, mas por um avivamento que seja a resposta adequada ao sacrifício já consumado. Que as cinzas de nosso ritual sejam varridas pelo vento impetuoso do Teu Espírito, e que em seu lugar ascenda a chama viva de um coração quebrantado e grato. Faze de nós um povo de tabernáculos, que vive na frágil e alegre dependência de cada manhã, cuja única segurança é a Tua coluna de fogo, e cuja única festa é a celebração perpétua da Tua graça consumada.
 
-E então, a Festa dos Tabernáculos. Quinze novilhos no primeiro dia, catorze no segundo, treze no terceiro… uma contagem regressiva de consagração, uma avalanche de dedicação. Era para ser o ápice da alegria, da memória da peregrinação, da dependência total. Senhor, onde está a nossa alegria? Onde está a memória viva do Teu livramento? Nós construímos casas de tijolo e nos esquecemos de que somos peregrinos. Nos aninhamos em fortalezas de segurança humana e esquecemos a fragilidade gloriosa do tabernáculo. Nós substituímos a dependência diária por planos quinquenais. E a festa se tornou um fardo, a reunião um compromisso, a oferta um gasto.
-
-Por isso, hoje, com as palavras deste capítulo ritual como fundo, nós clamamos por um milagre. Não um milagre espetaculoso para os olhos do mundo, mas um milagre silencioso e devastador no coração do Teu povo. O milagre do quebrantamento. O milagre das lágrimas de arrependimento que lavam a cinza do nosso ritual. O milagre de um coração que, diante da complexidade da lei, simplesmente se rende e grita: “Tem misericórdia de mim, ó Deus!”.
-
-Senhor, converte-nos outra vez. Converte o nosso estudo em adoração. Converte a nossa obediência em amor. Converte a nossa doutrina em devoção. Converte a nossa assembleia em família. Converte a nossa oferta em entrega. Que o fogo que consumia os holocaustos desça e consuma em nós tudo o que não é Teu – o orgulho, a autossuficiência, a crítica, a frieza, o medo. Queima, Senhor, até que apenas reste o contorno de Cristo em nossas vidas.
-
-Faze de nós, outra vez, um povo de tabernáculos. Desalojados do mundo, dependentes diariamente do Teu maná, guiados pela Tua coluna de fogo. Que a nossa vida seja uma festa de rendição, uma celebração contínua da Tua graça salvadora. Aviva a Tua obra, ó Senhor, no meio dos anos. No meio da nossa seca, faze correr rios. No meio do nosso deserto, faze brotar vida.
-
-Nós Te suplicamos, não por mérito nosso, mas pelo sangue do Cordeiro perfeito, prefigurado em cada oferta deste capítulo. Por Jesus Cristo, nosso único e suficiente Propiciatório, em cujo nome oramos e esperamos o milagre.
-
-Amém.
+## Amém

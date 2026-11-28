@@ -12,17 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Atos 4  Derrama, Ó Fogo, a Tua Chama  Senhor, Deus dos impossíveis, Pai das luzes, nós nos prostramos diante de Ti não com a linguagem fria da razão, mas com o gaguejar do..."
 tags: ["amor", "medo"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Atos 4
+<br>
+
+<br>
+
 ## ***Derrama, Ó Fogo, a Tua Chama***
+<br>
 
-Senhor, Deus dos impossíveis, Pai das luzes, nós nos prostramos diante de Ti não com a linguagem fria da razão, mas com o gaguejar do coração quebrado e sedento. Contemplamos, nas páginas de Atos, um céu aberto sobre uma rua empoeirada, homens simples cheios do Espírito Santo, e o nosso próprio peito parece uma câmara de eco vazia, ressoando apenas com o som abafado de nossa própria mesquinhez. Vimos Pedro e João, após a ameaça e o açoite, voltarem para os seus irmãos não com um relatório de perigo, mas com um cântico de triunfo. Eles oraram, e o lugar tremeu. Eles oraram, e foram cheios outra vez. Eles oraram, e a ousadia tornou-se sua língua materna. E nós, Senhor? Nossas reuniões são tão ordenadas, nossos cultos tão previsíveis, nossas petições tão… seguras. Onde está o tremor? Onde está a unção que dissolve o medo e forja corações de aço na fornalha da comunhão?
+Ó Senhor, Deus dos céus e da terra, nós nos inclinamos diante de Ti, o Autor de toda vida e o Soberano sobre todo poder. Tu és aquele que sacode os reinos e quebra os cetros, e ainda assim te inclinas para ouvir o suspiro do contrito. Nós contemplamos a tua obra gloriosa nos dias dos apóstolos, quando homens iletrados e sem influência abalaram o mundo com a simples proclamação de um nome, e nosso espírito se humilha e anseia. Nós reconhecemos que a mesma unção está disponível para nós, pois o teu Espírito não mudou, e o teu braço não está encolhido. A ti pertencem a glória e o poder, de eternidade a eternidade.
 
-Ah, Senhor! Rasga os céus e desce! Como anseio pelas lágrimas de um verdadeiro avivamento – não as lágrimas baratas da emoção manipulada, mas o pranto salgado do arrependimento que lava a alma, que reconhece, como aquela igreja primitiva, que não temos “ouro nem prata”, mas que possuímos, em nome de Jesus Cristo, o Nazareno, a autoridade para ordenar a um coxo que se levante e ande. Nosso coxo, Senhor, é a nossa fé morna. Nosso coxo é o nosso amor calculista. Nosso coxo é a nossa pregação sem unção, nossa adoração sem assombro, nossa comunhão sem vulnerabilidade. Ordena-nos a andar! Dá-nos a ousadia dos apóstolos, que, mesmo sob a sombra da cruz do poder romano e do cinismo religioso, não podiam deixar de falar do que tinham visto e ouvido.
+Nós confessamos, com lágrimas amargas, a nossa pobreza espiritual. Temos planejado e programado, mas nos falta aquele fogo santo que consome a palha e forja o aço. Temos conhecimento, mas nos falta ousadia; temos assembleias, mas nos falta aquele tremor celestial que transforma a oração em um terremoto da graça. Como mendigos à porta do rico, nós batemos, nós suplicamos: derrama sobre nós a tua chama! Enche-nos outra vez, como encheste aqueles primeiros discípulos, até que a nossa única resposta à ameaça e ao medo seja levantar a voz em uníssono para Ti, clamando por mais da tua presença, e não por menos perigo.
 
-**John Knox**, em seus dias mais sombrios, bradava: “Dá-me a Escócia, ou eu morro!”. Esta noite, com o espírito esmagado pela necessidade do teu poder, eu clamo: Dá-nos esta cidade, Senhor! Dá-nos estas famílias partidas, estes jovens perdidos, estes corações endurecidos pelo ceticismo e pela dor. Faz-nos instrumentos do teu milagre. Que nossas casas, como aquele cenáculo, tornem-se epicentros de oração onde o Espírito é convidado a agir sem reservas. Que nossa pregação seja menos explicação e mais proclamação, menos análise e mais anúncio do Cristo vivo, crucificado e ressuscitado.
+Ah, Senhor! Concede-nos essa santa intrepidez que vem não da presunção, mas da plenitude. Que o nosso coxo, a nossa fraqueza mortal e a nossa fé vacilante, ouçam a ordem poderosa do teu Espírito e se levantem para andar, para correr, para proclamar. Que sejamos tão possuídos por Cristo que falar d'Ele seja tão natural e inevitável quanto respirar. Que as nossas vidas se tornem o milagre que aponta para o Milagreiro, e as nossas palavras simples se tornem martelos que despedaçam as fortalezas da incredulidade.
 
-Nós nos rendemos, Pai. Rendemos nossos planos, nossa reputação, nosso conforto. Enche-nos, até transbordar, do teu Espírito Santo. Que a única coisa que nos faça tremer seja a tua glória, e a única coisa que nos faça calar seja a tua majestade. Concede-nos graça para, com toda a intrepidez, falarmos a tua Palavra, enquanto estendes a tua mão para curar, e sinais e prodígios se façam pelo nome do teu santo Servo Jesus. Faze-o, Senhor, não por nosso mérito, mas por amor ao teu Nome. Para que os perversos desta geração vejam, fiquem atônitos, e reconheçam que, verdadeiramente, estiveste entre nós. Em nome de Jesus, o Nome sobre todo nome, a Pedra rejeitada que se tornou a Pedra Angular, oramos e esperamos.
+E faze isto, ó Deus, para a glória do teu Filho. Que o mundo, vendo a nossa comunhão, a nossa alegria diante da perseguição e a nossa dependência absoluta do teu poder, seja forçado a concluir, com espanto e tremor, que Jesus está vivo e ativo no meio do seu povo. Que eles vejam em nós não homens notáveis, mas um Nome notável—o Nome que é sobre todo nome, a única âncora da alma, a Pedra Angular rejeitada, mas escolhida e preciosa. Em seu nome poderoso oramos.
 
-## Amém.
+## Amém

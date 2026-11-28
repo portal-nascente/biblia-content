@@ -12,21 +12,21 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Coríntios 10  Das Fortalezas Invisíveis ao Trono da Graça  Senhor, Deus dos Exércitos, Pai das misericórdias, nós nos prostramos diante de Ti não com a altivez de quem co..."
 tags: ["amor", "batalha", "medo"]
 ---
-
 # ORAÇÃO
-# 2Coríntios 10
+<br>
+
+# 2corintios 10
+<br>
+
+<br>
+
 ## ***Das Fortalezas Invisíveis ao Trono da Graça***
+<br>
 
-Senhor, Deus dos Exércitos, Pai das misericórdias, nós nos prostramos diante de Ti não com a altivez de quem conquista, mas com a fragilidade de quem reconhece a guerra que não vê. Nossas batalhas, ó Soberano, são travadas em campos silenciosos, nas trincheiras da mente e nos redutos do coração. Como Paulo confessou aos coríntios, nós não guerreamos segundo a carne. As armas da nossa milícia não são carnais, mas poderosas em Ti, para a demolição de fortalezas. E hoje, Senhor, clamamos: derruba as nossas. Aquelas que erguemos com o barro do orgulho e a palha da autossuficiência. Aquelas que o inimigo semeou com a semente amarga da dúvida, do medo e da acusação constante. Derruba, ó Deus, os argumentos e toda altivez que se levanta contra o conhecimento de Ti. Faze-nos cativos de toda obediência a Cristo. Esta é a nossa súplica: ser prisioneiros da Tua vontade, amarrados não por correntes de ferro, mas pelos laços indestrutíveis do Teu amor.
+Ó Deus Altíssimo, Senhor dos Exércitos Celestiais, nós nos achegamos ao Teu trono com a consciência de que nossa luta não é contra carne e sangue, mas contra principados e potestades nas regiões celestiais. Tu vês as muralhas invisíveis que erguemos em nossos pensamentos, as fortificações do medo e do orgulho que nos separam da Tua plenitude. Nós confessamos que as armas de nossa milícia, se forem da nossa própria fabricação, são totalmente inúteis. Por isso, nos prostramos, reconhecendo que só as Tuas armas, poderosas em Deus, podem demolir fortalezas. Nós nos rendemos à Tua soberania, ó Rei, sabendo que a batalha é Tua, e a vitória pertence ao Teu nome.
 
-Nós Te confessamos, Pai, que tantas vezes medimos a nós mesmos por nós mesmos, e nos comparamos uns com os outros. Perdemos a noção da Tua régua, do Teu padrão, do campo de ação que Tu mesmo nos designaste. Andamos em territórios alheios, cobiçando ministérios que não são nossos, buscando uma glória que não nos pertence, enquanto o campo ao nosso redor, aquele que Tu nos confiaste, jaz abandonado e sem cultivo. Arranca de nós este espírito de competição mesquinha, esta necessidade doentia de aprovação humana. Concede-nos, como ao apóstolo, a santa ousadia de não nos gloriarmos além da medida, mas conforme a medida do campo que Deus nos demarcou. Que nossa única jactância seja na cruz, e nossa única métrica, a Tua graça suficiente.
+Pai de misericórdias, nós clamamos por Teu poder demolidor! Invadimos, em oração, essas cidadelas internas de argumentos lógicos que rejeitam Tua verdade, e toda altivez que se levanta contra o conhecimento de Ti. Derriba os baluartes da autossuficiência que nos fazem confiar em nossa própria força. Derruba as torres da comparação mesquinha, onde medimos a nós mesmos por nós mesmos e nos perdemos em competição vã. Nós Te suplicamos: torna cativo todo nosso pensamento, cada imaginação, cada raciocínio secreto. Leva-os prisioneiros, não para uma masmorra de condenação, mas para a doce e segura obediência a Cristo. Que nossa mente seja um território conquistado pela cruz.
 
-Aviva-nos, Espírito Santo! Sopra sobre as cinzas da nossa devoção. Acende em nós o fogo de uma fé que não se contenta com aparências, que não se avalia por critérios mundanos. Tu que sondas os pensamentos e intenções do coração, circuncida o nosso interior. Toma cada pensamento nosso e torna-o cativo à obediência de Cristo. Que a nossa mente seja um santuário onde apenas os Teus pensamentos têm voz. Que a nossa imaginação seja um altar onde se consomem as vaidades e se acende a chama da Tua verdade. Não permitas que fortalezas de amargura, ressentimento ou impureza encontrem guarida em nós. Dá-nos a coragem de demolir, com as armas da oração, do jejum e da Tua Palavra, tudo que se ergue contra o Teu amor em nossas vidas.
+E aqui está o maravilhoso mistério da Tua graça: Tu nos chamas não para uma guerra de agressão carnal, mas para uma autoridade que edifica. Concede-nos, ó Senhor, a força paradoxal do servo, a autoridade que se veste de humildade. Pois nossa verdadeira força não está em dominar os outros, mas em sermos completamente dominados por Ti. Quando nos esvaziamos de nós mesmos e nos rendemos como cativos ao Teu amor, é então que nos tornamos mais livres e poderosos do que todos os exércitos do mundo. A maior fortaleza a ser demolida é o nosso próprio eu, e quando ela cair, erguida sobre suas ruínas estará a bandeira do Cordeiro, sinal de que pertencemos totalmente a Ti.
 
-E, finalmente, Senhor Jesus, Capitão da nossa salvação, ensina-nos a autoridade do servo. Paulo falava de uma autoridade que o Senhor deu para edificação, e não para destruição. Quantas vezes nós, teus filhos, usamos mal a autoridade que nos concedeste? Seja no lar, na igreja, no trabalho. A usamos para controlar, para ferir, para exaltar a nós mesmos. Perdoa-nos. Concede-nos a autoridade branda do Calvário, a autoridade que se ajoelha para lavar pés, que se esvazia para servir, que se fortalece na fraqueza. Que nosso poder seja o poder do amor que se doa, da verdade que liberta, da graça que acolhe. Que quando formos fracos aos olhos do mundo, então sejamos fortes em Ti.
-
-Faz de nós, ó Deus, instrumentos do Teu avivamento. Não um avivamento de espetáculo, mas de profunda rendição. Não de milagres baratos, mas do milagre permanente de corações quebrantados e contritos. Arranca as máscaras. Expõe as feridas. Sana as doenças da alma. Converte-nos outra vez, cada dia, a Ti. Que as lágrimas do arrependimento reguem a terra seca da nossa rotina, e dela brotem frutos de justiça, paz e alegria no Espírito. Nós nos rendemos, Senhor. Não às circunstâncias, mas ao Teu governo. Não ao desânimo, mas à Tua esperança. Toma o nosso hoje. Reina sobre as nossas fortalezas interiores. E que a nossa única fortaleza seja Tu, Rochedo Eterno e Refúgio seguro.
-
-Em nome dAquele que destruiu a maior de todas as fortalezas, a morte, e nos deu a vitória: Jesus Cristo, nosso Senhor.
-
-Amém.
+## Amém

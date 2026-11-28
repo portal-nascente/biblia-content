@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Juízes 4   Ó Deus das Campanhas Impossíveis  Senhor, Deus dos Exércitos, nós nos prostramos diante de Ti não como vencedores, mas como um povo que esqueceu o som da trombe..."
 tags: ["batalha"]
 ---
-
 # ORAÇÃO
-# Juízes 4
+<br>
+
+# Juizes 4
+<br>
+
+<br>
 
 ## ***Ó Deus das Campanhas Impossíveis***
+<br>
 
-Senhor, Deus dos Exércitos, nós nos prostramos diante de Ti não como vencedores, mas como um povo que esqueceu o som da trombeta. Nossas mãos estão vazias de espadas, nossos joelhos não conhecem mais o pó da batalha sagrada. Vivemos uma paz comprada a preço de covardia, uma tranquilidade que é apenas o sono profundo da alma que desertou de seu chamado. Como nos dias de Débora, quando as caravanas cessaram e os caminhos estavam vazios de viajantes, porque a opressão de um inimigo de ferro pesava sobre a terra, assim nossos corações estão bloqueados, nossas veredas de comunhão contigo, interrompidas pelo jugo silencioso da indiferença.
+Ó Deus das Campanhas Impossíveis, nós nos prostramos diante de Ti, não como um exército vitorioso, mas como desertores envergonhados. Nossas mãos estão vazias, nossas espadas enferrujadas pela descrença, e nossos ouvidos surdos ao som da trombeta que chama para a batalha sagrada. Vivemos uma paz falsa, uma trégua covarde com o inimigo, enquanto as caravanas da nossa comunhão contigo cessaram e os caminhos do nosso zelo estão desolados. Reconhecemos, Senhor, que a opressão que nos sufoca não é de ferro, mas do nosso próprio coração apático, que trocou a liberdade gloriosa dos filhos de Deus pela servidão tranquila da indiferença.
 
-Nós Te invocamos, ó Jeová-Nissi, nossa bandeira, do fundo deste vale de ossos secos. Nossas Déboras estão cansadas de julgar à sombra das palmeiras, clamando por homens e mulheres que se levantem dos bancos da acomodação. Nossos Baraques hesitam, paralisados diante do monte Tabor, pedindo garantias humanas antes de marchar, esquecidos de que a batalha é Tua. E nossas Jaeis? Ah, Senhor, onde estão as Jaeis deste tempo? Aquelas figuras obscuras e comuns, destemidas na hora decisiva, que com as ferramentas simples de sua tenda – uma estaca, um martelo – executam Teu juízo implacável sobre a cabeça do opressor? Derrama sobre nós o espírito de Jael! Dá-nos a coragem santa de, em nossa esfera comum, no lugar onde habitamos, desferir o golpe final contra o mal que se aninha com falsa segurança. Que não haja mais pactos com Sísera, nem hospitalidade para com os principados que buscam destruir Teu povo.
+Nós Te clamamos, ó Jeová-Nissi, do vale desta nossa letargia. As vozes proféticas entre nós estão cansadas de chamar um povo que se recusa a marchar. Nossos corações são Baraques titubeantes, que exigem sinais e garantias antes de obedecer, esquecidos de que a ordem já foi dada e a batalha é Tua. E onde estão as Jaeis da hora presente? Onde estão aqueles braços fiéis, nas tendas comuns da vida, que pegarão o martelo da obediência e a estaca da verdade para um golque decisivo contra o mal? Concede-nos esse espírito destemido! Dá-nos a coragem santa de, em nossa esfera cotidiana, desferir o golpe final contra o pecado que se aninha com falsa segurança, e que não haja mais pacto ou hospitalidade com os inimigos de nossa alma.
 
-Senhor, vemos o ribeiro de Quisom. Ontem, ele arrastou os carros de ferro e a vanglória de um exército. Hoje, pedimos que suas águas transbordem novamente. Não para afogar cavalos e armaduras, mas para inundar nossas almas secas, nossos ritos vazios, nossa ortodoxia sem fogo. Que esse torrente de avivamento arraste a lógica do mundo, a confiança em números, a estratégia que exclui Teu poder. Que nos deixe nus e dependentes, como um exército de trezentos contra os midianitas, para que todo o Israel saiba – e todo o mundo veja – que a vitória pertence a Ti.
+Vemos o ribeiro de Quisom da Tua graça. Rogamos que ele transborde hoje, não para arrastar carros de ferro, mas para varrer a confiança em nossa própria força, a lógica mundana das nossas estratégias e a aridez da nossa religião formal. Inunda-nos com um torrente de avivamento que nos deixe nus de toda presunção, dependentes somente do Teu poder, para que o mundo veja e saiba que o Senhor é quem luta por nós. Que desta dependência radical nasça um cântico, não de auto-glorificação, mas de assombro reverente, um hino forjado no desfiladeiro da luta e na escuridão da noite que precede a alvorada da Tua libertação.
 
-Faz-nos ouvir, outra vez, o cântico de Débora e de Baraque. Não um hino de auto-glorificação, mas um salmo de rendição e assombro. Um canto que brote não da facilidade, mas do desfiladeiro, da luta, da noite escura antes do amanhecer da libertação. Que nossas igrejas ressoem com essa melodia de guerra santa, de gratidão estridente por teres Tu, somente Tu, ido adiante de nós. Que cada vitória, cada pequena libertação do pecado, cada coração conquistado para Cristo, seja um verso nesse cântico eterno.
+Portanto, ó Deus das batalhas que só Tu podes vencer, executa Tua obra em nós. Crava a estaca da Tua Palavra em nossa testa obstinada. Desfere o martelo do Teu Espírito em nosso coração de pedra. Não nos permitas repousar na tenda da ilusão. Levanta-nos como um exército de adoradores conquistadores, para que a terra de nossa vida conheça a verdadeira paz — não a mera ausência de conflito, mas a paz profunda e custosa que flui de um coração rendido, que conhece seu Juiz Libertador e marcha, alegre e destemido, sob o Seu eterno comando.
 
-Neste momento, ó Deus, crave a estaca da Tua verdade em nossa testa dura. Desfere o martelo da Tua convicção em nosso coração de pedra. Não nos deixes sossegar em nossa tenda de ilusões. Levanta-nos. Converte-nos. Arrebata-nos. Para que a terra tenha paz, a verdadeira paz, por quarenta anos outra vez – não a paz da ausência de conflito, mas a paz profunda e custosa que flui de um povo que conhece seu Juiz Libertador e que, rendido, marcha sob o Seu comando.
-
-Em nome daquele que é nosso verdadeiro Juiz e Libertador, o Leão da tribo de Judá, Jesus Cristo.
-## Amém.
+## Amém

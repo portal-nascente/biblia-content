@@ -18,16 +18,20 @@ tags: []
 <br>
 
 
+
 # Gênesis 8 
 
 
 <br>
+
 <br>
+
 
 
 ## ***Temas Controversos e Complexidades Teológicas***
 
 <br>
+
 
 
 
@@ -674,6 +678,5 @@ A resposta atravessa os séculos: **Deus se lembra** (*zakar*). E lembrando, **a
 
 &nbsp;
 
-***
 
 **Este estudo é oferecido como contribuição ao diálogo entre fé crítica e fé confessional, exegese histórica e teologia sistemática. Que as aporias do texto nos conduzam não ao ceticismo, mas à adoração informada.**

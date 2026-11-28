@@ -12,16 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Deuteronômio 32   Ó Rocha Eterna, Derrama Teu Cântico Sobre Nós  Senhor, Deus de nossos pais, nós nos prostramos diante de Ti neste instante, não como um povo sábio e ente..."
 tags: ["esperanca", "fe"]
 ---
-
 # ORAÇÃO
-# Deuteronômio 32
+<br>
+
+# Deuteronomio 32
+<br>
+
+<br>
 
 ## ***Ó Rocha Eterna, Derrama Teu Cântico Sobre Nós***
+<br>
 
-Senhor, Deus de nossos pais, nós nos prostramos diante de Ti neste instante, não como um povo sábio e entendido, mas como filhos insensatos que, ao longo da história, têm tropeçado na mesma pedra de esquecimento. Nossas almas estão secas, ó Rocha da nossa salvação. Lemos o cântico de Moisés e vemos nele não apenas um espelho antigo, mas um diagnóstico vivo do nosso próprio coração. Ele canta da Tua fidelidade que é como a rocha inabalável, e da nossa infidelidade, que é como a cera ao sol. E nós confessamos, com lágrimas que não conseguimos mais conter, que temos sido este povo de coração tortuoso, que abandona o Deus que o gerou e esquece a Rocha que o sustenta.
+Ó Rocha eterna e imutável, sobre quem os séculos se quebram como ondas inúteis contra um penhasco inabalável, nós nos prostramos diante de Ti. Tu és o Deus de Abraão, de Isaque e de Jacó, o mesmo ontem, hoje e eternamente. Teu trono está fundado na justiça, Teus caminhos são perfeitos, e Tua fidelidade é o escudo e a muralha de Teu povo. Nós Te contemplamos na solidez de Teu caráter, uma fortaleza para os atribulados, e confessamos que toda a nossa história é um testemunho, ora de nossa obediência, ora de nossa vergonhosa apostasia. Tu és o Pai que nos gerou, o Artífice que nos formou, e nossa vida é um eco, muitas vezes distorcido, do Teu cântico de amor.
 
-Ah, Senhor! O cântico revela que Tu és o Pai que nos criou, que nos fez e nos estabeleceu. Tu nos encontraste num deserto, num ermo de uivos selvagens, e nos guardaste como a menina do Teu olho. Mas nossa resposta tem sido a gordura de Jesurum, que deu coices. Preferimos os deuses-estranhos, as novidades efêmeras, os ídolos da nossa própria fabricação, às custas da Tua glória. E assim, como no canto solene, sentimos o peso do Teu rosto escondido. Onde estão os milagres? Onde está o poder? Nós os sufocamos com nossa autossuficiência. Aperta-nos o coração, ó Deus, com a verdade deste capítulo: que a nossa ruína é obra nossa, mas a nossa salvação pertence somente a Ti.
+Mas ah, Senhor! Nós nos vemos retratados com terrível precisão naquele povo de coração tortuoso e sem entendimento. Nós somos Jesurum, que engordou e deu coices. Abandonamos a Fonte das águas vivas e cavamos para nós cisternas rotas que não podem reter água. Adoramos os deuses-estranhos da nossa própria ambição, da nossa autossuficiência e do nosso prazer passageiro. Esquecemos a Rocha que nos gerou e negligenciamos o Deus que nos dá a vida. Sentimos, portanto, o peso solene do Teu rosto escondido, a secura do deserto que nossa infidelidade provoca. Nossa força se esvai, nossa sabedoria se mostra loucura, e clamamos das profundezas de um abismo que nossas próprias mãos cavaram.
 
-Por isso, com o espírito quebrantado de Moisés, clamamos por um avivamento que seja primeiro um dilúvio de arrependimento. Quebra a nossa dureza, ó Rocha! Fere o nosso coração de pedra com a martelada da Tua Lei e derrete-o com o fogo do Teu Espírito. Não suportamos mais a sequidão do deserto que nós mesmos escolhemos. Queremos ouvir, de novo, o estrondo do Teu *“Vede agora que eu, eu o sou”*. Faz-nos sentir o peso do Teu poder e a ternura da Tua vingança, pois Tu dizes que farás justiça ao Teu povo e terás misericórdia dos Teus servos. Esse paradoxo santo — Tua justiça e Tua misericórdia se beijando na cruz — é a nossa única esperança.
+Contudo, no meio do julgamento que cantas, há um refrão de graça indestrutível. Tu declaras que a vingança é Tua e que farás justiça, mas também que terás misericórdia de Teus servos. Eis o mistério que sustenta nossa alma vacilante: Tua justiça santa e Tua misericórdia infinita encontrando-se em um ponto culminante da história. Elas se beijaram na cruz do Calvário, onde o Juiz se ofereceu para ser o Juizado, onde a Rocha foi ferida para que jorrassem rios de água viva para o rebelde. Nossa única esperança, ó Deus, está neste paradoxo glorioso.
 
-Senhor, rendemo-nos. Não temos argumentos. Nossa sabedoria é loucura. Nossa força, fraqueza. Como no final do cântico, ordena ao nosso espírito: *“Exultai, ó nações, com o seu povo”*. Faz de nós, outra vez, motivo de júbilo para os céus. Traz-nos de volta à fonte. Converte-nos. Realiza o milagre que só Tu podes fazer: toma um coração rebelde e faz dele um coração que canta. Que o cântico de advertência de Deuteronômio 32 se torne, em nossos lábios, o cântico de redenção do Cordeiro. Por Cristo, o Verdadeiro Israel, em quem a vingança foi consumada e a misericórdia triunfou. Em nome dEle, o Filho perfeito, clamamos. Amém.
+Portanto, fere nossa dureza, ó Rocha eterna. Quebra nosso coração de pedra com o martelo da Tua Lei e derrete-o com o fogo do Teu Espírito. Não nos deixes perecer na aridez de nossa própria escolha. Toma este cântico de advertência e transforma-o, em nossos lábios quebrantados, no cântico do Cordeiro que foi morto e vive para sempre. Faze-nos ouvir, mais uma vez, o Teu poderoso "Vede agora que eu, eu o sou", e que esse som nos humilhe e nos levante, nos condene e nos salve. Concede que, unidos a Cristo, o Filho perfeito e obediente, sejamos restaurados, não por nosso mérito, mas por Teu amor imerecido, para que Teu nome seja exaltado. Amém.
+
+## Amém

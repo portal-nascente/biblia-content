@@ -12,18 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Números 21  Das Serpentes de Bronze ao Coração de Pedra  Senhor, nós nos prostramos diante de Ti, não no deserto de Zim, mas no deserto de nossas próprias almas, ressequid..."
 tags: ["amor", "medo"]
 ---
-
 # ORAÇÃO
-# Números 21
+<br>
+
+# Numeros 21
+<br>
+
+<br>
+
 ## ***Das Serpentes de Bronze ao Coração de Pedra***
+<br>
 
-Senhor, nós nos prostramos diante de Ti, não no deserto de Zim, mas no deserto de nossas próprias almas, ressequidas pela murmuração. Vimos, como Israel, a terra prometida da Tua presença, e ainda assim, cansados da jornada, abrimos a boca não para o cântico de gratidão, mas para o veneno da queixa. “Por que nos fizeste subir do Egito, para que morramos neste deserto?” — eis o eco amargo que ainda ressoa em nossos corações, Senhor. Não há pão, não há água, e nossa alma tem fastio deste maná, deste Evangelho tão simples, tão gracioso, que desejamos os pepinos e as cebolas da escravidão antiga. E então, as serpentes abrasadoras. Elas vêm. Não como juízo de um Deus irado, mas como diagnóstico terrível e amoroso de um Deus que vê o veneno que já estava em nós, exteriorizado agora em dor, em medo, em morte que serpeia pelos nossos acampamentos.
+Ó Senhor, nosso Deus, nós nos aproximamos de Ti com corações que conhecem bem o deserto. Não aquele de areia e pedra, mas o deserto interior, árido e vasto, que nossas próprias almas criaram. Prostramo-nos, reconhecendo que a sede que nos consome não é por água de poço, mas por Ti. A fome que nos enfraquece não é por pão, mas por Tua Palavra viva. E, no meio desta aridez, temos replicado o pecado antigo: temos aberto a boca para murmurar contra a Tua providência, chamando de escravidão o caminho que traçaste e de fastio o maná celestial da Tua graça. Tu és Soberano, e mesmo nossa rebelião serve ao Teu desígnio santo, para que, esgotados de nós mesmos, aprendamos a depender somente de Ti.
 
-Oh, Deus de milagres! Tu não nos deixaste perecer no nosso próprio veneno. A ordem foi um escândalo para a lógica, um golpe na nossa soberba: “Faze uma serpente abrasadora e põe-na sobre uma haste; e será que todo mordido que a mirar viverá.” Um símbolo da maldição, erguido como bandeira da cura. Um emblema do nosso pecado, transformado em portal da Tua graça. **John Calvin**, em seus *Commentaries on the Four Last Books of Moses* (1563), viu neste madeiro o mais claro dos evangelhos pré-encarnados: “Deus, de uma maneira admirável, transformou o sinal da morte em um sacramento de vida.” É isso que clamamos, Senhor! Nós, mordidos pela serpente antiga, envenenados pela incredulidade, olhamos. Olhamos para o madeiro onde o Príncipe da Vida, feito pecado por nós, foi levantado. E no simples, humilde, desesperado ato de olhar — há vida. Há milagre. Há perdão que lava mais fundo que qualquer antídoto.
+Eis-nos, então, mordidos. As serpentes abrasadoras do nosso próprio coração nos afligem. O veneno da ingratidão, a febre da incredulidade, a paralisia do medo, tudo isso nos consome e nos leva à beira da morte eterna. Clamamos a Ti, não com mérito, mas com a urgência dos condenados. E ouvimos, de novo, o remédio insondável: “Olhai”. É um mandamento tão simples que ofende nossa sabedoria, tão gracioso que humilha nossa justiça própria. Não nos ordenas esforço, nem reparação, mas apenas um olhar. Um olhar de fé, desesperado e fixo, para o símbolo da maldição que Tu mesmo ergueste como estandarte da salvação. Suplicamos, ó Deus: concede-nos este olhar. Arranca nossos olhos das serpentes que nos morderam e prende-os no madeiro onde a cura foi provida.
 
-Senhor, esta não é uma oração por alívio circunstancial. É um grito por avivamento. Avivamento que começa com o olhar fixo, arrebatado, cheio de lágrimas, para a Cruz. Rendemos nossa inteligência que busca explicações e abraçamos o mistério da substituição. Rendemos nosso coração endurecido, que como pedra no deserto resiste à água viva, e suplicamos que o firas, como a rocha de Horebe, para que jorre um rio de arrependimento e fé. Converte-nos, ó Deus! Converte o murmúrio em hino. Converte o fastio em fome e sede de justiça. Converte o olhar que vagueia pelo deserto em um olhar fixo, imóvel, transfixado pelo teu Filho levantado.
+Oh, maravilha das maravilhas! A serpente de bronze não removia as serpentes do acampamento; ela curava os que eram mordidos no meio delas. Assim é a Tua cruz, ó Senhor. Não nos removes ainda das tentações e das provas deste deserto, mas dás-nos vida no meio delas. O remédio está na direção do próprio pecado, transformado em instrumento de graça. Aquele que olhava, vivia. Não porque o bronze tivesse virtude, mas porque a Tua palavra prometida estava sobre ele. E assim, hoje, não é a complexidade da nossa fé que nos salva, mas a simplicidade de crer naquele que foi levantado por nós. O olhar é tudo. A fé é tudo. Cristo é tudo.
 
-Faze-nos cantar, como Israel, o cântico do poço. “Sobe, ó Poço!” Que as águas da Tua graça, brotando da Rocha ferida, inundem este lugar seco. Que não seja um cântico de vitória fácil, mas o cântico de um povo que viu a serpente, mirou o bronze, e agora bebe, livre e profundamente, da água que salta para a vida eterna. Traz o milagre, Senhor. O milagre da conversão de um só coração já é um universo de maravilhas. Faz chover esses milagres sobre nós. Arrebata-nos da morte para a vida, da queixa para o louvor, do deserto para os mananciais.
+Portanto, fere esta rocha que é o nosso coração, como feriste a rocha em Horebe. Que dela não jorre o murmúrio, mas o arrependimento. Que dela não flua a queixa, mas o cântico novo do poço cavado pela Tua graça. Converte nosso fastio em fome de justiça, nosso descontentamento em adoração profunda. E que, tendo olhado e vivido, sejamos um povo que canta no deserto, não porque a jornada seja fácil, mas porque a fonte é certa e a cura, eterna. Aviva-nos, Senhor, pelo poder deste único e suficiente olhar para o teu Filho crucificado.
 
-Nós olhamos. Nós cremos. Nós vivemos. Aviva-nos, ó Senhor, pelo poder deste olhar.
-## Amém.
+## Amém

@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Deuteronômio 25  Ó Lei que Me Acusa, Ó Graça que Me Abraça  Senhor, Deus de nossos pais, Deus da Aliança, que nos deste estatutos e juízos justos, eis-nos aqui, diante da..."
 tags: ["amor", "medo"]
 ---
-
 # ORAÇÃO
-# Deuteronômio 25
+<br>
+
+# Deuteronomio 25
+<br>
+
+<br>
+
 ## ***Ó Lei que Me Acusa, Ó Graça que Me Abraça***
+<br>
 
-Senhor, Deus de nossos pais, Deus da Aliança, que nos deste estatutos e juízos justos, eis-nos aqui, diante da letra que nos condena. O capítulo que ordena a justa medida, o peso íntegro, o óleo da honestidade, é para nós um espelho quebrado. Vemos nele, Senhor, não a nossa retidão, mas a nossa fraude. Falamos de equidade, mas nossos corações são balanças adulteradas; pregamos justiça, mas nossas mãos são efa diminuída. Ah, Senhor! Esta lei, que prescreve até o limite do açoite, nos revela o abismo da nossa culpa. Nós, que deveríamos ser a cidade no monte, temos sido, tantas vezes, o mercado escuro onde a injustiça se vende a preço de banana.
+Ó Senhor, Deus de Abraão, Deus de Moisés, Deus da Lei santa e terrível, nós nos prostramos diante de Ti. Teus estatutos são perfeitos, retos, e mais desejáveis que o ouro. Em tua palavra, ordenando o peso justo e a medida íntegra, vemos a linha reta da tua própria retidão, uma linha contra a qual nossas vidas tortuosas se curvam e se quebram. Tu és o Juiz de toda a terra, e o teu olhar, como fogo consumidor, penetra os recintos mais secretos do mercado e do coração. Nós nos calamos, Senhor. A lei fala, e sua voz é o trovão do Sinai, declarando-nos culpados.
 
-E esse irmão que se recusa a levantar o nome do falecido… quantas vezes, ó Deus, nós nos recusamos a levantar o nome do Teu Filho? Negamos a linhagem da graça, preferindo a esterilidade do nosso orgulho. A sandália do desprezo é calçada por nós, contra o nosso próximo, contra o pobre, contra o estrangeiro. A lei expõe, com clareza crua, a feiura do nosso pecado. E diante dela, não temos defesa. A sentença é justa: somos réus, indignos, merecedores do açoite que a justiça exige.
+Eis-nos aqui, ó Deus, acusados e sem defesa. Esta lei, que com misericórdia limita o açoite, só serve para nos mostrar que merecemos açoite sem limite. Ela ordena que se preserve a dignidade até do culpado, revelando assim a indignidade sem fim da nossa própria culpa. Nossas balanças são fraudulentas, nossos corações são efa diminuída, e nosso óleo de piedade está misturado com o azeite do egoísmo. Até o mandamento sobre o cunhado nos acusa, pois quantas vezes nos recusamos a levantar um nome caído, a estender a mão da redenção, preferindo a esterilidade do nosso orgulho à linhagem da tua graça. Confessamos, Senhor: somos Amaleque em nossos corações, sorrateiros e cruéis. A lei é um espelho, e nós vemos nela a face de pecadores condenados.
 
-Mas é aqui, no fundo deste poço da consciência acusada, que o milagre do Teu caráter irrompe. Pois este mesmo Deus, que ordena que o castigo não ultrapasse a medida, é o Deus que, em Cristo, tomou sobre Si a medida completa da nossa iniquidade. Aquele cujo corpo foi dilacerado por um açoite que nós merecíamos. A sandália do desprezo foi cravada na cruz, e o nome da nossa vergonha foi levantado para sempre na Sua ressurreição. Ele é o nosso verdadeiro Parente-Remidor, que não Se recusou, mas despojou-Se da glória, para nos resgatar da miséria e nos dar um nome eterno na Sua casa.
+Ah, mas bendito sejas para sempre, ó Deus de toda consolação! Pois este mesmo capítulo que nos acusa, aponta, na sombra de seus preceitos, para a substância da tua graça. Aquele que ordenou que a justiça não ultrapassasse a medida, enviou o seu Filho para receber, em seu próprio corpo, a medida transbordante da ira que era nossa. A sandália do desprezo que nós merecíamos foi cravada na cruz do Calvário. Nosso Parente-Remidor, Jesus Cristo, não Se recusou, mas despiu-Se da glória, resgatou-nos da miséria e levantou para sempre o nosso nome na casa do Pai. O açoite que deveria cair sobre nós, feriu as costas do Cordeiro imaculado. A lei, nossa acusadora, em Cristo torna-se nossa escola, conduzindo-nos aos pés da cruz.
 
-Por isso, Senhor, não nos deixes apenas sob o peso da lei. Arranca-nos dela para a liberdade assombrosa da graça! Aviva-nos! Faz brotar lágrimas de arrependimento verdadeiro, não do medo do castigo, mas da dor de havermos desprezado tão grande amor. Converte-nos, ó Espírito Santo, nos mais íntimos recônditos. Toma nossa falsa medida e esmiúça-a ao pó; pega nossa efa fraudulenta e funde-a no fogo do Teu juízo purificador. Dá-nos um coração novo, que anseie pela justiça que excede a dos fariseus – a justiça que é dom, que é Cristo em nós.
+Portanto, ó Espírito Santo, não nos deixes sob o jugo da condenação, mas conduze-nos à liberdade gloriosa dos filhos. Quebre nossas balanças falsas e dê-nos o peso do teu caráter. Purifica nosso óleo e faça-nos vasos de integridade. Que a memória do Calvário apague de nossos corações todo vestígio de Amaleque, e que, lembrando-nos de que fomos comprados por preço, vivamos como povo da tua possessão. Aviva-nos, Senhor, com um avivamento que comece no quebrantamento e termine na justiça prática, na mão estendida, no nome levantado. Sê glorificado em nós, seja através do fogo ou da benção, para que o mundo veja que a Lei que acusa foi cumprida pela Graça que abraça, em nome de Jesus, o nosso Remidor. Amém.
 
-Faz de nós, então, um povo de integridade. Que nossas mãos sejam balanças limpas, nossas palavras, óleo puro, nossos negócios, testemunho do Teu caráter. Que sejamos os primeiros a levantar o nome do caído, a restaurar o abatido, a defender o que não tem remidor. Que a memória de Amaleque – da oposição cruel e traiçoeira – seja apagada de nossos corações, e em seu lugar floresça a lembrança perene do Calvário, onde o Inimigo foi despojado.
-
-Senhor, clamo por um milagre. Não um milagre espetacular, mas o milagre silencioso e avassalador da santificação. O milagre de uma igreja que, compreendendo a severidade da lei e a profundidade da graça, vive na tensão santa do perdão recebido e da obediência rendida. Derrama sobre nós um avivamento que comece no confessionário privado e transborde em justiça social, em honestidade radical, em amor que custa. Rende-nos, completamente. Quebra nossa resistência. Sê glorificado, mesmo que seja através do nosso quebrantamento. Por amor de Jesus Cristo, nosso único e suficiente Remidor, em cujo nome e cuja justiça nos achegamos.
-
-Amém.
+## Amém

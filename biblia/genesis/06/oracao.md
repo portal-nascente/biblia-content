@@ -12,34 +12,23 @@ imageUrl: ""
 tema_principal: "Súplica por integridade e refúgio em tempos de corrupção."
 tags: ["medo","esperanca","perdao","solidao","batalha"]
 ---
-
 # ORAÇÃO
+<br>
+
+# Genesis 06
+<br>
 
 <br>
 
-# Gênesis 6 
-
-<br>
+## ***Clamor de um Coração na Arca da Graça***
 <br>
 
-## ***Clamor de um Coração na Arca da Graça****
+Ó Senhor, Deus Eterno, cujo olhar sonda os abismos do coração humano e cuja justiça é um fogo consumidor, nós nos prostramos diante de Ti. Vemos a sombra do dilúvio de antanho pairando sobre uma terra onde a violência e a corrupção enchem a atmosfera como um miasma mortal. E confessamos, com lágrimas amargas, que nossa própria natureza participa desta ruína; nossos pensamentos, quando deixados à solta, concebem apenas maldade desde a juventude. Tu viste a corrupção daquela geração, e vês a nossa. Nós nos humilhamos sob o peso do Teu olhar, ó Santo, reconhecendo que, se o Senhor marcasse as nossas iniquidades, quem poderia subsistir?
 
-<br>
+Assim, clamamos a Ti desde o fundo desta angústia, como um náufrago agarrado a uma tábua na vastidão de um oceano de pecado. Nossa única esperança, nossa única súplica, é o brado desesperado do teu servo Noé: "Acha graça aos olhos do Senhor!" Não temos mérito para apresentar, nem integridade para ostentar. Somos feitos do mesmo barro daquela geração perversa. Mas Tu, ó Deus, és rico em misericórdia. Concede-nos, pois, essa graça que encontra o indigno e o chama. Dá-nos a obediência tola para o mundo, de construir uma arca em terra seca, quando todos zombam. Sustenta-nos na solidão da fé, quando ninguém compreende o nosso labor. Sela os nossos ouvidos ao clamor da multidão e fixa os nossos olhos apenas nas Tuas ordens, para que, com temor e tremor, trabalhemos na obra que nos confiaste, ainda que as nuvens da tribulação se acumulem no horizonte.
 
+E eis, ó alma minha, a maravilha que acalma a tempestade! Aquele antigo dilúvio foi sombra de um juízo maior, e a arca de madeira foi tipo de um refúgio eterno. Há uma Arca que já foi construída, não por mãos humanas, mas pelo conselho eterno de Deus. Seu nome é Jesus Cristo, o Filho unigênito. A porta já está aberta, e o Senhor mesmo a fechou com Sua mão onipotente, garantindo a salvação de todos os que nEle estão. As águas da ira divina já se precipitaram sobre Ele, no madeiro maldito, e Ele as esgotou. Agora, dentro dEle, estamos seguros. Nenhuma condenação há para os que estão em Cristo Jesus. O dilúvio do juízo passou; resta-nos apenas as águas purificadoras da Sua graça.
 
+Portanto, enquanto o mundo ao redor se afoga em sua própria corrupção, buscando refúgio em montanhas de vaidade que serão todas cobertas, nós repousamos. Repousamos no interior desta Arca da graça, ouvindo o estrondo das águas lá fora, mas em perfeita paz no interior. E deste lugar de segurança, deste santuário inviolável, erguemos nossa voz não mais em desespero, mas em triunfo. Chamamos aos que ainda estão perecendo, aos que se agarram aos cumes inúteis do orgulho e do prazer, para que corram, enquanto há tempo, para esta única e segura habitação. Usa-nos, Senhor, para sermos pregoeiros desta salvação, até que o último eleito tenha entrado, e a porta da graça se feche para dar lugar à porta da glória.
 
-Senhor do Universo, Criador que Sente e Pai que Vê,
-
-Nós nos achegamos a Ti hoje com o coração quebrantado, ecoando a dor que Tu mesmo sentiste nos dias antigos. Tua Palavra nos diz que a maldade humana pesou em Teu coração, e ao olharmos para o mundo ao nosso redor — e para as sombras dentro de nós mesmos —, entendemos o Teu luto. Vemos a violência que mancha a terra, a corrupção que distorce a justiça e a frieza que congela o amor. Confessamos, ó Deus, que muitas vezes somos cúmplices desse caos. Nossos pensamentos também se desviam, nossa paciência se esgota e nossa integridade vacila diante da pressão de sermos iguais a todos. Perdoa-nos, Senhor, por cada vez que ferimos o Teu coração com nossa indiferença e rebeldia.
-
-Mas hoje, agarramo-nos à esperança de Noé. Em meio ao decreto de juízo, clamamos: "Que possamos achar graça aos Teus olhos!". Não porque somos perfeitos, nem porque merecemos ser poupados, mas porque Tu és um Deus que preserva, que salva e que ama. Derrama sobre nós a graça que capacita a obediência. Dá-nos a coragem solitária de Noé para construirmos altares de fidelidade quando todos ao redor constroem monumentos ao ego. Quando formos ridicularizados por nossa fé, quando o cansaço de "nadar contra a corrente" quiser nos afogar, fortalece nossos braços e firma nossos joelhos. Que a nossa vida seja uma arca de testemunho para nossa geração.
-
-Agradecemos, ó Pai, porque Tu já providenciaste o Abrigo definitivo. Não precisamos temer o dilúvio da Tua ira, pois Cristo absorveu a tempestade em nosso lugar na cruz. Ele é a nossa Arca, revestida não de piche, mas de sangue e glória. Esconde-nos nEle. Fecha a porta da nossa vida com a Tua mão soberana, protegendo-nos do mal que tenta entrar e da tentação de sair da Tua vontade. Que dentro desse refúgio, encontremos descanso para a nossa ansiedade e paz para o nosso medo do futuro.
-
-E enquanto esperamos que as águas baixem, enquanto aguardamos o novo mundo que prometeste, usa-nos. Que, através da nossa obediência silenciosa e perseverante, outros possam ouvir o martelar da esperança e correr para o Abrigo antes que seja tarde.
-
-Nós Te amamos, Deus de justiça e graça.
-Em nome de Jesus, nossa Salvação segura.
-
-
-Amém.
+## Amém

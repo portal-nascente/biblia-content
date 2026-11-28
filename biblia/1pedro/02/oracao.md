@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Pedro 2  Ó Pedras Vivas, Erguei-Vos!  Senhor, Deus da Aliança, Pai das misericórdias, nós nos prostramos diante de Ti não como estranhos, mas como povo adquirido. O Teu a..."
 tags: ["amor", "medo"]
 ---
-
 # ORAÇÃO
-# 1Pedro 2
+<br>
+
+# 1pedro 2
+<br>
+
+<br>
+
 ## ***Ó Pedras Vivas, Erguei-Vos!***
+<br>
 
-Senhor, Deus da Aliança, Pai das misericórdias, nós nos prostramos diante de Ti não como estranhos, mas como povo adquirido. O Teu apóstolo nos chama, neste capítulo sagrado, a sermos pedras vivas. E nós, Senhor, confessamos que muitas vezes nos sentimos inertes, frios, pesados como rocha bruta no vale da nossa letargia espiritual. Há um templo a ser construído, uma casa espiritual para oferecer sacrifícios agradáveis, e nós, os Teus obreiros, adormecemos sobre os alicerces. Acorda-nos, ó Espírito de fogo! Sopra sobre este vale de ossos secos e ordena que estes esqueletos de formalismo e acomodação se vistam de carne, de tendões, e se levantem como um exército de pedras vivas, cimentadas não por argamassa humana, mas pelo sangue precioso do Cordeiro.
+Ó Deus eterno, Pai de nosso Senhor Jesus Cristo, nós, que fomos feitos Teu povo por tão grande preço, nos achegamos a Ti com reverência e tremor. Contemplamos o mistério sublime de Tua obra: que pedras mortas no pecado, inertes e sem valor no vale da condenação, sejam por Ti chamadas à vida e destinadas a um templo espiritual. Nós Te adoramos, ó Arquiteto divino, cujos planos são eternos e cuja obra é perfeita. Tu não edificas com materiais perecíveis, mas com almas remidas, lavadas e vivificadas pelo sopro do Teu Espírito. A Ti seja a glória, pois só Tu podes transformar ruína em morada santa.
 
-Nós Te louvamos, ó Cristo, pedra angular eleita e preciosa. Tu, rejeitado pelos construtores deste século, foste constituído por Deus como a âncora, o alinhamento, a medida e a glória do templo eterno. E é a Ti que nos achegamos. Não como quem se aproxima de um conceito, mas como quem se lança sobre a Rocha que é firme fundamento. Sobre Ti, a pedra viva, queremos ser edificados. Arranca de nós, Pai, toda a pretensão de sermos arquitetos de nossa própria santidade. Quebra nossa teimosia de querer colocar a primeira pedra. Humilha-nos até ao pó, para que, do pó do arrependimento, sejamos por Ti remodelados, talhados, polidos, e encaixados no lugar que só Tu conheces no Teu projeto eterno.
+Mas, oh, Senhor, nós confessamos nossa letargia! Confessamos que, ainda que chamados pedras vivas, frequentemente nos portamos como sepulcros ressequidos, frios e pesados. A argamassa do mundanismo nos prende ao chão, e o cimento do amor-próprio nos une mais aos interesses desta terra do que à comunhão dos santos. Desperta-nos, ó Espírito de fogo! Quebra a crosta de nossa indiferença e levanta-nos do pó da nossa acomodação. Aproxima-nos, com fome e sede, daquela única Pedra Angular, eleita e preciosa, que é Cristo Jesus, nosso Senhor. Sobre Ele, e somente sobre Ele, queremos ser edificados, pois todo outro fundamento é areia movediça que conduz à ruína.
 
-Tu nos chamas de raça eleita, sacerdócio real, nação santa, povo de propriedade exclusiva. Estas palavras, Senhor, são tão grandes que nos esmagam sob o peso de sua glória. Como podemos, nós que tropeçamos em tantas palavras vãs, ser portadores do Teu evangelho da luz? Como podemos, nós que tantas vezes nos contaminamos com os desejos da carne, oferecer sacrifícios espirituais aceitáveis? É um milagre que exigimos hoje. Um milagre de pureza. Um milagre de coragem. Um milagre de amor. Derrama sobre este Teu sacerdócio a unção do Teu Santo Espírito, para que nossas vidas, em seus atos mais simples e em seus momentos mais secretos, se tornem um incenso contínuo de adoração, um holocausto perene de entrega.
+Eis o milagre que clamamos: que sejamos não apenas pedras, mas pedras *vivas*. Que a vida que suplicamos seja a própria vida de Cristo, manifesta em nós. Tu nos chamas sacerdócio real e nação santa. Oh, peso glorioso e temível! Como poderemos oferecer sacrifícios espirituais aceitáveis, se nossas mãos estão contaminadas e nossos lábios impuros? Purifica-nos no rio da Tua graça! Sê Tu mesmo o fogo que consome a oferta e o incenso que sobe como aroma suave. Concede-nos viver de tal modo, neste mundo de trevas, que nossa conduta seja um anúncio constante das Tuas virtudes. Que os homens, vendo nossas obras, ainda que nos caluniem, sejam forçados a glorificar a Ti no dia da visitação.
 
-E o mundo nos observa, Senhor. Observa das trevas. E o Teu mandamento é claro: que anunciemos as virtudes d’Aquele que nos chamou das trevas para a Sua maravilhosa luz. Confessamos nosso medo. Confessamos nossa assimilação silenciosa. Muitos de nós já não somos estrangeiros, pois nos acomodamos tão bem a este sistema passageiro. Perdoa-nos. Rasga o véu da nossa timidez e acende em nossas bocas as brasas vivas da Tua verdade. Que nossa conduta entre os gentis seja tão irrepreensível, tão carregada de bondade inexplicável, que, no dia do Teu juízo, eles glorifiquem a Ti, ó Deus, por causa das obras que testemunharam em nós. Converte os céticos através da nossa integridade. Atinge os poderosos através da nossa submissão respeitosa, que não é fraqueza, mas força sobrenatural. Toca os escravos da modernidade através da nossa liberdade interior, que se curva apenas a Ti.
+Portanto, ó Pastor e Bispo de nossas almas, contemplamos o Teu exemplo perfeito. Tu foste rejeitado, insultado e ferido, e em silêncio Te entregaste Àquele que julga justamente. Derrama sobre nós este mesmo espírito de submissão paciente. Tira de nossos corações toda a vingança, toda a justiça própria, e preenche-nos com a Tua mansidão. Que sejamos edificados sobre Ti, a Rocha rejeitada, para que, unidos em Ti, o templo espiritual se erga firme e belo, um monumento eterno à Tua graça soberana e redentora. Assim, como pedras vivas, erguemo-nos para o Teu louvor.
 
-Por fim, Senhor Jesus, contemplamos o Teu exemplo supremo. Tu, o Pastor e Bispo das nossas almas, deixaste-nos um rastro, um caminho de pegadas marcadas por sangue e amor. Quando insultado, não revidavas. Quando sofrias, não ameaçavas. Entregavas-Te àquele que julga com justiça. Nossas feridas são tão pequenas, nossas ofensas tão insignificantes perto das Tuas. E, no entanto, quanta revolta guardamos no peito! Quantas represálias planejamos em segredo! Cura-nos desta sede de justiça própria. Leva-nos, uma vez por todas, à Tua cruz. Que sobre ela morra nosso orgulho, e que de seu lado aberto nasça em nós a capacidade sobrenatural de seguir os Teus passos. Não por nossa força, mas porque Tu, o Cordeiro, já carregaste o nosso fardo e já nos concedeste a Tua graça.
-
-Aviva-nos, ó Deus. Começa este milagre em mim. Faz de cada um de nós, hoje, uma pedra viva. Que o templo se levante. Que o sacerdócio cumpra seu ofício. Que o povo proclame Tuas virtudes. Para a Tua e única glória.
-
-## Amém.
+## Amém

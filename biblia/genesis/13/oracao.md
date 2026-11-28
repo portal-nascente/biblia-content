@@ -12,36 +12,23 @@ imageUrl: ""
 tema_principal: "Submissão à sabedoria divina que nos ensina a ceder direitos em favor da paz e a confiar na herança que Deus dá, não na que tomamos."
 tags: ["mudanca", "frustracao", "esperanca", "solidao"]
 ---
-
 # ORAÇÃO
-
 <br>
 
-# Gênesis 13
-
+# Genesis 13
 <br>
+
 <br>
 
 ## ***Oração da Generosidade e da Visão da Promessa***
-
 <br>
 
----
+Ó Deus Eterno, Deus da Aliança, cujos desígnios são mais amplos que as planícies de Sodoma e mais profundos que o vale do Jordão, a Ti me volto em humilde adoração. Reconheço que és o Senhor de toda a terra, Aquele que a mede na palma de Tua mão, e que toda boa dádiva, todo recurso, toda promessa emana do trono de Tua graça soberana. Tu ordenas as bênçãos até que a terra pareça pequena, não para nos lançar em contenda, mas para nos conduzir ao altar da entrega, onde aprendemos que a verdadeira riqueza está em possuir-Te a Ti.
 
-Deus da Providência e da Paz, que abençoas até a ponto de a terra parecer pequena, que concedes tanto que os pastores começam a contender, e que, no meio do conflito, ensinas o caminho mais excelente da generosidade. A Ti, que transformas crises de abundância em oportunidades de graça, me aproximo hoje. Em quietude, reconheço que és o Dono de todos os recursos, e que a verdadeira medida da minha fé não está no que acumulo, mas no que sou capaz de ceder.
+Aqui estou, Senhor, confessando a estreiteza de minha alma. Como Ló, ergo meus olhos e vejo apenas o que é verde e bem regado, o caminho da conveniência e do ganho aparente. Meu coração, em sua cegueira, confunde a herança com a pilhagem, e a provisão com a presa. Perdoa minha ganância travestida de sabedoria, minha ânsia por garantir o melhor lote, como se minha segurança dependesse da fertilidade do vale que escolho, e não da fidelidade do Deus que chama. Em meio às contendas que nascem de minha possessividade, concede-me a graça de ser o primeiro a dizer: "Não haja contenda, porque somos irmãos".
 
-Senhor, quando leio sobre a contenda entre os pastores de Abrão e os de Ló, vejo refletida minha própria alma pequena. Confesso que, muitas vezes, permito que as bênçãos que Tu me deste — recursos, dons, oportunidades — se tornem fontes de ansiedade e competição. Como Ló, levanto meus olhos e vejo apenas o que é visivelmente melhor: a campina bem regada, a oportunidade mais vantajosa, o caminho que promete segurança e prosperidade imediata. Escolho com uma visão que não ultrapassa o horizonte do meu próprio benefício. E, assim, sem perceber, armando minhas tendas cada vez mais perto de Sodoma, de compromissos que corrompem, de valores que se opõem a Ti. Perdoa-me, Pai. Perdoa minha ganância disfarçada de prudência, minha insistência em meus direitos que ignora o vínculo do “irmão”.
+Concede-me, ó Espírito Santo, o espírito de Abrão. Dá-me um coração tão seguro em Tuas promessas, que possa olhar para toda a terra e dizer: "Escolhe tu". Que eu aprenda a linguagem celestial da cessão, a sublime lógica do reino que prefere ceder direitos a romper a paz, que valoriza o irmão acima da vantagem. Ensina-me que a porção do crente não é determinada por sua astúcia em agarrar, mas por Tua soberania em dar. Que eu possa, em fé, oferecer a escolha e seguir pelo caminho aparentemente mais árido, confiando que onde quer que eu vá, se for contigo, estarei na terra da promessa.
 
-Concede-me, ó Deus, a nobreza de coração de Abrão. Dá-me a coragem de ser o primeiro a dizer: “Não haja contenda”. Que a palavra “irmãos” pese mais em meu coração do que a expressão “isto é meu”. Ensina-me a oferecer a primeira escolha, a abrir mão do meu direito de primazia, a confiar que a minha porção não será determinada pela minha astúcia em garantir o melhor lote, mas pela Tua fidelidade em cumprir o que prometeste. Que eu prefira a paz à posse, o relacionamento ao recurso, a comunhão ao controle. Quando a terra dos meus relacionamentos — no lar, na igreja, no trabalho — parecer não ter capacidade para todos, que a minha resposta seja a generosidade, não a disputa.
+E após a separação, após a renúncia que talvez deixe a solidão como companheira, fala, Senhor! Levanta meus olhos cansados de mirar o que perdi, e mostra-me a herança infinita. Norte, sul, oriente e ocidente — tudo é teu, e tu és meu. Ajuda-me a ver que, enquanto o mundo corre para os vales regados que terminam em cinzas, tu me chamas a habitar nas alturas de Hebrom, no lugar da comunhão, onde se edifica um altar. Que cada direito cedido se torne uma pedra nesse altar, e cada paz conquistada ao preço do meu orgulho se transforme em incenso de adoração. Pois aprendo que a verdadeira visão da promessa não se obtém escolhendo o melhor, mas confiando no Dono de tudo.
 
-E, Pai, depois da renúncia, depois da separação que talvez doa, fala. Como falaste a Abrão depois que Ló se apartou, fala também a mim. Levanta meus olhos para além do vale que cedi, para os horizontes infinitos da Tua promessa. Ajuda-me a ver não apenas o que perdi, mas a herança que recebo: norte, sul, oriente, ocidente — tudo o que os olhos da fé podem abranger. Lembra-me que, enquanto Ló escolheu um jardim para si, Tu me chamas a receber uma terra como dom. Que eu nunca troque a visão da promessa pela posse imediata.
-
-Habita-me em Hebrom, no lugar da comunhão contigo. E que, onde quer que eu vá após ter cedido em fé, eu edifique um altar. Que cada renúncia, cada ato de generosidade, cada paz conquistada a custo do meu orgulho, se torne um lugar de adoração, um memorial de que a verdadeira segurança está em Ti, e não na terra que consigo reivindicar.
-
-Submeto a Ti minhas disputas, minhas avaliações calculistas, meu medo de ficar com a “pior parte”. Em seu lugar, coloca o espírito de Abrão, que confiava mais na palavra do Deus vivo do que na fertilidade do vale. E que, ao final da minha jornada, eles possam dizer que eu vivi não pelo que agarrei, mas pelo que soltei; não pela terra que escolhi, mas pela herança que recebi de Tuas mãos — a herança que, em Cristo, é incorruptível, incontaminável e imarcescível.
-
-Que assim seja.
-
-Amém.
-
-> "Não haja, peço-te, contenda entre mim e ti... porque somos irmãos. Não está toda a terra diante de ti? Separa-te, peço-te, de mim. Se fores para a esquerda, irei para a direita; e se para a direita, irei para a esquerda." (Gênesis 13:8-9)
+## Amém

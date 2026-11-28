@@ -12,15 +12,21 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Josué 12  Das Cinzas da Conquista ao Fogo do Teu Avivamento  Senhor, Deus dos Exércitos, Deus da Aliança, nós nos prostramos diante de Ti, não com a arrogância de quem ven..."
 tags: ["amor", "ansiedade", "batalha", "medo"]
 ---
-
 # ORAÇÃO
-# Josué 12
+<br>
+
+# Josue 12
+<br>
+
+<br>
+
 ## ***Das Cinzas da Conquista ao Fogo do Teu Avivamento***
+<br>
 
-Senhor, Deus dos Exércitos, Deus da Aliança, nós nos prostramos diante de Ti, não com a arrogância de quem venceu, mas com a humilhação de quem sabe que toda vitória é um milagre de Tuas mãos. Ao ler este memorial de Josué 12, este catálogo seco de reis derrotados e terras tomadas, nosso coração não se enche de orgulho, mas de um lamento profundo. Vemos os nomes, os trinta e um reis, de Jericó até os confins do norte, e percebemos que aquilo foi um sopro Teu, um tremor da Tua glória passando pela história. E hoje, Senhor, onde está esse sopro? Onde está esse tremor? Nossas batalhas são tão pequenas, tão domésticas, tão centradas em nós mesmos. Avivamento, Senhor! Derrama sobre nós as lágrimas do arrependimento que precedem o milagre da conquista.
+Ó Deus Altíssimo, Senhor dos Exércitos celestiais, nós nos achegamos ao Teu trono de graça com corações que contemplam, assombrados, os registros de Tua fidelidade. Ao ler o memorial dos reis vencidos, vemos não um monumento à força do homem, mas um testemunho indelével do Teu braço forte. Cada nome riscado daquele rolo é um eco do Teu juramento santo, uma prova de que Tu és fiel para cumprir o que prometeste. Nós Te adoramos, pois a conquista sempre foi, e sempre será, Tua obra exclusiva. A terra descansou da guerra porque Tu, ó Soberano, declaraste que estava consumado. Nossa alma se prostra diante dessa verdade, clamando para que os anais de nossa própria vida sejam, igualmente, um testemunho da Tua vitória.
 
-Nós Te confessamos, ó Jeová-Nissi, nossa bandeira tem caído no chão da acomodação. Lutamos por reinos de poeira – por reconhecimento, por conforto, por uma paz que não é a Tua paz. Enquanto isso, as fortalezas do desespero, os reis da ansiedade e os territórios da solidão permanecem intocados, desafiando Teu nome em nossas vidas. O relato de Josué grita para nós que a Terra Prometida não foi ganha por consenso, mas por confronto. Não foi obtida por diplomacia, mas por rendição à Tua estratégia de guerra santa. E nós? Buscamos tréguas com nossos pecados. Negociamos com nossos ídolos. E choramos pela segurança do deserto, esquecendo os frutos de Canaã. Rasga o céu, ó Deus, e desce! Incendeia nossa alma com o fogo santo do Teu zelo. Que a lista de nossas vitórias pessoais seja apagada, e que em seu lugar surja um novo memorial, escrito não com a tinta de nossos feitos, mas com o sangue do Teu Cordeiro e o poder do Teu Espírito.
+E assim, com lágrimas de constrangimento, nós confessamos nossa pobreza espiritual. Temos catalogado pequenos triunfos pessoais, enquanto os grandes reinos do ego, da ansiedade e da incredulidade permanecem firmes em nosso interior. Lutamos batalhas insignificantes e chamamos de vitória o mero sossego da carne. Ó Fogo Consumidor, onde está o teu ardor? Onde está a santa violência que toma o reino dos céus por força? Nossas orações são mansas, nossa fé é téria, e nos contentamos com um deserto de rotina, traindo a herança gloriosa que nos foi prometida em Cristo. Derrama sobre nós um espírito de quebrantamento, pois sabemos que o verdadeiro avivamento nasce no vale da humilhação. Incendeia nossa complacência! Que o memorial de nossos pecados seja reduzido a cinzas pelo sopro do Teu Espírito.
 
-Por isso clamamos, Pai. Não por mais estratégias, mas por mais assombro. Não por mais métodos, mas por mais milagres. Converte-nos outra vez. Arranca de nossos corações toda confiança na carne, todo orgulho nas conquistas passadas. Que a memória dos trinta e um reis nos lembre que cada gigante caído foi uma promessa Tua cumprida. E hoje os gigantes são outros: a incredulidade que paralisa, o medo que retém, o amor próprio que corrompe. Dá-nos, Senhor, um novo Josué. Melhor: revela-nos o verdadeiro Josué, Jesus Cristo, o Capitão da nossa salvação, que já venceu o último e maior dos reis – a própria morte. Que nesta rendição total, nesta oração que brota do desespero por Tua glória, comece o avivamento. Não um evento em nosso calendário, mas um tremor em nosso caráter. Um fogo que consuma a palha e acenda a chama do testemunho. Faze-o, Senhor, por Tua misericórdia. Para que o próximo capítulo de nossa história não seja um registro de conquistas humanas, mas um hino de milagres divinos. Em nome dAquele que é a nossa verdadeira Canaã, Jesus Cristo, oramos.
+Portanto, suplicamos, não por uma renovação de nossos esforços, mas por uma rendição total à Tua soberania. Que a lista de Josué nos ensine isto: que toda conquista genuína flui da obediência a um comando específico do Capitão. Nós não precisamos de novos métodos, mas de novos olhos para ver Aquele que marcha à nossa frente, com a espada desembainhada. O verdadeiro Josué, Jesus, o Autor e Consumador da fé, já subjugou todos os principados e potestades. A nossa luta é para descansar em Sua obra consumada e possuir, pela fé, o território que Ele já conquistou. Que este avivamento, então, comece com a morte do nosso ‘eu’ conquistador, para que a vida de Cristo, o Vencedor, seja manifesta em nossa fraqueza. Que nossa única história seja a narrativa de Sua graça, e nosso único troféu, a cruz onde o maior dos reis foi derrotado.
 
-## Amém.
+## Amém

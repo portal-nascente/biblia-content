@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Reis 7  Ó Templo do Espírito, Sê Reconstruído em Nós  Senhor, Deus de Salomão, Arquitecto do Céu e da Terra, nós nos prostramos diante de Ti não como construtores de colu..."
 tags: ["amor", "ansiedade"]
 ---
-
 # ORAÇÃO
-# 1Reis 7
+<br>
+
+# 1reis 7
+<br>
+
+<br>
+
 ## ***Ó Templo do Espírito, Sê Reconstruído em Nós***
+<br>
 
-Senhor, Deus de Salomão, Arquitecto do Céu e da Terra, nós nos prostramos diante de Ti não como construtores de colunas de bronze ou de cedros lavrados, mas como ruínas ambulantes, como átrios vazios que anseiam por Tua glória. Contemplamos, nas páginas sagradas, a descrição minuciosa da Casa do Rei, do pórtico de colunas, dos capitéis entrelaçados com lírios e romãs, do mar de fundição sustentado por doze bois, e nossos corações se enchem de um lamento profundo. Vemos a perfeição da obra das mãos humanas, orientada pela sabedoria que Tu mesmo deste, e choramos pela imperfeição do templo que somos. Ó Deus, ergueste um santuário de pedra e metal, mas nosso espírito, Teu verdadeiro habitar, permanece em escombros pelo pecado, pela negligência e pela frieza que nos assola.
+Ó Pai Eterno, Arquitecto do Universo e Formador de todas as coisas, nós nos curvamos diante de Ti com humildade. Contemplamos a descrição do templo construído com sabedoria divina, suas medidas precisas e sua glória elaborada, e vemos nela um reflexo pálido da habitação que desejas ter no espírito do homem. Nós Te adoramos, não pelo que nossas mãos podem edificar, mas pelo que Teu coração planejou desde a eternidade: fazer de nós, criaturas de pó, morada do Espírito Santo. A majestade daquela casa de pedra nos fala da Tua santidade inatingível, e ao mesmo tempo, do Teu desejo profundo de estar entre os Teus.
 
-Ah, Senhor! O mar de fundição, com suas doze mil medidas, fala de uma purificação abundante, mas nossos corações são tanques rachados que não retêm as águas limpas do Teu perdão. As romãs, em seus cachos de quatrocentos, sussurram da fertilidade e da vida que deveriam brotar de nós, mas colhemos apenas folhas secas de religiosidade vã. As colunas, Jaquim e Boaz, proclamam a firmeza e a força que em Ti estão estabelecidas, mas nós cambaleamos com cada vento de doutrina, com cada tempestade da ansiedade que nos consome. Nós Te edificamos altares de aparência, decoramos os átrios exteriores da nossa vida com obras visíveis, mas o Santo dos Santos, o lugar do encontro íntimo, está em trevas, a arca da Tua presença esquecida sob a poeira dos nossos afazeres.
+Mas ah, Senhor! Nossas almas estão em ruínas. Onde deveria haver colunas de firmeza, há fraqueza que cede ao menor vento da ansiedade. Onde deveria haver o mar fundido da purificação, há cisternas rachadas que não retêm as águas vivas da Tua graça. Confessamos que temos decorado os átrios exteriores da nossa vida com obras mortas, enquanto o lugar santo do encontro contigo está em escombros, coberto pela poeira dos nossos ídolos e pela frieza do nosso coração. Somos um templo profanado, e clamamos por Ti, ó Deus, como o único Restaurador.
 
-Por isso, clamamos, ó Jeová! Não por outro templo de pedra, não por outra obra de nossas mãos cansadas. Clamamos por um milagre de reconstrução interior. Arranca, com Tua mão poderosa e misericordiosa, os capitéis da nossa soberba. Derrete, no fogo do Teu Espírito, o bronze da nossa resistência. Limpa-nos no mar fundido da Tua graça, não com doze mil medidas, mas com a medida transbordante do Calvário, onde o sangue do Cordeiro, teu Filho, nos purifica de todo pecado. Queremos ser, não espectadores de uma glória passada descrita em um texto, mas habitação viva do Deus vivo. Sopra, ó Vento impetuoso, sobre estes ossos secos da nossa ortodoxia sem paixão e da nossa liturgia sem lágrimas. Faze-nos viver!
+Eis então o mistério sublime e o Teu remédio glorioso. Tu não pedes que tragamos bronze ou cedro, nem que acumulemos esforço sobre esforço. Tu mesmo, em Cristo, foste o Templo derrubado e reerguido em triunfo. A reconstrução que suplicamos já foi consumada na cruz, onde o véu se rasgou e o caminho para o Santo dos Santos foi aberto pelo Teu próprio corpo. O fogo do Teu Espírito não vem para reformar nossa fachada, mas para incendiar os alicerces, derreter nossa resistência e fazer de cada coração quebrantado uma pedra viva, firmada na Rocha Eterna.
 
-Rasga os céus, ó Pai, e desce! Faz de cada coração um pórtico de coluna firme. Faz de cada família um átrio de Tua comunhão. Faz de Tua Igreja, não um complexo de salões vazios, mas o lugar onde a glória, a *Shekinah*, se manifesta de novo em poder, em conversão, em santidade temerosa e amorosa. Converte-nos! Arrepende-nos! Toma posse do que é Teu por direito de criação e por direito de redenção. Que a beleza da Tua santidade seja o único ornamento que buscamos. Que a solidez da Tua Palavra seja o único alicerce que nos sustenta.
+Portanto, opera em nós, ó Espírito Santo. Sê Tu o Mestre-de-obras em nossa desolação interior. Arranca toda soberba, funde toda dureza e reconstrói, segundo o modelo celestial, um santuário para a Tua glória. Que nossa vida não seja mais um monumento ao nosso ego, mas um tabernáculo onde a Tua presença seja tão visível que o mundo, ao ver, não veja colunas de bronze, mas a força de Cristo; não veja águas paradas num reservatório, mas um rio de vida fluindo do trono de Deus. Conclui a Tua obra em nós, para que sejamos, de fato e de verdade, Tua habitação.
 
-Nós nos rendemos. Aqui estão os nossos projetos, as nossas ferramentas, os nossos bronzes e os nossos cedros. Toma-os. Destrói o que precisa ser destruído. Funde o que precisa ser fundido. E reconstrói, pedra sobre pedra viva, pelo Teu Espírito, um templo santo para Tua morada. Que a oração de Salomão, na dedicação daquela casa física, seja superabundantemente respondida na consagração desta casa espiritual que somos nós, Teu povo. Faz-nos chorar pelo que Te entristece. Faz-nos vibrar com o que Te agrada.
-
-Agora, Senhor, opera o milagre. O milagre da conversão do indiferente. O milagre do quebrantamento do duro de coração. O milagre do avivamento no seco deserto das nossas almas. Começa em mim. Começa em nós. Para que a Terra veja e saiba que Tu és Deus, e que não há outro. Nós suplicamos, na autoridade e na beleza do Nome que está acima de todo nome, Jesus Cristo, o verdadeiro Templo destruído e reerguido em três dias.
-
-## Amém.
+## Amém

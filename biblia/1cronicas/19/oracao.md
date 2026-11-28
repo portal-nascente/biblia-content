@@ -12,19 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1 Crônicas 19  Das Cinzas da Vergonha ao Fogo do Teu Zelo  Senhor, Deus dos Exércitos, nós nos prostramos diante de Ti, não com a altivez de Hanum, que viu conspiração ond..."
 tags: ["batalha"]
 ---
-
 # ORAÇÃO
-# 1 Crônicas 19
+<br>
+
+# 1cronicas 19
+<br>
+
+<br>
+
 ## ***Das Cinzas da Vergonha ao Fogo do Teu Zelo***
+<br>
 
-Senhor, Deus dos Exércitos, nós nos prostramos diante de Ti, não com a altivez de Hanum, que viu conspiração onde havia consolo, mas com a alma esvaziada, rasgada como aquelas vestes dos embaixadores. Nós, que tantas vezes confundimos a Tua graça com ameaça, o Teu conforto com condenação. Vemos o rosto do irmão e suspeitamos de traição; recebemos a bondade e preparamos a guerra. Derrama sobre nós, ó Deus, as lágrimas de um arrependimento que não seja apenas remorso, mas o prelúdio de um milagre. Que a nossa vergonha, exposta e nua, seja o solo úmido onde brota o teu perdão.
+Ó Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos achegamos ao Teu trono de graça com a alma alquebrada, contemplando as ruínas que nossa própria desconfiança ergueu. Vemos, como num espelho sombrio, a figura de Hanum, que transformou consolação em conspiração e humilhou a misericórdia. Nós fizemos o mesmo. Quantas vezes, ó Deus, recebemos Tua bondade com suspeita, interpretamos Tua disciplina como hostilidade e, em nossa altivez ferida, rasgamos as vestes da comunhão? Prosternamo-nos agora nas cinzas de nossa vergonha, sabendo que só o fogo do Teu Espírito pode consumir esta palha e trazer luz às nossas trevas.
 
-Ah, Senhor! Contemplamos o desenrolar da tragédia: a humilhação que gera ódio, o ódio que compra alianças vazias, o exército numeroso que se forma contra o Teu povo. E vemos, com terror, o reflexo da nossa própria alma. Quantas vezes, feridos em nosso orgulho, contratamos os sírios de nossa amargura e os maobitas de nosso ressentimento para guerrearem contra a Tua paz? Montamos carros em Aram-Naaraim e em Zobá, confiamos em forças estranhas, em estratégias humanas, em tudo, menos no Nome que é sobre todo nome. E o resultado é o mesmo: uma batalha perdida antes mesmo de começar, uma retirada vergonhosa para dentro de nossos muros de isolamento.
+Ah, Pai Eterno, o salário de nosso orgulho é sempre uma guerra desnecessária. A humilhação gera ódio, o ódio busca aliados na amargura, e eis-nos cercados por um exército de ressentimentos que nós mesmos contratamos. Confiamos nos carros de Aram e nos cavaleiros de Zobá, em nossas próprias astúcias e em alianças com os príncipes deste mundo, enquanto abandonamos o refúgio do Teu nome. O resultado é a derrota certa, a retirada covarde para trás dos muros de um coração isolado e temeroso. Reconhecemos o caos que semeamos e clamamos por Ti, pois só Tu podes ordenar este tumulto da alma.
 
-Mas Tu, ó Deus de Davi, não nos deixas na desgraça que arquitetamos. Joabe surge, não como um mero general, mas como um profeta em armas, clamando: “Sê forte! Lutemos com bravura pelo nosso povo e pelas cidades do nosso Deus! E faça o Senhor o que lhe parecer bem!”. Esta é a centelha que imploramos, Jeová! A centelha do “seja feita a Tua vontade” no meio do caos que nós mesmos criamos. Não a força que vem da certeza da vitória, mas a bravura que nasce da rendição à Tua soberania. Faz-nos guerreiros que lutam de joelhos, que avançam não pela confiança na espada, mas pelo temor do Teu santo Nome.
+Mas eis, ó Deus dos Exércitos, a Tua resposta sempre precede nosso completo desespero. Levantas um Joabe em nosso espírito, que clama com voz profética no campo de batalha interior: “Sê forte, e lutemos com bravura pelo nosso povo! Faça o Senhor o que bem Lhe parecer!”. Esta é a centelha que suplicamos: não uma coragem nascida da força humana, mas uma bravura santa que brota da rendição incondicional à Tua soberana vontade. Queremos ser soldados que lutam de joelhos, que avançam não confiando na largura do escudo, mas no poder do Teu santo Nome. Concede-nos esta fé que transforma o campo da vergonha no palco do Teu milagre.
 
-Por isso, clamamos por avivamento. Não um fogo de espetáculo, mas o fogo do Teu zelo que consome a nossa paranoia e acende em nós uma sagrada coragem. Um milagre de conversão que transforme a nossa desconfiança em compaixão, a nossa retaliação em perdão, a nossa aliança com os mercenários do ego em total dependência de Ti. Que, como Davi, não nos contentemos com derrotar os sírios que vêm de longe, mas avancemos até o coração da questão, até a própria Síria, até a raiz do mal que nos ameaça, e ali estabeleçamos a Tua soberania. Que toda a nossa vida se torne um campo de batalha onde o Teu reino avança, não pela nossa astúcia, mas pelo Teu Espírito.
+Portanto, atiça em nós, ó Jeová, o fogo do Teu zelo! Um avivamento que não seja mero fervor emocional, mas uma conversão radical que queime nossa paranoia e acenda uma compaixão invencível. Que não nos contentemos em repelir os sírios que vêm de longe, mas, pela Tua graça, avancemos até a própria Síria, até a raiz do pecado que nos assedia, e ali plantemos a bandeira da Tua vitória. Que toda nossa vida seja um testemunho de que há um Deus em Israel, um Rei que transforma cinzas em beleza e derrota em triunfo para a glória do Seu eterno Nome.
 
-Rasga os céus, ó Pai, e desce! Derrete a frieza do nosso cálculo. Inunda-nos com um choro santo pelo tempo perdido em batalhas inúteis. Converte-nos, verdadeiramente converte-nos, para que a nossa história não seja a crônica de humilhações autoinfligidas, mas o épico da Tua graça restauradora. Que eles saibam, todos os reinos da terra e todos os sírios da nossa alma, que há um Deus em Israel. E que nós, rendidos e revestidos da Tua força, possamos viver e lutar somente para a glória do Teu Nome. Em nome dAquele que é o verdadeiro Rei e Pacificador, Jesus Cristo, oramos.
-
-## Amém.
+## Amém

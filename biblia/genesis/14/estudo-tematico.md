@@ -17,14 +17,18 @@ tags: [""]
 
 <br>
 
+
 # Gênesis 14
 
 <br>
+
 <br>
+
 
 ## ***Guerra, Sacerdócio e Soberania: A Vitória como Atribuição Divina e a Integridade da Aliança em Gênesis 14***
 
 <br>
+
 
 ---
 

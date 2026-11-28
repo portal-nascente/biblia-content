@@ -17,14 +17,18 @@ tags: ["frustracao", "esperanca", "solidao", "futuro"]
 
 <br>
 
+
 # Gênesis 16
 
 <br>
+
 <br>
+
 
 ## ***Quando a Fé Desespera: O Deus que Vê no Deserto das Nossas Escolhas Apressadas***
 
 <br>
+
 
 ## Texto-base: Gênesis 16:1-16
 ## Eixo Teológico: A tensão dramática entre a promessa divina que tarda e a realidade humana que pressiona, revelando a tentação perene de forçar os desígnios de Deus com meios legítimos mas não ordenados, e a revelação surpreendente de um Deus que se manifesta não apenas aos patriarcas, mas às escravas fugitivas, transformando o deserto da consequência em lugar de encontro e nomeação divina.

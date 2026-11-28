@@ -12,19 +12,21 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Pedro 4  Derrama, Ó Fogo, Tua Chama Consumidora  Senhor, Deus dos impossíveis e Pai das misericórdias, nós nos prostramos diante de Ti não com discursos polidos, mas com..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# 1Pedro 4
+<br>
+
+# 1pedro 4
+<br>
+
+<br>
+
 ## ***Derrama, Ó Fogo, Tua Chama Consumidora***
+<br>
 
-Senhor, Deus dos impossíveis e Pai das misericórdias, nós nos prostramos diante de Ti não com discursos polidos, mas com o coração em frangalhos, com a alma sequiosa por um sinal do céu. O mundo ao nosso redor arde em chamas de paixões vãs, em festas que mascaram um vazio atroz, e nós, Teu povo, muitas vezes cambaleamos entre a complacência e o cansaço. Por isso, nesta hora, clamamos como o salmista na terra seca e cansada: aviva a Tua obra, ó Senhor! Derrama sobre nós o rio do Teu Espírito, não como um orvalho suave, mas como uma torrente impetuosa que arraste toda a nossa mediocridade, que inunde os porões secretos do nosso coração onde ainda abrigamos os ídolos do prazer, do conforto e da aprovação humana.
+Ó Pai Eterno, Deus do fogo que não consome, mas que santifica, diante de Ti nos curvamos, não como quem apresenta uma mera petição, mas como homens e mulheres que sentem o chão tremer sob os pés da alma. O mundo segue em sua procissão de loucura, celebrando a morte como se fosse vida, e nossos próprios corações, Senhor, conhecem a atração sombria daquela festa. Nós vemos o fim de todas as coisas, e esse vislumbre não nos enche de pânico, mas de um temor solene e reverente, pois sabemos que é diante de Ti, ó Juiz de vivos e mortos, que prestaremos contas. Por isso, clamamos não por amenidades, mas pelo teu fogo. Derrama sobre nós, não o orvalho que apenas refresca a superfície, mas a chama consumidora do teu Espírito, que penetra até a divisão da alma e do espírito, e queime em nós tudo o que não é de Cristo.
 
-Nós Te ouvimos, através do apóstolo Pedro, ordenando que não mais corramos com os homens na mesma torrente de dissolução. Mas, ó Santo Espírito, como podemos resistir à correnteza se nossos braços estão fracos e nossa visão, turva pela névoa deste século? Precisamos de um milagre. Um milagre de conversão que não seja apenas um ponto no passado, mas um fogo contínuo, uma transformação diária e dolorosamente gloriosa. Incendeia em nós, Senhor, essa mentalidade de Cristo, para que, armados com o mesmo propósito de sofrer na carne, possamos finalmente romper com o pecado e viver, não mais para as vontades humanas, mas exclusivamente para a Tua vontade, que é boa, perfeita e agradável.
+Ah, Senhor! Como podemos obedecer ao teu mandamento santo de não mais corrermos na mesma torrente de dissolução, se nossas pernas estão fracas e nossa vontade, intoxicada pelos vapores deste mundo? Nós precisamos de um milagre de graça que seja mais forte do que o hábito, mais profundo do que o desejo. Incendeia em nós, ó Espírito Santo, a mentalidade de Cristo, para que, tendo participado dos seus sofrimentos, possamos também nos desvencilhar de todo lastro do pecado. Arma-nos com o propósito firme de que, a partir deste dia, não vivamos mais para as vontades humanas, que são passageiras e enganosas, mas única e exclusivamente para a tua vontade, que é boa, perfeita e agradável. Que este fogo seja tão real que queime a palha da nossa complacência e acenda o pavio da nossa vigilância.
 
-Vemos o fim de todas as coisas se aproximando, e nosso coração se aflige. Ajuda-nos, Pai, a sermo sóbrios e vigilantes em oração, não com um alarme histérico, mas com uma serena e ardente urgência celestial. Acende em nosso meio um amor que cubra multidão de pecados, um amor que não murmure, mas que sirva com os dons que cada um recebeu, como bons despenseiros da Tua multiforme graça. Que nossas palavras sejam tão cheias de unção que pareçam oráculos Teus; que nosso servir transborde da força que Tu mesmo supras, para que em tudo, sempre e incondicionalmente, seja Deus glorificado, por Jesus Cristo, a quem pertence a glória e o domínio para todo o sempre.
+E assim, consumidos por este fogo divino, que nossa vida se torne um testemunho irrefutável. Que o amor entre nós seja tão intenso e prático que cubra uma multidão de pecados, não por ignorá-los, mas por vencê-los com a bondade. Que cada dom recebido seja usado não para promoção própria, mas como o despenseiro fiel que administra os bens do seu Senhor, para que em tudo, seja no falar ou no servir, seja Deus glorificado. Que o mundo, ao nos ver abandonar sua orgia desenfreada, fique perplexo, e que essa perplexidade seja a porta pela qual eles vejam a Cristo em nós. Se o sofrimento vier como fornalha para provar a nossa fé, que ela, mais preciosa que o ouro, saia deste teste não destruída, mas purificada, brilhando com um resplendor que glorifique a Jesus no dia da sua vinda. Nós nos rendemos a este fogo. Realiza esta obra, ó Deus, e que ela comece agora, neste lugar secreto, até que a tua glória encha a terra.
 
-Senhor, esta não é uma oração por conforto, mas por conflito santo. Não pedimos uma vida mais fácil, mas corações mais corajosos. Não suplicamos por aceitação do mundo, mas por graça para suportar com gozo o estranho espanto deles, quando deixarmos a orgia desenfreada deste mundo e passarmos a viver segundo o Espírito. Se for preciso que o crisol do sofrimento nos visite, que ele nos encontre fiéis. Se a nossa fé, mais preciosa do que o ouro perecível, tiver que ser provada ao fogo, que ela brilhe com um resplendor que atraia os perdidos à fonte da nossa esperança.
-
-Nós nos rendemos. Rasgamos hoje, diante de Ti, qualquer contrato com o passado de dissipação. Tomamos, pela Tua força, a decisão de viver, a partir deste instante, pelos padrões do Espírito e não mais pelos da carne. Faz isso em nós, ó Deus. Realiza este milagre da santificação progressiva e coletiva. Começa um avivamento aqui, agora, no silêncio deste lugar secreto de oração, e que ele se alastre como fogo em palha seca, até que a Tua glória cubra a terra como as águas cobrem o mar.
-
-Em nome de Jesus, o Cristo que sofreu fora do acampamento, levando sobre Si o nosso pecado, e a quem pertence todo o poder para transformar vidas. Amém.
+## Amém

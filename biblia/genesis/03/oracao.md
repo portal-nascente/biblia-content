@@ -12,75 +12,23 @@ imageUrl: ""
 tema_principal: "A vergonha da nudez espiritual e a esperança na redenção divina"
 tags: ["medo", "perdao", "esperanca", "mudanca"]
 ---
-
-
 # ORAÇÃO
-
 <br>
 
-# Gênesis 3 
-
+# Genesis 03
 <br>
+
 <br>
 
 ## ***Oração das Folhas que Não Cobrem e da Voz que Ainda Caminha***
-
 <br>
 
----
+Ó Deus Eterno, cujos ouvidos estão atentos ao gemido da criação caída e cujos olhos veem através de todas as sombras em que nos escondemos, a Ti nos achegamos, não com a inocência perdida, mas com a necessidade gritante que a queda nos legou. Tu que andas no jardim na viração do dia, não para surpreender, mas para buscar e salvar, contempla-nos em nossa condição miserável. Reconhecemos que Tua voz, ainda que suave, sacode os fundamentos de nossos frágeis esconderijos, e Tua pergunta amorosa — “Onde estás?” — ressoa mais forte que todos os nossos sussurros de autojustificação.
 
-Ó Deus que passeias no jardim ao cair da tarde,
-Tu que procuras mesmo sabendo onde estamos,
-Tu que perguntas para despertar, e não por ignorância —
-a Ti ergo minha nudez,
-não a do corpo, mas a da alma que já não sabe se esconder sem medo.
+Eis-nos aqui, ó Senhor, vestidos com as folhas murchas de nossas próprias invenções, tentando em vão cobrir a nudez de nossas almas. Confessamos que comemos do fruto proibido do orgulho, da autossuficiência e da desconfiança do Teu bom coração. Escutamos a voz do engano e acalentamos a mentira de que poderíamos ser como deuses, conhecendo o mal e ainda assim permanecendo intactos. Fugimos da doce luz da Tua presença para as frias sombras do medo, e agora, entre os arbustos do mundo, percebemos que nossas costuras são inúteis e nosso temor é nosso único manto. A vergonha nos consome, pois sabemos que foste desonrado.
 
-Comi, Senhor.
-Comi do fruto que me prometeu saber, mas me fez morrer.
-Ouvi a serpente e calei Tua voz.
-Desejei o brilho da inteligência sem a luz da Tua sabedoria.
-Fui enganado, mas também desejei.
-Fugi, mas fui eu quem correu.
-Costurei folhas, mas nenhuma delas tampou o que queria esconder.
+Mas ó maravilha da Tua graça insondável! No próprio instante em que pronunciaste o juízo, traçaste o mapa da redenção. Não amaldiçoaste o homem, mas a terra por causa dele; não o destruíste, mas lhe deste a promessa solene de um Descendente vitorioso. A espada flamejante que guarda o caminho da árvore da vida não é apenas barreira, é farol — apontando para um futuro em que um Cordeiro imaculado seria morto para nos vestir com túnicas de pele, com a justiça conquistada por Seu próprio sangue. Tu declaraste guerra à serpente, e nossa esperança repousa inteiramente na certeza de que o Calvário é o lugar onde sua cabeça foi esmagada.
 
-Por que me escondo ainda hoje, se Tu já conheces tudo?
-Por que me justifico, se a Tua graça é maior que minha culpa?
-Tu não amaldiçoaste o homem, mas o chão.
-Tu não esmagaste Adão, mas prometeste um Descendente.
-No meio do juízo, selaste a esperança.
-No centro da queda, plantaste a cruz.
+Portanto, aceita-nos, não como somos em nossos trapos, mas como seremos em Teu Filho. Expulsos do Éden, sim, mas atraídos pela cruz. Ainda gememos sob o peso da maldição, suamos pelo pão e caminhamos para o pó, mas ouvimos, através do ruído da história, Teus passos graciosos ainda se aproximando. Tua voz ainda pergunta, ainda chama, ainda busca. Aqui estamos, Senhor. Desnudos de qualquer mérito, mas cobertos por Tua promessa. Caídos em Adão, mas erguidos em Cristo. Onde está o nosso lugar? Está aos pés daquele que, no jardim do Getsêmani e na colina do Gólgota, respondeu por nós: “Eis-me aqui”. Em Seu nome, amém.
 
-Ó Senhor, que fazes túnicas de pele com Tuas próprias mãos,
-ensina-me a confiar no Teu vestir.
-Rasga minhas folhas de figueiras costuradas com orgulho e religião,
-e cobre-me com aquilo que custou sangue.
-Não quero mais a ilusão da autonomia,
-quero de novo ouvir Teus passos,
-mesmo que me tremam os joelhos.
-
-Expulsaste do Éden, mas deixaste o caminho apontado.
-A espada flamejante não é sentença, é sinal:
-há um caminho fechado aos que se exaltam,
-mas aberto àqueles que esperam o novo Adão.
-Foste Tu quem declarou guerra à serpente —
-e minha esperança está em quem esmagará sua cabeça.
-
-Enquanto a dor multiplicar meus dias,
-e o suor marcar meu pão,
-e o pó ameaçar minha eternidade —
-lembra-me que ainda caminhas no jardim da história,
-e que Tua voz ainda chama:
-“Onde estás?”
-
-Aqui estou, Senhor. Nu, mas Teu.
-Caído, mas chamado.
-Expulso, mas esperado.
-Afastado do jardim, mas atraído pela cruz.
-
-Amém.
-
----
-
-*"E chamou o SENHOR Deus a Adão, e disse-lhe: Onde estás?"* — Gênesis 3:9
-
-
+## Amém

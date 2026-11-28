@@ -16,14 +16,18 @@ tags: [""]
 # TERMINOLOGIAS CHAVES
 <br>
 
+
 # Gênesis 15
 
 <br>
+
 <br>
+
 
 ## ***A Gramática da Esperança: Termos-Chave que Revelam a Aliança da Fé e a Justificação em Gênesis 15***
 
 <br>
+
 
 # AS PALAVRAS QUE TECEM A ALIANÇA DA FÉ: UMA DISSECÇÃO DOS TERMOS-CHAVE DE GÊNESIS 15
 

@@ -12,16 +12,21 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1 João 1   Das Trevas à Luz Maravilhosa  Senhor, nós nos aproximamos de Ti nesta hora, não como quem tem a vida resolvida, mas como mendigos de luz. Nossas almas são câmar..."
 tags: ["amor", "medo"]
 ---
-
 # ORAÇÃO
-# 1 João 1
+<br>
+
+# 1joao 1
+<br>
+
+<br>
 
 ## ***Das Trevas à Luz Maravilhosa***
+<br>
 
-Senhor, nós nos aproximamos de Ti nesta hora, não como quem tem a vida resolvida, mas como mendigos de luz. Nossas almas são câmaras ecoantes de sombras, e nossos corações, quando honestos, confessam uma escuridão interior que nos assusta. Falamos de comunhão, mas vivemos em ilhas de solidão. Proclamamos a verdade, mas caminhamos, tantas vezes, por veredas de autoengano. Ah, Pai! Rasga este véu de mentira que nos cobre. O apóstolo João, em sua primeira carta, escrita na ancianidade, com o fogo do amor ainda aceso, nos confronta com a realidade nua e crua: a vida estava em Ti, e essa vida era a luz dos homens. Nós, porém, preferimos negociar com as trevas. Conceda-nos, nesta hora, o milagre do quebrantamento. O milagre das lágrimas que não são de autopiedade, mas de um arrependimento que lava a vista para, enfim, enxergar.
+Ó Pai da Luz, em cuja presença não habita sombra alguma de variação, nós, criaturas nascidas das trevas, nos achegamos a Ti. Nossos espíritos se curvam diante da Tua santidade radiante, que dissipa toda ilusão e expõe cada canto de nossa existência. Tu és a Luz verdadeira que, vinda ao mundo, ilumina todo homem, e diante do Teu esplendor imaculado, nossas almas se encontram descobertas e necessitadas. Reconhecemos que a comunhão que almejamos é impossível enquanto caminhamos na escuridão de nosso próprio engano; por isso, clamamos pela Tua misericórdia, que nos atrai para esta claridade gloriosa e temível.
 
-Tu és luz, e não há treva alguma em Ti. Esta declaração, tão simples e tão avassaladora, nos desnuda por completo. **John Stott**, em *The Letters of John* (1988), observa que esta é a afirmação fundamental sobre o caráter de Deus que torna o pecado e a hipocrisia não apenas errados, mas impossíveis de se sustentar em Sua presença. É por isso que nós trememos. É por isso que inventamos religiões de penumbra, onde nossos vícios podem ser acomodados. Mas Tu, ó Deus, não negocias a Tua santidade. Invadistes o mundo na Pessoa do Verbo, e a Luz brilhou nas trevas. Nós Te vimos, Senhor Jesus. Tocamos com as mãos da fé a realidade do Eterno feito carne. E o que essa Luz revelou? Revelou a beleza santa do Pai e a feiura mortal de nossos corações. Clamamos por avivamento, mas temos medo do fogo que consome a palha. Queremos o poder, mas fugimos da pureza. Derrama sobre nós, nesta geração adormecida, um espírito de verdadeira contrição. Que nossas igrejas não sejam mais auditórios de entretenimento, mas clínicas de almas, onde a luz penetrante do Teu Espírito diagnostique, corte e cure.
+Senhor, confessamos com lábios trêmulos que temos amado mais as trevas do que a luz, porque as nossas obras são más. Em nossa soberba, declaramos ter comunhão contigo, mas andamos nas trevas, e mentimos, não praticando a verdade. Nossa religião, muitas vezes, é um manto para cobrir a podridão do pecado, uma farsa que negocia com a penumbra. Ah, quebranta-nos, ó Deus! Rasga o véu de nossa hipocrisia e não nos permitas viver no autoengano. Derrama sobre nós um espírito de contrição tão profundo, que preferimos a dor da luz que cura ao conforto cego da escuridão que mata. Faz de nossos corações terra arada, pronta para receber a semente da Tua verdade.
 
-Portanto, nos lançamos sobre a Tua promessa, que é nosso único porto seguro. Se confessarmos os nossos pecados, Tu és fiel e justo para nos perdoar e nos purificar de toda injustiça. Esta é a alquimia divina da graça! A luz que expõe é a mesma que limpa. O fogo que queima é o que aquece. Não permitas, ó Espírito Santo, que tratemos esta confissão como um ritual mecânico. Faz dela em nós um ato profundo de rendição, um abrir das gavetas mais secretas à Tua luz curadora. Que não haja mais área proibida, mais pecado acariciado, mais mentira tolerada. Almejamos a comunhão contigo, Pai, e com Teu Filho, Jesus Cristo. Mas essa comunhão só flui no leito puro da verdade e da obediência. Arranca de nós, pois, toda pretensão. Dá-nos a coragem humilde do publicano, que batia no peito e pedia misericórdia. Só então, purificados, poderemos caminhar na luz, como Tu estás na luz, e teremos, de fato, comunhão uns com os outros. E o sangue de Jesus, Teu Filho, nos purificará de todo pecado. Este é o milagre que suplicamos. O milagre da conversão diária. O milagre de uma igreja lavada, renovada e ardente, que não apenas fala da Luz, mas a reflete em um mundo em trevas. Em nome de Jesus, a Luz do mundo, oramos e esperamos.
+Eis, então, o glorioso remédio que Tu mesmo providenciaste na Tua fidelidade: se confessarmos os nossos pecados, Tu és fiel e justo para nos perdoar e purificar de toda injustiça. A Luz que nos acusa é a mesma que nos absolve pelo sangue de Jesus, Teu Filho. Não há condenação para os que, trazidos à claridade, se lançam sobre essa promessa. Portanto, suplicamos que esta confissão não seja mero lábio, mas a rendição total da alma. Purifica-nos, e então, caminharemos na luz, como Tu estás na luz, e teremos comunhão uns com os outros. Que nossa vida, lavada e renovada, torne-se um reflexo da Tua glória, um farol a brilhar nas trevas deste mundo, até que o dia eterno raie e toda sombra se dissipe para sempre.
 
-## Amém.
+## Amém

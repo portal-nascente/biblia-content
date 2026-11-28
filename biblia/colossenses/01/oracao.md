@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Colossenses 1   Das Trevas ao Reino do Teu Amor  Senhor, nós nos prostramos diante de Ti, não com palavras polidas da razão, mas com o balbucio da alma que, ao ler estas l..."
 tags: ["amor", "medo"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Colossenses 1
+<br>
+
+<br>
 
 ## ***Das Trevas ao Reino do Teu Amor***
+<br>
 
-Senhor, nós nos prostramos diante de Ti, não com palavras polidas da razão, mas com o balbucio da alma que, ao ler estas linhas sagradas, sente-se simultaneamente aniquilada e erguida. Aqui, na majestade deste hino a Cristo, vemos a luz que nos cega de humildade. Ele é a Imagem do Deus invisível, o Primogênito de toda a criação. Nele foram criadas todas as coisas, nos céus e na terra, as visíveis e as invisíveis. E nós, Senhor? Nós, que nos arrastamos na pequenez de nossos reinos de vaidade, que erguemos tronos de opinião e fortalezas de autojustiça? Diante desta revelação, só nos resta o pó. E do pó, clamamos.
+Ó grande Deus, que habitas em luz inacessível, nós nos aproximamos do Teu trono com a alma descalça e o coração desnudo. Ao contemplarmos a majestade do Teu Filho, a Imagem perfeita da Tua glória invisível, o Primogênito sobre toda a criação, somos esmagados pela nossa própria insignificância. Ele é o Alfa, o princípio, e em Suas mãos poderosas todas as coisas consistem. Nós, porém, somos pó que se esvai, sombras que se agitam em nossa pequenez. Diante dAquele por quem e para quem tudo foi criado, não temos nada a oferecer senão o nosso próprio vazio, a nossa fome por uma grandeza que não possuímos. Aqui, prostrados, reconhecemos que toda a sabedoria humana é loucura e toda a nossa justiça, trapo imundo, comparadas com a excelência do conhecimento de Cristo Jesus, nosso Senhor.
 
-Clamamos porque vemos a distância. O texto sagrado grita que fomos transladados do império das trevas para o reino do Filho do Teu amor. Mas, ó Deus, quantas vezes nosso coração ainda habita, por escolha covarde, a penumbra! Nossos afetos são colonizados por sombras; nossos medos, feudos da antiga tirania. E hoje, com lágrimas de verdade que ardem no rosto, confessamos: não queremos mais esta cidadania dupla. Rasga, Senhor, com o bisturi do Teu Espírito, qualquer lealdade residual ao reino da morte. O milagre que suplicamos não é de espetáculo, mas de transferência. O milagre da conversão total, da alma que, uma vez arrancada, jamais anseia pelo exílio.
+E assim, do pó, clamamos! Clamamos com a angústia de quem conhece o preço do resgate e, ainda assim, vagueia nos arredores do reino comprado. Tu nos transladaste do império das trevas para o reino do Filho do Teu amor, mas nossos pés, acostumados às correntes, tropeçam na liberdade. Nossos corações, habituados à escuridão, recuam da luz gloriosa. Confessamos, ó Senhor, a nossa dupla lealdade, o nosso amor dividido, o nosso medo covarde de abandonar completamente as sombras que nos deram uma falsa identidade. Rasga, Pai de misericórdia, com a espada afiada do Teu Espírito, todo laço que ainda nos prende ao tirano derrotado. Não suplicamos por uma emoção passageira, mas por uma transferência completa e eterna da nossa cidadania. Arranca-nos pela raiz do solo do pecado e planta-nos, de uma vez por todas, no solo firme e santo do Teu reino de amor.
 
-**Herman Bavinck**, em *Reformed Dogmatics* (1906), nos lembra que a redenção é, em sua essência, uma restauração cósmica, um reconduzir toda a criação à sua cabeça legítima, Cristo. É este Cristo cósmico, Senhor, que suplicamos que se torne, em nós, Cristo íntimo. Que Ele seja, de fato, a cabeça do corpo, da igreja. Que cada junta, cada ligamento de nossa comunidade, de nosso ser, sinta o influxo vital dAquele que é o Princípio, o Primogênito dentre os mortos. Aviva-nos, não com um emocionalismo fugaz, mas com a tremenda realidade de que *nEle tudo subsiste*. Nossa próxima respiração, nosso frágil amor, a esperança que teima em brotar no deserto – tudo é sustentado pela palavra do seu poder.
+Eis, então, o mistério glorioso que nos sustenta: este Cristo cósmico, a Cabeça de toda a criação, é também a Cabeça do corpo, que é a Igreja. Ele, que sustenta o universo pelo poder da Sua palavra, deseja sustentar cada um dos Seus membros com a mesma força infinita. A nossa vida, a nossa próxima respiração, a nossa frágil perseverança, tudo subsiste nEle. Não é por nossa força que caminhamos, mas pela energia que Ele opera em nós com poder. Portanto, fortalece-nos, ó Deus, com toda a força da Tua glória, para que o nosso andar seja digno do Senhor. Que frutifiquemos em toda boa obra, que cresçamos no pleno conhecimento de Ti, suportando tudo com paciência e alegria.
 
-E assim, com o apóstolo nos ouvidos, assumimos o compromisso do *andar*. “Para que possais andar de maneira digna do Senhor.” Não um andar de ostentação, mas o andar pesado do grato, do que foi comprado por sangue. O andar que frutifica em toda boa obra e cresce no pleno conhecimento de Deus. Fortalece-nos, Pai, com todo o poder, segundo a força da Tua glória. Dá-nos constância. Dá-nos paciência. Reveste-nos de alegria. E que, ao final desta peregrinação, possamos apresentar-nos diante de Ti, santos, inculpáveis e irrepreensíveis.
+E que este andar, pesado com gratidão e iluminado pela esperança, tenha um fim certo: apresentar-nos perante a Tua glória, santos, inculpáveis e irrepreensíveis. Que a obra que começaste em nós, transladando-nos das trevas, seja consumada até aquele dia. Rendemo-nos agora, sem mais argumentos. Que vivamos e nos movamos, de hoje em diante, como verdadeiros e permanentes habitantes do reino do Filho do Teu amor.
 
-Agora, nos rendemos. Não há mais argumento. O Verbo eterno, o mistério escondido dos séculos, Cristo em nós, a esperança da glória – este é o solo onde caímos, quebrados e remendados. É por Ele que trabalhamos, lutamos, com a energia que Ele mesmo opera em nós. Aviva esta chama. Converte o que ainda está frio. Realiza o milagre de fazermo-nos, cada dia mais, habitantes plenos do reino do Filho do Teu amor.
-
-Em nome dAquele que é a cabeça de todo principado e potestade,
-Amém.
+## Amém

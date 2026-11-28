@@ -17,14 +17,18 @@ tags: ["mudanca", "esperanca", "futuro", "duvida"]
 
 <br>
 
+
 # Gênesis 17
 
 <br>
+
 <br>
+
 
 ## ***Novos Nomes para Velhas Feridas: O Deus que Reescreve Nossa História***
 
 <br>
+
 
 ### Introdução
 

@@ -3,7 +3,7 @@ slug: "genesis-07-estudo-tematico"
 titulo: "A Liturgia do Juízo — Des-Criação e a Arca que Flutua"
 tipo: "estudo-tematico"
 origem: "biblia"
-livro: "Gênesis"
+livro: "genesis"
 capitulo: "7"
 data: "2025-12-31"
 autor: "Capelão Nascente"
@@ -17,14 +17,18 @@ tags: []
 
 <br>
 
+
 # Gênesis 7 
 
 <br>
+
 <br>
+
 
 ## ***A Liturgia do Juízo — Des-Criação e a Arca que Flutua***
 
 <br>
+
 
 
 Há capítulos bíblicos que são tempestades em texto — Gênesis 7 é um deles. Não se lê; ouve-se. Ouve-se o silêncio pesado dos sete dias finais, o estrondo das comportas celestes se abrindo, o gemido da madeira da arca erguendo-se sobre águas que já não são líquido vital, mas líquido mortal. Entre o chamado final a Noé e o silêncio final sobre um mundo submerso, desenvolve-se uma liturgia fúnebre planetária. O texto não se apressa; faz-nos sentir o peso de cada dia, a lentidão do juízo, a irrevogabilidade da porta fechada. Como observou o filósofo Martin Buber: *“A verdadeira história não é sobre o que aconteceu, mas sobre o que acontece — e acontece agora, na leitura.”*

@@ -12,14 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Crônicas 8   Ó Fogo Que Não Se Apaga  Senhor, nós nos prostramos diante de Ti, não no pátio dourado de um templo concluído, mas nos escombros de nossas próprias almas. Co..."
 tags: ["luto"]
 ---
-
 # ORAÇÃO
-# 2Crônicas 8
+<br>
+
+# 2cronicas 8
+<br>
+
+<br>
 
 ## ***Ó Fogo Que Não Se Apaga***
+<br>
 
-Senhor, nós nos prostramos diante de Ti, não no pátio dourado de um templo concluído, mas nos escombros de nossas próprias almas. Contemplamos a narrativa de Salomão, que após erguer a casa para o Teu Nome, voltou-se para edificar cidades, organizar exércitos, estabelecer rotas. E um frio silêncio nos invade. Vemos a eficiência, a administração piedosa, o cumprimento meticuloso das festas, mas, ó Deus, onde está o fogo? Onde está o tremor que derrubou os sacerdotes no dia da dedicação? Onde está a nuvem da Tua glória? Nós temos edificado, organizado, cumprido o ritual, e nossa alma se tornou uma Gezer bem fortificada, um armazém de atividades, mas deserta do Teu sopro. Estamos morando em casas de cedro, mas nosso espírito habita em tendas de luto. Acende-nos outra vez, Senhor! Faze-nos temer a Tua presença mais do que admirar a nossa própria obra.
+Ó Deus Eterno, cujo trono é cercado de fogo e cuja glória enche os céus e a terra, nós nos aproximamos de Ti com temor e tremor. Contemplamos a Tua obra nas eras passadas, como ordenaste templos e estabeleceste ritos, e vemos a Tua mão em cada detalhe da providência. Tu és o Arquiteto do universo e o Legislador de nossas almas, e toda boa dádiva e toda obra perfeita vêm do alto, descendo do Pai das luzes. Nós Te adoramos, não pelos monumentos que nossas mãos construíram, mas pelo fogo do Teu amor que nenhuma obra humana pode conter.
 
-Nós confessamos, Pai, que temos sido mestres em construir estábulos para os cavalos de nossa ambição e armazéns para o trigo de nossa segurança, enquanto o altar do holocausto, aquele lugar do cheiro suave do tudo entregue, resfria-se na negligência. Como Salomão, separamos os estrangeiros para a obra servil, confortáveis em delegar o pesado e o sujo, enquanto nos reservamos os cargos de honra. Purifica-nos desta soberba funcional! Quebra esta nossa lógica de eficiência que exclui o milagre. Nós clamamos por um avivamento que não seja um novo projeto, mas um terremoto de rendição. Que venha como fogo sobre o altar vazio, como vento sobre os ossos secos da nossa ortodoxia sem paixão. Queremos mais do que a bênção sobre o que construímos; queremos a Tua glória invadindo o que jamais ousaríamos sonhar.
+Eis que nossas almas estão em angústia, ó Senhor, pois edificamos altares de mármore e seguimos calendários sagrados, mas nosso coração se afastou do primeiro amor. Organizamos nossa devoção com a fria precisão de um cronograma, e o incenso de nossa adoração subiu como fumaça vã, sem a chama do Espírito. Confessamos que temos sido como construtores de cidades para nosso próprio nome, enquanto o lugar da Tua habitação, o recesso secreto do espírito, jaz em ruínas e silêncio. Acende em nós, nós Te suplicamos, o fogo sagrado que não se apaga! Quebra a crosta de gelo de nossa rotina religiosa. Não nos deixes habitar em palácios de cedro com almas acampadas em desertos de luto. Faze-nos sentir novamente o peso da Tua glória, o temor santo que faz o joelho fraquejar e o coração queimar.
 
-Por isso, hoje, nos rendemos. Não oferecemos a Ti os restos do nosso tempo, o excedente dos nossos recursos, a sobra da nossa atenção. Arranca de nós este espírito mercantil que negocia com o divino! Queremos ser como aqueles levitas, postos em seus turnos, não para cumprir uma escala, mas para buscar a Tua face, para cantar até que os alicerces do nosso ser se movam. Faze de nossas vidas não um capítulo 8 de crônicas administrativas, mas um capítulo 7 de fogo consumidor e de humilhação profunda. Derrama sobre nós o espírito de súplica. Converte-nos outra vez, para que os povos, ao verem não a nossa organização, mas o Teu poder, saibam que só Tu és Deus. Realiza o milagre de nos dar lágrimas por esta geração. Realiza o milagre de nos fazer amar mais a Tua presença do que o nosso progresso. Em nome de Jesus, o Templo verdadeiro, derrubado e reedificado em três dias, oramos. Amém.
+Ó Fogo Consumidor, queimas a escória sem destruir o metal precioso da fé. Entra em nossa Gezer bem fortificada, em nossos depósitos de realizações vazias, e incendeia-os com o zelo da Tua casa. Que toda nossa administração, todo nosso serviço, seja consumido no altar do holocausto, como uma oferta total entregue a Ti. Não queremos mais delegar aos outros o trabalho sujo do arrependimento enquanto nós mesmos ocupamos os lugares de honra. Toma-nos cativos, rende-nos completamente. Que nosso ministério não seja um capítulo de crônicas secas, mas um salmo de fogo e lágrimas, onde a única eficiência que conhecemos seja a do quebrantamento e a única organização, a do coração posto em ordem pelo Teu Espírito.
+
+E assim, quando o fogo descer, não será para glorificar nossos projetos, mas para revelar o Teu poder. As nações verão, não as muralhas que construímos, mas a coluna de fumaça e fogo que sela a Tua presença no meio de um povo humilhado. Realiza o milagre, Senhor: dá-nos de volta as lágrimas pelos perdidos, o amor ardente pelo Teu nome, a paixão que prefere a Tua presença a todo o progresso do mundo. Faze de nós, não administradores de um reino terreno, mas sacerdotes em turno contínuo, cantando até que os alicerces do nosso orgulho caiam e só reste, sobre o altar vazio de nós mesmos, o Fogo que não Se apaga. Em nome de Jesus, o Verdadeiro Templo, oramos. Amém.
+
+## Amém

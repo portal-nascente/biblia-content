@@ -17,14 +17,18 @@ tags: [""]
 
 <br>
 
+
 # Gênesis 13
 
 <br>
+
 <br>
+
 
 ## ***A Crise da Abundância: Conflito, Generosidade e a Reafirmação da Aliança em Gênesis 13***
 
 <br>
+
 
 ---
 

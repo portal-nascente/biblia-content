@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Êxodo 30  O Incenso e o Altar: Uma Oração pelo Fogo da Tua Presença  Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti, não em um tabernáculo de..."
 tags: ["esperanca", "fe"]
 ---
-
 # ORAÇÃO
-# Êxodo 30
+<br>
+
+# Exodo 30
+<br>
+
+<br>
+
 ## ***O Incenso e o Altar: Uma Oração pelo Fogo da Tua Presença***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos prostramos diante de Ti, não em um tabernáculo de peles e madeira, mas no templo frágil de nossos corações. E como o altar de ouro, pequeno e sagrado, estava no Santo Lugar, diante do véu, assim nossos espíritos anelam estar agora: no lugar da proximidade, onde o incenso da intercessão sobe continuamente. Nós viemos, ó Deus, com as mãos vazias de mérito, mas com o coração cheio de um desejo que nos consome: o desejo do Teu avivamento. Não um evento histórico, mas um milagre presente; não um furacão de emoção, mas o fogo constante e purificador da Tua santidade habitando em nós.
+Ó Senhor, Deus Altíssimo, cujo trono se ergue acima dos querubins e cuja glória enche o tabernáculo do céu, nós nos achegamos a Ti. Nossos espíritos se prostram diante do mistério do Teu Santo Lugar, onde o altar de ouro puro permanecia, e o incenso da manhã e da tarde subia como um aroma suave, um sinal de que a oração de um povo pode penetrar o véu e alcançar o Teu coração. Nós Te adoramos, não pelo que nossas mãos podem construir, mas pelo que Teu amor ordenou: um caminho de acesso, uma corrente de intercessão contínua, um fogo que nunca deve se apagar. Tu és o Deus que habita no meio do fogo santo, e a Ti pertencem a adoração e o louvor.
 
-Nós lemos sobre o óleo da unção, uma mistura sagrada, peculiar, que não poderia ser derramada sobre carne de homem. E clamamos, ó Santo Espírito: unge-nos! Derrama sobre esta geração seca e funcional o Teu óleo precioso. Não o óleo da fama ou do sucesso eclesiástico, mas o óleo que santifica, que separa, que marca um povo como Teu propriedade exclusiva. Aviva-nos com a consciência agonizante de que somos Teus, comprados por preço, e que fora da Tua presença consagrada, somos apenas religiosos fazendo barulho com nossos vasos de bronze. Queremos o perfume do Teu óleo, Senhor, não o cheiro do nosso suor.
+Ah, Senhor! Eis a nossa pobre condição: temos o altar, mas frequentemente nos falta o fogo; temos as palavras da oração, mas nos falta o incenso do coração quebrantado. Nossas petições são frias, nossas intercessões são raras, e o aroma que sobe de nossas vidas é mais do mundo do que do santuário. Acende, nós Te imploramos, o fogo sagrado sobre o altar de nossas almas! Derrama sobre nós o óleo santo da Tua unção, aquele que santifica e separa para o Teu serviço exclusivo. Não permitas que sejamos meros ministros de rituais externos, com mãos ocupadas, mas corações distantes. Consome-nos com um desejo ardente pela Tua presença, para que nossa vida inteira se torne uma oferta de incenso, um perfume aceitável, subindo sem cessar diante do Teu trono de graça.
 
-E o altar do incenso, Senhor… ali, todas as manhãs e todas as tardes, o aroma subia. Era a oração do povo, a adoração, a dependência, transformada em fumaça que penetrava o véu e chegava até Ti. Nossas orações, porém, têm sido tão esparsas, tão mecânicas, tão livres de fogo. Dá-nos, nós Te suplicamos, o fogo do altar! O mesmo fogo que consumiu a oferta no pátio, que acendeu as lâmpadas do candelabro, que queimava o incenso. Acende em nós a chama de uma devoção que não se apaga. Faze de nossas vidas um altar de incenso perpétuo, onde a adoração não cesse, onde a intercessão seja nosso hálito, onde o aroma de Cristo em nós seja a única realidade perceptível em meio à fumaça densa deste mundo.
+Lembramo-nos, ó Deus, do resgate, do meio siclo que falava de igual culpa e de igual redenção. É no pé nivelado da cruz que clamamos por avivamento. Não é para exaltação própria, mas porque fomos comprados! O fogo do altar só pode arder em corações que conhecem o preço pago. Portanto, quebra nosso orgulho, dissolve nossa autossuficiência, e conduz-nos novamente à fonte, à bacia de bronze feita dos espelhos. Deixa-nos ver, nela, a mancha do pecado, e então lava-nos, purifica-nos, para que, com mãos limpas e corações puros, possamos ministrar no lugar santo. Que este avivamento que buscamos comece no profundo trabalho do arrependimento, no retorno humilde ao primeiro amor.
 
-Vemos também o resgate, ó Deus. Meio siclo por cabeça, o preço do resgate, rico e pobre dando o mesmo. Todos igualmente culpados, todos igualmente redimidos. Isso nos fala de Cristo, o resgate perfeito. E é por isso que ousamos clamar por avivamento. Não é para exaltar nosso nome, nossa denominação, nossa liturgia. É porque fomos resgatados! O avivamento começa no chão nivelado da cruz, onde todos estamos nus e necessitados do mesmo perdão. Traz-nos de volta a essa simplicidade, Senhor. Quebranta nosso orgulho teológico, nossa autossuficiência espiritual. Faz-nos chorar, como crianças, pelo milagre básico e glorioso de sermos chamados Teus, não por nosso meio siclo, mas pelo Seu sangue infinito.
+E então, ó Deus, que o resultado não seja barulho, mas santidade; não agitação, mas adoração profunda. Que nossas vidas, unidas pelo óleo e consumidas pelo fogo, se tornem um único aroma, o doce cheiro de Cristo. Que o mundo, ao passar, não sinta o odor de nossa religião, mas o perfume do nosso Redentor. Assim, o incenso perpétuo será nossa oração, e o fogo perpétuo, Tua presença em nós. Faze-o, Senhor, para a glória do Teu nome.
 
-Por fim, Senhor, a bacia de bronze. Feita dos espelhos das mulheres que serviam à porta. Antes de ministrar no Santo Lugar, os sacerdotes precisavam lavar pés e mãos. Eles viam seu reflexo na bacia, e depois a água levava a sujeira. Nós, Teu sacerdócio real, estamos tentando ministrar com as mãos sujas de ambição e os pés empoeirados pelos caminhos do mundo. Mostra-nos nosso reflexo na Tua Lei, não para nos condenar, mas para nos levar à fonte. Aviva-nos com uma onda de contrição, de arrependimento específico, de confissão limpa. Lava-nos. Purifica-nos. Só então poderemos, com mãos limpas e coração puro, nos aproximar do altar do incenso e oferecer um culto que Te agrada.
-
-Senhor, nós não pedimos por espetáculo. Pedimos por santidade. Não pedimos por multidões, mas por conversões genuínas que rasguem o coração. Não pedimos por conforto, mas pelo fogo que consuma nossa palha e refine nosso ouro. Vem como fogo, ó Deus. Vem como óleo. Vem como incenso. Vem como água purificadora. Aviva a Tua obra, ó Senhor, no meio dos anos. E que comece, misericordiosamente, em mim. Em nós. Rende-nos por completo, até que a única fragrância que reste no ar seja o doce aroma do Teu Filho, Jesus Cristo, nosso único altar, nosso único sumo sacerdote, nosso avivamento eterno. É nEle e por Ele que oramos.
-
-## Amém.
+## Amém

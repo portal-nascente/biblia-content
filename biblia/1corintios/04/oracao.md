@@ -12,13 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Coríntios 4  Ó Fogo do Juízo, Ó Fogo do Avivamento  Senhor, nós nos prostramos diante de Ti, não como mestres que possuem um reino, mas como servos de Cristo e despenseir..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# 1Coríntios 4
+<br>
+
+# 1corintios 4
+<br>
+
+<br>
+
 ## ***Ó Fogo do Juízo, Ó Fogo do Avivamento***
+<br>
 
-Senhor, nós nos prostramos diante de Ti, não como mestres que possuem um reino, mas como servos de Cristo e despenseiros dos mistérios de Deus. Diante da luz cegante do Teu tribunal, toda a nossa sabedoria se desfaz em cinzas, toda a nossa reputação se dissolve como fumo. Nós nos vemos, ó Deus, como aqueles apóstolos que descreves: espetáculo ao mundo, aos anjos e aos homens, tolos por amor de Cristo, fracos, sem honra, famintos, maltrapilhos, tratados como escória do mundo, despojo de todos. E confessamos, com lágrimas amargas, que fugimos desta identidade. Buscamos o juízo humano, o aplauso passageiro, o reino deste século. Esquecemos que o juízo pertence a Ti, e que só a Tua luz pode revelar os desígnios dos corações. Nossas igrejas, Senhor, muitas vezes parecem mais com o tribunal de Corinto do que com a coluna e firmeza da verdade. Julgamos uns aos outros com ferocidade farisaica, enquanto o mundo perece à nossa porta. Arrependemo-nos, ó Juiz de toda a terra. Rasga o céu e desce, e que o fogo do Teu juízo consuma primeiro o altar dos nossos corações.
+Ó Eterno Deus, cujo trono é cercado de fogo e cujos olhos são chama de fogo, nós nos prostramos em silêncio diante de Ti. Tu és o Juiz de toda a terra, Aquele que sonda os rins e os corações, e diante de quem os céus não são puros. Nós nos aproximamos, não com a ousadia dos que julgam ser alguma coisa, mas com o temor dos que sabem que são pó, e cuja única esperança está no sangue do Cordeiro. Teu tribunal é a verdade, Tua luz é implacável, e é somente em Tua misericórdia que podemos subsistir. Nós Te adoramos, ó Fogo consumidor, cujo juízo é terrível e cuja santidade é absoluta.
 
-Ah, Pai de misericórdias! És Tu quem nos glorificas. És Tu quem, na hora que ninguém sabe, trará à luz o que está escondido nas trevas e manifestará os propósitos dos corações. Por isso, clamamos não por um avivamento de espetáculo, mas pelo avivamento do *espírito de servo*. Quebra-nos, como quebraste Paulo, para que possamos dizer com integridade lacrimosa: “Sede meus imitadores, como também eu sou de Cristo.” Não temos nada para dar, Senhor, a não ser o que de Ti recebemos. Então, enche-nos. Enche-nos até transbordar do Teu amor que sofre, do Teu poder que se aperfeiçoa na fraqueza, da Tua graça que se basta. Que o milagre que suplicamos comece com o milagre da nossa própria rendição. Que vejamos Teu reino não em palavras de sabedoria humana, mas em demonstração do Espírito e de poder.
+E agora, Senhor, nós clamamos a Ti desde as profundezas de nossa hipocrisia e vaidade. Confessamos que temos construído sobre a areia do aplauso humano, temos nos alimentado da escória dos elogios terrenos e temos chamado de reino o nosso pequeno cercado de ambição. Julgamos nossos irmãos com dureza e nos avaliamos com indulgência, esquecidos de que a nós, despenseiros, só uma coisa é requerida: que sejamos achados fiéis. Quebre esta nossa altivez, ó Deus! Consome com o fogo do Teu juízo santo todo o palha e restolho de nossa justiça própria. Deixa-nos nus e despidos diante de Tua palavra, como espetáculo para o mundo, se for preciso, contanto que sejamos verdadeiros servos de Cristo. Nós Te suplicamos: envia o fogo! Que ele comece em Tua casa, em Teu altar, em nossos corações petrificados.
 
-Senhor, olhamos para uma geração que perece, soberba e ferida, e clamamos: converte-nos, para que possamos converter. Dá-nos, como a Timóteo, o teu filho amado e fiel, a coragem de lembrar aos Teus filhos os Teus caminhos. Que as nossas vidas, mais do que os nossos sermões, sejam a carta de Cristo, conhecida e lida por todos. Faz de nós pais em Cristo, através do evangelho, não tiranos, mas modelos de doçura e firmeza. Envia, nós Te imploramos, o Teu reino com poder. Que os cegos vejam, os surdos ouçam, os prisioneiros sejam livres, e que a escória do mundo, redimida pelo Teu sangue, se torne a herança gloriosa da Tua igreja. O reino é Teu, a glória é Tua, o poder é Teu. Até que venhas. Amém.
+Ah, bendito Espírito, eis o mistério sublime! Este mesmo fogo que julga e consome é o fogo que aviva e purifica. Tu não nos chamas para uma vida de glória terrena, mas para a comunhão dos sofrimentos de Cristo. Portanto, aviva-nos não com prosperidade, mas com paixão. Não com reconhecimento, mas com renúncia. Faze-nos imitadores daqueles que foram considerados como a escória do mundo, o lixo de todos, por amor ao Teu nome. Que nosso avivamento seja este: uma legião de servos quebrantados, pais espirituais que geram filhos através do evangelho, cartas vivas de Cristo conhecidas e lidas por todos. Que nossa fraqueza seja o palco para Teu poder, nossa loucura a sabedoria que salva.
+
+E então, ó Rei que hás de vir, veremos Teu reino. O fogo do juízo, aceito por fé, tornar-se-á em nós o fogo inextinguível do amor que serve, que sofre, que espera. E este fogo, nascido do altar celestial, se espalhará como chama pela terra seca, e os últimos serão feitos primeiros, e o despojo do mundo será a herança gloriosa da Igreja. Até aquele dia, sustenta-nos na fidelidade simples do servo que só almeja ouvir: "Bem está, servo bom e fiel." Amém.
+
+## Amém

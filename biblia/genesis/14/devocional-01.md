@@ -17,14 +17,18 @@ tags: ["batalha", "esperanca", "futuro", "frustracao"]
 
 <br>
 
+
 # Gênesis 14
 
 <br>
+
 <br>
+
 
 ## ***A Vitória que Não é Minha***
 
 <br>
+
 
 ### Introdução
 

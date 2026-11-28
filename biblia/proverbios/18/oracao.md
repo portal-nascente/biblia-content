@@ -12,20 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Provérbios 18   Das Palavras Mortas ao Espírito que Sussurra  Senhor, nós nos prostramos diante de Ti, e o que encontramos é um deserto de ruídos. Nossas bocas são fontes..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Provérbios 18
+<br>
+
+# Proverbios 18
+<br>
+
+<br>
 
 ## ***Das Palavras Mortas ao Espírito que Sussurra***
+<br>
 
-Senhor, nós nos prostramos diante de Ti, e o que encontramos é um deserto de ruídos. Nossas bocas são fontes de águas amargas, nossos corações, fortalezas solitárias. O sábio declara que a morte e a vida estão no poder da língua, e nós, ó Deus, temos vivido sob o império da morte. Falamos antes de ouvir; é nossa vergonha e nosso erro. Erguemos muros com nossas respostas precipitadas, e nos isolamos em torres de orgulho, acreditando, tolos que somos, que nossa própria opinião é refúgio seguro. Mas é uma fortaleza de ilusão, que desaba ao primeiro sopro da Tua verdade. Nossas palavras têm sido como golpes de espada, ferindo irmãos, separando amigos, rasgando o tecido fino da comunhão que Tu mesmo teces. E no íntimo, sabemos: o que sai de nossos lábios é o transbordar deste coração que, longe de Ti, é um abismo turbulento.
+Ó Pai Eterno, cujo trono está estabelecido sobre a justiça e a verdade, nós nos aproximamos de Ti com corações conscientes de nossa profunda pobreza. Diante da Tua santidade silenciosa, toda a tagarelice do homem se revela como um ruído vão, um eco vazio em um vale de ossos secos. Tu, que deste à língua o poder de abençoar ou amaldiçoar, contemplas a confusão que temos feito com este dom. Nossas conversas são torres de Babel, erguidas na vaidade do nosso próprio nome, enquanto a Tua voz, suave e sussurrante, é abafada pelo clamor de nossas opiniões precipitadas. Em Tua presença, confessamos que nossa sabedoria é loucura, e nosso refúgio, um castelo de cartas.
 
-Ah, Pai de misericórdia! Rasga este céu de bronze da nossa autossuficiência e desce! Precisamos do milagre do silêncio. Do milagre do ouvido atento. O sábio diz que o coração do sábio adquire conhecimento, e o ouvido dos sábios busca o saber. Nós, porém, buscamos apenas eco. Fala, Senhor, que teus servos anseiam por ouvir, mas primeiro, quebra em nós o barulho ensurdecedor do eu. Derrama sobre nós um espírito de humildade, que considere o outro superior a si mesmo, que busque compreender antes de ser compreendido. Que nossas palavras, quando finalmente vierem, sejam como águas profundas, manancial de sabedoria, rio corrente que flui do trono da Tua graça.
+Portanto, ó Deus da graça, imploramos que nos faças pobres de espírito, para que possamos herdar o reino do silêncio que escuta. Quebra o jugo de ferro do nosso orgulho, que nos faz falar antes de ponderar e contender antes de compreender. Derrama sobre nós um espírito de humildade que tema o Senhor, pois é aí que está o princípio do verdadeiro conhecimento. Dá-nos, te suplicamos, ouvidos para a Tua lei e corações para o Teu conselho. Que nossas bocas sejam fechadas com o carvão ardente do Teu altar, até que sejam purificadas, e que nossos lábios, uma vez tocados pelo fogo celestial, aprendam a arte sagrada de ouvir. Fala, Senhor, pois o Teu servo anseia por escutar, ainda que Tua palavra seja um martelo que despedaça a rocha do nosso eu.
 
-Clamamos por avivamento, Senhor! Não por um fogo espetacular que consuma apenas os holofotes, mas pelo fogo brando e consumidor do Espírito que incinere o palheiro das nossas palavras vãs. Que este avivamento comece no lugar mais íntimo e mais negligenciado: no tribunal da nossa língua. Converte-nos da justiça própria, que nos faz contender antes mesmo de ouvir a causa, para a justiça que vem do Alto, que é pacífica, benigna e cheia de misericórdia. Alcança o orgulhoso no seu castelo de opiniões, e toca-lhe o coração com a vara da Tua humildade. Atinge o que se satisfaz com as migalhas do seu próprio entendimento, e sacia-o com o banquete da Tua sabedoria infinita.
+Eis, então, o milagre que almejamos: que da morte de nossas palavras vãs, Tu suscites o sopro do Espírito que dá vida. Pois só quando o barulho do ego for silenciado pela cruz, poderemos ouvir o murmúrio suave da Tua vontade. E desse ouvir nascerá um falar transformado – palavras que são como águas profundas, um manancial de sabedoria, não para exaltação própria, mas para a edificação do corpo e a glória do Cabeça. O Nome do Senhor será a nossa torre forte; para Ele correremos e estaremos em paz. Em quietude e confiança estará a nossa força. Nossas palavras, então, não serão mais espadas, mas abrigos; não serão mais muros, mas pontes; não expressarão nossa justiça, mas confessarão a Tua salvação.
 
-Nós nos rendemos, Espírito Santo. Assume o controle desta fonte. Que nosso falar seja sempre com graça, temperado com sal, para saber como responder a cada um. Faz de nós, Senhor, amigos que se apeguem com amor fraternal, irmãos nascidos para a adversidade, cujas palavras em tempos de angústia sejam como um abrigo contra a tempestade, um rio de águas no deserto. Que a palavra branda desfaça a nossa ira e o nosso orgulho. Que encontremos em Ti, e somente em Ti, uma torre forte. O Nome do SENHOR é essa torre. Para ela corre o justo, e está seguro. Nós corremos. Nós nos agarramos. Nós nos calamos para ouvir. E então, cheios de Ti, que nossas vidas, enfim, confessem: com a boca se faz confissão para a salvação.
+Assim, ó Espírito Santo, assume o controle desta nascente turbulenta. Faz de cada um de nós uma fortaleza de silêncio reverente, de onde brote, no tempo certo, a palavra branda que desfaz a ira e a palavra oportuna que é como maçãs de ouro em salvas de prata. Que nossa vida inteira se torne uma oração contínua, um ouvido aberto ao Sussurro eterno, até que, naquele dia, sejamos totalmente conformados à imagem dAquele que é o Verbo vivo, Jesus Cristo, nosso Senhor.
 
-Faz-nos instrumentos do Teu milagre silencioso e transformador. Em nome de Jesus, o Verbo que se fez carne e habitou entre nós, cheio de graça e de verdade.
-
-## Amém.
+## Amém

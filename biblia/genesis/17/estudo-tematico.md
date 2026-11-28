@@ -17,14 +17,18 @@ tags: [""]
 
 <br>
 
+
 # Gênesis 17
 
 <br>
+
 <br>
+
 
 ## ***A Aliança da Fidelidade: Transformação, Sinal e a Promessa do Impossível em Gênesis 17***
 
 <br>
+
 
 ---
 

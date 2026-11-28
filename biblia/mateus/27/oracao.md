@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Mateus 27  Das Trevas da Cruz, Faze-nos Ver a Luz do Teu Sangue  Senhor, nós viemos hoje diante de Ti, não com palavras fáceis ou lábios leves, mas com o coração pesado, e..."
 tags: ["amor", "medo"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Mateus 27
+<br>
+
+<br>
+
 ## ***Das Trevas da Cruz, Faze-nos Ver a Luz do Teu Sangue***
+<br>
 
-Senhor, nós viemos hoje diante de Ti, não com palavras fáceis ou lábios leves, mas com o coração pesado, esmagado pelo peso do capítulo que lemos. Mateus vinte e sete não é uma narrativa para os olhos distraídos; é um relato que rasga a alma, que expõe a mais profunda escuridão do coração humano e, paradoxalmente, a mais radiante claridade do Teu amor divino. Nós lemos, e as lágrimas nos vêm, não apenas de tristeza, mas de um assombro que nos derruba. Aqui está o milagre mais inefável: o Criador do universo, entregue às mãos de Suas criaturas; a Fonte da Vida, pendurada em um madeiro de morte.
+Ó Senhor Deus, nós nos aproximamos do teu trono de graça com temor e tremor, pois nossos pés pisam em solo santificado pelo sangue do teu Filho. Nossos olhos, embaçados pela leitura deste sagrado e terrível registro, mal ousam erguer-se, pois contemplamos a majestade do teu amor revelada na mais profunda humilhação. Ouve-nos, ó Pai das luzes, do lugar onde a justiça e a paz se beijaram, da colina onde o Sol da Justiça foi apagado para que a luz eterna brilhasse nas trevas de nossos corações.
 
-Nós nos vemos naquela multidão, ó Deus. Vemos nossa volubilidade no grito que muda de “Hosana!” para “Crucifica-o!” no espaço de uma semana. Vemos nossa justiça falida em Pilatos, lavando as mãos enquanto entrega a inocência ao carrasco. Vemos nossa crueldade nos soldados que tecem uma coroa de espinhos, não como adorno, mas como instrumento de tortura, e a pressionam sobre a fronte que sustenta os céus. Vemos nossa indiferença nos que passavam, meneando a cabeça, zombando do poder que não compreendiam. E, no mais íntimo tremor, vemos nossa própria traição, nosso próprio abandono, refletidos no silêncio dos discípulos e no grito de desamparo que sai da cruz: “Deus meu, Deus meu, por que me desamparaste?”. Este capítulo é um espelho, Senhor, e a imagem que devolve é a nossa ruína.
+Aqui confessamos nossa culpa, pois vemos nossa própria imagem refletida em cada ator desta tragédia divina. Nossa voz está na multidão que escolheu Barrabás; nossa mão está no açoite que dilacerou suas costas; nossa frieza está na toalha de Pilatos; e nosso coração de pedra está no chão onde os dados foram lançados por suas vestes. Mais do que isso, ó Deus, é o nosso pecado que escureceu o sol do meio-dia e fez com que o Pai desviasse o rosto. Nós o abandonamos. Nós o crucificamos. E diante desta verdade esmagadora, nós nos prostramos sem palavras, exceto por este gemido: Tem misericórdia de nós, pecadores.
 
-Mas, ó mistério de graça! É precisamente neste abismo que a Tua luz irrompe com força avassaladora. O véu do templo se rasga de alto a baixo. A terra treme. Sepulcros se abrem. O centurião, endurecido pela profissão da morte, olha para aquele homem dilacerado e declara, com uma fé que nasce do espanto: “Verdadeiramente este era o Filho de Deus!”. Aqui está o milagre, Senhor! O sangue que jorra do Teu lado traspassado não é apenas sinal de fim; é fonte de um novo começo. Aquele que parecia totalmente rendido à maldade humana e ao abandono divino estava, na verdade, rendendo-Se voluntariamente como Cordeiro pascal, cumprindo toda a justiça, carregando sobre Si o pecado do mundo. A cruz não é um acidente da história; é o trono do Teu governo salvífico. **John Stott**, em *A Cruz de Cristo* (1986), captou este paradoxo ao afirmar que “a cruz é a auto-substituição de Deus”. Tu tomaste o nosso lugar, o lugar dos teus algozes, o lugar de todos nós.
+Mas ó glória insondável! Pois foi precisamente em nosso lugar de maldição que Ele se fez maldição por nós. As trevas que cobriram a terra foram as trevas do nosso julgamento, que Ele absorveu em Sua própria alma. Aquele grito de abandono foi o clamor do Cordeiro que voluntariamente entrava no fogo da tua ira santa, que era a nossa ira merecida. E assim, naquela hora de aparente derrota completa, a vitória foi conquistada para sempre. O véu rasgado proclama nosso acesso; a terra tremendo anuncia a queda dos velhos fundamentos; a rocha fendida revela a fonte aberta para o pecado e para a impureza.
 
-Por isso, Senhor, nós clamamos. Clamamos por um avivamento que nasça deste chão molhado pelo Teu sangue. Não um avivamento de emoções superficiais, mas um tremor sísmico de arrependimento que parta do reconhecimento de nossa culpa compartilhada naquela sexta-feira. Arranca de nós toda justiça própria, toda frieza religiosa, toda indiferença diante do sofrimento alheio. Faze-nos chorar, como Pedro chorou, ao lembrar que também nós Te negamos diariamente com nossas escolhas. Que a contemplação da Tua cruz nos quebre, nos despoje, nos humilhe.
+Portanto, faze-nos viver à sombra desta cruz gloriosa. Que cada dia seja um retorno ao Calvário, um novo beber deste cálice, um novo revestir-nos de sua justiça. Que o poder de sua ressurreição, nascido deste sofrimento, nos levante para uma vida de obediência grata e adoração arrebatada. E que, até o dia em que O vermos face a face, nossa única linguagem, nossa única esperança e nossa única glória seja o sangue precioso de Jesus Cristo, teu Filho, nosso Senhor. Amém.
 
-E deste quebrantamento, faze brotar um compromisso inabalável. Um compromisso de seguir-Te, não por caminhos floridos, mas pelo caminho da negação de si mesmo, pelo caminho que passa pelo Getsêmani e pelo Gólgota. Converte-nos novamente, cada dia. Converte nossa dureza em compaixão, nosso medo em ousadia, nosso silêncio em proclamação. Realiza os milagres que precisamos: o milagre de amar o inimigo, o milagre de perdoar setenta vezes sete, o milagre de esperar contra toda esperança, o milagre de ver a Tua glória na face do sofredor.
-
-Nós nos rendemos, Senhor. Não temos mais nada a oferecer além de nossa necessidade gritante e da admiração estupefata pelo que realizaste na cruz. Toma-nos. Molda-nos. Usa-nos. Que nossa vida, a partir de hoje, seja uma resposta viva, um eco gratuito do Teu grito consumado: “Está consumado!”. A obra é Tua. A vitória é Tua. A glória será, para sempre, Tua.
-
-Amém.
+## Amém

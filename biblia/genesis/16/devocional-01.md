@@ -17,14 +17,18 @@ tags: ["frustracao", "esperanca", "solidao", "futuro"]
 
 <br>
 
+
 # Gênesis 16
 
 <br>
+
 <br>
+
 
 ## ***Quando o Deserto Fala: O Deus que Vê Nossos Atalhos e Nossas Lágrimas***
 
 <br>
+
 
 ### Introdução
 

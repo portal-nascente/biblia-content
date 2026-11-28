@@ -12,19 +12,21 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Números 10  O Som das Trombetas e o Silêncio da Alma  Senhor, Deus dos Exércitos, nós Te invocamos neste momento com o coração aberto como um deserto, árido e à espera da..."
 tags: ["amor", "ansiedade"]
 ---
-
 # ORAÇÃO
-# Números 10
+<br>
+
+# Numeros 10
+<br>
+
+<br>
+
 ## ***O Som das Trombetas e o Silêncio da Alma***
+<br>
 
-Senhor, Deus dos Exércitos, nós Te invocamos neste momento com o coração aberto como um deserto, árido e à espera da nuvem. Lemos sobre as trombetas de prata, o som ordenado que movia acampamentos, que convocava à guerra, que anunciava as festas. Ouvimos, em espírito, aquele clamor metálico rasgando o ar do Sinai, e nosso peito se aperta. Porque temos ouvido muitos sons, ó Deus, mas poucas vezes temos escutado o Teu chamado. Temos nos movido por impulsos, por agendas, por ansiedades, mas raramente pelo claro e distinto toque da Tua vontade. Como aquelas trombetas para Israel, assim seja para nós, Senhor. Que o Teu Espírito sopre sobre nossa confusão e produza um som puro, inconfundível, que nos levante do nosso lugar de comodidade e nos ponha em marcha, ainda que o caminho seja através de um ermo.
+Ó grande Jeová, Deus de nossos pais, cujo dedo traçou a lei nas tábuas de pedra e cuja voz ditou a forma das trombetas de prata, nós nos curvamos diante de Ti. Tu, que ordenas os exércitos celestiais com uma palavra e guiaste Teu povo por uma coluna de nuvem e de fogo, Te adoramos. Em Tua soberana sabedoria, estabeleceste sinais e sons para a assembleia dos santos, para a partida dos acampamentos e para o clamor da batalha. Nós contemplamos, com temor e tremor, a majestade da Tua ordem divina, e confessamos que nossas vidas são, em comparação, um acampamento desordenado e um coração cheio de ruído.
 
-Ah, Senhor! Vemos a nuvem se levantando sobre o tabernáculo. Vemos as bandeiras das tribos sendo içadas. O arraial inteiro se põe em movimento, cada um no seu lugar, sob a ordem divina. E nós? Nossa vida é tão frequentemente um acampamento desordenado. Corremos para frente sem olhar para a nuvem da Tua presença. Ficamos para trás, apegados aos nossos fardos, quando a coluna de fão já seguiu adiante. Clamamos por avivamento, mas tememos a jornada que ele exige. Desejamos a Terra Prometida, mas recuamos diante dos gigantes. Neste instante, com as lágrimas que são o incenso de um coração quebrantado, nós nos rendemos. Arrasa nossas tendas egoístas, Senhor. Desata as estacas da nossa autossuficiência. Que o primeiro toque da Tua trombeta seja sobre o nosso orgulho, para que ele desabe como as muralhas de Jericó. Que o segundo toque seja sobre a nossa indiferença, para que ela se dissipe como o orvalho diante do sol do Teu juízo.
+Senhor, nós Te suplicamos com urgência: sopra o sopro do Teu Espírito sobre a prata de nossa alma. Que um som claro, puro e inconfundível rasgue o céu embotado de nossa rotina. Que este som seja primeiro um toque fúnebre sobre o cadáver de nosso orgulho, para que toda a nossa confiança na carne seja desfeita. Que seja depois um toque de convocação, que nos arranque da tenda de nossa complacência e nos coloque em marcha, ainda que o caminho seja de areia escaldante e rocha áspera. Confessamos que temos ouvido o clamor do mundo, o sussurro do medo e o estrondo da vaidade, mas temos tapado os ouvidos ao Teu chamado solene. Ah, dispersa nossos inimigos interiores! Faz fugir a incredulidade e a indiferença que se aninham em nosso peito. Que o Teu toque seja tão real em nosso espírito quanto aquelas trombetas o foram no ouvido de Israel.
 
-E há um milagre que suplicamos acima de todos, ó Deus de Abraão, Isaque e Jacó: o milagre da conversão. Do coração de pedra para o coração de carne. Do ouvido surdo para aquele que ouve o mais tênue sussurro do Teu Espírito. Moisés clamava: “Levanta-te, Senhor! Sejam dispersos os teus inimigos! Fujam diante de ti os que te odeiam!”. Nossos verdadeiros inimigos, Senhor, estão entrincheirados dentro de nós: a incredulidade que nos paralisa, o amor ao mundo que nos seduz, o pecado acariciado que nos separa de Ti. Sopra as trombetas da Tua graça sobre essas fortalezas interiores. Derruba-as com o poder do Teu amor crucificado. Que vejamos, como Israel via a nuvem, a manifestação clara e arrasadora da Tua santidade, e que isso nos conduza a um arrependimento não teatral, mas tectônico, que mude a paisagem da nossa alma.
+Eis, então, o mistério glorioso e humilhante: que o mesmo sopro que convoca para a guerra, convoca também para a festa. O Deus que ordena a batalha contra o pecado é o Deus que preside o banquete da graça. Tu nos chamas a marchar, não para um mero triunfo terreno, mas para uma comunhão eterna. Que cada passo neste ermo, dado em obediência ao Teu sinal, nos aproxime mais da face dAquele que é o nosso repouso. E que, enquanto caminhamos, nossas vidas se tornem uma antífona de louvor, um som de trombeta espiritual que proclama Teu amor, até que o último e tremendo toque soe. Então, não mais por sombras e símbolos, mas face a face, entraremos no acampamento eterno, onde a nuvem da Tua presença é luz perpétua, e o silêncio é o próprio cântico do Cordeiro.
 
-Por fim, Pai, como Moisés convidava Hobabe para conhecer a boa terra, nós Te convidamos a tomar posse do território não conquistado do nosso ser. Sê nosso guia, pois conheces todos os caminhos deste deserto. E quando a jornada for longa, e a fraqueza nos assaltar, lembra-nos daquelas trombetas tocando para as festas. Que nossa vida, reunida e ordenada por Ti, seja uma festa perene diante da Tua face. Um culto vivo. Uma marcha santa. Até que o último toque soe, não de prata, mas do arcanjo, e da trombeta de Deus, e então, sim, então, a nossa jornada terá findado, e estaremos para sempre no acampamento da Cidade que tem fundamentos, cujo arquiteto e construtor és Tu.
-
-Em nome dAquele que é o nosso Cordeiro Pascal, o nosso Pilar de Fão, e o nosso Sumo Sacerdote que sempre vive para interceder por nós, Jesus Cristo.
-
-## Amém.
+## Amém

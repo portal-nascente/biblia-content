@@ -17,14 +17,18 @@ tags: ["mudanca", "frustracao", "medo", "esperanca"]
 
 <br>
 
+
 # Gênesis 11
 
 <br>
+
 <br>
+
 
 ## ***Quando Deus Desce Para Confundir Nossos Planos***
 
 <br>
+
 
 ### Introdução
 

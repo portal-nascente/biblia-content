@@ -20,17 +20,21 @@ tags: ["medo", "separacao", "frustracao", "futuro"]
 <br>
 
 
+
 # Gênesis 19
 
 
 <br>
+
 <br>
+
 
 
 ## ***Não Olhe Para Trás: Quando a Misericórdia Puxa Pela Mão***
 
 
 <br>
+
 
 
 ### Introdução

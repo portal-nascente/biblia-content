@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Êxodo 36  Ó Deus do Tabernáculo e do Coração  Senhor, Deus de Abraão, de Isaque e de Jacó, Deus que ordenaste a Moisés no Sinai e que deste ao teu povo um padrão no monte,..."
 tags: ["amor", "sonho"]
 ---
-
 # ORAÇÃO
-# Êxodo 36
+<br>
+
+# Exodo 36
+<br>
+
+<br>
+
 ## ***Ó Deus do Tabernáculo e do Coração***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Jacó, Deus que ordenaste a Moisés no Sinai e que deste ao teu povo um padrão no monte, nós nos prostramos diante de Ti. Nossas almas estão sequias, ó Fonte da Água Viva; nossos espíritos, errantes no deserto da indiferença, anseiam pelo orvalho do teu avivamento. Contemplamos, nas páginas sagradas do Êxodo, um milagre de rendição coletiva: o povo trazendo ofertas até que os artífices disseram: “Basta!”. O coração se comove, os olhos se enchem de lágrimas ao vermos um povo inteiro movido por um só impulso, por um só Espírito, para construir um lugar para a Tua glória habitar. E nós, Senhor? Onde está o nosso impulso? Onde está a nossa oferta transbordante? Onde está a nossa santa pressa em ver a Tua presença estabelecida no meio de nós?
+Ó Deus eterno, cuja glória enche os céus e a terra, mas que te dignaste a ordenar um padrão no monte e a buscar uma habitação entre os homens. Nós nos curvamos diante de Ti, maravilhados pela tua graça condescendente. Tu, que és o fogo consumidor no Sinai, és também o arquiteto do Tabernáculo, revelando que o teu desejo é habitar no meio de um povo remido. Nossas almas se prostram em reverência, contemplando o mistério do teu amor: que o Altíssimo deseje uma tenda no deserto, que o Santo busque comunhão com pecadores. É um pensamento que nos humilha e nos atrai; somos pó e cinza, e ainda assim, o alvo do teu eterno propósito.
 
-Ah, Pai! O relato do capítulo trinta e seis é um espelho que nos mostra a nossa pobreza. Bezalel e Aoliabe, cheios do Teu Espírito, com sabedoria, entendimento e ciência, trabalhavam enquanto o povo trazia, de manhã em manhã, ofertas voluntárias. Era um culto contínuo, uma entrega sem reservas. **John Owen**, em seu *The Glory of Christ* (1684), escreveu que “a obediência alegre é a única resposta adequada à visão da glória”. Eles viram, no padrão celestial, um vislumbre da Tua beleza, e a resposta foi uma torrente de generosidade. Nós, porém, temos olhos embotados. Fechamos as mãos. Guardamos para nós o ouro, a prata, o linho fino dos nossos talentos, do nosso tempo, do nosso afeto. Interrompemos a obra por falta de recursos do coração, não por excesso. Aviva-nos, ó Deus! Rasga os céus e desce! Derrete a frieza do nosso peito com o fogo do teu amor crucificado.
+Ah, Senhor! O relato das ofertas transbordantes e das mãos habilidosas cheias do teu Espírito nos expõe a nudez de nossa própria pobreza espiritual. Vemos um povo movido por um só impulso, e nossos próprios corações parecem fragmentados, frios e retentivos. Confessamos que temos guardado o nosso ouro e a nossa prata, os nossos melhores afetos e energias, para os templos do nosso próprio ego. Temos interrompido a obra da tua habitação em nós por falta de entrega, não por falta de recursos. Derrama sobre nós, nós te suplicamos, o mesmo Espírito que repousou sobre Bezalel e Aoliabe. Incendeia nossos peitos com um vislumbre da tua beleza, para que toda a nossa vida se torne uma oferta voluntária, trazida de manhã em manhã, num culto contínuo de rendição.
 
-Fala ao nosso espírito, como falaste a Bezalel. Dá-nos a sabedoria que vem do alto, para discernirmos a Tua vontade perfeita. Dá-nos o entendimento, para que não construamos altares a ídolos com as melhores das nossas intenções. Dá-nos a ciência, a habilidade prática, para que cada gesto do nosso viver, cada palavra, cada silêncio, seja um fio de ouro, um laço de azul, uma tábua de madeira de acácia encaixada com precisão no grande desígnio do Teu Tabernáculo, que é a Tua Igreja. Que não haja em nós a rebeldia de oferecer fogo estranho, mas a obediência exata de seguir o padrão revelado na Tua Palavra, que é Cristo, o verdadeiro Tabernáculo.
+Eis então o milagre que clamamos: não a multiplicação de nossos bens, mas a transformação de nossa avareza em generosidade santa. Constrói em nós, ó Divino Arquiteto. Usa a sabedoria do alto para que discernamos o teu padrão perfeito, que é Cristo. Dá-nos entendimento para não erguermos altares a ídolos com as madeiras preciosas de nossas boas intenções. Concede-nos a ciência prática da obediência diária, para que cada ato, cada palavra, cada pensamento, seja como um fio de ouro torcido ou uma tábua de acácia, ajustada com precisão no santuário que és tu mesmo edificando. Que nossa vida, unida à Pedra Angular, se torne parte desta santa estrutura.
 
-Senhor, clamo por milagres. Não por espetáculos que maravilham os sentidos, mas pelo milagre silencioso e avassalador da conversão. O milagre de um coração de pedra que se torna carne. O milagre do egoísmo que se dissolve em oferta voluntária. O milagre da divisão que cede lugar à unidade do Espírito. O milagre de ver o teu povo, outra vez, trazendo os seus dons de manhã em manhã, não por obrigação, mas porque o coração está cheio de Ti. Faz de nós, individual e coletivamente, um santuário digno da Tua habitação. Que a nossa vida, unida a Cristo, a pedra angular, seja um lugar onde a Tua glória repouse, e de onde ela se irradie para um mundo em trevas.
+Faz-nos ver, ó Deus, que o clamor final do capítulo — “o povo trazia muito mais do que bastava” — é um retrato da graça que transborda. É um antegozo do evangelho, onde a tua provisão em Cristo é sempre superabundante. Que esta verdade nos liberte da mesquinhez. Deixa-nos ser um povo que dá até que se diga “basta”, não por esgotarmos nossos recursos, mas porque a tua glória encheu o lugar. Trabalha em nós até que, na consumação, o verdadeiro Tabernáculo esteja completo, e possamos habitar, não em uma tenda feita por mãos, mas na luz inefável da tua própria presença, para todo o sempre.
 
-Neste momento, rendemo-nos. Tomamos a decisão, pelo teu poder, de não mais reter nada. Eis aqui o nosso ouro, a nossa prata, o nosso linho fino. Eis aqui os nossos dons, os nossos sonhos, as nossas feridas, as nossas forças. Toma tudo. Usa tudo. Constrói com tudo, mesmo com os nossos cacos, a morada que desejas. Que a obra prossiga até que se diga, nos céus: “Está pronto”. Até que a última alma eleita seja trazida, até que a última tábua seja firmada, até que a última cortina seja estendida. E que então, na consumação dos séculos, possamos ver face a face Aquele que o tabernáculo simbolizava, e habitar, para sempre, na plenitude da Tua presença.
-
-Em nome de Jesus, o nosso Sumo Sacerdote, o Cordeiro, e o Templo, oramos.
-
-## Amém.
+## Amém

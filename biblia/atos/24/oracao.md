@@ -12,23 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Atos 24   Das Prisões do Mundo à Liberdade do Espírito  Senhor, Deus de Paulo e Deus nosso, nós nos prostramos diante de Ti neste momento, não no pretório de Césareia, mas..."
 tags: ["amor", "ansiedade", "medo"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Atos 24
+<br>
+
+<br>
 
 ## ***Das Prisões do Mundo à Liberdade do Espírito***
+<br>
 
-Senhor, Deus de Paulo e Deus nosso, nós nos prostramos diante de Ti neste momento, não no pretório de Césareia, mas no santuário de nossos próprios corações, tão frequentemente transformados em tribunais de acusação e defesa. Contemplamos, com lágrimas nos olhos da alma, a cena silenciosa e poderosa: Teu apóstolo, acorrentado, diante do governador Félix, e sua defesa não ser sobre sua liberdade, mas sobre a Tua justiça, a ressurreição e o juízo vindouro. Ele não clamou por um habeas corpus, mas por um *habeas animam* — que a alma daquele ouvinte fosse trazida à luz. E nós, Senhor, hoje, clamamos pelo mesmo milagre.
+Ó Deus Eterno, Juiz de toda a terra, diante de quem os pretórios dos homens são como brinquedos de criança e as correntes mais pesadas não passam de fios de teia, nós nos curvamos. Nós Te contemplamos no silêncio daquele cárcere, onde a verdade, acorrentada nos pulsos de Teu servo, era mais livre do que todo o poder de Roma. Vemos que a Tua corte não se reúne em salões de mármore, mas no coração do homem, e que o julgamento final já começa quando a Tua Palavra, como uma espada de dois gumes, divide alma e espírito na presença de governadores covardes e esposas curiosas. Nós Te adoramos, ó Soberano, porque Tu transformas as prisões em púlpitos e os prisioneiros em embaixadores do Teu reino que não pode ser acorrentado.
 
-Nós Te vemos, ó Espírito Santo, naquele cenário de política mesquinha e adiamentos covardes. Félix, tremendo diante da verdade, preferindo o suborno confortável ao confronto transformador. Drusila, espectadora curiosa de uma fé que não ousava abraçar. E Paulo, preso no corpo, mas mais livre do que todos os seus carcereiros, falando de justiça, domínio próprio e do juízo por vir. Ah, Senhor! Quantas vezes somos Félix em nossa intimidade? Adiamos o veredito final. Negociamos com a convicção. Preferimos a comodidade do suborno emocional — um pouco de religião, uma pitada de moralidade — à rendição total e desarmada diante do Cristo vivo. Nossas Drusilas internas assistem, de camarote, a um evangelho que nos comove, mas ao qual não nos entregamos. E o apóstolo, a verdade encarnada, permanece conosco, falando, pacientemente, por dois longos anos, esperando nossa decisão.
+E agora, Senhor, nós confessamos com vergonha que somos, tantas vezes, Félix e Drusila. Nós Te ouvimos falar de justiça, domínio próprio e do juízo por vir, e um tremor passa por nossa alma, mas nós o sufocamos. Nós adiamos. Preferimos o suborno confortável de uma religiosidade conveniente ao confronto total com a cruz. Nossos corações são pretórios onde a verdade é ouvida como um espetáculo interessante, e não como uma sentença de vida ou morte. Ah, Senhor! Rasga este véu de procrastinação! Não permitas que nossa alma encontre refúgio em um “por agora vai”. Constrange-nos com Tua santa lei e com Tua graça ainda mais santa, até que o tremor nos leve não à fuga, mas aos Teus pés, desarmados e necessitados.
 
-Por isso, hoje, clamamos por um avivamento que seja primeiro um grande juízo — um juízo santo sobre nossos adiamentos. Rasga, ó Deus, o véu de nossa procrastinação espiritual! Não nos deixes ser governadores de nossa própria alma, adiando a sentença de graça que já foi proferida na cruz. Queremos o tremor de Félix, mas não a sua fuga. Queremos o temor que conduz à fé, não o que empurra para o esquecimento. Faz-nos como Paulo: presos a Ti de tal forma que toda outra cadeia se torne insignificante; tão cheios da Tua causa que nossa maior defesa seja proclamar o Teu reino.
+Faze-nos como Paulo, ó Deus. Não oramos primeiramente por portas de ferro abertas, mas por uma alma tão cativa a Ti que toda outra limitação se torne uma plataforma para a Tua glória. Concede-nos aquela liberdade sublime do espírito que transforma dois anos de espera inerte em uma contínua pregação, que converte carcereiros em ouvintes e governadores em congregados involuntários. Que nossas ansiedades, nossos medos, nossas circunstâncias confinantes sejam os guardas romanos que, contra sua vontade, escutam as canções da nossa fé e sejam obrigados a levar a notícia: há aqui um homem cujo reino não é deste mundo.
 
-Senhor, vemos que a prisão de Paulo foi o púlpito mais amplo. A guarda romana, os oficiais, o próprio governador e sua casa — todos ouviram. Ah, faze de nossas limitações, de nossos “dois anos” de espera aparentemente improdutiva, de nossas circunstâncias confinantes, uma plataforma para a proclamação do Teu nome! Derrama um espírito de ousadia santa, não a ousadia do discurso vazio, mas a coragem tranquila de quem sabe que está nas mãos do Juiz de todos, Aquele que ressuscitou Jesus. Converte nossos cárcereiros interiores — o medo, a ansiedade, o orgulho — em mensageiros involuntários do Teu evangelho.
+Portanto, realiza o grande milagre, ó Espírito Santo. O milagre não de uma libertação espetacular, mas de uma rendição completa. Que em cada coração que ora, o Félix interior não apenas trema, mas se renda. Que a sentença seja proferida, não de condenação, mas de adoção. Assuma o governo deste pretório interior, ó Cristo, nosso Advogado e Juiz. Fala de justiça até que nos vistamos da Tua. Fala de domínio próprio até que sejamos controlados por Ti. Fala do juízo até que a cruz seja nosso único refúgio. E que, livres ou acorrentados, nossa vida seja um longo e paciente sermão, proclamando que a verdadeira liberdade é estar preso, para sempre, aos Teus eternos braços.
 
-Clamamos por milagres, ó Deus. Não necessariamente por portas de ferro que se abram, mas por portas de coração que se desfaçam. O milagre que suplicamos é o da conversão genuína: a de um Félix que, ao invés de dizer “por agora vai”, caia de joelhos e diga “eis-me aqui”. O milagre de uma igreja que, em meio a acusações falsas e indiferença cultural, não busque sua própria defesa, mas defenda, com amor e verdade, o nome do seu Senhor. Aviva-nos com o fogo do primeiro amor, que torna as correntes leves e a esperança, indestrutível.
-
-Nós nos rendemos, aqui e agora. Não ao desânimo, não ao ceticismo, não ao adiamento. Nós nos rendemos a Ti, ó Cristo, nossa justiça, nossa ressurreição, nosso Juiz e nosso Advogado. Assume o governo deste pretório interior. Fala de justiça, domínio próprio e juízo, até que todo ídolo trema e toda resistência se dissolva em adoração. Que nossa vida, confinada ou livre, seja sempre e apenas um longo, paciente e ardente sermão sobre a fé em Ti.
-
-Em nome de Jesus, o Ressurreto, perante quem um dia estaremos,
-## Amém.
+## Amém

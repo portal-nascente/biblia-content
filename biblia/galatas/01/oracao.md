@@ -12,23 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Gálatas 1   Ó Fogo da Graça, Não nos Deixes Esfriar  Senhor, Deus da Aliança, Pai das Luzes, diante de Ti trazemos não a nossa eloquência, mas o silêncio atordoado de quem..."
 tags: ["esperanca", "fe"]
 ---
-
 # ORAÇÃO
-# Gálatas 1
+<br>
+
+# Galatas 1
+<br>
+
+<br>
 
 ## ***Ó Fogo da Graça, Não nos Deixes Esfriar***
+<br>
 
-Senhor, Deus da Aliança, Pai das Luzes, diante de Ti trazemos não a nossa eloquência, mas o silêncio atordoado de quem leu outra vez a Carta aos Gálatas e sentiu, no capítulo primeiro, o calor de um fogo que ameaça apagar-se em nossos dias. Nós, que nos chamamos por Teu nome, temos negociado o evangelho puro, a graça não misturada, o milagre não negociado. Temos aceitado, em nossa tibieza, um evangelho de acréscimos, um cristianismo de complementos, onde a Tua obra consumada na cruz parece insuficiente e precisa de nossos ritos, nossos méritos, nossas pequenas obediências para se tornar eficaz. Ah, Senhor! Perdoa-nos. Perdoa esta nossa traição elegante. Nós nos tornamos gálatas modernos, fascinados por outro evangelho, que não é outro, senão perversão.
+Ó grande e glorioso Deus, Pai de nosso Senhor Jesus Cristo, nós nos prostramos diante de Ti com corações que anseiam pelo calor do Teu primeiro amor. Nós contemplamos, com temor e tremor, a fidelidade imutável da Tua aliança e a pureza abrasadora do Teu evangelho, revelado não pela vontade do homem, mas pela Tua soberana e graciosa aparição. Nós Te louvamos, ó Fogo que não se apaga, porque em Tua santa sabedoria escolheste revelar o Teu Filho não apenas a um apóstolo no caminho, mas a cada alma que Tu chamas da morte para a vida. Tua graça é a chama que acende a lâmpada da fé, e Tua verdade é o óleo que a mantém acesa; a Ti somente pertence a glória.
 
-O apóstolo Paulo, em *A Carta aos Gálatas* (c. 49 d.C.), brada com uma paixão que nos fere: “Admira-me que estejais passando tão depressa daquele que vos chamou na graça de Cristo para outro evangelho”. Esta palavra, “admira-me”, é um lamento, um grito de dor pastoral. Nós Te causamos esta mesma admiração dolorosa, ó Cristo. Nós nos afastamos do espanto inicial, do milagre nu da justificação pela fé somente. Em troca, buscamos um evangelho que nos conforte em nossos hábitos, que santifique nossas ambições, que não exija o corte radical com as vaidades deste século. Clamamos por avivamento, mas queremos o fogo sem a queima, o vento sem o desarraigamento, a chuva sem o dilúvio que lava as impurezas dos átrios de nossa alma.
+Mas ah, Senhor nosso Deus, nós confessamos com lágrimas amargas que temos permitido que este fogo sagrado se reduza a brasas mornas e a cinzas de rotina. Temos negociado o evangelho da pura graça por um caldo insípido de tradições humanas e exigências autoimpostas. Temos nos afastado, com uma velocidade que entristece o Teu Espírito, daquele que nos chamou na maravilhosa luz de Cristo. Nossos corações, outrora cativos pelo espanto da cruz, agora se distraem com trivialidades e buscam um evangelho que massageie o nosso ego em vez de crucificar a nossa carne. Ó Fogo Consumidor, não nos deixes esfriar! Investe contra nossa tibieza com o vento impetuoso da Tua presença. Queima em nós todo o entulho da religião vazia e revela-nos novamente, com poder esmagador, a majestade do Teu Filho crucificado e ressurreto.
 
-Por isso, hoje, com lágrimas de arrependimento e os lábios sequiosos, clamamos: Aviva-nos! Acende em nós novamente o fogo do capítulo um de Gálatas. O fogo da revelação direta de Jesus Cristo a Paulo, no caminho de Damasco. Não foi por tradição humana, não foi por transmissão apostólica secundária, foi por Tua aparição gloriosa e esmagadora. Esse é o milagre que pedimos: uma revelação nova e antiga de Tua Pessoa, tão vívida, tão soberana, tão transformadora, que todas as nossas certezas fabricadas desmoronem como ídolos de barro. Quebra nossas teologias domesticadas, Senhor. Arranca-nos o conforto de um evangelho que cabe em nossos sistemas e devolve-nos o tremor diante do Evangelho que nos crucifica com Cristo.
+E assim, ó Deus, nós clamamos por uma nova Arábia, por um deserto da alma onde toda mediação humana se desfaça e somente a Tua voz seja ouvida. Concede-nos aquela solidão abençoada onde aprendemos que não consultamos carne e sangue, mas recebemos de Ti, pelo Teu Espírito, a verdade que liberta. Que desta comunhão direta e devastadora surja uma igreja perigosa para as trevas, incômoda para o mundo, e radicalmente livre em Cristo. Que sejamos tão possuídos pela revelação de Jesus que nossa única mensagem, gravada a fogo em nossos lábios, seja a do Salvador pendurado no madeiro, a nossa única esperança e nossa eterna paz.
 
-Como **John Stott** refletiu em *A Mensagem de Gálatas* (1968), a mensagem deste capítulo é que “o evangelho da graça é recebido diretamente de Deus, não por mediação humana”. Nós nos perdemos nas mediações, nas instituições, nos gurus espirituais. Queremos ver-Te, Jesus. Só a Ti. Como Paulo, que, após o encontro, não consultou carne e sangue. Converte-nos outra vez, com uma violência santa que nos deixe cegos para as glórias do mundo e com a visão lavada apenas para a Tua glória. Que nossa religião morra, para que nossa fé ressurja das cinzas, pura, dependente, apaixonada.
+Portanto, Espírito Santo, Soprador das chamas divinas, realiza em nós este milagre. Faze-nos nascer de novo, a cada dia, do evangelho imutável. Que nossas vidas, reduzidas a nada diante da cruz, sejam reacendidas como tochas para iluminar este século com a glória antiquíssima e sempre nova da graça que salva. E que, mantidos por Tua mão, nunca mais negociemos este tesouro, mas o proclamemos com a paixão de quem foi salvo das chamas eternas pelo Fogo do Teu amor. Em nome de Jesus, o Autor e Consumador da fé, oramos. Amém.
 
-Senhor, este capítulo fala de um apóstolo que foi para a Arábia. Para o deserto. Para a solidão onde só Tu falas. Leva-nos para a nossa Arábia. Tira-nos do barulho das redes, das polêmicas vazias, do ativismo estéril. Conduze-nos ao silêncio onde a única voz é a Tua graça sussurrando: “Basta. Está consumado”. Que deste deserto voltemos, não com novos programas, mas com uma única mensagem gravada a fogo no peito: *Jesus Cristo crucificado*. Esta é a nossa esperança, o nosso milagre, a nossa única rendição.
-
-Nós nos rendemos, Espírito Santo. Sopra sobre os ossos secos de nossa ortodoxia sem paixão e faze-nos viver. Traz conversões genuínas, não decisões emocionais. Traz milagres de novo nascimento que façam os convertidos, como Paulo, imediatamente pregar a fé que outrora destruíam. Faze da Tua Igreja novamente uma comunidade perigosa para o reino das trevas, incômoda, radicalmente livre da escravidão do pecado e dos jugos levíticos que inventamos. Aviva-nos, Senhor. Começa em mim.
-
-Em nome de Jesus Cristo, o único Evangelho.
-## Amém.
+## Amém

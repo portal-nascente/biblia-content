@@ -12,19 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2 João 1  Ó Fogo da Verdade, Consome-nos!  Senhor, Deus da Aliança e Pai da Verdade, nós viemos diante de Ti com o coração exposto, como aquele pergaminho breve e urgente..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# 2 João 1
+<br>
+
+# 2joao 1
+<br>
+
+<br>
+
 ## ***Ó Fogo da Verdade, Consome-nos!***
+<br>
 
-Senhor, Deus da Aliança e Pai da Verdade, nós viemos diante de Ti com o coração exposto, como aquele pergaminho breve e urgente do Presbítero. Nossa alma é uma casa vazia, ecoando com os sussurros de mil doutrinas, um labirinto de boas intenções onde a simplicidade do Teu amor se perdeu. Estamos cansados, ó Espírito, de um cristianismo de verniz, de ortodoxia sem calor e de caridade sem coluna vertebral. Assim como João escreveu à senhora eleita, clamamos: aviva-nos no amor, mas aviva-nos, sobretudo, na verdade. Que estas duas irmãs gêmeas, separadas por nossa infidelidade, caminhem novamente de mãos dadas em nosso meio.
+Ó Deus eterno, Pai das luzes, em cuja presença não habita sombra de variação, nós nos prostramos diante do Teu trono de verdade. Tu és o Deus que não pode mentir, cuja palavra é desde sempre um fogo e um martelo que esmiúça a rocha. Nós Te adoramos, não pelo que imaginamos que Tu és, mas pelo que Te revelaste ser nas páginas sagradas da Tua vontade. A Ti, que és a própria essência da veracidade e o amor em sua forma mais pura, dirigimos nosso clamor, pois nossos corações estão divididos entre o desejo do conforto e a exigência da Tua santidade.
 
-Ah, Senhor! Derrama sobre nós as lágrimas do apóstolo idoso. Lágrimas que não são de fraqueza, mas de fogo. Ele viu o Verbo da Vida, tocou-O com as mãos, e agora vê a Doce Serpente do engano rastejar para dentro do lar, para a mesa familiar, vestida de luz. “Muitos enganadores têm saído pelo mundo”, ele alerta. E nós, em nossa tolerância covarde, temos aberto a porta, temos oferecido a cadeira, temos dito “Bem-vindo!” àquele que não traz o ensino de Cristo. Perdoa-nos, Pai. Perdoa nossa paixão morna pela Tua glória. Nossas igrejas estão cheias, mas será que estão cheias de Ti? Nossos hinos sobem, mas será que sobem com a fumaça de um coração queimado no altar? Nós nos chamamos de Teus, mas temos amado o mundo e os seus sistemas mais do que a beleza austera da Tua cruz.
+Senhor, nós confessamos nossa culpa. Temos tratado a Tua verdade como uma relíquia a ser admirada, e não como uma espada a ser empunhada. Temos acolhido em nossos arraiais, com sorrisos corteses, as sutis negações da glória do Teu Filho, temendo mais a acusação de intolerância do que o teu justo desprazer. Nossas almas tornaram-se pousadas para todo vento de doutrina, e o amor, separado do firme alicerce da verdade, degenerou-se em mera simpatia humana. Ah, fere-nos com o aguilhão desta percepção! Que a dor do apóstolo idoso, que viu a serpente rastejar para a mesa, seja também a nossa dor. Perdoa-nos por termos trocado a comunhão santa por uma convivência vazia, e a beleza austera da cruz por um consenso barato.
 
-Por isso, hoje, clamamos por um milagre. Não um milagre espetacular para os olhos, mas um milagre devastador para a alma. O milagre do arrependimento. Rasga, ó Deus, o véu de nossa autojustiça. Quebra a estátua de bronze de nossa reputação. Invade nossa reuniões com o vento impetuoso da Tua santidade, até que as moedas da hipocrisia rolem para longe e fiquemos nus, pobres, e tremendo diante da Tua Palavra. Que a doutrina, para nós, deixe de ser um conjunto de proposições e torne-se a própria pessoa do Teu Filho, amado, recebido, obedecido. Como **John Owen**, em *A Morte da Morte na Morte de Cristo* (1647), bradou contra o veneno do erro, dá-nos um ódio santo por qualquer ensino que diminua a Cristo, que O torne menos Deus, menos Salvador, menos Senhor.
+Portanto, ó Espírito Santo, Fogo consumidor, executa em nós a Tua obra terrível e necessária. Não nos deixes em nossa condição atual. Consome a palha de nossa ortodoxia morta, queima o verniz de nossa piedade fingida, até que apenas o ouro puro da submissão a Cristo permaneça. Que a doutrina não seja um sistema que defendemos, mas o próprio ar que respiramos, o próprio Cristo, amado, recebido e obedecido. Dá-nos um ódio santo por todo ensino que O diminui, um amor fervoroso por todo aquele que proclama o Seu nome em integridade. Faze de nossas vidas uma carta aberta, conhecida por andar na verdade, onde amor e fidelidade se beijam.
 
-Faze-nos como aquela senhora eleita e seus filhos: conhecidos por andar na verdade. Não na verdade como posse, mas na verdade como caminho. Um caminho de amor que se nega a dar a mão ao erro; um caminho de verdade que se recusa a ser árido e desamoroso. Que nossa comunhão seja tão doce e tão santa que a simples menção do nome de Jesus faça nossos corações arderem e nossos joelhos se dobraram. E se precisarmos, Senhor, fechar a porta. Se precisarmos dizer, com a dor do amor verdadeiro, “Não recebam em casa nem saúdem” aqueles que corrompem o evangelho, dá-nos a coragem triste e resoluta de fazê-lo. Pois amar a Ti é amar a Tua verdade. E amar ao irmão é protegê-lo do lobo que usa pele de ovelha.
+E assim, sendo purificados, que nos tornemos verdadeira família. Uma família que se saudaria com as saudações dos santos, unida não por laços de sangue ou preferência, mas pelo vínculo indestrutível da verdade que está em Jesus. Que nossa comunhão seja tão doce e tão guardada, que a simples menção do Seu nome faça arder nossos corações. E se a fidelidade exigir que fechemos a porta, que o façamos com a coragem triste do amor que protege o rebanho. Até que Ele venha, sustenta-nos nesta graça, para que, no fim, sejamos encontrados nEle, não tendo nossa própria justiça, mas a que vem pela fé no Filho de Deus, a Verdade encarnada.
 
-Concluímos, ó Senhor, não com nossa força, mas com nossa rendição total. Não temos nada a oferecer, senão nosso desejo fragmentado de ser fiéis. Toma-o. Incendeia-o. Que a saudação final de João não seja apenas uma palavra em um papel, mas a realidade pulsante de nossas vidas: “Os filhos da tua irmã eleita te saúdam.” Que sejamos, afinal, uma família. Uma família da verdade. Uma família do amor. Uma família que anseia, com lágrimas e esperança, pela vinda do Noivo. Até que Ele venha, sustenta-nos na Tua graça. Em nome de Jesus, o Verbo da Vida, a Verdade encarnada, oramos.
-
-## Amém.
+## Amém

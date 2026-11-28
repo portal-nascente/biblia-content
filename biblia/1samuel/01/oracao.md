@@ -12,19 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Samuel 1  Das Lágrimas Silenciosas ao Cântico do Avivamento  Senhor, Deus de Israel, que habitas entre os querubins, nós nos achegamos a Ti neste momento com o coração de..."
 tags: ["esperanca", "fe"]
 ---
-
 # ORAÇÃO
-# 1Samuel 1
+<br>
+
+# 1samuel 1
+<br>
+
+<br>
+
 ## ***Das Lágrimas Silenciosas ao Cântico do Avivamento***
+<br>
 
-Senhor, Deus de Israel, que habitas entre os querubins, nós nos achegamos a Ti neste momento com o coração desnudo, tal como Ana se achegou ao Tabernáculo em Siló. Nós trazemos diante do Teu altar não o incenso de palavras vãs, mas o sacrifício vivo de nossas angústias mudas, da nossa esterilidade espiritual, das fontes secas de nossa alma que, ano após ano, clamam por um milagre de fecundidade. Nossas lágrimas são o nosso discurso, e o amargor de nossa boca é a única oferta que sabemos trazer. Vemos, ó Deus, a Penina de nosso tempo, a prosperidade vazia de um mundo que se gaba de sua fertilidade, que ostenta seus ídolos e seus festivais, enquanto nós, Teu povo, definhamos em um silêncio que dói, com a alma ferida e o ventre espiritual estéril.
+Ó Deus Eterno, cujo trono está firmado sobre a justiça e cuja misericórdia é a sombra onde as almas cansadas encontram refúgio, nós nos curvamos diante de Ti. Como Ana no templo, nossos corações são altares onde arde o fogo silencioso de uma angústia que o mundo não pode entender. Nós Te trazemos nossa esterilidade, a terra seca de nossa alma que clama por chuva, o silêncio opressivo onde nossos sonhos mais profundos parecem ter morrido. Em Tua presença, confessamos que nossa força se esgotou e que nossa voz se perdeu em gemidos inarticulados. Tu, que vês o íntimo, conheces a amargura de nosso espírito e a promessa não falada que pesa sobre nossos lábios trêmulos.
 
-Ah, Senhor! Quantas vezes temos estado no Teu santuário, com os lábios se movendo, mas sem voz audível? Quantas vezes a nossa oração tem sido um gemido inarticulado, uma promessa feita na agonia da alma, que nem mesmo Eli, o sacerdote distraído, consegue discernir? Nós somos aquela mulher de espírito amargurado, que chora e não come. O mundo nos acusa de estar embriagados de tristeza, mas a verdade, ó Deus, é que estamos sóbrios demais para a festa vazia que nos rodeia. Nós vemos a glória partindo de Israel, vemos a arca sendo tratada como talismã, vemos os teus sacerdotes profanando o teu culto. E no meio dessa desolação nacional, a nossa desolação pessoal se torna um altar. É aqui, no ponto da nossa maior fraqueza, no reconhecimento da nossa incapacidade total de gerar vida, que o Teu poder se manifesta.
+Senhor, somos um povo que chora e não come, que jejua do banquete vazio deste mundo. Nossas lágrimas são o único sacrifício que temos, e nosso desespero, a única oração genuína. Em meio à prosperidade barulhenta de uma era que não Te conhece, nossa alma definha em solidão. Os sacerdotes deste tempo nos confundem, atribuindo nossa dor a ilusão, incapazes de discernir o agonizante pacto que se forma entre nossa fraqueza e Teu poder. Mas aqui, no fundo do poço, no reconhecimento de nossa incapacidade total de gerar qualquer coisa que tenha vida eterna, erguemos os olhos. Aqui, onde nada mais resta, Tu nos chamas a derramar a alma, a fazer o voto santo de consagrar a Ti toda vida que vieres a conceder.
 
-Por isso, Senhor, nós derramamos a nossa alma perante Ti. Não por mérito, não por eloqüência, mas por pura, crua e desesperada necessidade. Nós fazemos o voto de Ana: se Tu nos deres um filho, nós o daremos a Ti por todos os dias da sua vida. Isto é, Senhor, se Tu avivares o nosso espírito morto, se fizeres brotar vida do nosso pó seco, se converteres o nosso choro em cântico, então toda essa nova vida será para Tua glória, para Tua obra, para o Teu serviço. Não queremos o filho para nós. Queremos um Samuel para esta geração, um profeta que ouça a Tua voz na noite escura e que restaure o culto que se perdeu. Concede-nos, Pai, essa graça milagrosa. Quebra a esterilidade da nossa igreja, da nossa família, do nosso próprio coração.
+Portanto, clamamos por um milagre de fecundidade. Concede-nos, ó Rochedo de Israel, um filho espiritual. Aviva nosso espírito morto. Faz brotar do pó seco de nossa devoção um profeta para este tempo, um Samuel que ouça Tua voz na escuridão e restaure o culto que se perdeu. Não pedimos isto para nosso conforto, mas para Tua glória. Fazemos o voto: se nos deres vida, toda essa vida será Tua. Cada sopro, cada batimento, cada fruto será devolvido ao Teu santuário para Teu serviço exclusivo.
 
-Assim como Ana, após o encontro contigo, levantou-se, comeu, e o seu rosto já não era mais o mesmo, nós clamamos por essa transformação. Não queremos sair daqui com a mesma tristeza. Queremos a paz que excede todo entendimento, a certeza no coração de que Tu ouviste a nossa oração. E quando o milagre chegar, quando a vida brotar, nós faremos como ela: apresentaremos esse dom inteiramente a Ti. Não o reteremos para nossa vaidade. Será consagrado, desde o ventre, para os Teus propósitos eternos. Então, Senhor, o nosso cântico de louvor não será sobre a nossa felicidade doméstica, mas sobre o Teu poder que levanta o pobre do pó e o necessitado do monturo, para o fazer assentar entre príncipes. Será um cântico de avivamento, que anuncia que o Rochedo de Israel é vivo, e que nele há redenção.
+Assim, confiantes não em nosso mérito, mas em Tua fidelidade implacável, nós nos levantamos. Que nossa face não seja mais a mesma. Que a paz que vem do encontro contigo seque nossas lágrimas e encha nossa boca de um cântico novo. E quando a resposta vier, quando a vida florescer no deserto, nosso louvor não será sobre a felicidade doméstica, mas sobre o Deus que tira o necessitado do monturo. Será um cântico de avivamento, proclamando que o Deus de Ana vive, e que Ele ainda transforma o pranto silencioso em hinos de eterna redenção.
 
-Nós Te pedimos, ó Deus de Ana, de Samuel, de todos os que choram em segredo: aviva-nos. Converte o nosso pranto em petição, a nossa petição em promessa, e a Tua promessa em vida que gera vida. Faze de nós, os estéreis, pais de uma multidão. Para que o Teu nome seja glorificado. Em nome daquele que é o Filho dado por excelência, Jesus Cristo, oramos.
-
-Amém.
+## Amém

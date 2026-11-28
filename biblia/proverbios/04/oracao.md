@@ -12,16 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Provérbios 4   Ó Sabedoria, Vem em Torrente!  Senhor, nós, teus filhos, nos prostramos diante de Ti, não com palavras polidas da razão, mas com o grito rouco da alma sequi..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Provérbios 4
+<br>
+
+# Proverbios 4
+<br>
+
+<br>
 
 ## ***Ó Sabedoria, Vem em Torrente!***
+<br>
 
-Senhor, nós, teus filhos, nos prostramos diante de Ti, não com palavras polidas da razão, mas com o grito rouco da alma sequiosa. Nossos ouvidos estão entupidos pelo ruído do século, nossos olhos, ofuscados pelas luzes efêmeras da vaidade, e nossos pés, Senhor, tropeçam nos atalhos escorregadios que nós mesmos pavimentamos com nossa teimosia. Do fundo deste deserto interior, clamamos: ó Sabedoria eterna, vem! Não como um conceito, mas como um milagre. Não como uma ideia, mas como uma inundação que arraste toda a nossa insensatez. Rasga o céu de nossa auto-suficiência e desce, como outrora fizeste no Sinai, não para nos aniquilar com teu fogo, mas para fundir nossos corações de pedra em corações de carne, obedientes e ternos.
+Ó Senhor Deus, nosso Pai Celestial, diante de Ti nos curvamos, não como filósofos que discutem ideias, mas como mendigos famintos diante da fonte de toda a verdade. Tu és a Sabedoria primordial, aquele em quem todos os tesouros do conhecimento e do entendimento estão escondidos. Nós Te adoramos, ó Fonte da Luz, pois em Ti não há treva alguma, e Teu caminho é perfeição absoluta. Reconhecemos que toda a verdadeira compreensão emana do teu trono, e sem Ti, caminhamos em densas trevas, por mais que nos julguemos esclarecidos.
 
-Nós lemos, com lábios trêmulos, as palavras do sábio: *“Adquire a sabedoria, adquire o entendimento”*. Mas, ó Pai, como adquirir o que não podemos comprar? Como correr atrás do que sempre nos precede? Nossa herança é um coração que se desvia, que, como alerta o texto, escolhe as veredas tortuosas dos ímpios. Nossas noites são de insônia vã, e nossos dias, de cansaço estéril, porque plantamos em solo salgado e regamos com águas amargas. Clamamos por um milagre de conversão – não uma decisão superficial, mas uma revolução cósmica no âmago do nosso ser. Que o teu Espírito faça em nós o que a Lei exige de nós. Que Ele mesmo seja aquele que *“guarda o teu coração, porque dele procedem as fontes da vida”*. Nós não podemos guardá-lo, Senhor. Ele escorre entre nossos dedos como areia. Toma-o, pois. Cerca-o com a fortaleza da tua graça. Coloca sentinelas de temor e tremor em suas portas.
+Ah, Senhor! Nossa condição é desesperadora. Lemos o mandamento: "Adquire a sabedoria", e nosso coração desfalece, pois sabemos que não temos moeda alguma para esta transação celestial. Nossa mente é um labirinto de vaidades, nosso coração, uma fonte de águas turvas. Procuramos a vereda dos justos, mas nossos pés são ágeis para o mal. Clamamos a Ti não por instrução leve, mas por intervenção drástica. Ó Espírito Santo, Tu que sondas as profundezas de Deus, vem sondar as profundezas de nossa insensatez e inundá-las com a torrente da Tua graça! Guarda nosso coração, pois nós não podemos. Cerca-o, fortifica-o, sê Tu mesmo a sua sentinela, pois dele procedem os mananciais da vida, e os nossos estão envenenados pelo pecado.
 
-E quanto aos nossos passos, ó Guia eterno? O sábio fala de uma vereda que se torna mais clara como a luz da aurora. Mas nós caminhamos na penumbra, vacilantes. Faz de tua Palavra, não uma lanterna fraca para nossos pés inseguros, mas um farol imenso, um sol do meio-dia que incinere as névoas da dúvida e ilumine com claridade crua e gloriosa o único caminho: Jesus Cristo, *“a sabedoria de Deus”*. Que Ele não seja apenas o alvo distante de nossa jornada, mas o próprio chão sob nossos pés, o ar em nossos pulmões, a luz em nossos olhos. Faz-nos odiar, com um ódio santo, o mal que nos seduz. Quebranta em nós todo amor pelo desvio, toda nostalgia pelo lamaçal de onde fomos tirados.
+Faz da Tua Palavra viva e eficaz não um simples guia para nossos passos, mas a própria estrada sobre a qual caminhamos. Que ela seja uma luz tão intensa e gloriosa que disperse toda a sombra da dúvida e nos mostre, com clareza irresistível, que a Sabedoria tem um nome: Jesus Cristo. Que Ele seja o princípio, o meio e o fim de nosso caminhar. Concede-nos um ódio santo pelo mal, uma repulsa visceral pelo atalho escorregadio, e um amor apaixonado e obediente pela senda reta, ainda que estreita.
 
-Senhor, esta não é oração por mais conhecimento. É um grito por avivamento. Por um derramamento de lágrimas verdadeiras de arrependimento. Por uma rendição incondicional à tua vontade boa, perfeita e agradável. Faz de nossa vida uma prova viva do provérbio: que os *“justos… resplandecem como a luz do dia”*. Que nossa existência, transformada, seja um milagre ambulante, um testemunho lírico da tua sabedoria que salva, guarda e glorifica. Nós nos entregamos, não porque sejamos fortes, mas porque Tu és forte. Nós nos comprometemos, não porque sejamos fiéis, mas porque Tu és fiel. Toma-nos, ó Sabedoria encarnada. Escreve com teu sangue a lei em nossos corações. E que, a partir deste instante, cada batida seja um eco do teu chamado: *“Não desvies os olhos… guarda-os no meio do teu coração.”* Assim seja, em nome dAquele que é o Caminho, a Verdade e a Vida. Amém.
+Portanto, não Te pedimos mais informação, ó Deus, mas transformação. Não buscamos conceitos, mas um coração novo. Que esta oração seja o início de um avivamento em nossa alma, onde a sabedoria celestial, comprada pelo sangue do Cordeiro, se torne nossa própria respiração. Que sejamos conquistados por ela, para que, finalmente, nossos olhos não se desviem, e a Tua lei, gravada não em pedra, mas em corações de carne, nos faça resplandecer como a luz do meio-dia, para a glória do Teu nome eterno.
+
+## Amém

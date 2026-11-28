@@ -12,24 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Reis 17   Ó Deus dos Exílios e das Lágrimas  Senhor, Deus dos céus, que seguras as nações como um vaso na mão do oleiro e que, com um sopro, dispersas os impérios como fo..."
 tags: ["amor", "ansiedade", "medo"]
 ---
-
 # ORAÇÃO
-# 2Reis 17
+<br>
+
+# 2reis 17
+<br>
+
+<br>
 
 ## ***Ó Deus dos Exílios e das Lágrimas***
+<br>
 
-Senhor, Deus dos céus, que seguras as nações como um vaso na mão do oleiro e que, com um sopro, dispersas os impérios como folhas secas ao vento do outono, nós, teus filhos, viemos diante de Ti com o coração pesado, carregando o peso desta crônica antiga e terrível. Lemos, em 2Reis 17, o relato frio de uma queda, o inventário de uma ruína, o atestado de óbito de um reino que carregava Teu Nome. E diante deste espelho sombrio, nós trememos. Porque vemos ali, não apenas a história de Israel, mas o retrato de toda alma que, tendo sido plantada por Ti, escolhe regar suas raízes nos pântanos salgados de deuses estranhos.
+Ó Deus Eterno, Soberano sobre os reinos dos homens, cujo trono está estabelecido acima de toda a história e cujo olhar penetra as páginas sombrias de toda queda, nós nos curvamos diante de Ti. Tu és o Senhor que planta nações e as arranca, que estabelece casas e as dissolve, cujo juízo é um fogo consumidor e cuja paciência é um oceano de misericórdia. Diante de Ti, o relato silencioso e terrível de uma nação desfeita, de uma capital silenciada e de um povo levado cativo, não é mera crônica antiga, mas um espelho divino colocado diante da nossa própria alma. Nós vemos ali a tua mão firme e a nossa fragilidade desesperadora.
 
-Oh, Senhor da Aliança! Como doeu ler que “em tudo seguiram os costumes das nações que o Senhor expulsara de diante dos israelitas”. Eles trocaram o teu jugo suave, o jugo da liberdade gloriosa dos filhos de Deus, pelo pesado jugo de madeira dos ídolos mudos. Trocaram a adoração que enche o espírito pelo ritual que entorpece a consciência. Trocaram a Lei que é perfeita e refrigera a alma, por estatutos que não passavam de sombras vazias, inventados por reis para consolidar seu poder. E o resultado, ó Deus, foi o exílio. A terra vomitou seus habitantes. A cidade santa ficou em silêncio, suas portas arrombadas, seu templo profanado pela indiferença que precede a destruição.
+E assim, com corações expostos por esta Palavra, nós clamamos. Confessamos que também conhecemos o caminho do exílio autoinfligido. Nós também levantamos altares em nossos altos particulares, temendo mais os assírios do nosso tempo—a ansiedade, a insegurança, o clamor dos homens—do que temendo a Ti. Nós mesclamos o culto, servindo-Te com nossos lábios enquanto nossos corações seguem atrás de ídolos mudos, de bezerros de ouro forjados na fornalha da nossa ambição e do nosso medo. Nós lemos a tua Lei, mas, como eles, não a cumprimos. Ó Deus da Aliança quebrada, temos quebrado a aliança. Temos amado mais o cativeiro confortável do que a liberdade exigente dos teus filhos.
 
-Por isso, Senhor, nós clamamos. Não com a voz de quem julga um povo antigo, mas com a voz de quem se reconhece no mesmo precipício. Nós também levantamos colunas nos nossos altos. Nós também tememos a cada rei da Assíria que surge no horizonte—seja o medo do amanhã, a ansiedade que corrói, a busca por segurança em tudo que não és Tu. Nós também misturamos o culto. Adoramos-Te no domingo, e na segunda-feira prostramo-nos diante do bezerro de ouro do sucesso, do ídolo de pés de barro da aprovação alheia, dos postes-ídolos da autossuficiência. Nós conhecemos a tua lei, mas, como eles, “porém não a cumpriram”.
+Portanto, derrama sobre nós o dom das lágrimas santas. Não as lágrimas passageiras de uma emoção superficial, mas o pranto profundo e transformador do verdadeiro arrependimento. Arranca de nós, com a força cirúrgica do Teu Espírito, todo amor residual pelo desterro. Concede-nos um ódio santo pela idolatria sutil que habita nos recantos mais secretos. Faze em nós o milagre que nenhum desastre externo pode realizar: converte a pedra do nosso coração em carne sensível, em ternura para contigo. Pois vemos que mesmo no meio da sentença solene deste capítulo, tua fidelidade brilha—enviaste profetas, advertiste, esperaste. Tua longanimidade é a sombra da cruz projetada sobre a história do juízo.
 
-E assim, Pai de misericórdias, é das cinzas desta história que surge o nosso grito: *Aviva-nos!* Derrama sobre nós, tua igreja, um rio de lágrimas de arrependimento. Não lágrimas teatrais ou passageiras, mas aquela dor santa e profunda que rasga o véu da alma e nos faz ver, com clareza intolerável, o abismo entre a nossa infidelidade e a Tua fidelidade que nem mesmo este capítulo de juízo consegue esconder. Pois mesmo ali, no meio da sentença, Tu enviaste profetas. Tu advertiste. Tu chamaste. Tu esperaste. A tua longanimidade é um milagre maior do que qualquer livramento.
+E assim, após o quebrantamento, realiza o segundo e glorioso milagre. Enche-nos de uma paixão singular e ousada. Não nos permitas viver na mistura mortífera de Samaria, temendo ao Senhor enquanto servimos a nossos próprios deuses. Sê Tu mesmo o nosso terror e o nosso refúgio, para que sejamos, de uma vez por todas, um povo teu, peculiar, zeloso e de boas obras. Que a ruína de Israel não seja nosso epitáfio, mas o solo arado e regado com lágrimas de onde brote, por pura graça, um avivamento de rendição incondicional. Começa este trabalho em nós, para que nossa geração veja, não um povo exilado, mas um povo remido, comprado e trazido para casa pelo sangue do único Rei que Se fez exilado por amor.
 
-Faz de nós, portanto, um povo quebrantado. Arranca de nossos corações, com a força cirúrgica do Teu Espírito, toda raiz de idolatria sutil. Tira de nós o amor pelo cativeiro. Dá-nos um ódio santo pelos ídolos caseiros, pelos altares nos quartos secretos da nossa alma. Converte-nos, não parcialmente, não cosmeticamente, mas de maneira radical e total. Realiza o milagre que nenhum sermão, nenhuma ameaça, nenhuma catástrofe nacional pode realizar: transforma a pedra do nosso coração em carne sensível à Tua voz. Faze-nos amar o teu jugo. Faze-nos encontrar deleite na Tua lei.
-
-E então, Senhor, depois do quebrantamento, depois das lágrimas do verdadeiro arrependimento, realiza o segundo milagre: enche-nos de uma ousadia santa. Assim como enviaste leões aos colonos idólatras de Samaria, envia sobre nós um temor reverente e saudável que purifique a nossa adoração e a nossa vida comum. Faze da Tua igreja, outra vez, uma coluna e firmeza da verdade em meio a uma geração que, como os samaritanos, “temiam ao Senhor, mas também serviam a seus próprios deuses”. Não permitas que vivamos nesta mistura mortífera. Concede-nos a graça de uma rendição incondicional.
-
-Nós te suplicamos, ó Deus do Avivamento, que não olhes para a nossa geração com indiferença. Começa o teu trabalho em nós. Que a história de 2Reis 17 não seja o nosso epitáfio, mas o marco zero de um novo começo. Um começo nascido do gemido, regado pelo pranto, e consumado no fogo do Teu Espírito. Por Cristo, o único Rei que nunca nos exilou, mas que Se fez exilado por nós, para nos trazer de volta para casa. Em Seu Nome oramos, com esperança que brota do próprio juízo.
-
-## Amém.
+## Amém

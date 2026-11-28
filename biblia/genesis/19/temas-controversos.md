@@ -20,17 +20,21 @@ tags: [""]
 <br>
 
 
+
 # Gênesis 19
 
 
 <br>
+
 <br>
+
 
 
 ## ***Sodoma entre Sexualidade, Violência e Justiça: Leituras Difíceis de Gênesis 19***
 
 
 <br>
+
 
 
 Gênesis 19 é um texto de “alta temperatura moral”: ele força o leitor a lidar com violência coletiva, dilemas de proteção familiar, juízo divino e consequências traumáticas pós-resgate.[3]

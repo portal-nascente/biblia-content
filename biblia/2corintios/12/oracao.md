@@ -12,22 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Coríntios 12   O Espinho e a Graça: Uma Oração de Rendição  Senhor, Deus da Aliança, cujo poder se aperfeiçoa na mais absoluta fraqueza, nós viemos a Ti nesta hora com o..."
 tags: ["amor", "batalha", "luto"]
 ---
-
 # ORAÇÃO
-# 2Coríntios 12
+<br>
+
+# 2corintios 12
+<br>
+
+<br>
 
 ## ***O Espinho e a Graça: Uma Oração de Rendição***
+<br>
 
-Senhor, Deus da Aliança, cujo poder se aperfeiçoa na mais absoluta fraqueza, nós viemos a Ti nesta hora com o coração desnudo, como o apóstolo que, outrora, relutou em gloriar-se. Nós, que tanto desejamos os céus, os arrebatamentos, as visões inefáveis, esbarramos, dia após dia, na crueza do chão que pisamos. Nosso espímo anseia pelo terceiro céu, mas nosso corpo, esta tenda frágil, está cravado ao solo por um espinho – uma dor que insiste, uma limitação que humilha, um clamor da carne que nos faz gemer.
+Ó Senhor, Deus Altíssimo, cujo trono está firmado na eternidade e cujo caminho está nas profundezas do mar, nós nos prostramos diante de Ti. Reconhecemos que Teus pensamentos não são os nossos pensamentos, e Teus caminhos são mais altos do que os nossos. Tu escolhes as coisas fracas deste mundo para confundir as fortes, e o que não é, para reduzir a nada o que é. Em Tua soberania insondável, até mesmo um espinho na carne, um mensageiro de Satanás para esbofetear, torna-se o instrumento escolhido para revelar a plenitude do Teu poder. Nós Te adoramos, não por aquilo que removes, mas por aquilo que revelas em meio àquilo que permites.
 
-Ah, Senhor! Quantas vezes temos suplicado, com lágrimas sinceras, que este cálice passe de nós. Imploramos pelo milagre da remoção, pela intervenção espetacular que silencie de uma vez a agonia. Desejamos a força triunfante, a saúde radiante, a vida isenta de qualquer sombra. Queremos o poder, mas recuamos diante do caminho pelo qual ele verdadeiramente flui: a rendição. Como Paulo, suplicamos três vezes, e em resposta, ouvimos não a voz do alívio imediato, mas o sussurro eterno e suficiente: “A minha graça te basta”.
+Eis-nos aqui, Pai, com nossas próprias feridas e limitações clamando por alívio. Nós, como crianças teimosas, suplicamos pela remoção da cruz, pelo caminho mais fácil, pela força que se exibe e se vangloria. Confessamos que temos buscado mais o livramento do que o Libertador, mais a cura do que o Médico, mais o poder do que Aquele sobre quem está escrito: “O poder se aperfeiçoa na fraqueza”. Nossas orações têm sido, tantas vezes, um grito por um escape, quando Tu desejas nos conceder uma fortaleza. Quebra nossa resistência, ó Deus. Derruba as torres de nossa autossuficiência, até que nada nos reste senão um olhar fixo e dependente para o céu, e um ouvido atento à Tua doce e suficiente palavra.
 
-É esta palavra que nos quebra, Pai. É este evangelho paradoxal que transforma nosso pranto em hino. Tu não prometes remover o espinho, mas prometes ser Ti mesmo a força perfeita dentro da ferida aberta. O milagre que clamamos, muitas vezes, não é a cura do corpo, mas a conversão do olhar – deixar de ver a fraqueza como maldição e passá-la a enxergar como o vaso escolhido, rachado e frágil, por onde transborda, em beleza incomparável, o poder do Cristo crucificado.
+Ah, bendita lição aprendida no deserto da necessidade! A graça que basta não é um mero alívio para a dor; é a presença transformadora do próprio Cristo habitando na fraqueza. O espinho, que parecia um obstáculo à obra, torna-se o canal por onde a Tua força se escoa em torrentes. A fraqueza, tão temida e desprezada, é o vaso de barro rachado que melhor deixa transparecer a luz do tesouro que há dentro. Gloriamo-nos, então, não em nossa saúde, mas em nossa enfermidade; não em nossa capacidade, mas em nossa incapacidade. Pois quando estamos mais conscientes de nosso próprio vazio, é então que estamos mais cheios de Ti.
 
-Por isso, hoje, nos rendemos. Não à dor, mas ao Teu propósito nela. Não à fraqueza, mas ao Teu poder que nela habita. Confessamos nossa idolatria pela força autossuficiente, nosso fascínio mórbido pelas aparências de poder, nossa tentativa constante de construir tabernáculos no monte da transfiguração, fugindo do vale onde a sombra da cruz se alonga. Arranca de nós, ó Espírito Santo, este orgulho disfarçado. Converte-nos à alegria humilde dos que se gloriam nas enfermidades, nas necessidades, nas perseguições, porque sabem que, quando estão fracos, então, são verdadeiramente fortes.
+Portanto, aceitamos o espinho, se é essa a Tua vontade. Não com resignação amarga, mas com rendição alegre, sabendo que ele é o professor que nos ensina a depender, o guarda que nos mantém humildes, e o amigo estranho que nos conduz sempre, sempre de volta aos braços da Tua graça suficiente. Que nossas vidas sejam um testemunho vivo deste paradoxo divino: que a verdadeira fortaleza é encontrada no quebrantamento, e a mais alta vitória, na rendição. Assim, em nossa fraqueza, seremos fortes, e Cristo será magnificado.
 
-Faze-nos comunidade deste mistério. Que nossa igreja não seja um palco para super-homens, mas um hospital para pecadores fracos que se sustentam numa única frase: “A minha graça te basta”. Que nosso culto não exalte a performance, mas a dependência. Que nosso testemunho não seja de vidas perfeitas, mas de feridas transfiguradas pela presença de Cristo.
-
-Clamamos por avivamento, Senhor. Mas que seja o avivamento da graça sufocante, que nos desaloja de nossos tronos e nos coloca de joelhos, gratos pelo espinho que nos mantém agarrados à Rocha. Que seja o avivamento do poder que se esvazia, do amor que serve, da fé que descansa não na ausência de luta, mas na certeza da Tua companhia na batalha. Por Cristo, que, sendo forte, fez-se fraco por nós, e na Sua fraqueza na cruz, esmagou a cabeça do forte. Em Seu nome, oramos.
-
-## Amém.
+## Amém

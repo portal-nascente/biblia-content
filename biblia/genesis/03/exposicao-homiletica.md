@@ -17,14 +17,18 @@ tags: ["batalha", "perdao", "medo"]
 
 <br>
 
+
 # Gênesis 3 
 
 <br>
+
 <br>
+
 
 ## ***O Colapso da Inocência e a Gênese do Evangelho***
 
 <br>
+
 
 ## Introdução Contextual
 

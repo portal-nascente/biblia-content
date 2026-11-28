@@ -12,18 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Josué 22   Ó Fogo do Jordão, Ó Cinzas do Altar  Senhor, Deus dos Exércitos, Deus das travessias e das margens, nós, hoje, somos como aqueles homens de Rúben, de Gade e da..."
 tags: ["amor", "batalha"]
 ---
-
 # ORAÇÃO
-# Josué 22
+<br>
+
+# Josue 22
+<br>
+
+<br>
 
 ## ***Ó Fogo do Jordão, Ó Cinzas do Altar***
+<br>
 
-Senhor, Deus dos Exércitos, Deus das travessias e das margens, nós, hoje, somos como aqueles homens de Rúben, de Gade e da meia tribo de Manassés. Estamos do outro lado. A guerra terminou. O som dos clarins cessou. O barulho das pedras de Jericó é apenas um eco na memória. E agora, Senhor, o que nos resta é voltar para casa. Cruzar o Jordão de volta, com as vestes limpas da vitória, mas com o coração pesado de uma pergunta: como viver em paz quando a batalha acabou? Como construir um altar de testemunho quando a tenda do encontro ficou para trás?
+Ó Senhor, Deus de Abraão, de Isaque e de Jacó, Deus que separas águas e firmas os pés de teus escolhidos em terra seca, nós nos prostramos diante de Ti. Contemplamos Tuas obras antigas, o Jordão cortado e o povo passando em procissão solene, e vemos que Tu és o mesmo, ontem, hoje e eternamente. A Ti pertencem as margens de todos os rios, o início e o fim de todas as guerras, e o descanso prometido após a longa jornada. Teu nome é glorificado nas travessias e na fidelidade que não se esquece do irmão, mesmo quando a herança já está assegurada.
 
-Ah, Senhor! Vemos, nas páginas sagradas, o milagre. O milagre não foi apenas a queda dos muros, mas a preservação da unidade. O milagre foi um exército inteiro atravessar o rio em seco para guerrear por seus irmãos, antes de pensar em seu próprio descanso. Foi a fidelidade cumprida até o último suspiro de cansaço. E nós, contemplando esse milagre de fraternidade, choramos. Choramos porque nosso coração conhece mais a desconfiança do que a aliança. Conhece mais o precipício da acusação precipitada do que a ponte da investigação amorosa. Os filhos de Israel quase desembainharam as espadas contra seus próprios irmãos por causa de um altar. Quase transformaram um memorial de fé em um campo de batalha. E isso, ó Deus, é um espelho para nossa alma dividida.
+Eis-nos aqui, ó Deus, com o coração tão propenso ao engano quanto o daqueles príncipes que, vendo um altar, só enxergaram uma traição. Confessamos que a brasa do nosso zelo muitas vezes queima com o fogo estranho da suspeita, e não com as chamas puras do teu amor. Temos corrido à batalha antes de nos curvarmos em investigação; temos brandido a espada da acusação antes de estendermos a mão da comunhão. Ah, Senhor! A nossa paz é frágil, e a nossa unidade, uma tapeçaria que nossas línguas afiadas logo desfiam. Perdoa-nos. Perdoa-nos por quase transformar monumentos de memória em campos de morte, por ver rivais onde colocaste irmãos, por profanar, com nossa desconfiança, o altar do testemunho.
 
-Nós te suplicamos, ó Fogo que consome o holocausto: aviva-nos! Não permitas que o descanso se torne acomodação. Não permitas que a distância geográfica se transforme em distância espiritual. Que o altar que construímos, Senhor, seja sempre e apenas um *testemunho*. Como aquele altar à beira do Jordão, chamado “Ed”: “Foi testemunha entre nós que o Senhor é Deus”. Que nada em nossa vida, em nossa adoração, em nossa prática, seja um rival à tua tenda, ao teu único altar que está onde tu estabeleceste o teu nome. Arranca de nós, com mão firme e amorosa, qualquer ídolo de aparência piedosa. Qualquer prática que, embora bem-intencionada, erga um muro de separação onde tu construíste uma ponte de sangue.
+Ó Fogo eterno, que desces para consumir o sacrifício aceitável, acende em nós um novo ardor! Não um ardor de contenda, mas de santo temor por tua unidade. Que o memorial que erguemos com nossas vidas grite, silenciosa e perpetuamente, apenas isto: “Foi testemunha entre nós que o Senhor é Deus”. Que nada em nossa adoração, em nossos costumes, em nossas tradições, seja erguido para rivalizar com o teu único altar, que é Cristo Jesus. Arranca de nós toda pedra de tropeço, mesmo que tenha a forma de um sagrado princípio, se ela for usada para ferir um membro de teu corpo. Concede-nos o milagre da percepção terna, o espírito de Fineias, que foi perguntar antes de guerrear.
 
-Senhor, clamo por um milagre. O milagre da percepção. O milagre que levou Fineias e os príncipes a irem primeiro perguntar, antes de atacar. Derrama sobre tua igreja esse espírito de sabedoria e de temor. Que nossa zelo por ti nunca seja o combustível da discórdia fraternal, mas o azeite que mantém a lâmpada da unidade acesa. Rendemos a ti nossa justiça própria, nossa ânsia por julgar as intenções alheias, nossa precipitação em condenar o que não compreendemos. Toma nosso coração, como tomaste o coração daquelas tribos, e transforma-o em um altar vivo, um memorial permanente de que a tua graça nos alcançou do outro lado do Jordão, nos trouxe através da batalha, e nos mantém unidos, não por força de lei, mas pelo vínculo indestrutível do teu pacto.
+E assim, Pai de misericórdia, ensina-nos que a guerra mais crucial já findou no madeiro do Calvário. O Jordão final foi atravessado por nosso Sumo Sacerdote. Agora, nesta margem da graça, nossa única batalha é manter o testemunho puro. Que nossas vidas, unidas, sejam esse “Ed” permanente, um monte de pedras comum que, para os olhos da fé, proclama ao mundo passante e às gerações futuras: Vede! O Senhor é Deus. A sua fidelidade é a nossa paz, o seu sangue o nosso vínculo, o seu amor a nossa única e suficiente lei. Que este testemunho, e nada mais, seja a herança que deixamos na margem do rio, até o dia da travessia final.
 
-Faz-nos ver, Pai, que a maior guerra já foi vencida no Calvário. E que agora, no nosso “lado” do rio, nossa missão é erguer, com nossas vidas, um “Ed” para as gerações futuras. Um testemunho claro, límpido, inconfundível, de que o Senhor é Deus. Nem mais, nem menos. Apenas isso. E que isso seja o bastante para incendiar o mundo com a verdade do teu amor. Em nome de Jesus, o nosso verdadeiro e definitivo Altar, Amém.
+## Amém

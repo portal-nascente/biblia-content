@@ -12,24 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Êxodo 19  O Fogo do Monte e o Coração de Argila  Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos aproximamos, não de um monte que se podia tocar, que ardia em fogo, e..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# Êxodo 19
+<br>
+
+# Exodo 19
+<br>
+
+<br>
+
 ## ***O Fogo do Monte e o Coração de Argila***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Jacó, nós nos aproximamos, não de um monte que se podia tocar, que ardia em fogo, envolto em trevas, tempestade e voz de trombeta, mas do teu trono de graça, com o coração estremecido pela mesma santa reverência. Lemos sobre aquele dia, em que a terra tremeu e os céus desceram até o Sinai, e nossa alma clama: faze isso de novo, ó Deus. Não com terremotos visíveis, mas com um tremor invisível e mais profundo, que abale os alicerces de nossa complacência, que derrube os ídolos silenciosos que erguemos em nossos altares internos. Aviva-nos! Começa em mim.
+Ó Senhor Deus, nosso Pai e nosso Rei, nós nos prostramos diante de Ti com um temor que é filho do amor, e com uma reverência que nasce do assombro. Tu és o mesmo que cobriu o monte em fumo e fez toda a montanha tremer violentamente, cuja voz era como trombeta sobre-humana, fazendo estremecer até os limites do céu e da terra. Nós, que vivemos sob uma dispensação de graça mais suave, não ousamos esquecer que Tu ainda és um fogo consumidor. Nós nos aproximamos, não com leviandade, mas com os pés descalços da alma, reconhecendo que o lugar onde estamos é terra santa. Tua majestade nos esmaga, e Tua santidade nos revela nossa profunda impureza.
 
-Tu disseste ao teu povo: “Vocês viram o que fiz ao Egito e como os transportei sobre asas de águia e os trouxe para junto de mim.” Hoje, Senhor, nós vimos menos. Vimos a rotina. Vimos a fé como herança cultural, e não como fogo consumidor. Esquecemos o milagre do resgate. Por isso, clamamos: mostra-nos outra vez a tua mão poderosa. Traz-nos para junto de Ti, não como espectadores de uma história antiga, mas como participantes assombrados de um êxodo contínuo, libertos do egito do nosso próprio pecado, carregados sobre as mesmas asas eternas. Que a memória do teu livramento seja o combustível do nosso louvor e a raiz do nosso temor.
+Eis que clamamos a Ti desde o vale de nossa condição comum, desde a planície árida de nossos corações ressequidos. Nós vimos os teus feitos poderosos registrados, ouvimos o eco distante do trovão do Sinai, e nossas almas definham de saudade por um vislumbre real da Tua glória. Aviva a Tua obra, ó Senhor! Não permitas que a memória do teu poder se torne mera lenda para nossos filhos. Faze-nos ver, sentir e tremer diante do teu fogo santo outra vez. Derrama sobre esta geração um espírito de quebrantamento, que a rotina religiosa seja varrida pelo vento impetuoso da Tua presença, e que cada coração seja sacudido até seus alicerces. Nós somos argila, ó Oleiro; molda-nos pelo tremor da Tua mão.
 
-“Agora, se me obedecerem fielmente e guardarem a minha aliança, vocês serão o meu tesouro pessoal dentre todos os povos.” Esta palavra, esta proposta sublime e tremenda, ecoa em nossos ouvidos. Nós a ouvimos, Pai, e confessamos: temos sido infiéis. Temos tratado a aliança como um contrato vantajoso, e não como um laço de sangue e amor. Temos buscado ser tesouro nos cofres do mundo, e não no bolso do Rei. Arrependemo-nos. Rasga o nosso coração de pedra, este coração que resiste à obediência fiel, e dá-nos um coração de carne, sensível, quebrantado, pronto a dizer “sim” antes mesmo de ouvir o mandamento. Queremos ser teu povo peculiar, não por mérito, mas por misericórdia; não por fama, mas por consagração.
+Aqui está o mistério sublime e terrível: aquele fogo que afastava, foi o mesmo que chamou para perto. A santidade que pune é a santidade que purifica. Tu estabeleceste limites para proteger o povo da morte, e em Tua graça infinita, enviaste Teu Filho para transpor todos os limites, carregando a morte em nosso lugar, para que pudéssemos ser trazidos para bem perto. Portanto, que o temor do Sinai nos conduza diretamente à cruz do Calvário. Que o tremor diante da Lei nos lance nos braços do Evangelho. Faze com que o fogo que não consome o arbusto, consuma em nós todo o entulho do eu, toda a palha da hipocrisia, até que apenas Cristo permaneça, a esperança da glória.
 
-O monte estava em limites marcados, sob pena de morte. A santidade era uma cerca. Hoje, pela cruz, o acesso está aberto. Mas, ó paradoxo da graça, esse acesso nos chama a uma santidade ainda mais radical, não da carne, mas do espírito. Tememos, Senhor, que tenhamos trocado a cerca de pedra por uma liberdade licenciosa. Purifica-nos. Santifica-nos. Que o teu fogo, que não consome o arbusto, consuma em nós toda a palha da hipocrisia, da indiferença e do amor próprio. Que sejamos lavados, como aqueles homens e mulheres ao pé do monte, não apenas com água, mas com a tua palavra e o teu Espírito.
+E assim, transformados pelo tremor e lavados pelo sangue, faze de nós o que prometeste àquele povo ao pé do monte: um reino de sacerdotes, uma nação santa. Não para nosso isolamento orgulhoso, mas para nossa entrega total. Que cada vida se torne um altar onde o fogo do teu amor arda continuamente, e de onde suba o incenso da intercessão por um mundo perdido. Que sejamos Teu tesouro peculiar, ostentando não ouro ou prata, mas o caráter refletido de Cristo, para que o mundo, vendo nossas boas obras, glorifique a Ti, nosso Pai que estás nos céus. Em nome de Jesus, o Mediador da Nova Aliança, oramos. Amém.
 
-Fala, Senhor, pois os teus servos ouvem. Fala no trovão da tua autoridade, para que as filosofias vãs desmoronem. Fala na brisa leve da tua consolação, para que o coração desanimado reencontre a esperança. Faze de nós um reino de sacerdotes. Não para ostentar um título, mas para carregar, com lágrimas e intercessão, o peso de um mundo que não te conhece. Faze de nós uma nação santa. Não para o isolamento farisaico, mas para a irradiação do teu caráter em cada esquina escura desta geração.
-
-Ouve o clamor que sobe, não do Sinai, mas de milhares de corações dispersos que anseiam por avivamento. Começa comigo. Começa com um fogo no altar da minha adoração, com uma obediência inegociável na minha vida privada, com uma paixão desmedida pela tua glória. Que a nuvem da tua presença, densa e impressionante, desça sobre a tua Igreja outra vez. Não para nos entretermos com fenômenos, mas para nos prostrarmos em rendição incondicional.
-
-Nós te aguardamos, ó Deus do Sinai e do Gólgota. O teu povo, reunido ao pé do monte da graça, suplica: vem, fala, transforma, incendeia. Para que o mundo, vendo um povo lavado, consagrado e ardente, creia que Tu, de fato, estás no meio de nós.
-
-Em nome daquele que mediou uma aliança melhor, com sangue mais precioso, Jesus Cristo, o Amém.
-## Amém.
+## Amém

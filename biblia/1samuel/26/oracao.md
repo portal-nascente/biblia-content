@@ -12,15 +12,21 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Samuel 26  A Lança na Colina e o Coração no Chão  Senhor, Deus de Abraão, de Isaque e de Jacó, Deus que vê nas colinas áridas de Zife e nos vales escuros da alma humana,..."
 tags: ["esperanca", "fe"]
 ---
-
 # ORAÇÃO
-# 1Samuel 26
+<br>
+
+# 1samuel 26
+<br>
+
+<br>
+
 ## ***A Lança na Colina e o Coração no Chão***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Jacó, Deus que vê nas colinas áridas de Zife e nos vales escuros da alma humana, nós viemos até Ti nesta hora. Viemos como Davi, perseguido e errante, com o coração partido entre a justiça que clama e a misericórdia que treme. Ele estava ali, Senhor, na escuridão que precede a aurora, diante do rei adormecido, da lança cravada no chão, da vida de seu inimigo entregue em suas mãos. E ele recuou. Não pela fraqueza do braço, mas pela força de um coração que ainda Te temia. Nós, porém, contemplamos este milagre silencioso e nossas almas se envergonham. Quantas vezes, ó Deus, temos a lança do ressentimento em nossa mão, a oportunidade da vingança à nossa frente, e a empunhamos com fúria santa, justificando nosso golpe com os hinos que cantamos e as doutrinas que professamos? Nossas guerras são santas, nossos ódios são justos, e nossas lanças estão sempre afiadas. Aviva-nos, Senhor! Arranca de nossos punhos cerrados esta lança de ferro frio e substitui-a pelo cálice do perdão, pesado e doce.
+Ó Deus Eterno, Soberano sobre reis e fugitivos, cujo olhar penetra a escuridão dos acampamentos e a escuridão mais profunda do coração humano. Nós Te adoramos, pois Tu és o Deus que coloca a lança do poder nas mãos de um homem e, ao mesmo tempo, planta no seu peito o temor santo que o impede de usá-la. Tu és o Juiz de toda a terra, que conduzes Teus servos por caminhos de provação, para que a glória da Tua graça brilhe no momento em que a vingança humana é contida. Nós nos curvamos diante de Tua sabedoria insondável, que ordena os passos tanto do perseguido quanto do perseguidor, para cumprir Teus desígnios perfeitos.
 
-Ah, Pai de misericórdias! Aquele homem, fugitivo e caçado, olhou para Saul e viu não apenas o tirano, mas o “ungido do Senhor”. Ele viu uma dignidade que a crueldade não havia apagado, uma consagração que a insanidade não havia revogado. Ele honrou em Saul aquilo que Tu mesmo havias estabelecido, ainda que o vaso estivesse rachado. E nós, que nos chamamos pelo Teu nome, como temos tratado os Teus ungidos? Como temos tratado a imagem de Deus no nosso irmão que nos ofende, no líder que falhou, no diferente que nos assusta? Nossas palavras são lanças, nossos olhares são dardos, e nossos corações são acampamentos fortificados de mágoa. Derrama sobre nós um rio de lágrimas verdadeiras, aquelas que não nascem da autopiedade, mas da horrível e bela visão da nossa própria capacidade para o mal. Faze-nos ver, no rosto de quem nos persegue, o reflexo desfigurado do Teu Ungido maior, Cristo Jesus, que, tendo em suas mãos todo poder, entregou-se sem defesa à nossa lança de ódio.
+Senhor, nós confessamos que nossa natureza é contrária à de Davi naquela colina. Enquanto ele viu o "ungido" e recuou, nós vemos apenas o "inimigo" e avançamos. Nossas mãos estão sempre prontas para empunhar a lança do ressentimento, para cravar no chão o estandarte de nossa justiça própria. Nossas palavras são armas afiadas, e nosso coração, um acampamento fortificado de mágoa. Ah, Pai! Derrama sobre nós o espírito de humildade que vê, no rosto daquele que nos fere, uma dignidade que Tu mesmo concedeste. Quebranta nosso orgulho, para que, diante da tentação do triunfo fácil, nós fujamos – não por covardia, mas por uma coragem sublime que prefere a integridade da consciência ao sucesso manchado. Ensina-nos a depor as armas.
 
-Por isso clamamos, ó Deus do impossível. Clamamos por um milagre que não seja espetáculo, mas transformação. O milagre de um coração que, como o de Davi, prefere a fuga honrosa ao triunfo manchado. O milagre de uma alma que valoriza mais a consciência limpa diante de Ti do que a coroa conquistada sobre os escombros da integridade. Nós nos rendemos, Senhor. Rendemos nossa justiça própria, nossa defesa astuta, nosso direito de retaliação. Toma a nossa causa. Sê Tu o nosso escudo e o nosso galardão, como foste para Davi. Que a colina de Zife, lugar de traição e emboscada, se torne, em nossa vida, o monte onde aprendemos a depor as armas e confiar. Aviva Tua Igreja, Senhor. Converte-nos do íntimo. Que o mundo olhe para uma comunidade de pessoas que, tendo a lança na mão, escolhem cavar no chão um poço de perdão, e na colina do confronto, plantam uma semente de paz. Em nome Daquele que, sendo inocente, se deixou traspassar por nossas transgressões, Jesus Cristo, oramos.
+E assim, ó Deus, nós aprendemos que a verdadeira vitória não está em tomar a coroa, mas em renunciar ao golpe. A colina de Zife, lugar de traição e emboscada, torna-se o altar onde a obediência é mais doce que o triunfo. O coração no chão, quebrantado e dependente, é o trono de onde Tu verdadeiramente governas. Que a Igreja seja este povo peculiar, que, tendo o poder de ferir, escolhe cavar no chão um poço de perdão. Que o mundo espantado veja em nós o reflexo do Ungido maior, Cristo Jesus, que, tendo a legião de anjos à Sua disposição, entregou-Se sem defesa à nossa lança de ódio, para nos conquistar com um amor que desarma. Nós Te confiamos nossa causa, nosso direito, nossa vingança. Sê Tu o nosso escudo e galardão supremo.
 
-## Amém.
+## Amém

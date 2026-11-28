@@ -12,21 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Josué 19  Ó Terra da Promessa, Ó Coração Adormecido  Senhor, Deus de Abraão, de Isaque e de Jacó, Deus que juraste com juramento, nós Te contemplamos, nesta página silenci..."
 tags: ["amor", "batalha", "medo"]
 ---
-
 # ORAÇÃO
-# Josué 19
+<br>
+
+# Josue 19
+<br>
+
+<br>
+
 ## ***Ó Terra da Promessa, Ó Coração Adormecido***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Jacó, Deus que juraste com juramento, nós Te contemplamos, nesta página silenciosa da herança, e nossos olhos se enchem de lágrimas. Diante do relato meticuloso de sortes, de limites, de cidades e de aldeias, diante desta geografia sagrada do capítulo dezenove de Josué, onde as tribos de Simeão, de Zebulom, de Issacar, de Aser, de Naftali e de Dã recebem, enfim, seu quinhão na Terra da Promessa, nosso espírito se prostra. Vemos a fidelidade metódica do cumprimento, a exatidão da Tua palavra, e choramos. Choramos porque a herança foi distribuída, as fronteiras foram traçadas, os nomes foram escritos, mas, ó Deus, quantos de nossos corações ainda peregrinam num deserto interior, indecisos, não conquistados, habitando em tendas de inquietação quando já nos foi dada uma cidade?
+Ó Deus Eterno, Jeová dos Exércitos, cuja palavra é um decreto imutável e cuja promessa é um juramento inabalável, nós Te adoramos. Diante do relato sagrado da herança distribuída, da terra repartida por sorte, nós contemplamos Tua fidelidade meticulosa. Tu és o Deus que traça limites com o fio de prumo da Tua justiça e que dá a cada tribo sua porção designada. Nós nos prostramos, não apenas diante da geografia de Canaã, mas diante da soberania do Teu coração, que cumpre, até o último detalhe, o que jurou aos patriarcas. A terra descansou da guerra, mas o nosso espírito não encontra descanso, pois vê a Tua obra consumada e nosso próprio coração ainda errante.
 
-Nós Te vemos, ó Jeová, a repartir terras com régua e compasso de fogo, a dar a Simeão porções no meio de Judá porque a sua parte era pequena demais. Tu, que és o Senhor da porção justa, o Deus que vê o que é pouco e o faz bastar, olha para nossa mesquinhez. Nós clamamos por vastidões, por impérios, por glórias visíveis, e Tu nos chamas a possuir, com gratidão e coragem, o lote que saiu para nós das Tuas mãos. A tribo de Dã, Senhor, não pôde reter a sua costa; os amorreus a pressionaram, e ela foi buscar herança longe, ao norte. Quantas vezes, pressionados pelo inimigo, nós fugimos do campo de batalha que Tu nos designaste! Abandonamos a herança difícil pela conquista aparentemente mais fácil, e trocamos o Teu chamado por um refúgio de nossa própria autoria. Perdoa-nos, ó Deus. Perdoa nossa fuga. Dá-nos o espírito de Calebe, que mesmo aos oitenta e cinco anos clamava pelo monte dos anaquins, porque confiava em Ti.
+Ah, Senhor! Confessamos nossa pobre condição. Temos o título da herança, a escritura selada com sangue, e ainda assim vivemos como estrangeiros em nossa própria alma. Como a tribo de Dã, pressionada, fugimos do campo de batalha que Tu designaste, buscando uma conquista mais fácil longe da Tua presença. Perdoa nossa covardia, Pai. Perdoa esta insensatez que negocia com os gigantes da dúvida e habita em tendas de inquietação, quando nos foi dada uma cidade com fundamentos. Nós clamamos por vastidões de glória humana, enquanto desprezamos o quinhão santo, a porção justa que saiu das Tuas mãos para nós. Acorda nosso coração adormecido deste letargo mortal!
 
-Esta narrativa seca de nomes — Bete-Semes, Eltolade, Hazar-Susa, Ir-Semes — é para nós um espelho. Cada nome é uma oportunidade de posse, uma cidade a ser habitada, um vale a ser cultivado para a Tua glória. E nós, Senhor? Quantas cidades interiores, prometidas por Ti, ainda estão ocupadas por gigantes do medo, da incredulidade, do pecado acariciado? Nós temos o título de propriedade, a escritura assinada com o sangue do Cordeiro, e ainda assim vivemos como inquilinos precários em nossa própria alma, negociando com os antigos moradores. Isso é insensatez! Isso é incredulidade!
+Contemplamos estes nomes — Bete-Semes, Hazar-Susa — e cada um é um sermão mudo, uma acusação solene à nossa negligência. Cada nome é uma cidade da promessa dentro de nós, ainda ocupada por inimigos acariciados. A herança foi dada, mas a posse foi negligenciada. Oh, fere nossa alma com este contraste! Que a narrativa seca destes limites seja como um açoite divino para nos expulsar da complacência. Não nos deixes ser meros leitores do testamento, mas soldados que ocupam o território. Concede-nos o espírito de Calebe, que mesmo na velhice clamava pelo monte dos gigantes, pois confiava que a presença do Senhor era a sua posse segura.
 
-Por isso, hoje, clamamos por um avivamento que não seja apenas emoção, mas *posse*. Um mover do Teu Espírito que seja como a espada de Josué, demarcando, conquistando, expulsando. Arranca de nós, Pai, esta passividade letárgica que aceita a promessa no papel mas se recusa à luta pela sua posse prática. Incendeia nosso coração com o fogo santo do Teu zelo. Que as sortes já lançadas — a nossa salvação, a nossa filiação, o Teu Espírito em nós — não sejam meros registros num rolo antigo, mas a realidade pulsante de cada dia. Que cada “nome” de nossa vida — nosso lar, nosso trabalho, nossos pensamentos, nossos afetos — seja, de fato, uma Hazor ou um Megido conquistado para o reino do Teu Filho.
+E assim, ó Deus, vemos que a maior tragédia não é a promessa não dada, mas a promessa não apropriada. A tua fidelidade em dar realça a nossa infidelidade em possuir. Portanto, incendeia-nos com um zelo santo. Que o Teu Espírito, como a espada de Josué, demarque em nossas vidas o que é Teu. Expulsa todo o amorreu da nossa preguiça. Toma cada vale do nosso medo e cada colina da nossa ambição egoísta, e planta ali a Tua bandeira. Faze desta oração não um mero suspiro, mas o primeiro grito de guerra de um coração que, finalmente, decide sair do deserto da indecisão e marchar, em Teu Nome, para possuir a terra gloriosa da obediência plena. Pois Tu és a nossa Herança, e fora de Ti só há exílio.
 
-Faz de nós, ó Deus, não meros herdeiros que leem um testamento, mas soldados que ocupam um território. Dá-nos lágrimas de arrependimento por toda terra não conquistada, por toda cidade entregue ao inimigo por covardia ou comodidade. E, assim como deste a Cidade de Refúgio, a santa Hebrom, a Calebe por herança perpétua, dá-nos a graça de lutar, com fé obstinada, pela porção que Tu mesmo, com amor eterno, sorteadas para nós antes da fundação do mundo. Nós nos rendemos. Toma nosso mapa. Sê Tu o nosso Guia e Conquistador.
-
-Em nome dAquele que é a nossa verdadeira e definitiva Herança, Jesus Cristo, oramos.
-
-## Amém.
+## Amém

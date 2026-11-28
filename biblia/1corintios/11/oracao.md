@@ -12,20 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Coríntios 11   Ó Pão Partido, Ó Cabeça Ferida  Senhor, nós nos aproximamos de Ti com o coração em frangalhos, contemplando a sublime e terrível ordem que deste à Tua Igre..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# 1Coríntios 11
+<br>
+
+# 1corintios 11
+<br>
+
+<br>
 
 ## ***Ó Pão Partido, Ó Cabeça Ferida***
+<br>
 
-Senhor, nós nos aproximamos de Ti com o coração em frangalhos, contemplando a sublime e terrível ordem que deste à Tua Igreja. Diante das palavras do apóstolo, que ecoam como um trovão em nossa consciência adormecida, nós nos vemos não na glória de Corinto, mas na desordem de nossos próprios altares. Nós, que nos reunimos em Teu nome, muitas vezes o fazemos para nosso próprio juízo. Porque, ó Cristo, nós comemos e bebemos indignamente, esquecendo que o cálice que abençoamos é a comunhão do Teu sangue, e o pão que partimos é a comunhão do Teu corpo. Nós nos examinamos tão pouco, Senhor. Examinamos os outros, o mundo, as doutrinas alheias, mas raramente nos curvamos sob o teu olhar santo para discernir o próprio corpo, para ver se ainda estamos na fé, se ainda amamos, se ainda nos humilhamos sob a Tua poderosa mão.
+Ó Senhor, Deus Altíssimo, cuja santidade é um fogo consumidor e cuja graça é um mistério insondável, nós nos achegamos a Ti com temor e tremor. Contemplamos a Tua mesa, instituída pelo Teu Filho, e vemos nela não apenas um memorial, mas um espelho que reflete a glória do Teu amor e a profundidade da nossa miséria. Tu nos chamas à comunhão, mas também ao exame; à festa, mas também ao juízo. Nós nos prostramos diante de Ti, reconhecendo que és um Deus de ordem e de profunda reverência, e que Te aproximas daqueles que têm o coração contrito e humilde.
 
-Nós clamamos por avivamento, mas tememos o fogo que consome a palha. Desejamos o milagre, mas recuamos da cirurgia divina que ele requer. Este capítulo, Senhor, é um espelho que mostra nossa verdadeira face: uma igreja que discute símbolos enquanto profana a substância; que se preocupa com as aparências da devoção enquanto o coração permanece longe de Ti. Nós nos dividimos em facções à Tua mesa! Nós desonramos os mais pobres no próprio ato que deveria proclamar nossa unidade no Teu sacrifício. Perdoa-nos, ó Cabeça da Igreja. Perdoa nossa irreverência sacrílega. Nós tratamos a Santa Ceia como um rito comum, e não como um encontro com o Rei crucificado. Nós bebemos juízo para nós mesmos porque não discernimos o Teu corpo, não vemos a Igreja como Tua noiva amada, não nos vemos como membros uns dos outros, necessitados e interdependentes.
+E assim, com lágrimas no coração, confessamos nosso pecado. Temos profanado o sagrado, ó Cabeça ferida. Temos nos aproximado do Teu corpo partido e do Teu sangue derramado com leviandade, com corações divididos por contendas e inchados de orgulho. Examinamos o irmão e negligenciamos examinar a nós mesmos. Desejamos a bênção, mas fugimos da disciplina que a prepara. Bebemos do cálice da comunhão sem discernir o Teu corpo, a Igreja, e assim, bebemos juízo para as nossas próprias almas. Perdoa-nos, ó Salvador. Arranca de nós esta cegueira insolente que trata os símbolos da Tua paixão como um mero rito, e não como um encontro vivo com o Rei que morreu.
 
-Por isso, hoje, nós nos derramamos diante de Ti. Não pedimos primeiro por espetáculos, mas por lágrimas. Não suplicamos por sinais externos, mas pelo milagre interno do quebrantamento. Arranca de nós, Espírito Santo, todo o orgulho que nos faz contender por primazia, toda a indiferença que nos cega para o irmão que sofre, toda a leviandade que nos faz abordar os teus mistérios com um coração não preparado. Queremos o avivamento que começa no chão do cenáculo, no silêncio do autorreconhecimento, no grito surdo do arrependimento. Batiza-nos numa nova reverência, uma santa e amorosa tremedeira diante da Tua majestade graciosa, revelada no pão partido e no vinho derramado.
+Portanto, suplicamos, ó Espírito de graça, pelo milagre do verdadeiro quebrantamento. Não nos dês um avivamento de emoções superficiais, mas um avivamento de consciências despertas e corações purificados. Que a sombra da cruz cubra nossa assembleia. Que cada migalha do pão nos fira com a memória do Teu corpo moído por nossas transgressões. Que cada gota do vinho nos lembre que o preço da nossa comunhão foi o Teu sangue inocente. Ensina-nos a temer-Te com um temor amoroso, a honrar-Te com uma reverência santificada.
 
-Faze-nos ver, Senhor Jesus, a sombra da cruz sobre cada elemento. Que cada grão de trigo moído nos fale do Teu corpo ferido por nós. Que cada gota do fruto da videira espremida nos lembre do Teu sangue vertido para remissão de nossos pecados. E ao discernirmos o Teu corpo, que discernamos também o corpo que és Tu, a Igreja. Que nossa comunhão na mesa seja o selo visível de uma comunhão invisível de amor, de perdão, de cuidado mútuo, de submissão humilde a Ti, nossa única Cabeça.
+E eis o mistério sublime: esta mesa de juízo é também a mesa da mais profunda graça. Aquele que nos examina é o mesmo que foi partido por nós. A disciplina que nos assusta é a ferramenta do Teu amor para nos salvar da condenação final. Assim, ó Pão da Vida, nós nos lançamos sobre a Tua misericórdia. Recebe-nos, não por nossa dignidade, mas pela Tua; cura nossas divisões no Teu corpo único; e que desta confissão e deste receber, nasça em nós uma união santa e um amor fervoroso que glorifique o Teu nome, até o dia em que nos assentes à Tua mesa no Teu reino eterno. Amém.
 
-Senhor, rendemo-nos. Não há mais argumento que valha, não há mais glória própria a defender. Aqui estamos, culpados e necessitados, aos pés da Tua cruz, estendendo mãos vazias para receber o Teu dom. Aviva-nos! Começa o milagre em mim. Começa o milagre em nós. Que desta mesa de humilhação e graça nos levantemos não para condenação, mas para salvação, curados, unidos, e irrevogavelmente Teus. Em nome de Jesus, o Pão da Vida partido por nós.
-
-Amém.
+## Amém

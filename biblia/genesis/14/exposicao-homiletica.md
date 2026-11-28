@@ -17,14 +17,18 @@ tags: ["batalha", "esperanca", "solidao"]
 
 <br>
 
+
 # Gênesis 14
 
 <br>
+
 <br>
+
 
 ## ***A Guerra dos Reis e a Bênção do Altíssimo: Soberania, Resgate e o Sacerdócio Eterno em Gênesis 14***
 
 <br>
+
 
 ## Texto-base: Gênesis 14:1-24
 ## Eixo Teológico: A irrupção do caos político-militar no mundo da promessa, e a resposta paradigmática da fé que combate não por poder próprio, mas em nome da justiça e da aliança, sendo reconhecida e abençoada por uma figura enigmática que transcende a história e aponta para a mediação cósmica de Cristo.

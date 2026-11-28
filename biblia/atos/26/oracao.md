@@ -12,24 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  Atos 26   Ó Fogo que Não se Apaga  Senhor, nós nos prostramos diante de Ti, não como espectadores de uma história antiga, mas como mendigos de um mesmo milagre. Aqui, nest..."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
+<br>
+
 # Atos 26
+<br>
+
+<br>
 
 ## ***Ó Fogo que Não se Apaga***
+<br>
 
-Senhor, nós nos prostramos diante de Ti, não como espectadores de uma história antiga, mas como mendigos de um mesmo milagre. Aqui, nesta sala do tribunal, diante de reis e governadores, um homem acorrentado fala com a liberdade dos céus. Paulo, teu servo, não defende sua vida; ele desfere, com palavras que são flechas de fogo, o relato de uma colisão que ainda estremece os alicerces do tempo. E nós, Senhor, olhamos para nossas vidas acomodadas, para nossa fé domesticada, e clamamos: onde está o estrondo do cavalo que nos derrubou no chão da estrada de Damasco? Onde está a luz que cega, a voz que despedaça todas as nossas certezas e nos chama pelo nome, atribuindo-nos um destino que não ousamos sonhar?
+Ó grande Deus de Abraão, Isaque e Jacó, nós nos curvamos diante da majestade da Tua revelação. Tu és o Deus que interrompe jornadas, que derruba cavaleiros de seus corcéis de arrogância com um clarão de verdade celeste. Nós Te adoramos, não como uma ideia distante, mas como o Fogo consumidor que apareceu a Paulo na estrada, o Juiz vivo diante de quem reis e prisioneiros se igualam em absoluta necessidade. A Tua voz ainda ecoa através dos séculos, desafiando as cortes deste mundo, transformando cadeias em plataformas e defesas pessoais em proclamações ousadas do Teu Evangelho. A Tua glória enche esta página sagrada e o ar que respiramos agora.
 
-Nós te confessamos, ó Deus, que temos vivido de memórias. Celebramos a conversão de Paulo em nossos púlpitos, mas tememos a violência graciosa de tua intervenção. Falamos de “abertura de olhos” como metáfora, mas evitamos o clarão que revela a feiura de nossa justiça própria e a glória insuportável de tua face. Como Agripa, ouvimos o testemunho e sentimos o leve empurrão do Espírito, mas recuamos, com um sorriso intelectual, para a zona segura da “quase-persuasão”. Perdoa-nos, Pai. Perdoa-nos por preferirmos as correntes da rotina à liberdade arriscada da obediência que diz: “Não fui desobediente à visão celestial”.
+E assim, com temor e tremor, confessamos nossa pobreza de espírito. Temos ouvido o testemunho, como o rei Agripa, e nos contentamos com uma quase-persuasão, um assentimento intelectual que não custa nada e não muda nada. Vivemos de relatos alheios, de uma fé de segunda mão, enquanto nossos corações anseiam secretamente pela segurança de nossas próprias estradas para Tarso. Perdoa-nos, ó Senhor, por temermos mais a interrupção divina do que a condenação eterna. Perdoa-nos por preferirmos as correntes confortáveis da rotina religiosa à liberdade gloriosa e perigosa de sermos derrubados pela Tua graça. Nós somos mendigos à beira da estrada, clamando não por esmolas, mas por um encontro que nos deixe cegos para tudo, exceto para a visão de Cristo.
 
-Por isso, hoje, não pedimos conforto. Não pedimos entendimento. Clamamos por colisão. Clamamos por avivamento. Derrama sobre tua Igreja, outra vez, esse espírito de testemunho intrépido que transforma tribunais em púlpitos e correntes em credenciais. Que não nos contentemos em dizer “creio”, mas que sejamos constrangidos, como Paulo, a proclamar: “Creio, ó rei!” diante de qualquer poder, qualquer moda, qualquer filosofia que se levante contra o conhecimento de Cristo. Arranca-nos da mesmice, Senhor. Tira-nos da estrada confortável de Tarso e colide conosco na estrada desnorteante de Damasco. Faze-nos ver, de repente, que perseguir os teus santos é perseguir a Ti mesmo, e que a única vida que vale a pena é a que é perdida e reencontrada no chão, sob o peso de tua glória.
+Portanto, não Te pedimos hoje paz ou sossego. Nós Te imploramos por colisão. Por uma sagrada violência que despedace nossa autossuficiência. Derrama sobre Tua igreja adormecida esse mesmo espírito de testemunho intrépido que fez de um prisioneiro o verdadeiro juiz no tribunal. Constrange-nos a não apenas crer em silêncio, mas a proclamar diante de qualquer trono ou tendência: "Creio, ó rei!" Arranca-nos da estrada larga da conveniência e encontra-nos na estrada estreita de Damasco, onde a única direção que resta é a que Tu ordenas. Faze-nos ver, de uma vez por todas, que perseguir a Tua vontade é a única liberdade, e que a verdadeira vida só começa quando somos deixados prostrados e dependentes no chão da Tua soberana misericórdia.
 
-Que este capítulo não seja apenas um registro, mas um profético. Que a oração de Paulo por seus ouvintes – “que todos se tornem como eu sou, exceto estas correntes” – seja o grito do nosso coração. Não desejamos as correntes do martírio, mas almejamos com toda a fome a sua absoluta liberdade interior, a sua paixão incandescente, a sua obediência imediata. Converte-nos, não a uma religião, mas a um Rei. Dá-nos, não uma experiência emocional passageira, mas uma visão celestial que reordene todos os nossos passos.
+Que este clamor não seja apenas um suspiro passageiro, mas o princípio de um novo avivamento em nossas almas. Faz de nós, não meros admiradores de Paulo, mas herdeiros de sua paixão. Que a nossa oração seja igual à dele: que todos venham a conhecer esta fé, mesmo que as correntes da oposição se apertem. Converte-nos não a um sistema, mas a um Salvador vivo. Dá-nos não um momento de emoção, mas uma visão que reordene toda a nossa existência. E que, tendo sido verdadeiramente encontrados por Ti, saiamos deste lugar como testemunhas irresistíveis, com os olhos abertos, voltados das trevas para a Luz maravilhosa, para que recebamos o perdão e tomemos posse da herança entre os santificados pela fé no Cordeiro.
 
-Faz de nós testemunhas. Não contadores de histórias alheias, mas portadores do próprio Fogo. Que saiamos deste lugar, não quase persuadidos, mas totalmente rendidos, com os olhos abertos, voltados das trevas para a luz, do poder de Satanás para Deus. Para que recebamos, pela fé que grita no escuro, o perdão dos pecados e a herança entre os santificados.
-
-Faz isso, Senhor. Por amor do teu Nome. Por amor daqueles que ainda estão cegos, brincando com as correntes que os prendem, pensando que são livres. Colide com este século. Colide com a tua Igreja. Começa o milagre, mais uma vez, em nós.
-
-Em nome de Jesus, o Ressurreto, a quem Paulo viu e nós, pela fé, proclamamos.
-
-## Amém.
+## Amém

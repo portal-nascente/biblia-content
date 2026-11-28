@@ -12,23 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Crônicas 24  Ó Fogo Que Não Se Apaga  Senhor, Deus de nossos pais, Deus de Josafá, de Joiada, e do menino-rei Joás, nós nos prostramos diante de Ti nesta hora, com a alma..."
 tags: ["esperanca", "fe"]
 ---
-
 # ORAÇÃO
-# 2Crônicas 24
+<br>
+
+# 2cronicas 24
+<br>
+
+<br>
+
 ## ***Ó Fogo Que Não Se Apaga***
+<br>
 
-Senhor, Deus de nossos pais, Deus de Josafá, de Joiada, e do menino-rei Joás, nós nos prostramos diante de Ti nesta hora, com a alma rachada e a memória ferida. Contemplamos, em lágrimas silenciosas, o triste espetáculo de um coração que ardeu e depois esfriou, de um avivamento que floresceu e depois murchou. Vemos Joás, aquele menino escondido por seis anos nas câmaras do Templo, crescendo sob a sombra piedosa do sacerdote, sendo coroado ao som das trombetas e da aclamação de um povo que ansiava por justiça. Vemos o zelo inicial, a decisão corajosa de restaurar a Casa que estava em ruínas, o baú colocado à porta, e o povo, comovido, trazendo suas ofertas com alegria. Por um tempo, Senhor, as ferramentas dos pedreiros se misturaram ao som dos cânticos, e a esperança, como a alvenaria, parecia sólida.
+Ó Deus Eterno, Fogo Consumidor que nunca se extingue, nós nos curvamos diante da Tua santidade imutável. Contemplamos a Tua longanimidade, que suporta gerações, e a Tua justiça, que não pode ser subornada. Tu és o mesmo, Senhor, sobre o trono de Davi e sobre o coração de Joás; a Tua fidelidade permanece quando a nossa fé definha, e a Tua palavra se cumpre quando os nossos votos se desfazem. Nós Te adoramos, pois só em Ti a história encontra seu sentido, e só em Tua luz vemos a verdadeira luz.
 
-Mas, ó dor! Ó mistério terrível da fragilidade humana! Morre Joiada, o ancião, o conselheiro, o pai da alma do rei. E aquele mesmo Joás, que chorou a perda do sacerdote com honras fúnebres de rei, dá ouvidos, não muito depois, aos príncipes de Judá. Eles vêm com bajulações suaves, com propostas de um culto mais conveniente, menos exigente, mais parecido com os dos povos ao redor. E o coração do rei, outrora dedicado, desvia-se. As mãos que ordenaram a restauração do altar, agora autorizam a ereção de postes-ídolos nos lugares altos. O povo abandona a Casa do Senhor, o Deus de seus pais, para se prostrar diante de troncos e pedras. A história se dobra sobre si mesma num gemido: o reformador torna-se apóstata; o restaurador, demolidor.
+Eis que confessamos, ó Senhor, nossa terrível semelhança com aquele rei de coração duplo. Temos conhecido o zelo da manhã, a alegria da primeira oblação, a determinação de reconstruir o que estava em ruínas. Mas também conhecemos a morte silenciosa de influências piedosas, a atração do caminho mais fácil, e a lenta substituição do Teu culto por ídolos convenientes. Nós restauramos o altar com as mãos, enquanto nosso amor se esfria; seguramos as ferramentas da reforma, enquanto nosso espírito se afasta. Temos apedrejado os profetas da Tua verdade, quando suas palavras ferem nossa complacência. Temos traído a graça que nos salvou. Temo-nos desviado, e nossa obra final tem sido ruína.
 
-E então, Senhor da História e da Graça, envias Teus profetas. Levantas vozes solitárias no deserto da conveniência. Eles vêm, cheios do Teu Espírito, clamando: “Por que transgredis os mandamentos do Senhor?” A resposta não é arrependimento, mas conspiração. O filho do homem que salvou a vida do rei, Zacarias, filho de Joiada, é levantado pelo Espírito para dizer a palavra dura, verdadeira, incômoda. E o que recebe? Pedras. O rei, aquele que foi salvo pelo pai do profeta, ordena que o apedrejem no pátio da própria Casa que restaurou. Suas últimas palavras são um rio de sangue e graça: “O Senhor o verá e pedirá contas.”
+Portanto, clamamos não por um mero reavivamento de sentimentos, que depende do homem e se apaga com ele. Suplicamos pelo milagre do coração novo, pelo fogo que é o Teu próprio Espírito. Quebra a nossa dependência da lenha alheia, da emoção passageira, do conselho humano. Habita em nós de tal modo que a chama seja alimentada pela Tua própria vida, inextinguível. Que o sangue dos mártires e o sangue do Teu Filho nos mantenham fiéis, e que o temor da Tua contenda nos guarde do desvio. Sê Tu, ó Deus, o nosso Joiada perpétuo, nossa sombra e nosso sacerdócio eterno.
 
-E Tu viste, Senhor. E pediste contas. Um pequeno exército vindo da Síria, não uma grande potência, mas suficiente para executar Teu juízo. Joás, ferido, é deixado em seu leito de enfermidade, e seus próprios servos, vendo a ruína que ele mesmo plantou, conspiram e o ferem até a morte. Ele não foi sepultado nos sepulcros dos reis. A crônica termina com um silêncio sepulcral e um epitáfio de fogo: “Assim fez Joás.”
+E assim, pela Tua graça sustentadora, que nossa história não termine com o lamento de um "Assim fez", marcado pela infidelidade. Que ela seja selada com o testemunho da Tua fidelidade: "A graça do Senhor foi suficiente." Concede-nos perseverar, não pela força de nossa resolução inicial, mas pelo poder do Teu amor que nos guarda. Faze de nós um templo restaurado e permanentemente habitado, para que o fogo sobre o altar arda para sempre, um sacrifício vivo e aceitável a Ti. Amém.
 
-É por isso que clamamos a Ti hoje, ó Deus. Porque vemos nosso próprio rosto refletido nesse espelho embaçado. Nós também conhecemos os inícios fervorosos, as decisões tomadas em lágrimas, os projetos começados com zelo santo. E nós também conhecemos a lenta erosão, a morte silenciosa de um mentor espiritual, a sedução sutil da voz do mundo que sussurra: “Relaxe. Ceda. Não seja tão radical.” Nós também levantamos estruturas religiosas com as mãos, enquanto nosso coração, aos poucos, se afasta para longe de Ti. Temos restaurado o culto externo, enquanto permitimos que os ídolos do orgulho, da ganância e da autossuficiência se erguam nos lugares altos de nossa alma.
-
-Por isso, Senhor, não te pedimos um avivamento de emoções passageiras. Clamamos pelo milagre do coração permanente. O fogo que ardeu no início do reinado de Joás era bom, mas era um fogo alimentado pela lenha de outra pessoa, pela fé de Joiada. Quando a lenha se foi, o fogo se apagou. Nós te suplicamos, ó Espírito Santo, Fogo Consumidor: acende em nós um fogo que seja Teu. Um fogo que não dependa de circunstâncias, de personalidades carismáticas, de estações emocionais. Um fogo que arda com a própria lenha da Tua graça sustentadora, da Tua Palavra viva, da comunhão inquebrável contigo.
-
-Arranca de nós, com Tua mão poderosa e misericordiosa, a pedra que temos no peito pronta para lançar contra o profeta que nos confronta. Dá-nos ouvidos rasgados pelo arrependimento, não mãos pesadas pela rebelião. Que a memória do sangue dos mártires, do sangue do Teu próprio Filho, nos impeça de caminhar para a apostasia tranquila. Restaura-nos, não apenas em nossas obras, mas no íntimo do nosso ser. Que a nossa última crônica não seja um “Assim fez…”, marcado pela infidelidade, mas um “A graça do Senhor foi suficiente…”, gravado pela fidelidade d’Aquele que é poderoso para nos guardar de tropeçar.
-
-Faz de nós, Senhor, Templo restaurado e habitado. Para sempre. Amém.
+## Amém

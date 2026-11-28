@@ -12,22 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Timóteo 4  Derrama, Ó Fogo, Tua Chama  Senhor, nós, teus servos, nos prostramos diante de Ti com o coração rasgado, como um pergaminho antigo que não suporta mais o peso..."
 tags: ["amor", "medo"]
 ---
-
 # ORAÇÃO
-# 2Timóteo 4
+<br>
+
+# 2timoteo 4
+<br>
+
+<br>
+
 ## ***Derrama, Ó Fogo, Tua Chama***
+<br>
 
-Senhor, nós, teus servos, nos prostramos diante de Ti com o coração rasgado, como um pergaminho antigo que não suporta mais o peso de sua própria letargia. Ouve-nos do teu santo céu. O apóstolo, na solidão de seu cárcere romano, com a morte pairando como uma sombra fria, não clamou por livramento, mas por fidelidade. “Sê sóbrio em tudo, suporta as aflições, faze o trabalho de um evangelista, cumpre cabalmente o teu ministério”. Estas palavras, gravadas com o cinzel do Espírito, ecoam em nossos ouvidos como um toque de trombeta, mas nossos pés parecem de barro, nossos joelhos vacilantes. Nós, que temos o conforto de bibliotecas digitais e púlpitos iluminados, temos nos contentado com uma chama de vela, quando Tu nos chamas para sermos archotes no meio desta noite densa.
+Ó Deus Eterno, cujo trono está fixado nos céus e cuja palavra é um fogo consumidor, nós, teus frágeis servos, nos curvamos diante de Ti. Reconhecemos que és o Soberano que designa as estações, que ordena tanto a prisão quanto o púlpito, e que mede a fidelidade não pelo sucesso, mas pela submissão ao teu santo chamado. Tu vês o coração rasgado, o pergaminho gasto de nossa letargia, e ainda assim, em tua graça infinita, insistes em nos confiar a tocha do Evangelho. Nós nos maravilhamos com essa confiança imerecida e nos humilhamos sob o peso de tua majestade.
 
-Ah, Senhor! O mundo corre, como nos dias de Paulo, atrás de mestres que cocem os ouvidos, que ofereçam uma espiritualidade sem cruz, uma graça sem soberania, um Cristo sem senhorio. E nós, temendo ser chamados de intolerantes, temos, por vezes, silenciado a espada afiada do teu Evangelho. Temos negociado a verdade por um aplauso, a profundidade por uma plateia. Perdoa-nos, ó Deus. Rasga o céu e desce. Incendeia-nos com a mesma urgência que consumia o apóstolo: “Combati o bom combate, completei a carreira, guardei a fé”. Que estas não sejam palavras apenas para nossa lápide, mas o brado contínuo de nossas almas enquanto respirarmos.
+Senhor, confessamos nossa covardia. O mundo corre, sim, atrás de sons agradáveis, e nós, temendo o desprezo, temos abafado a trombeta e oferecido melodia em seu lugar. Temos negociado a espada afiada da verdade por um assento confortável no mercado das ideias. Perdoa-nos. Nossos joelhos vacilam, nossos pés são de barro, e nosso fogo é mais uma fagulha contida do que uma chama devoradora. Assim como o apóstolo, na escuridão de sua cela, clamou por fidelidade e não por fuga, nós também clamamos: incendeia-nos! Dá-nos aquela sagrada sobriedade que suporta aflições, que cumpre o ministério mesmo quando a sombra da cruz se alonga sobre nosso caminho. Não nos deixes contentar com a luz de uma vela quando nos chamas para sermos archotes nesta noite.
 
-Nós te suplicamos, ó Espírito do Deus vivo, por um milagre de rendição. Não um milagre espetacular de sinais no céu, mas o milagre silencioso e avassalador de corações quebrantados. O milagre de pastores que, como Timóteo, abandonam o medo e pregam a Palavra, a tempo e fora de tempo. O milagre de igrejas que, cansadas do entretenimento religioso, anseiam pela sã doutrina, pela repreensão, pela correção, pela educação na justiça. Faz de nós, Senhor, não contadores de histórias agradáveis, mas arautos do Rei que vem julgar os vivos e os mortos. Que nossa pregação seja impregnada do aroma da eternidade, para que os que ouvirem sintam o frio do inferno e o calor do teu amor, e fujam para os braços do Cristo crucificado e ressurreto.
+Eis, então, o milagre que suplicamos: não um espetáculo, mas uma rendição. O milagre silencioso de um coração quebrantado que se torna uma voz intrépida. O milagre de uma igreja que, cansada do entretenimento, anseia pela repreensão e pela sã doutrina. Faze de nós arautos, não contadores de histórias. Que nossa pregação carregue o aroma da eternidade, para que os ouvintes sintam o frio do abismo e o calor do Gólgota, e corram para o Cristo que julgará os vivos e os mortos. Que sejamos consumidos não pelo desejo de uma coroa, mas pela visão do campo branco para a ceifa e pelas multidões que perecem.
 
-Senhor, vemos a coroa da justiça reservada para todos os que amam a tua vinda. Mas nesta hora, não olhamos para a coroa. Olhamos para a cruz. Olhamos para o campo branco para a ceifa. Olhamos para as multidões que perecem sem o conhecimento do teu nome. E este olhar nos consome. Derrama sobre nós um espírito de intercessão chorosa, de labor incansável, de amor sacrificial. Que nossas lágrimas regem o solo duro dos corações. Que nossas mãos, estendidas em oração, se tornem canais do teu poder. Que nossa voz, embora tremula, proclame com intrepidez: “Jesus Cristo é o Senhor!”
+Portanto, ó Espírito Santo, faze-nos profundamente insatisfeitos. Insatisfeitos com a rotina, com os aplausos vazios, com qualquer medida de sucesso que não seja a expansão do teu reino. Inicia em nós um avivamento que nasça no chão úmido do quarto de oração, marcado não por euforia, mas por uma santidade alegre que humilha todos diante do Cordeiro. E quando a jornada findar, que possamos, pela tua graça sustentadora, olhar para trás e ver apenas as pegadas daquele que nos carregou, e entregar nosso espírito àquele que é Fiel e Verdadeiro, nosso eterno livramento e nossa esperança gloriosa.
 
-Faz-nos insatisfeitos, ó Deus. Insatisfeitos com a rotina, com o crescimento numérico vazio, com o sucesso medido por padrões humanos. Dá-nos fome e sede de ver o teu reino avançando, as cadeias do vício sendo quebradas, as trevas da depressão dissipadas pela tua luz, os lares despedaçados sendo restaurados pelo teu perdão. Que a nossa geração veja, Senhor, um avivamento que não começa nos holofotes, mas no chão do quarto de oração; que não é marcado por euforia passageira, mas por uma santidade profunda e alegre; que não exalta homens, mas humilha a todos diante do Cordeiro.
-
-Por fim, Pai, nos entregares à tua misericórdia. Como Paulo, podemos ser abandonados por alguns, mas Tu nunca nos deixarás. Fortalece-nos. Dá-nos a graça de, ao fim da carreira, podermos olhar para trás e ver, não nossos feitos, mas as pegadas do Salvador que nos carregou. E então, com o último suspiro, possamos dizer: “O Senhor me livrou de toda obra maligna e me levará salvo para o seu reino celestial. A ele a glória para todo o sempre.”
-
-Em nome daquele que é Fiel e Verdadeiro, Jesus Cristo, oramos e esperamos.
-## Amém.
+## Amém

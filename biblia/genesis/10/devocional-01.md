@@ -18,14 +18,18 @@ tags: ["futuro","mudanca","esperanca","solidao","duvida"]
 <br>
 
 
+
 # Gênesis 10 
 
 <br>
+
 <br>
+
 
 ## ***Deus Está Escrevendo uma História Maior que a Sua***
 
 <br>
+
 
 
 

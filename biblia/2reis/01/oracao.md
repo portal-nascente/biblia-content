@@ -12,20 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Reis 1   Fogo do Céu e Corações de Barro  Senhor, Deus de Elias, Deus vivo perante quem nós estamos, nós Te invocamos neste dia com a alma descalça e o espírito contrito...."
 tags: ["amor"]
 ---
-
 # ORAÇÃO
-# 2Reis 1
+<br>
+
+# 2reis 1
+<br>
+
+<br>
 
 ## ***Fogo do Céu e Corações de Barro***
+<br>
 
-Senhor, Deus de Elias, Deus vivo perante quem nós estamos, nós Te invocamos neste dia com a alma descalça e o espírito contrito. Vimos, neste capítulo severo, o Teu fogo descer duas vezes, consumindo capitães e suas cinquentenas, e um calafrio percorre nossa espinha. Não é o temor supersticioso de Acazias, que buscou Baal-Zebube em sua enfermidade, mas um tremor santo, o reconhecimento de que Tu és fogo consumidor, e que a nossa era, tão semelhante à de Samaria, precisa desesperadamente desse fogo — não de destruição, mas de avivamento.
+Ó Senhor, Deus de Abraão, Isaque e Jacó, Deus vivo diante de quem os próprios anjos cobrem o rosto, nós nos achegamos a Ti com temor e tremor. Tu és aquele que responde pelo fogo, que fala nas tempestades, e cujo olhar faz derreter os montes. Nós contemplamos, nas páginas solenes de Tua Palavra, a majestade terrível de Teu juízo, e nossa carne se arrepia. Não ousamos aproximar-nos com leviandade, mas com corações descalços e espíritos quebrantados, confessando que Tu és Santo, Santo, Santo. Em um mundo que trata o divino como mercadoria, nós reconhecemos Tua soberania incontestável; Tu és Rei, e o teu cetro é de retidão absoluta.
 
-Nós nos vemos, ó Senhor, na figura do terceiro capitão. Os primeiros vieram com arrogância, exigindo a presença do homem de Deus como se ele fosse um servo. Suas palavras foram uma centelha, e o Teu fogo foi a resposta. Eles representam o espírito de nosso tempo: a soberba da razão autossuficiente, a demanda impetuosa feita ao divino, a tentativa de aprisionar o sobrenatural em nossas fórmulas e caprichos. Vemos seus corpos carbonizados e clamamos: “Poupe-nos, Senhor, desse espírito!”. O terceiro, porém, veio de joelhos. Sua postura foi de rendição, seu discurso, de súplica. Ele reconheceu a autoridade que emanava do profeta e, por extensão, a Tua autoridade soberana. Nele, vemos o único caminho: a humilhação.
+Eis-nos aqui, Senhor, não como os capitães arrogantes que demandaram com insolência, mas como aquele terceiro homem, que caiu de joelhos e suplicou por sua vida. Nós somos esse capitão. Nossa natureza é soberba, nossa vontade é rebelde, e nossos passos, se não forem contidos por Tua graça, marcham direto para a destruição. Confessamos que temos buscado os Baal-Zebubes de nosso tempo, consultando os oráculos do sucesso, do prazer e da razão auto-suficiente, enquanto adoecemos de alma. Temos dito "sobe" à nossa própria sabedoria, e ela nos tem levado ao abismo. Agora, prostrados, nós clamamos: Tem misericórdia de nós, ó Deus! Não olhes para a nossa arrogância passada, mas para a nossa humilhação presente. Poupa-nos do fogo da Tua ira justa.
 
-Por isso, hoje, nós viemos de joelhos. Nossas almas se prostram como aquele capitão. Não temos mérito, nem dignidade. Temos apenas a consciência de nossa nudez espiritual e a lembrança de Tuas misericórdias passadas. Clamamos pelo fogo, Senhor! Mas não o fogo que consome os ímpios; suplicamos pelo fogo que queimou no altar do Carmelo, o fogo que atestou a Tua glória e fez todo o povo cair de rosto em terra, gritando: “O SENHOR é Deus! O SENHOR é Deus!”. Derrama sobre Tua Igreja esse fogo do Pentecostes, que é ao mesmo tempo purificador e unificador. Queime em nós a palha da indiferença, da rotina religiosa, do pecado acariciado. Derreta nossos corações de pedra e transforme-os em corações de carne, sensíveis ao Teu toque e quebrantados pelo Teu amor.
+Ah, mas nosso clamor, ó Deus, não é apenas para sermos poupados. É um grito por aquele outro fogo — o fogo do teu Espírito! Nós suplicamos pelo fogo que desceu no Carmelo, que consumiu o holocausto, a água e as pedras, e fez todo o povo confessar que só Tu és Deus. Manda esse fogo sobre a tua Igreja adormecida! Queime de nós a palha da formalidade, da hipocrisia, do amor esfriado. Derreta nossos corações de barro, endurecidos pelo pecado e pelo mundo, e transforma-os em corações de carne, sensíveis e obedientes. Que este mesmo fogo que julga o ímpio, seja em nós o fogo do avivamento, da purificação e do poder para testemunhar.
 
-Assim como Elias andou com uma certeza solene, vestido de pêlos e de autoridade, levantamos nossa voz por uma geração de “Eliseus” — homens e mulheres que, vendo o fogo do avivamento, peguem a capa caída e assumam o ministério com a mesma ousadia santa. Converte os corações dos filhos aos pais, e dos pais aos filhos. Traz de volta os desviados, os amargurados, os que, como Acazias, buscam respostas nos Baal-Zebubes modernos: no consumismo vazio, nas ideologias falazes, nos prazeres que mascaram a morte. Realiza o milagre da conversão genuína. Faz chover, outra vez, sobre a terra seca de nossa nação. Quebra a maldição da idolatria e da rebeldia.
+E assim, Senhor, que desta nossa humilhação brotem os teus profetas. Que jovens vejam o manto de Elias cair neste nosso tempo e o tomem com santa ousadia. Que famílias sejam reconciliadas, que os perdidos sejam atraídos, não pelo terror, mas pelo esplendor da Tua graça ardente em nós. Faze-nos candeeiros em meio a esta geração tenebrosa, não com uma luz fria e própria, mas com a chama viva e divina que só Tu podes acender. Concluímos, então, não em nosso próprio nome, mas no nome poderoso e suficiente daquele que é maior que Elias, Jesus Cristo, o Senhor, em cujo sangue encontramos refúgio e por cujo Espírito somos selados. Amém.
 
-Nós nos rendemos, Jeová. Não temos mais palavras, só lágrimas e um anseio profundo. Fala conosco, não pela fúria do fogo consumidor, mas pela doce e poderosa chama do Teu Espírito. Inunda-nos. Possui-nos. Usa-nos. Para que nossa geração não precise aprender sobre o juízo pelas cinzas, mas seja atraída pelo brilho da Tua graça, ardente e viva, em nós.
-
-Em nome daquele que é maior que Elias, Jesus Cristo, o Profeta definitivo, a quem toda autoridade foi dada no céu e na terra. Amém.
+## Amém

@@ -12,19 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  2Reis 24  Das Cinzas do Cativeiro, Um Grito por Avivamento  Senhor, Deus dos Exércitos, nós nos prostramos diante de Ti, não de um trono de glória, mas das cinzas de nossa..."
 tags: ["esperanca", "fe"]
 ---
-
 # ORAÇÃO
-# 2Reis 24
+<br>
+
+# 2reis 24
+<br>
+
+<br>
+
 ## ***Das Cinzas do Cativeiro, Um Grito por Avivamento***
+<br>
 
-Senhor, Deus dos Exércitos, nós nos prostramos diante de Ti, não de um trono de glória, mas das cinzas de nossa própria desobediência. O capítulo que lemos é um eco sombrio de nossa condição: vemos Judá, Teu povo, arrastado para o cativeiro, rei após rei falhando, cidade após cidade sendo entregue nas mãos do inimigo. A sentença de Jeremias se cumpre com uma precisão que corta a alma. E nós, Senhor, contemplamos esse quadro de ruína e nos perguntamos: não é este o retrato de nossos próprios corações? Cativos de nossos próprios pecados, governados por paixões que nos levam à derrota, vendo os muros de nossa integridade serem derrubados pedra por pedra.
+Ó, Jeová, Deus de Abraão, Isaque e Jacó, nós nos achegamos a Ti não com os louvores de um povo vitorioso, mas com o gemido dos derrotados. Nós nos vemos refletidos nas páginas sombrias deste relato, onde Teu cetro de justiça pesa sobre um reino que abandonou a aliança. Diante de Ti, que és fogo consumidor, nós confessamos que nossas cidades interiores estão sitiadas, nossos muros de convicção desmoronados, e nossa liberdade foi trocada pelas algemas douradas do nosso próprio pecado. Tu és soberano sobre os impérios e sobre os corações, e em Tua luz vemos a ruína que nós mesmos construímos.
 
-Oh, Deus de Elias e de Eliseu! Onde está o Teu poder? Nós Te vemos, nesta narrativa, como o Soberano que entrega Judá nas mãos da Babilônia por causa da ira que saiu do Senhor. Reconhecemos Tua justiça santa. A idolatria de Manassés pesa sobre a geração de Joaquim e Zedequias como uma herança maldita. As transgressões acumuladas transbordaram a Taça da Tua Paciência. E nós clamamos, das profundezas de nossa própria Babilônia espiritual: tem piedade! Nossos altares estão erguidos a ídolos modernos, nosso culto é muitas vezes mera formalidade, e nossos corações se desviaram para buscar segurança em reinos que não são o Teu. Nós somos Joaquim, que fez o mal diante dos Teus olhos. Nós somos Zedequias, que se rebelou contra o rei da Babilônia – uma imagem tão vívida de nossa rebelião contra o Teu Ungido, o verdadeiro Rei.
+Senhor, nós sentimos o peso da herança maldita de Manassés em nossas próprias almas. As transgressões acumuladas, as pequenas idolatrias, a frieza do coração — tudo isso encheu a taça de Tua paciência. Nós somos Joaquim, fazendo o mal diante dos Teus olhos, pensando que um trono de aparências nos salvará. Nós somos Zedequias, rebelando-nos contra o Rei que Tu estabeleceste, quebrando o jugo suave de Cristo para forjar correntes de nossa própria autossuficiência. Das cinzas deste cativeiro autoinfligido, não temos argumento, nem defesa. Temos apenas um grito: Tem misericórdia! A Tua justiça é terrível e santa, e nós a abraçamos, pois é a única verdade em meio às ruínas de nossas mentiras.
 
-Mas, ó Deus da Aliança, Tu não abandonas totalmente os Teus. Entre os cativos levados por Nabucodonosor, estavam “todos os homens valentes, em número de sete mil, e os ferreiros e os artífices, em número de mil”. Em Tua providência misteriosa, levas os construtores, os capazes. Será que, nas fornalhas da Babilônia, preparas um remanescente? Um povo que, longe do templo de pedra, aprenderá a Te adorar em espírito? É por isso que clamamos por avivamento, Senhor! Não por um reavivamento de conforto, mas por um terremoto de arrependimento que comece em Tua Casa. Arranca-nos, com Tua mão forte, da letargia da religião rotineira. Quebra o jugo da complacência que nos torna cegos ao nosso próprio cativeiro.
+Mas, ó Deus da Aliança que não pode ser quebrada, nós vemos Tua mão misteriosa mesmo no exílio. Levaste os ferreiros e os artífices, os construtores. Será que, na fornalha da aflição, estás forjando um povo que não mais confiará em templos de mãos humanas, mas que aprenderá a adorar-Te em espírito e em verdade? Então, faze isso conosco! O avivamento que clamamos não é um conforto, mas um terremoto. Que ele comece com o estrondo das muralhas do nosso orgulho desabando. Arranca-nos da letargia da religião sem lágrimas, da ortodoxia sem alma. Concede-nos o dom raro do pranto santo — pranto por nossa nação, por nossa igreja, por nossa própria dureza de coração.
 
-Faz-nos chorar como Jeremias chorou por Jerusalém. Derrama sobre nós um espírito de pranto e de súplica. Que as lágrimas por nossa nação, por nossas famílias, por nossa própria alma seca, umedecam a terra árida de nosso orgulho. Queremos o milagre, Senhor! O milagre de corações de pedra transformados em corações de carne. O milagre da rendição total, da capitulação incondicional ao Teu cetro de graça. Não nos deixes ser como Zedequias, que viu a cidade sitiada e ainda assim resistiu até o amargo fim. Nós nos rendemos. Tomamos posse do Teu juízo sobre o nosso pecado e, ao fazê-lo, agarramo-nos à Tua promessa maior que toda a Babilônia: a promessa de um Novo Pacto, escrito não em tábuas de pedra, mas em corações renovados pelo Teu Espírito.
+E assim, das cinzas deste cativeiro, surge nossa mais doce esperança: que o juízo que merecíamos caiu sobre outro, sobre o Cristo, o verdadeiro Rei exilado em uma cruz. Ele é o Remanescente, o Artífice perfeito, que está construindo um reino que a Babilônia jamais tocará. Portanto, este nosso grito por avivamento é, na verdade, um clamor para sermos completamente levados cativos — cativos pela graça, aprisionados pela misericórdia, exilados de todo reino que não seja o dEle. Conduze-nos de volta, não para uma Jerusalém de pedra, mas para os braços do Rei que morreu para que nosso cativeiro terminasse para sempre.
 
-Aviva-nos, ó Senhor! Do exílio de nossa indiferença, traz-nos de volta a Jerusalém. Que o cativeiro de 2 Reis 24 seja, em nossa vida, o prelúdio de um retorno glorioso. Um retorno à cruz, ao Cristo que carregou o juízo que merecíamos e abriu o caminho de volta para o Pai. Faze-nos esse povo. Em nome Daquele que é maior que Salomão, maior que Ezequias, Aquele que edifica um templo que jamais será destruído, oramos.
-
-## Amém.
+## Amém

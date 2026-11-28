@@ -12,17 +12,23 @@ imageUrl: ""
 tema_principal: "ORAÇÃO  1Samuel 10  Óleo da Unção, Fogo da Obediência  Senhor, Deus de Abraão, de Isaque e de Jacó, nós, teus filhos errantes, viemos diante de Ti com o coração aberto como aquele..."
 tags: ["ansiedade", "batalha", "medo"]
 ---
-
 # ORAÇÃO
-# 1Samuel 10
+<br>
+
+# 1samuel 10
+<br>
+
+<br>
+
 ## ***Óleo da Unção, Fogo da Obediência***
+<br>
 
-Senhor, Deus de Abraão, de Isaque e de Jacó, nós, teus filhos errantes, viemos diante de Ti com o coração aberto como aquele campo onde Saul encontrou os profetas. Nossas almas são como aquela ânfora de barro, vazia, seca, à espera do óleo santo. Derrama sobre nós, ó Deus, não o azeite que ungiu um rei para Israel, mas o teu próprio Espírito, que unge pecadores para o Teu serviço eterno. Vimos, nas páginas deste capítulo, um homem comum, da tribo de Benjamim, ser transformado por um encontro contigo. Seu coração foi mudado, Senhor. E é por essa mudança, por esse milagre íntimo e avassalador, que nós clamamos. Não queremos apenas histórias de transformação; queremos ser a história que Tu escreves. Arrebata-nos, como Saul foi arrebatado pela companhia dos profetas, para que nossa prosa mundana se torne o poema profético da Tua graça.
+Ó Deus eterno, cujo dedo unge vasos de barro para conter tesouros celestiais, nós nos curvamos diante de Ti. Reconhecemos que és o mesmo que escolheu um homem das fileiras mais insignificantes e o marcou com óleo para um ofício real. Tua soberania é um mistério que humilha os orgulhosos e exalta os humildes, e nós nos maravilhamos diante do Teu caminho de transformar o ordinário em sagrado. A nossa alma se prostra, não perante a história de um rei antigo, mas perante o Autor da história, que ainda hoje escreve capítulos de graça sobre páginas humanas frágeis e rachadas.
 
-Nós nos vemos naquele monte de Gibeá, Senhor. O sinal se cumpriu, os pães foram dados, o grupo de profetas desceu com harpas e tamboris, e o Espírito do Senhor se apossou daquele que havia sido marcado com óleo. Aqui estamos nós, marcados não nas têmporas, mas nas mãos e nos pés pelo preço do Calvário. No entanto, quantas vezes nos escondemos entre a bagagem de nossas inseguranças, de nossos pecados acariciados, de nossa fé morna e calculista? Tiramos a túnica da identidade em Cristo e nos cobrimos com os farrapos da velha vida. Por que temos medo do Teu chamado? Por que relutamos em ser possuídos pelo Teu fogo? Clamamos por avivamento, mas trememos diante do seu custo: a rendição absoluta. Rasga, hoje, Senhor, o invólucro de nossa resistência. Que o mesmo Espírito que transformou um coração para governar, transforme nossos corações para adorar, para servir, para morrer.
+Senhor, nós confessamos que temos estado escondidos entre a bagagem. Temos recebido a unção do Teu Espírito pelo novo nascimento, e ainda assim, frequentemente, nos cobrimos com os fardos da ansiedade, os trapos do medo e as correntes da velha identidade. Clamamos por um avivamento, mas nos recuamos do fogo da Tua presença que consome toda impureza. Como Saul, relutamos, duvidamos de nós mesmos e, portanto, duvidamos do Teu chamado. Possa-nos o Teu Espírito, não como uma sugestão gentil, mas como um vento impetuoso que nos arrebate da nossa letargia! Rasga o véu da nossa timidez e toma posse total do que és por direito de criação e redenção. Que o tamboril da nossa vida bata no ritmo da Tua vontade, e a harpa do nosso coração toque apenas melodias de submissão.
 
-E quando os céus se fecham e a dúvida sussurra, como aqueles que perguntavam: “Está Saul também entre os profetas?”, faze-nos lembrar, ó Deus, que a prova do Teu chamado não está no aplauso dos homens, mas na obediência silenciosa. Saul foi a Gilgal e esperou sete dias, no limiar da batalha, no ápice da pressão. É no silêncio da espera que a fé é forjada ou fracassa. Nossas vidas são um constante Gilgal, Senhor. Estamos cercados por filisteus de ansiedade, de dívidas, de doenças, de solidão. E a tentação é tomar o lugar do sacerdote, oferecer o holocausto com nossas próprias mãos ansiosas, apressar o Teu tempo. Ensina-nos a esperar. Ensina-nos a confiar que o Deus que unge é o mesmo que sustenta. Que o milagre que buscamos não seja apenas a vitória sobre os filisteus, mas a paciência santa que aguarda a Tua voz.
+Ah, e depois da unção, vem a prova da espera. O verdadeiro fogo da obediência é aquele que arde silenciosamente em Gilgal, enquanto o inimigo se aglomera e a pressão aumenta. Ensina-nos, ó Mestre, que a maior batalha não é contra os filisteus que vemos, mas contra a impaciência que habita em nós. A obediência que Te agrada é aquela que confia no Teu tempo, que se recusa a oferecer holocaustos apressados com mãos não autorizadas. Concede-nos a coragem santa de esperar, sabendo que o Deus que prometeu é fiel para cumprir. Que nossa fé seja forjada mais profundamente no silêncio da espera do que no clamor da vitória.
 
-Por isso, neste momento, nós nos rendemos. Não como ato de desistência, mas como ato supremo de confiança. Toma o nosso coração, como tomaste o de Saul, e muda-o em outro. Não para um trono perecível, mas para uma eternidade a Teus pés. Que o avivamento comece aqui, no secreto do espírito, no “homem interior” que se prostra e diz: “Eis-me aqui”. Que sejamos encontrados entre os profetas, não por acaso, mas por destino. Ungidos, transformados e obedientes, mesmo que o mundo nos olhe e pergunte, incrédulo. Faze de nós uma geração de corações mudados, para a glória do Teu Nome. Em nome daquele que é o Rei Ungido por excelência, Jesus Cristo, oramos.
+Portanto, faze de nós, não meros admiradores de uma transformação passada, mas o vivo testemunho de uma obra presente. Que sejamos encontrados entre os profetas, não por acidente, mas porque fomos marcados, mudados e direcionados por Ti. Que o mundo olhe para nossas vidas transformadas e seja forçado a perguntar sobre o poder que opera em nós. E que toda a resposta aponte para o Cristo, o Ungido definitivo, em cujo nome depositamos esta súplica.
 
-## Amém.
+## Amém
