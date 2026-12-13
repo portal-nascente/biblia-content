@@ -45,9 +45,9 @@ Gênesis 1 não é um tratado científico, nem uma cosmogonia mítica entre outr
 
 ### A Linguagem do Poder: *Bara* e a Origem Radical
 
-O primeiro verso — **"No princípio, Deus criou (*bara*) os céus e a terra"** — estabelece um princípio metafísico fundamental. O verbo hebraico ***bara'*** (בָּרָא) aparece 49 vezes no Antigo Testamento e **sempre** tem Deus como sujeito. Não significa "fabricar a partir de material pré-existente" (para isso existe *asah*), nem "dar forma" (*yatsar*). *Bara'* denota **originação radical**, produção de algo que não existia anteriormente. Como observou **Herman Bavinck** (*Dogmática Reformada*, vol. 2): *"A criação não é emanação, nem formação, mas chamada à existência do nada."* Esta distinção é crucial: contra o panteísmo (que identifica Deus com o mundo) e o dualismo (que postula matéria eterna ao lado de Deus), Gênesis 1 afirma que **tudo** o que não é Deus depende radicalmente dEle para existir.
+O primeiro verso — **"No princípio, Deus criou (*bara*) os céus e a terra"** — estabelece um princípio metafísico fundamental. O verbo hebraico ***bara'*** (בָּרָא) aparece 49 vezes no Antigo Testamento e **sempre** tem Deus como sujeito. Não significa "fabricar a partir de material pré-existente" (para isso existe *asah*), nem "dar forma" (*yatsar*). *Bara'* denota **originação radical**, produção de algo que não existia anteriormente. Convém dizê-lo com toda a clareza: *a criação não é emanação, nem mera formação, mas chamada à existência a partir do nada.* Como ensina **João Calvino** em seu comentário a Gênesis, pelo verbo "criar" o leitor atento aprende que aquilo que antes não existia foi agora feito. Esta distinção é crucial: contra o panteísmo (que identifica Deus com o mundo) e o dualismo (que postula matéria eterna ao lado de Deus), Gênesis 1 afirma que **tudo** o que não é Deus depende radicalmente dEle para existir.
 
-A fórmula **"E disse Deus... e assim se fez"** (vv. 3, 6, 9, 11, 14, 20, 24, 26) revela um padrão de ação divina que **Gerhard von Rad** (*Gênesis*) chamou de *"palavra-ato eficaz"*. Não há intervalo entre comando e cumprimento. A palavra divina **é** o ato criador. Esta concepção contrasta radicalmente com os mitos de criação do antigo Oriente Próximo:
+A fórmula **"E disse Deus... e assim se fez"** (vv. 3, 6, 9, 11, 14, 20, 24, 26) revela um padrão de ação divina que bem se pode chamar de *"palavra-ato eficaz"*, porque nela o dizer de Deus e o fazer de Deus são um só movimento soberano. Não há intervalo entre comando e cumprimento. A palavra divina **é** o ato criador. Esta concepção contrasta radicalmente com os mitos de criação do antigo Oriente Próximo:
 
 **Comparação Teológica:**
 
@@ -75,9 +75,9 @@ Esta estrutura quiástica, analisada por **Meredith Kline** (*Kingdom Prologue*)
 
 ### O Sabbath como Clímax Teológico
 
-O sétimo dia não tem a fórmula **"e foi a tarde e a manhã"**. **Abraham Joshua Heschel** (*O Sabbath*) viu aqui algo revolucionário: *"Deus santificou o tempo, não o espaço."* Enquanto as religiões pagãs sacralizavam lugares (montanhas, templos), o Deus de Israel santifica **um tempo** — o que implica que toda a criação temporal é boa, mas há um tempo especialmente consagrado para comunhão.
+O sétimo dia não tem a fórmula **"e foi a tarde e a manhã"**. **Abraham Joshua Heschel** (*O Sabbath*) viu aqui algo revolucionário: no relato da criação, a primeira santidade recai sobre o tempo, e não sobre um objeto no espaço. Enquanto as religiões pagãs sacralizavam lugares (montanhas, templos), o Deus de Israel santifica **um tempo** — o que implica que toda a criação temporal é boa, mas há um tempo especialmente consagrado para comunhão.
 
-O descanso divino não é por cansaço (Is 40:28), mas por **plenitude alcançada**. Como **Augusto Nicodemos** observa: *"Deus descansa porque terminou, não porque se cansou."* Este descanso é **proleptico** — antecipa o descanso escatológico de Hebreus 4:9-10. O mandamento do sábado (Êx 20:8-11) funda-se neste padrão cósmico: trabalhamos seis dias porque Deus trabalhou seis dias; descansamos no sétimo porque Deus descansou.
+O descanso divino não é por cansaço (Is 40:28), mas por **plenitude alcançada**. Deus descansa porque terminou, não porque se cansou. É o repouso para o qual também o ser humano foi feito, como confessou **Agostinho** logo na abertura das *Confissões*: *"Fizeste-nos para Ti, e o nosso coração está inquieto enquanto não descansa em Ti."* Este descanso é **proleptico** — antecipa o descanso escatológico de Hebreus 4:9-10. O mandamento do sábado (Êx 20:8-11) funda-se neste padrão cósmico: trabalhamos seis dias porque Deus trabalhou seis dias; descansamos no sétimo porque Deus descansou.
 
 ### Implicações para a Teologia da Palavra
 
@@ -100,7 +100,7 @@ Esta soberania criadora pela Palavra funda toda a teologia bíblica da revelaç�
 
 ### A Declaração Sétupla da Bondade
 
-A repetição de **"e viu Deus que era bom"** (vv. 4, 10, 12, 18, 21, 25, 31) não é redundância, mas **ênfase litúrgica**. O número sete, na simbologia bíblica, indica **plenitude, completude, perfeição**. A bondade não é acidental, mas **constitutiva** da criação. **Ellen Davis** (*Scripture, Culture, and Agriculture*) nota que o termo hebraico ***tov*** (בוֹט) significa não apenas "eticamente bom", mas "funcionalmente excelente", "esteticamente belo", "relacionalmente adequado".
+A repetição de **"e viu Deus que era bom"** (vv. 4, 10, 12, 18, 21, 25, 31) não é redundância, mas **ênfase litúrgica**. O número sete, na simbologia bíblica, indica **plenitude, completude, perfeição**. A bondade não é acidental, mas **constitutiva** da criação. O termo hebraico ***tov*** (טוֹב) significa não apenas "eticamente bom", mas também "funcionalmente excelente", "esteticamente belo" e "relacionalmente adequado". **Agostinho**, ao fim das *Confissões* (XIII), deteve-se nesse refrão e contou sete vezes o testemunho de que Deus viu ser bom aquilo que fizera.
 
 Esta bondade inclui realidades que outras cosmovisões consideram problemáticas:
 - **A matéria** (vs. platonismo)
@@ -117,27 +117,27 @@ A criação é **beleza organizada**. Cada dia adiciona uma nova dimensão de es
 5. Criaturas aquáticas e aéreas (movimento e diversidade)
 6. Animais terrestres e humanos (complexidade e relacionamento)
 
-**Jonathan Edwards** (*The Beauty of the World*) argumentou que a beleza natural é **"a sombra das belezas divinas"**. A estética não é periférica, mas central à adoração. O Salmo 19 ecoa isto: *"Os céus proclamam a glória de Deus."*
+**Jonathan Edwards** (*The Beauty of the World*) via na beleza das coisas criadas uma imagem, como que um reflexo, da própria beleza divina. A estética não é periférica, mas central à adoração. O Salmo 19 ecoa isto: *"Os céus proclamam a glória de Deus."*
 
 ### O Problema do Mal Natural: Uma Reflexão Teológica
 
 Se a criação é **"muito boa"** (v. 31), como explicar terremotos, predação, doenças? Três respostas teológicas emergem da tradição:
 
-1. **A Queda Cósmica** (Agostinho, Calvin): A criação foi afetada pela queda humana (Rm 8:20-22). A bondade original foi corrompida, não anulada.
+1. **A Queda Cósmica** (leitura agostiniana e reformada): A criação foi afetada pela queda humana (Rm 8:20-22). A bondade original foi corrompida, não anulada.
 
-2. **A Liberdade da Criação** (Ireneu, Teilhard de Chardin): Deus permitiu certa autonomia às criaturas, incluindo processos que envolvem sofrimento, como parte de um desenvolvimento para a plenitude.
+2. **A Liberdade da Criação** (hipótese do desenvolvimento gradual): Deus permitiu certa autonomia às criaturas, incluindo processos que envolvem sofrimento, como parte de um desenvolvimento para a plenitude.
 
-3. **A Bondade Funcional** (Aquino, Bavinck): **"Bom"** significa "adequado ao seu propósito". Um terremoto não é moralmente bom, mas geologicamente necessário para um planeta vivo.
+3. **A Bondade Funcional** (leitura da adequação ao fim): **"Bom"** significa "adequado ao seu propósito". Um terremoto não é moralmente bom, mas geologicamente necessário para um planeta vivo.
 
 A posição reformada tende a uma síntese: a criação é **bona** (boa), mas **non summe bona** (não perfeitamente boa) após a queda. A redenção em Cristo restaurará a bondade plena (Ap 21:4-5).
 
 ### Implicações para uma Espiritualidade Encarnada
 
-1. **Contra o desprezo do corpo**: O monasticismo extremo que via o corpo como inimigo é estranho ao Gênesis. Como escreveu **C.S. Lewis** (*A Abolição do Homem*): *"Deus gosta da matéria. Ele a inventou."*
+1. **Contra o desprezo do corpo**: O monasticismo extremo que via o corpo como inimigo é estranho ao Gênesis. Como escreveu **C.S. Lewis** (*Cristianismo Puro e Simples*): *"Deus gosta da matéria. Ele a inventou."*
 
 2. **A santidade dos prazeres simples**: Comer, trabalhar, amar conjugalmente são bênçãos criacionais, não concessões à fraqueza.
 
-3. **A ética ambiental**: Se a matéria é boa, temos responsabilidade de cuidar, não de explorar. **Francis Schaeffer** (*Poluição e a Morte do Homem*) chamou isto de **"mordomia cósmica"**.
+3. **A ética ambiental**: Se a matéria é boa, temos responsabilidade de cuidar, não de explorar. **Francis Schaeffer** (*Poluição e a Morte do Homem*) tratou deste dever: o domínio que o homem exerce está sempre debaixo do governo de Deus.
 
 4. **A esperança da ressurreição corporal**: A ressurreição de Cristo valida o corpo. A esperança cristã não é a fuga do corpo, mas sua glorificação (1Co 15:42-44).
 
@@ -158,11 +158,11 @@ A mudança de registro no versículo 26 é dramática. Após cinco dias de monó
 | **Interpretação** | **Defensores** | **Argumentos** |
 |-------------------|----------------|----------------|
 | Plural majestático | Rashi, Ibn Ezra | Uso real comum em hebraico |
-| Deus falando com a corte celestial | Alguns rabinos, Filon | Anjos como testemunhas |
+| Deus falando com a corte celestial | Leituras judaicas antigas | Anjos como testemunhas |
 | Revelação da Trindade | Justino, Agostinho, Calvino | Coerência com NT (Jo 1:1-3) |
-| Auto-deliberação | Cassuto, Wenham | Deus "conselhando-se" consigo mesmo |
+| Auto-deliberação | Leitura da gramática | Deus "conselhando-se" consigo mesmo |
 
-A tradição cristã, lendo o AT à luz do NT, vê aqui uma **prolepse trinitária**. **Agostinho** (*A Trindade*, XII) argumentou: *"A pluralidade divina não é numérica, mas relacional."* A imagem reflete o Deus que é em Si mesmo relação.
+A tradição cristã, lendo o AT à luz do NT, vê aqui uma **prolepse trinitária**. **Agostinho** (*A Trindade*, XII) argumentou que o plural "nossa" mostra o homem feito não à imagem de uma só Pessoa isolada, mas à imagem da própria Trindade, um só Deus. A imagem reflete o Deus que é em Si mesmo relação.
 
 ### A *Imago Dei*: Dom Ontológico e Vocação Existencial
 
@@ -174,13 +174,13 @@ A expressão **"imagem e semelhança"** não indica duas coisas diferentes (cont
 
 3. **Vice-regença criativa**: O mandato **"dominai"** (*radah*) e **"sujeitai"** (*kabash*) não é domínio despótico, mas cuidado responsável. O modelo é o pastor, não o tirano.
 
-**Dietrich Bonhoeffer** (*Criação e Queda*) capturou esta tensão: *"A imagem de Deus não é algo no homem, mas algo entre Deus e o homem... É a liberdade do homem para Deus."*
+**Dietrich Bonhoeffer** (*Criação e Queda*) capturou esta tensão ao insistir que a imagem de Deus não é uma qualidade guardada dentro do homem, mas uma relação: a liberdade do homem para Deus e para o próximo.
 
 ### A Distinção Sexual como Parte da Imagem
 
 **"Macho e fêmea os criou"** (v. 27) não é acréscimo biográfico. É parte constitutiva da imagem. **"Imagem de Deus"** no singular, mas **"criou"** no plural sugere: a humanidade como **comunidade diferenciada** reflete a pluralidade na unidade divina.
 
-**John Paul II** (*Teologia do Corpo*) desenvolveu isto: a sexualidade não é acidental, mas revela a vocação humana para o **dom de si** — *"homem e mulher os criou para a comunhão de pessoas."*
+**John Paul II** (*Teologia do Corpo*) desenvolveu isto: a sexualidade não é acidental, mas revela a vocação humana para o **dom de si** — pois homem e mulher foram criados para uma verdadeira comunhão de pessoas.
 
 ### A Vocação Cultural: Desenvolver o Potencial da Criação
 
@@ -189,13 +189,13 @@ O **mandato cultural** (v. 28) é chamado para:
 2. **Cultivar** (Gn 2:15): Desenvolver a cultura — agricultura, arte, ciência, tecnologia
 3. **Governar**: Exercer autoridade sábia como mordomos
 
-**Abraham Kuyper** (*Calvinismo*) formulou: *"Não há um centímetro quadrado em todo o domínio da existência humana sobre o qual Cristo não proclame: 'É meu!'"* Toda esfera da vida — família, política, arte, economia — está sob o senhorio de Cristo.
+**Abraham Kuyper** (discurso *Soberania das Esferas*, 1880) formulou: *"Não há um centímetro quadrado em todo o domínio da existência humana sobre o qual Cristo não proclame: 'É meu!'"* Toda esfera da vida — família, política, arte, economia — está sob o senhorio de Cristo.
 
 ### A Queda e a Restauração da Imagem
 
 A queda (Gn 3) distorce, mas não destrói a imagem (cf. Gn 9:6; Tg 3:9). A redenção em Cristo é **restauração progressiva** da imagem (2Co 3:18; Cl 3:10). A santificação é **"re-humanação"** — tornar-se mais parecido com Cristo é tornar-se mais plenamente humano.
 
-**C.S. Lewis** (*O Peso da Glória*) expressou isso poderosamente: *"Não existem pessoas comuns. Você nunca conversou com um mero mortal... É imortais com quem brincamos, imortais a quem ajudamos ou atrapalhamos, imortais que formamos ou deformamos."*
+**C.S. Lewis** (*O Peso da Glória*) expressou isso poderosamente: *"Não existem pessoas comuns. Você nunca conversou com um mero mortal."* É com seres destinados à eternidade que cada pessoa convive, trabalha e reparte o pão; e a cada encontro ajuda ou atrapalha alguém no caminho que o conduz para Deus.
 
 ### Implicações Éticas e Sociais
 
@@ -228,7 +228,7 @@ Quando contemplamos a criação — desde o DNA até as galáxias —, não vemo
 
 E assim Gênesis 1 aponta para Apocalipse 21-22. A nova criação não é negação da primeira, mas seu **cumprimento glorioso**. O rio da vida, a árvore da vida, a cidade santa — tudo retoma e transcende os temas do Éden. O próprio Cristo é o **novo Adão** (1Co 15:45), que cumpre o mandato cultural redimindo toda a criação.
 
-Por fim, Gênesis 1 nos convida a uma vida de **assombro grato**. Como escreveu **G.K. Chesterton**: *"As crianças são gratas quando o Papai Noel lhes dá presentes. Podem as crianças serem gratas quando o Papai Noel lhes dá olhos e ouvidos?"* A criação não é direito adquirido, mas **dom não merecido**. E nossa resposta adequada é o que o salmista expressou:
+Por fim, Gênesis 1 nos convida a uma vida de **assombro grato**. Como escreveu **G.K. Chesterton**: *"As crianças ficam gratas quando o Papai Noel põe em suas meias presentes de brinquedos ou doces. Não poderia eu ser grato ao Papai Noel por ter posto em minhas meias o presente de duas pernas milagrosas?"* (*Ortodoxia*). A criação não é direito adquirido, mas **dom não merecido**. E nossa resposta adequada é o que o salmista expressou:
 
 > **"Que variedade, Senhor, nas tuas obras! Todas com sabedoria as fizeste; cheia está a terra das tuas riquezas."** (Salmo 104:24)
 
